@@ -1,34 +1,34 @@
 {
-  "updated": "2026-11-30 10:36 UTC",
+  "updated": "2026-11-30 10:50 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3657.29,
+  "price": 3659.88,
   "stance": "Strategy: the BUY plan from 09:52 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3646.61,
-      "entry_high": 3649.61,
-      "sl": 3644.61,
-      "tp1": 3662.11,
+      "entry_high": 3649.66,
+      "sl": 3644.66,
+      "tp1": 3662.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.38,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T05:43:37.257361+00:00",
-      "checked_at": "2026-11-30T10:36:21.398092+00:00"
+      "checked_at": "2026-11-30T10:50:54.729641+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.67,
+      "entry_low": 3701.62,
       "entry_high": 3704.67,
-      "sl": 3706.67,
-      "tp1": 3689.17,
+      "sl": 3706.62,
+      "tp1": 3689.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T10:36:21.398092+00:00"
+      "checked_at": "2026-11-30T10:50:54.729641+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3666.0475455981145,
-    "atr": 3.6371428571428623,
+    "vwap": 3665.9402639856776,
+    "atr": 3.537142857142823,
     "day_low": 3646.61,
     "day_high": 3704.67,
-    "range_pos": 0.1839476403720263
+    "range_pos": 0.22855666551842913
   },
   "dxy": {
     "ok": true,
-    "last": 104.31400299072266,
-    "pct": 0.2517981707989498,
+    "last": 104.31800079345703,
+    "pct": 0.25564029075756045,
     "state": "up",
-    "corr": -0.2097688473280723
+    "corr": -0.16590040682918863
   },
   "oil": {
     "ok": true,
-    "last": 84.04000091552734,
-    "pct": 0.9853396813219737,
+    "last": 83.8499984741211,
+    "pct": 0.7570262487105571,
     "state": "up",
-    "corr": -0.2512786558619731
+    "corr": -0.2561301002701687
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.4331887079917511,
+    "oil": 0.43184484420641756,
     "shock": true,
     "usd_headlines": [
       "British Pound weakens against US Dollar amid hawkish Fed bets, AI recovery - FXStreet",
@@ -102,22 +102,22 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.4743209355853577,
-      "trust": 0.9546091702102473
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.41277045402974283,
       "trust": 0.7370900964816836
     },
     {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.38213672126172143,
+      "trust": 0.9546727303348542
+    },
+    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.25317318561679375,
-      "trust": 0.9632644245555637
+      "score": 0.24904848333794374,
+      "trust": 0.9633158648522839
     },
     {
       "style": "Fade the session range",
