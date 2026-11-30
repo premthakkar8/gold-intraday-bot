@@ -1,34 +1,34 @@
 {
-  "updated": "2026-11-30 18:11 UTC",
+  "updated": "2026-11-30 18:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3636.13,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
+  "price": 3640.24,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3608.59,
-      "entry_high": 3611.7,
-      "sl": 3606.7,
-      "tp1": 3623.92,
+      "entry_high": 3611.68,
+      "sl": 3606.68,
+      "tp1": 3623.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.43,
+      "score": 0.66,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T18:11:50.061036+00:00"
+      "checked_at": "2026-11-30T18:26:29.155384+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.56,
+      "entry_low": 3701.58,
       "entry_high": 3704.67,
-      "sl": 3706.56,
-      "tp1": 3689.34,
+      "sl": 3706.58,
+      "tp1": 3689.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T18:11:50.061036+00:00"
+      "checked_at": "2026-11-30T18:26:29.155384+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,38 @@
     "structure": "up",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3654.3060102125714,
-    "atr": 3.431428571428504,
+    "vwap": 3654.117699283357,
+    "atr": 3.4699999999999624,
     "day_low": 3608.59,
     "day_high": 3704.67,
-    "range_pos": 0.28663613655287246
+    "range_pos": 0.3294129891756834
   },
   "dxy": {
     "ok": true,
-    "last": 104.50199890136719,
-    "pct": 0.4324731286236177,
+    "last": 104.48200225830078,
+    "pct": 0.4132551965405669,
     "state": "up",
-    "corr": -0.02333406537742284
+    "corr": 0.03361508026551828
   },
   "oil": {
     "ok": true,
-    "last": 83.29000091552734,
-    "pct": 0.08411402763450636,
+    "last": 83.22000122070312,
+    "pct": 0.0,
     "state": "flat",
-    "corr": 0.1397537483009497
+    "corr": 0.20333824018664468
   },
   "news": {
-    "usd": 0.863284773034213,
-    "oil": 0.5999999999999999,
+    "usd": 0.8555807328595469,
+    "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "How much further can the US Dollar rally as Fed rate hike bets persist? - FXStreet",
+      "Swiss Franc slips as AI stock jitters ease and US Dollar firms - FXStreet",
       "What a wobbling stock market means for Fed rate hikes - Axios",
       "Three more Federal Reserve rate hikes expected - Deutsche Bank - www.tmgm.com"
     ],
     "oil_headlines": [
       "Oil gains but heads for first monthly loss since June on Middle East exports - Reuters",
-      "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
-      "Palm oil falls as Dalian olein, crude oil prices weaken - TradingView"
+      "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga"
     ]
   },
   "events": [
@@ -102,34 +101,34 @@
   ],
   "scorecard": [
     {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.660440062548219,
+      "trust": 0.9999081401784006
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.5752599244435602,
       "trust": 0.6537044595949548
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.43092341817605817,
-      "trust": 0.9999080105174728
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27280276192435154,
-      "trust": 0.9858623866864695
+      "score": 0.2688603704957458,
+      "trust": 0.985882313921717
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.2527721779669374,
-      "trust": 0.9999021598110844
+      "score": 0.1539278465128551,
+      "trust": 0.9999022977186943
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1055897214325588,
-      "trust": 1.055897214325588
+      "score": 0.10558184261373105,
+      "trust": 1.0558184261373105
     }
   ],
   "record": {
