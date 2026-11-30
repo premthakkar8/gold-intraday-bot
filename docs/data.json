@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-30 03:16 UTC",
+  "updated": "2026-11-30 03:31 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3675.73,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
+  "price": 3666.1,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3658.72,
-      "entry_high": 3660.34,
-      "sl": 3655.34,
-      "tp1": 3675.52,
-      "tp2": 3676.29,
+      "entry_high": 3660.45,
+      "sl": 3655.45,
+      "tp1": 3675.32,
+      "tp2": 3676.12,
       "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.43,
+      "score": 0.3,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.43 (Trade the oil shock), oil supply news +0.58.",
+      "reason": "Score 0.30 (Trade the oil shock), price below VWAP.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T03:16:57.233754+00:00"
+      "checked_at": "2026-11-30T03:31:36.257395+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3703.05,
+      "entry_low": 3702.94,
       "entry_high": 3704.67,
-      "sl": 3708.05,
-      "tp1": 3687.1,
+      "sl": 3707.94,
+      "tp1": 3687.27,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.13,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.18. Take it only with a clear reaction at the entry.",
+      "status": "far",
+      "reason": "Price is 36.84 away from the entry (6.2 ATR). Unlikely to fill soon.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T03:16:57.233754+00:00"
+      "checked_at": "2026-11-30T03:31:36.257395+00:00"
     }
   ],
   "active": [
@@ -72,38 +72,39 @@
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3675.5219719440665,
-    "atr": 6.150714285714295,
+    "vwap": 3675.3237214921583,
+    "atr": 5.943571428571366,
     "day_low": 3658.72,
     "day_high": 3704.67,
-    "range_pos": 0.3701849836779133
+    "range_pos": 0.16060935799782514
   },
   "dxy": {
     "ok": true,
-    "last": 104.1729965209961,
-    "pct": 0.11628278706795214,
+    "last": 104.18199920654297,
+    "pct": 0.12493488926482355,
     "state": "up",
-    "corr": -0.0058701385718101405
+    "corr": -0.019693726463280912
   },
   "oil": {
     "ok": true,
-    "last": 83.73999786376953,
-    "pct": 0.6248457527504141,
+    "last": 83.8499984741211,
+    "pct": 0.7570262487105571,
     "state": "up",
-    "corr": 0.4287231434688494
+    "corr": 0.20414742623378207
   },
   "news": {
-    "usd": 0.4461725521729212,
-    "oil": 0.5838504119590501,
+    "usd": 0.7301630027638708,
+    "oil": 0.24219681373010274,
     "shock": true,
     "usd_headlines": [
+      "Rupiah Starts Week Weaker Amid Rising Fed Rate Hike Bets - Tempo.co English",
       "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters",
-      "US dollar drops noticeably to 166,000 dinars across Baghdad, Erbil, and Basra - IraqiNews"
+      "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah - Daily Sabah"
     ],
     "oil_headlines": [
       "Can WTI Extend Gains Near $83.00 as Middle East Tensions Stoke Supply Disruption Fears? - www.tmgm.com",
-      "WTI edges higher to $83.00 as Middle East tensions fuel supply disruption fears - FXStreet",
-      "India secures 70% of crude oil imports Outside Strait of Hormuz: Petroleum Ministry - News On AIR"
+      "Palm oil falls as Dalian olein, crude oil prices weaken - TradingView",
+      "WTI edges higher to $83.00 as Middle East tensions fuel supply disruption fears - FXStreet"
     ]
   },
   "events": [
@@ -126,39 +127,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4363094224591583,
-      "trust": 0.7791239686770683
+      "score": 0.4410498081760863,
+      "trust": 0.7875889431715826
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.42609343120706844,
-      "trust": 0.9154908618133457
+      "score": 0.29706360295828915,
+      "trust": 0.8465703303560467
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.17516911187834083,
-      "trust": 0.8317754960272458
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.11002990661739392,
-      "trust": 1.1002990661739391
+      "score": 0.12730633502761265,
+      "trust": 0.8729068056094623
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.09020213844699669,
+      "trust": 0.9020213844699668
     }
   ],
   "record": {
-    "graded": 293,
-    "wins": 76,
+    "graded": 294,
+    "wins": 77,
     "losses": 155,
     "scratches": 62,
-    "avg_r": -0.17395382139591314
+    "avg_r": -0.16996078118708352
   }
 }
