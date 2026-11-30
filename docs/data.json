@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-30 14:16 UTC",
+  "updated": "2026-11-30 14:30 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3613.71,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3617.67,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.41). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3613.1,
-      "entry_high": 3614.85,
-      "sl": 3609.85,
-      "tp1": 3630.47,
+      "entry_low": 3608.59,
+      "entry_high": 3610.28,
+      "sl": 3605.28,
+      "tp1": 3626.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.41,
       "style": "oil_shock",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.33% with hawkish news (+0.85) and gold is moving against it (corr -0.33). Buying fights the dollar.",
-      "created_at": "2026-11-30T14:16:05.615735+00:00",
-      "checked_at": "2026-11-30T14:16:05.615735+00:00"
+      "reason": "Dollar is up +0.36% with hawkish news (+0.59) and gold is moving against it (corr -0.39). Buying fights the dollar.",
+      "created_at": "2026-11-30T14:30:42.188993+00:00",
+      "checked_at": "2026-11-30T14:30:42.188993+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.92,
+      "entry_low": 3702.98,
       "entry_high": 3704.67,
-      "sl": 3707.92,
-      "tp1": 3687.3,
+      "sl": 3707.98,
+      "tp1": 3687.21,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.4,
       "style": "trend_align",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T14:16:05.615735+00:00"
+      "checked_at": "2026-11-30T14:30:42.188993+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3660.905174222881,
-    "atr": 5.904285714285769,
-    "day_low": 3613.1,
+    "vwap": 3659.9396853373296,
+    "atr": 6.013571428571465,
+    "day_low": 3608.59,
     "day_high": 3704.67,
-    "range_pos": 0.006661570383314691
+    "range_pos": 0.09450457951706842
   },
   "dxy": {
     "ok": true,
-    "last": 104.39600372314453,
-    "pct": 0.33060562369045304,
+    "last": 104.4219970703125,
+    "pct": 0.35558673571141985,
     "state": "up",
-    "corr": -0.33070113265834455
+    "corr": -0.39320509226173256
   },
   "oil": {
     "ok": true,
-    "last": 84.43000030517578,
-    "pct": 1.453976287820142,
+    "last": 84.5199966430664,
+    "pct": 1.562118965746751,
     "state": "up",
-    "corr": 0.1106654606497754
+    "corr": 0.09543336263004598
   },
   "news": {
-    "usd": 0.8456089787669167,
-    "oil": 0.3606683444036523,
+    "usd": 0.5912460874298449,
+    "oil": 0.548253454888705,
     "shock": true,
     "usd_headlines": [
+      "New Zealand Dollar vs US Dollar slides slightly after mixed Chinese economic data and global risk aversion - Traders Union",
       "Canadian dollar weakens as U.S. dollar strength outweighs oil price support By Investing.com - Investing.com Canada",
-      "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
-      "US dollar hovers near 20-month high on AI rally, hawkish Fed bets - The Business Times"
+      "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin"
     ],
     "oil_headlines": [
-      "CENTCOM: Tankers carrying nearly 2 billion barrels of crude oil from our Gulf partners and more than 4,000 commercial vessels have transited the Strait of Ho...",
+      "Brent Crude Oil Gains +1.02% as Both Oil Charts Rise - Kalkine",
       "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
-      "Petronas cuts reliance on Strait of Hormuz-linked crude oil to 11% - The Sun Malaysia"
+      "WTI inches up to $83.00 as Middle East tensions stoke fears of supply disruption - www.tmgm.com"
     ]
   },
   "events": [
@@ -108,28 +108,28 @@
       "trust": 0.7395230745993203
     },
     {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.41292088589910747,
+      "trust": 0.6408680274133125
+    },
+    {
       "style": "Trade with the intraday trend",
       "bias": "short",
       "score": 0.4048000000000001,
       "trust": 1.0
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.363115708397733,
-      "trust": 0.6408680274133125
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2980173252583159,
-      "trust": 0.9633762282944813
+      "score": 0.2964195231928667,
+      "trust": 0.9634277022597053
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10481468779713916,
-      "trust": 1.0481468779713916
+      "score": 0.10480792085149995,
+      "trust": 1.0480792085149995
     }
   ],
   "record": {
