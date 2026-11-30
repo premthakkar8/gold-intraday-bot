@@ -1,14 +1,53 @@
 {
-  "updated_at": "2026-11-30T15:44:18.042348+00:00",
-  "atr": 9.184285714285775,
-  "price": 3645.46,
+  "updated_at": "2026-11-30T15:58:58.086002+00:00",
+  "atr": 8.938571428571484,
+  "price": 3638.35,
   "stance": "Strategy: the SELL plan from 15:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
-  "setups": [],
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3608.59,
+      "entry_high": 3608.67,
+      "sl": 3603.67,
+      "tp1": 3628.46,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.5,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.50 (Trade the oil shock), oil supply news +0.52, price below VWAP.",
+      "created_at": "2026-11-30T15:58:58.086002+00:00",
+      "checked_at": "2026-11-30T16:12:07.391275+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3704.59,
+      "entry_high": 3704.67,
+      "sl": 3709.59,
+      "tp1": 3684.8,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.42,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 62.22 away from the entry (7.0 ATR). Unlikely to fill soon.",
+      "created_at": "2026-11-30T15:58:58.086002+00:00",
+      "checked_at": "2026-11-30T16:12:07.391275+00:00"
+    }
+  ],
   "research": [
-    "Gold 3634.37 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3657.44, ATR 9.18, day range 3608.59-3704.67.",
-    "DXY 104.42 (+0.36% today, up), gold-dollar corr -0.18.",
+    "Gold 3642.37 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3657.14, ATR 8.94, day range 3608.59-3704.67.",
+    "DXY 104.46 (+0.39% today, up), gold-dollar corr -0.20.",
     "WTI 84.28 (+1.27% today, up), gold-oil corr +0.12.",
-    "Headlines: dollar +0.85, oil +0.53, fresh shock.",
+    "Headlines: dollar +0.52, oil +0.52, fresh shock.",
     "Dollar: New Zealand Dollar vs US Dollar slides slightly after mixed Chinese economic data and global risk aversion - Traders Union",
     "Oil: Brent Crude Oil Gains +1.02% as Both Oil Charts Rise - Kalkine",
     "No high-impact US release in the next 24 hours."
@@ -59,5 +98,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-11-30T15:57:24.838873+00:00"
+  "last_check": "2026-11-30T16:12:07.391275+00:00"
 }
