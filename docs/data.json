@@ -1,36 +1,17 @@
 {
-  "updated": "2026-11-30 00:50 UTC",
+  "updated": "2026-11-30 01:05 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3668.8,
+  "price": 3697.86,
   "stance": "Strategy: the SELL plan from 00:35 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3616.19,
-      "entry_high": 3616.85,
-      "sl": 3611.85,
-      "tp1": 3635.21,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 51.95 away from the entry (6.6 ATR). Unlikely to fill soon.",
-      "created_at": "2026-11-30T00:35:57.089132+00:00",
-      "checked_at": "2026-11-30T00:50:37.737576+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3702.67,
-      "entry_high": 3703.33,
-      "sl": 3707.67,
-      "tp1": 3684.31,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3668.69,
+      "entry_high": 3668.82,
+      "sl": 3663.82,
+      "tp1": 3683.07,
+      "tp2": 3688.49,
+      "rr": 2.9,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -39,74 +20,99 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-11-30T01:05:11.267687+00:00",
+      "checked_at": "2026-11-30T01:05:11.267687+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3704.54,
+      "entry_high": 3704.67,
+      "sl": 3709.54,
+      "tp1": 3684.87,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.6,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.60 (Trade the oil shock), price above VWAP.",
       "created_at": "2026-11-30T00:35:57.089132+00:00",
-      "checked_at": "2026-11-30T00:50:37.737576+00:00"
+      "checked_at": "2026-11-30T01:05:11.267687+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3647.720798473098,
-    "atr": 7.899999999999961,
-    "day_low": 3616.19,
-    "day_high": 3703.33,
-    "range_pos": 0.6037411062657816
+    "vwap": 3683.0698701480846,
+    "atr": 8.847142857142833,
+    "day_low": 3668.69,
+    "day_high": 3704.67,
+    "range_pos": 0.8107281823235146
   },
   "dxy": {
     "ok": true,
-    "last": 104.0979995727539,
-    "pct": 0.04420637639401497,
+    "last": 104.10800170898438,
+    "pct": 0.05381900858053905,
     "state": "flat",
-    "corr": -0.19899991432036138
+    "corr": -0.2681614861230177
   },
   "oil": {
     "ok": true,
-    "last": 83.1500015258789,
-    "pct": -0.08411402763450636,
+    "last": 83.06999969482422,
+    "pct": -0.18024696428577977,
     "state": "flat",
-    "corr": 0.36448557902447365
+    "corr": 0.3310563920370017
   },
   "news": {
-    "usd": 0.0,
-    "oil": 0.0,
+    "usd": -0.33333333333333337,
+    "oil": -1.0,
     "shock": false,
-    "usd_headlines": [],
-    "oil_headlines": []
+    "usd_headlines": [
+      "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah - Daily Sabah",
+      "US dollar drops noticeably to 166,000 dinars across Baghdad, Erbil, and Basra - IraqiNews",
+      "Gold and silver prices register weekly gains as US Treasury yields fall - News On AIR"
+    ],
+    "oil_headlines": [
+      "Brent crude oil falls 20% to US$95.44 - grafa.com"
+    ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1435977826762562,
-      "trust": 0.8974861417266012
+      "style": "Trade the oil shock",
+      "bias": "short",
+      "score": 0.597024490216614,
+      "trust": 0.9956075520152207
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.41113836351831934,
+      "trust": 0.8109237939217344
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.1233975119477999,
-      "trust": 0.5608977815809086
+      "score": 0.19790759300883298,
+      "trust": 0.5820811559083323
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.09087434317813377,
-      "trust": 0.7572861931511148
+      "score": 0.11690506530575993,
+      "trust": 0.9742088775479995
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08749871350874841,
-      "trust": 0.874987135087484
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.07964811130459758,
-      "trust": 0.9956013913074696
+      "score": 0.08735740665537883,
+      "trust": 0.8735740665537883
     }
   ],
   "record": {
