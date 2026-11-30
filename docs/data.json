@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-30 19:39 UTC",
+  "updated": "2026-11-30 19:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3632.25,
+  "price": 3632.23,
   "stance": "Strategy: the BUY plan from 18:26 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3608.59,
-      "entry_high": 3611.6,
-      "sl": 3606.6,
-      "tp1": 3624.07,
+      "entry_high": 3611.84,
+      "sl": 3606.84,
+      "tp1": 3623.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.48,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T19:39:34.210986+00:00"
+      "checked_at": "2026-11-30T19:54:13.089660+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.66,
+      "entry_low": 3701.42,
       "entry_high": 3704.67,
-      "sl": 3706.66,
-      "tp1": 3689.19,
+      "sl": 3706.42,
+      "tp1": 3689.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
+      "score": 0.31,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T19:39:34.210986+00:00"
+      "checked_at": "2026-11-30T19:54:13.089660+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3652.965777111231,
-    "atr": 3.6128571428571377,
+    "vwap": 3652.741019744623,
+    "atr": 3.183571428571408,
     "day_low": 3608.59,
     "day_high": 3704.67,
-    "range_pos": 0.24625312239800035
+    "range_pos": 0.24604496253122285
   },
   "dxy": {
     "ok": true,
-    "last": 104.38999938964844,
-    "pct": 0.3248351114625396,
+    "last": 104.40399932861328,
+    "pct": 0.3382898636076744,
     "state": "up",
-    "corr": -0.000684446797608329
+    "corr": 0.050215956720294726
   },
   "oil": {
     "ok": true,
-    "last": 82.37999725341797,
-    "pct": -1.0093774993555078,
+    "last": 82.4800033569336,
+    "pct": -0.8892067446707003,
     "state": "down",
-    "corr": 0.12030618606976384
+    "corr": 0.1851973813415974
   },
   "news": {
-    "usd": 0.8783444855229892,
-    "oil": 0.33333333333333337,
+    "usd": 0.8627723374925863,
+    "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "Treasury, Eurozone Bond Yields Rise - WSJ",
@@ -79,9 +79,7 @@
       "Swiss Franc slips as AI stock jitters ease and US Dollar firms - FXStreet"
     ],
     "oil_headlines": [
-      "Oil gains but heads for first monthly loss since June on Middle East exports - Reuters",
-      "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
-      "Palm oil falls as Dalian olein, crude oil prices weaken - TradingView"
+      "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga"
     ]
   },
   "events": [
@@ -89,14 +87,14 @@
       "title": "ISM Manufacturing PMI",
       "when": "Tue 15:00 UTC",
       "impact": "Medium",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5"
     },
     {
       "title": "JOLTS Job Openings",
       "when": "Tue 15:00 UTC",
       "impact": "Medium",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M"
     }
   ],
@@ -104,25 +102,25 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.47418844872675775,
-      "trust": 0.8467650870120673
+      "score": 0.48510869867931883,
+      "trust": 0.8662655333559264
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4375908115613857,
-      "trust": 0.9831507364570696
+      "score": 0.4842610656474412,
+      "trust": 0.7362056536047148
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.2647487544484137,
+      "score": 0.3061361453892856,
       "trust": 1.0
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2613408586770054,
+      "score": 0.26709316336363714,
       "trust": 1.0
     },
     {
