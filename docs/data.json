@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-30 11:49 UTC",
+  "updated": "2026-11-30 12:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3655.98,
-  "stance": "Strategy: the BUY plan from 09:52 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3650.32,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3646.61,
-      "entry_high": 3649.73,
-      "sl": 3644.73,
-      "tp1": 3661.93,
+      "entry_high": 3649.62,
+      "sl": 3644.62,
+      "tp1": 3662.09,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
+      "score": 0.2,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T05:43:37.257361+00:00",
-      "checked_at": "2026-11-30T11:49:31.126547+00:00"
+      "checked_at": "2026-11-30T12:04:11.213713+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.55,
+      "entry_low": 3701.66,
       "entry_high": 3704.67,
-      "sl": 3706.55,
-      "tp1": 3689.35,
+      "sl": 3706.66,
+      "tp1": 3689.19,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T11:49:31.126547+00:00"
+      "checked_at": "2026-11-30T12:04:11.213713+00:00"
     }
   ],
   "active": [],
@@ -48,30 +48,30 @@
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
-    "session": "london",
-    "vwap": 3665.6510802546204,
-    "atr": 3.414999999999899,
+    "session": "overlap",
+    "vwap": 3665.401820493916,
+    "atr": 3.6178571428570843,
     "day_low": 3646.61,
     "day_high": 3704.67,
-    "range_pos": 0.16138477437133827
+    "range_pos": 0.06389941439889837
   },
   "dxy": {
     "ok": true,
-    "last": 104.2699966430664,
-    "pct": 0.2095055220942428,
+    "last": 104.2750015258789,
+    "pct": 0.21431550433250351,
     "state": "up",
-    "corr": -0.1339564090168698
+    "corr": -0.135391981678806
   },
   "oil": {
     "ok": true,
-    "last": 83.68000030517578,
-    "pct": 0.5527506341326748,
+    "last": 83.62000274658203,
+    "pct": 0.48065551551493557,
     "state": "up",
-    "corr": -0.20121743526560829
+    "corr": -0.16600055011427434
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.42583861423668823,
+    "oil": 0.37377347285112117,
     "shock": true,
     "usd_headlines": [
       "British Pound weakens against US Dollar amid hawkish Fed bets, AI recovery - FXStreet",
@@ -104,26 +104,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4127704540297429,
-      "trust": 0.7370900964816837
+      "score": 0.42022814162275113,
+      "trust": 0.7504073957549127
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.30004903053284826,
-      "trust": 0.9549277505313652
+      "score": 0.1979197756347522,
+      "trust": 0.9627599700235169
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22108278981248253,
-      "trust": 0.9635222570621681
+      "score": 0.19769899225216594,
+      "trust": 0.8513766047606892
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10010474575244321,
-      "trust": 1.0010474575244321
+      "score": 0.10650162400276418,
+      "trust": 1.0650162400276417
     },
     {
       "style": "Trade with the intraday trend",
@@ -133,10 +133,10 @@
     }
   ],
   "record": {
-    "graded": 302,
+    "graded": 303,
     "wins": 77,
     "losses": 163,
-    "scratches": 62,
-    "avg_r": -0.19194857506292234
+    "scratches": 63,
+    "avg_r": -0.19131508141585002
   }
 }
