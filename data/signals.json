@@ -1,14 +1,53 @@
 {
-  "updated_at": "2026-11-30T02:03:41.383833+00:00",
-  "atr": 9.995714285714225,
-  "price": 3663.87,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.14). Take an entry only if price reaches it.",
-  "setups": [],
+  "updated_at": "2026-11-30T02:18:22.507085+00:00",
+  "atr": 7.913571428571361,
+  "price": 3665.53,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3659.19,
+      "entry_high": 3659.84,
+      "sl": 3654.84,
+      "tp1": 3678.22,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-11-30T02:18:22.507085+00:00",
+      "checked_at": "2026-11-30T02:31:30.246948+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3704.02,
+      "entry_high": 3704.67,
+      "sl": 3709.02,
+      "tp1": 3685.64,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.23,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-11-30T02:18:22.507085+00:00",
+      "checked_at": "2026-11-30T02:31:30.246948+00:00"
+    }
+  ],
   "research": [
-    "Gold 3666.26 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3681.12, ATR 10.00, day range 3661.29-3704.67.",
-    "DXY 104.24 (+0.18% today, up), gold-dollar corr -0.25.",
-    "WTI 83.42 (+0.24% today, flat), gold-oil corr +0.32.",
-    "Headlines: dollar +0.48, oil +0.08, fresh shock.",
+    "Gold 3663.49 (VANTAGE:XAUUSD). 5m down, 1h up. VWAP 3679.35, ATR 7.91, day range 3659.19-3704.67.",
+    "DXY 104.24 (+0.18% today, up), gold-dollar corr -0.23.",
+    "WTI 83.40 (+0.22% today, flat), gold-oil corr +0.39.",
+    "Headlines: dollar +0.53, oil +0.08, fresh shock.",
     "Dollar: Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Tacoma News Tribune",
     "Oil: India secures 70% of crude oil imports Outside Strait of Hormuz: Petroleum Ministry - News On AIR",
     "No high-impact US release in the next 24 hours."
@@ -57,7 +96,29 @@
       "entry": 3704.54,
       "entered_at": "2026-11-30T01:06:13.958884+00:00",
       "closed": "tp"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3659.19,
+      "entry_high": 3659.84,
+      "sl": 3654.84,
+      "tp1": 3678.22,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-11-30T02:18:22.507085+00:00",
+      "checked_at": "2026-11-30T02:19:25.651495+00:00",
+      "entry": 3659.84,
+      "entered_at": "2026-11-30T02:19:25.651495+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-11-30T02:16:48.471259+00:00"
+  "last_check": "2026-11-30T02:31:30.246948+00:00"
 }
