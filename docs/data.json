@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-30 03:31 UTC",
+  "updated": "2026-11-30 03:46 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3666.1,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
+  "price": 3664.72,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3658.72,
-      "entry_high": 3660.45,
-      "sl": 3655.45,
-      "tp1": 3675.32,
-      "tp2": 3676.12,
+      "entry_high": 3660.75,
+      "sl": 3655.75,
+      "tp1": 3674.77,
+      "tp2": 3675.67,
       "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
-      "style": "oil_shock",
+      "score": 0.45,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.30 (Trade the oil shock), price below VWAP.",
+      "reason": "Score 0.45 (Trade with the intraday trend), price below VWAP.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T03:31:36.257395+00:00"
+      "checked_at": "2026-11-30T03:46:02.181679+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.94,
+      "entry_low": 3702.64,
       "entry_high": 3704.67,
-      "sl": 3707.94,
-      "tp1": 3687.27,
+      "sl": 3707.64,
+      "tp1": 3687.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.13,
+      "score": 0.14,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 36.84 away from the entry (6.2 ATR). Unlikely to fill soon.",
+      "status": "invalid",
+      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T03:31:36.257395+00:00"
+      "checked_at": "2026-11-30T03:46:02.181679+00:00"
     }
   ],
   "active": [
@@ -69,37 +69,37 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "up",
     "session": "asia",
-    "vwap": 3675.3237214921583,
-    "atr": 5.943571428571366,
+    "vwap": 3674.7729600579723,
+    "atr": 5.397857142857057,
     "day_low": 3658.72,
     "day_high": 3704.67,
-    "range_pos": 0.16060935799782514
+    "range_pos": 0.1305767138193681
   },
   "dxy": {
     "ok": true,
-    "last": 104.18199920654297,
-    "pct": 0.12493488926482355,
+    "last": 104.18599700927734,
+    "pct": 0.1287770092234342,
     "state": "up",
-    "corr": -0.019693726463280912
+    "corr": -0.07178703965954589
   },
   "oil": {
     "ok": true,
-    "last": 83.8499984741211,
-    "pct": 0.7570262487105571,
+    "last": 84.02999877929688,
+    "pct": 0.9733207723052065,
     "state": "up",
-    "corr": 0.20414742623378207
+    "corr": 0.16793172143789992
   },
   "news": {
-    "usd": 0.7301630027638708,
-    "oil": 0.24219681373010274,
+    "usd": 0.6843196137170728,
+    "oil": 0.24283405852236356,
     "shock": true,
     "usd_headlines": [
       "Rupiah Starts Week Weaker Amid Rising Fed Rate Hike Bets - Tempo.co English",
       "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters",
-      "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah - Daily Sabah"
+      "US dollar drops noticeably to 166,000 dinars across Baghdad, Erbil, and Basra - IraqiNews"
     ],
     "oil_headlines": [
       "Can WTI Extend Gains Near $83.00 as Middle East Tensions Stoke Supply Disruption Fears? - www.tmgm.com",
@@ -127,32 +127,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4410498081760863,
-      "trust": 0.7875889431715826
+      "score": 0.6231332349734363,
+      "trust": 0.8199121512808373
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.44800000000000006,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.29706360295828915,
-      "trust": 0.8465703303560467
+      "score": 0.42954670362937647,
+      "trust": 0.98299092924423
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.12730633502761265,
-      "trust": 0.8729068056094623
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.14293529902429186,
+      "trust": 0.9427303810467688
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09020213844699669,
-      "trust": 0.9020213844699668
+      "score": 0.11485562767600935,
+      "trust": 1.1485562767600934
     }
   ],
   "record": {
