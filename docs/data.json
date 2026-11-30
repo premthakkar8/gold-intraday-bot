@@ -1,82 +1,82 @@
 {
-  "updated": "2026-11-30 16:13 UTC",
+  "updated": "2026-11-30 16:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3637.93,
+  "price": 3629.05,
   "stance": "Strategy: the SELL plan from 15:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3608.59,
-      "entry_high": 3610.29,
-      "sl": 3605.29,
-      "tp1": 3626.04,
+      "entry_high": 3610.38,
+      "sl": 3605.38,
+      "tp1": 3625.9,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
+      "score": 0.35,
       "style": "oil_shock",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "status": "valid",
+      "reason": "Score 0.35 (Trade the oil shock), oil supply news +0.62, price below VWAP.",
       "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T16:13:42.378655+00:00"
+      "checked_at": "2026-11-30T16:28:19.744574+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.97,
+      "entry_low": 3702.88,
       "entry_high": 3704.67,
-      "sl": 3707.97,
-      "tp1": 3687.22,
+      "sl": 3707.88,
+      "tp1": 3687.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.29,
+      "score": 0.25,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "far",
-      "reason": "Price is 65.04 away from the entry (10.8 ATR). Unlikely to fill soon.",
+      "reason": "Price is 73.83 away from the entry (12.7 ATR). Unlikely to fill soon.",
       "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T16:13:42.378655+00:00"
+      "checked_at": "2026-11-30T16:28:19.744574+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3656.7980091000227,
-    "atr": 6.005714285714313,
+    "vwap": 3656.445681426067,
+    "atr": 5.831428571428595,
     "day_low": 3608.59,
     "day_high": 3704.67,
-    "range_pos": 0.3053705245628613
+    "range_pos": 0.21294754371357255
   },
   "dxy": {
     "ok": true,
-    "last": 104.49500274658203,
-    "pct": 0.42574941869604904,
+    "last": 104.51599884033203,
+    "pct": 0.4459278807687525,
     "state": "up",
-    "corr": -0.1653645878316289
+    "corr": -0.14051775048419643
   },
   "oil": {
     "ok": true,
-    "last": 83.98999786376953,
-    "pct": 0.9252543039795699,
+    "last": 83.91999816894531,
+    "pct": 0.8411402763450635,
     "state": "up",
-    "corr": 0.069454198360848
+    "corr": 0.09691884151548172
   },
   "news": {
-    "usd": 0.8529602179370682,
-    "oil": 0.6206108709563264,
+    "usd": 0.860057952366982,
+    "oil": 0.6178062369692721,
     "shock": true,
     "usd_headlines": [
+      "Three more Federal Reserve rate hikes expected - Deutsche Bank - www.tmgm.com",
       "Year-end US Dollar strength underpinned by Fed rate hike bets - MUFG - www.tmgm.com",
-      "New Zealand Dollar vs US Dollar slides slightly after mixed Chinese economic data and global risk aversion - Traders Union",
-      "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING - www.tmgm.com"
+      "New Zealand Dollar vs US Dollar slides slightly after mixed Chinese economic data and global risk aversion - Traders Union"
     ],
     "oil_headlines": [
       "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
@@ -104,32 +104,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.41413292177561944,
-      "trust": 0.7395230745993203
+      "score": 0.399115592835102,
+      "trust": 0.7127064157769678
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3088162771932249,
-      "trust": 0.6408680274133125
+      "score": 0.3547646226624914,
+      "trust": 0.7876571708477693
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.28563679388313806,
-      "trust": 0.9637885668563618
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.12760000000000002,
-      "trust": 1.0
+      "score": 0.2508605873899595,
+      "trust": 0.8551083135735117
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10476048034253456,
-      "trust": 1.0476048034253456
+      "score": 0.1063383780511446,
+      "trust": 1.0633837805114459
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
