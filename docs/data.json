@@ -1,46 +1,46 @@
 {
-  "updated": "2026-11-30 12:04 UTC",
+  "updated": "2026-11-30 12:18 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3650.32,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
+  "price": 3643.55,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3646.61,
-      "entry_high": 3649.62,
-      "sl": 3644.62,
-      "tp1": 3662.09,
+      "entry_low": 3640.42,
+      "entry_high": 3643.05,
+      "sl": 3638.05,
+      "tp1": 3656.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
-      "style": "oil_shock",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-11-30T05:43:37.257361+00:00",
-      "checked_at": "2026-11-30T12:04:11.213713+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-11-30T12:18:49.400635+00:00",
+      "checked_at": "2026-11-30T12:18:49.400635+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.66,
+      "entry_low": 3702.04,
       "entry_high": 3704.67,
-      "sl": 3706.66,
-      "tp1": 3689.19,
+      "sl": 3707.04,
+      "tp1": 3688.62,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
+      "score": 0.23,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T12:04:11.213713+00:00"
+      "checked_at": "2026-11-30T12:18:49.400635+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3665.401820493916,
-    "atr": 3.6178571428570843,
-    "day_low": 3646.61,
+    "vwap": 3664.9870114911546,
+    "atr": 4.302142857142793,
+    "day_low": 3640.42,
     "day_high": 3704.67,
-    "range_pos": 0.06389941439889837
+    "range_pos": 0.04871595330739469
   },
   "dxy": {
     "ok": true,
-    "last": 104.2750015258789,
-    "pct": 0.21431550433250351,
+    "last": 104.27400207519531,
+    "pct": 0.21335497434285083,
     "state": "up",
-    "corr": -0.135391981678806
+    "corr": -0.19149916522901986
   },
   "oil": {
     "ok": true,
-    "last": 83.62000274658203,
-    "pct": 0.48065551551493557,
+    "last": 83.56999969482422,
+    "pct": 0.42057013817253175,
     "state": "up",
-    "corr": -0.16600055011427434
+    "corr": -0.11502932412197794
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.37377347285112117,
+    "oil": 0.28261457026802794,
     "shock": true,
     "usd_headlines": [
       "British Pound weakens against US Dollar amid hawkish Fed bets, AI recovery - FXStreet",
@@ -81,7 +81,7 @@
     "oil_headlines": [
       "CENTCOM: Tankers carrying nearly 2 billion barrels of crude oil from our Gulf partners and more than 4,000 commercial vessels have transited the Strait of Ho...",
       "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
-      "Petronas cuts reliance on Strait of Hormuz-linked crude oil to 11% - The Sun Malaysia"
+      "Crude Oil Drops As Trump Offers More Time For Diplomacy To Resolve Iran Crisis By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -104,39 +104,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.42022814162275113,
-      "trust": 0.7504073957549127
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.1979197756347522,
-      "trust": 0.9627599700235169
+      "score": 0.4106366323938023,
+      "trust": 0.7332797007032184
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.19769899225216594,
-      "trust": 0.8513766047606892
+      "score": 0.23091985919044566,
+      "trust": 0.962960415628041
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10650162400276418,
-      "trust": 1.0650162400276417
+      "score": 0.10696964311877272,
+      "trust": 1.069696431187727
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.05896129281482272,
+      "trust": 0.737016160185284
     }
   ],
   "record": {
-    "graded": 303,
+    "graded": 304,
     "wins": 77,
-    "losses": 163,
+    "losses": 164,
     "scratches": 63,
-    "avg_r": -0.19131508141585002
+    "avg_r": -0.1939752291743505
   }
 }
