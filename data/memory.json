@@ -9535,7 +9535,7 @@
     {
       "id": "fbfc10e5",
       "opened_at": "2026-11-30T07:54:55.517685+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30T09:52:20.463402+00:00",
       "horizon_minutes": 120,
       "regime": {
         "dxy": "up",
@@ -9552,12 +9552,39 @@
       "target": null,
       "price_at_plan": 3655.31,
       "atr": 3.9692857142856934,
-      "outcome": null,
+      "outcome": "replaced",
       "r_multiple": null,
       "tier": null,
       "units": null,
       "risk_usd": null,
       "confidence": 0.5189421060627641
+    },
+    {
+      "id": "4cc3c45f",
+      "opened_at": "2026-11-30T09:52:20.463402+00:00",
+      "resolved_at": null,
+      "horizon_minutes": 120,
+      "regime": {
+        "dxy": "up",
+        "oil": "up",
+        "structure": "sideways",
+        "news": "mixed",
+        "session": "london"
+      },
+      "style": "oil_shock",
+      "bias": "long",
+      "entry_low": 3646.61,
+      "entry_high": 3649.363642857143,
+      "invalidation": 3644.363642857143,
+      "target": 3662.4795357142857,
+      "price_at_plan": 3656.76,
+      "atr": 4.084285714285703,
+      "outcome": null,
+      "r_multiple": null,
+      "tier": "normal",
+      "units": 1.0,
+      "risk_usd": 5.0,
+      "confidence": 0.58
     }
   ]
 }
