@@ -1,110 +1,87 @@
 {
-  "updated": "2026-11-30 13:17 UTC",
+  "updated": "2026-11-30 13:32 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3647.76,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
+  "price": 3633.71,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3640.42,
-      "entry_high": 3642.93,
-      "sl": 3637.93,
-      "tp1": 3656.65,
+      "entry_low": 3633.37,
+      "entry_high": 3635.91,
+      "sl": 3630.91,
+      "tp1": 3649.57,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.59,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), oil supply news +0.40, price below VWAP.",
-      "created_at": "2026-11-30T12:18:49.400635+00:00",
-      "checked_at": "2026-11-30T13:17:29.541941+00:00"
+      "ready": true,
+      "status": "invalid",
+      "reason": "Dollar is up +0.28% with hawkish news (+1.00) and gold is moving against it (corr -0.36). Buying fights the dollar.",
+      "created_at": "2026-11-30T13:32:06.338789+00:00",
+      "checked_at": "2026-11-30T13:32:06.338789+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.16,
+      "entry_low": 3702.13,
       "entry_high": 3704.67,
-      "sl": 3707.16,
-      "tp1": 3688.44,
+      "sl": 3707.13,
+      "tp1": 3688.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
+      "score": 0.4,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T13:17:29.541941+00:00"
+      "checked_at": "2026-11-30T13:32:06.338789+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3640.42,
-      "entry_high": 3643.05,
-      "sl": 3638.05,
-      "tp1": 3656.47,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-11-30T12:18:49.400635+00:00",
-      "checked_at": "2026-11-30T12:19:52.615129+00:00",
-      "entry": 3643.05,
-      "entered_at": "2026-11-30T12:19:52.615129+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3663.8371411274125,
-    "atr": 4.527142857142865,
-    "day_low": 3640.42,
+    "vwap": 3663.3636507324713,
+    "atr": 4.479999999999985,
+    "day_low": 3633.37,
     "day_high": 3704.67,
-    "range_pos": 0.11424124513618904
+    "range_pos": 0.004768583450212407
   },
   "dxy": {
     "ok": true,
-    "last": 104.33699798583984,
-    "pct": 0.27389769285095855,
+    "last": 104.34200286865234,
+    "pct": 0.2787076750892193,
     "state": "up",
-    "corr": -0.2052406230294445
+    "corr": -0.3622990811800154
   },
   "oil": {
     "ok": true,
-    "last": 83.8499984741211,
-    "pct": 0.7570262487105571,
+    "last": 84.30000305175781,
+    "pct": 1.2977671415678964,
     "state": "up",
-    "corr": 0.017726953691051935
+    "corr": 0.08481957571367388
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.4028694768257656,
+    "oil": 0.5018627036677992,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
       "US dollar hovers near 20-month high on AI rally, hawkish Fed bets - The Business Times",
-      "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet",
-      "Hawkish Fed bets and AI rebound push British Pound lower against US Dollar - www.tmgm.com"
+      "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet"
     ],
     "oil_headlines": [
+      "CENTCOM: Tankers carrying nearly 2 billion barrels of crude oil from our Gulf partners and more than 4,000 commercial vessels have transited the Strait of Ho...",
       "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
-      "WTI inches up to $83.00 as Middle East tensions stoke fears of supply disruption - www.tmgm.com",
-      "Can WTI Extend Gains Near $83.00 as Middle East Tensions Stoke Supply Disruption Fears? - www.tmgm.com"
+      "Petronas cuts reliance on Strait of Hormuz-linked crude oil to 11% - The Sun Malaysia"
     ]
   },
   "events": [
@@ -125,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.399115592835102,
-      "trust": 0.7127064157769678
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.38793390449218546,
-      "trust": 0.9627599700235169
+      "score": 0.5934544066159849,
+      "trust": 0.9247031857184231
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.41413292177561944,
+      "trust": 0.7395230745993203
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.4048000000000001,
+      "trust": 1.0
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2334742420809,
-      "trust": 0.8524217700760447
+      "score": 0.28812008748656953,
+      "trust": 0.9632208073180508
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1064559025879746,
-      "trust": 1.064559025879746
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.10483511997667153,
+      "trust": 1.0483511997667152
     }
   ],
   "record": {

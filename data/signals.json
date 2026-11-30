@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-11-30T13:17:29.541941+00:00",
-  "atr": 4.527142857142865,
-  "price": 3634.96,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
+  "updated_at": "2026-11-30T13:32:06.338789+00:00",
+  "atr": 4.479999999999985,
+  "price": 3628.92,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3640.42,
-      "entry_high": 3642.93,
-      "sl": 3637.93,
-      "tp1": 3656.65,
+      "entry_low": 3633.37,
+      "entry_high": 3635.91,
+      "sl": 3630.91,
+      "tp1": 3649.57,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.59,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), oil supply news +0.40, price below VWAP.",
-      "created_at": "2026-11-30T12:18:49.400635+00:00",
-      "checked_at": "2026-11-30T13:30:39.129485+00:00"
+      "ready": true,
+      "status": "invalid",
+      "reason": "Dollar is up +0.28% with hawkish news (+1.00) and gold is moving against it (corr -0.36). Buying fights the dollar.",
+      "created_at": "2026-11-30T13:32:06.338789+00:00",
+      "checked_at": "2026-11-30T13:45:12.688797+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.16,
+      "entry_low": 3702.13,
       "entry_high": 3704.67,
-      "sl": 3707.16,
-      "tp1": 3688.44,
+      "sl": 3707.13,
+      "tp1": 3688.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
+      "score": 0.4,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-11-30T02:18:22.507085+00:00",
-      "checked_at": "2026-11-30T13:30:39.129485+00:00"
+      "checked_at": "2026-11-30T13:45:12.688797+00:00"
     }
   ],
   "research": [
-    "Gold 3647.76 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3663.84, ATR 4.53, day range 3640.42-3704.67.",
-    "DXY 104.34 (+0.27% today, up), gold-dollar corr -0.21.",
-    "WTI 83.85 (+0.76% today, up), gold-oil corr +0.02.",
-    "Headlines: dollar +1.00, oil +0.40, fresh shock.",
-    "Dollar: US dollar hovers near 20-month high on AI rally, hawkish Fed bets - The Business Times",
-    "Oil: US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz - United States Oil Fund (ARCA:USO) - Benzinga",
+    "Gold 3633.71 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3663.36, ATR 4.48, day range 3633.37-3704.67.",
+    "DXY 104.34 (+0.28% today, up), gold-dollar corr -0.36.",
+    "WTI 84.30 (+1.30% today, up), gold-oil corr +0.08.",
+    "Headlines: dollar +1.00, oil +0.50, fresh shock.",
+    "Dollar: US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
+    "Oil: CENTCOM: Tankers carrying nearly 2 billion barrels of crude oil from our Gulf partners and more than 4,000 commercial vessels have transited the Strait of Ho...",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -120,5 +120,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-11-30T13:30:39.129485+00:00"
+  "last_check": "2026-11-30T13:45:12.688797+00:00"
 }
