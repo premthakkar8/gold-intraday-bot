@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-01 00:13 UTC",
+  "updated": "2026-12-01 00:27 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3612.81,
+  "price": 3611.79,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3606.58,
+      "entry_high": 3609.01,
+      "sl": 3604.01,
+      "tp1": 3622.94,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-01T00:13:18.131874+00:00",
+      "checked_at": "2026-12-01T00:27:59.986179+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3642.15,
+      "entry_high": 3644.58,
+      "sl": 3647.15,
+      "tp1": 3630.3,
+      "tp2": 3628.22,
+      "rr": 3.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.24,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 30.36 away from the entry (6.5 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-01T00:13:18.131874+00:00",
+      "checked_at": "2026-12-01T00:27:59.986179+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3606.58,
@@ -21,39 +61,22 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-01T00:13:18.131874+00:00",
-      "checked_at": "2026-12-01T00:13:18.131874+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3642.42,
-      "entry_high": 3644.58,
-      "sl": 3647.42,
-      "tp1": 3631.05,
-      "tp2": 3627.82,
-      "rr": 3.2,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.24,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-01T00:13:18.131874+00:00",
-      "checked_at": "2026-12-01T00:13:18.131874+00:00"
+      "checked_at": "2026-12-01T00:14:23.475176+00:00",
+      "entry": 3608.74,
+      "entered_at": "2026-12-01T00:14:23.475176+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3631.053644914947,
-    "atr": 5.168571428571405,
+    "vwap": 3630.3031740893794,
+    "atr": 4.674285714285653,
     "day_low": 3606.58,
     "day_high": 3644.58,
-    "range_pos": 0.16394736842105312
+    "range_pos": 0.1371052631578957
   },
   "dxy": {
     "ok": true,
@@ -64,13 +87,13 @@
   },
   "oil": {
     "ok": true,
-    "last": 82.37999725341797,
-    "pct": -0.15756257356272002,
+    "last": 82.44000244140625,
+    "pct": 0.12145507403867216,
     "state": "flat",
-    "corr": 0.3206596820230082
+    "corr": 0.2823535637901926
   },
   "news": {
-    "usd": 0.867214515976725,
+    "usd": 0.8627701032636367,
     "oil": 0.0,
     "shock": true,
     "usd_headlines": [
@@ -103,14 +126,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3852383657206091,
-      "trust": 0.6879256530725162
+      "score": 0.3852383657206092,
+      "trust": 0.6879256530725164
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23898302200228566,
-      "trust": 0.764052364282919
+      "score": 0.23880709876910225,
+      "trust": 0.7643859803582842
     },
     {
       "style": "Trade with the intraday trend",
@@ -121,8 +144,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09719963211320708,
-      "trust": 0.9719963211320707
+      "score": 0.09720359166864459,
+      "trust": 0.9720359166864458
     },
     {
       "style": "Trade the oil shock",
