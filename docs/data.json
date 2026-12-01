@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 12:12 UTC",
+  "updated": "2026-12-01 12:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3663.4,
+  "price": 3664.64,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.98,
-      "sl": 3584.98,
-      "tp1": 3603.6,
+      "entry_high": 3590.28,
+      "sl": 3585.28,
+      "tp1": 3603.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T12:12:21.339402+00:00"
+      "checked_at": "2026-12-01T12:26:59.528557+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3667.59,
+      "entry_low": 3667.29,
       "entry_high": 3670.14,
-      "sl": 3672.59,
-      "tp1": 3653.97,
+      "sl": 3672.29,
+      "tp1": 3654.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-01T11:43:15.574750+00:00",
-      "checked_at": "2026-12-01T12:12:21.339402+00:00"
+      "checked_at": "2026-12-01T12:26:59.528557+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3632.5991035686234,
-    "atr": 4.453571428571455,
+    "vwap": 3633.172339713191,
+    "atr": 3.9021428571428975,
     "day_low": 3587.43,
     "day_high": 3670.14,
-    "range_pos": 0.9185104582275447
+    "range_pos": 0.93350259944384
   },
   "dxy": {
     "ok": true,
-    "last": 104.18000030517578,
-    "pct": -0.20594505944160532,
+    "last": 104.2020034790039,
+    "pct": -0.184868212336226,
     "state": "down",
-    "corr": -0.02856278527403078
+    "corr": 0.0538310915198505
   },
   "oil": {
     "ok": true,
-    "last": 83.69000244140625,
-    "pct": 1.639550842309655,
+    "last": 83.68000030517578,
+    "pct": 1.6274034817615395,
     "state": "up",
-    "corr": -0.06907540704267273
+    "corr": -0.08717699227114269
   },
   "news": {
     "usd": 1.0,
-    "oil": 1.0,
+    "oil": 0.7859356370150682,
     "shock": true,
     "usd_headlines": [
       "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com",
@@ -102,9 +102,9 @@
       "Treasury Yields Edge Up as Traders Bet on a December Rate Hike - BigGo Finance"
     ],
     "oil_headlines": [
+      "Oil Rises After Steep November Decline, With Focus on Supply and OPEC -- Market Talk - Moomoo",
       "Crude Oil Prices Rise As Strait Of Hormuz Attacks Persist - MarketForces Africa",
-      "Crude Oil Strait of Hormuz, 1 Dec 2026: Prices Firm on Mine Threat - CMB News",
-      "Oil rises as Mideast disruptions counter supply glut concern - Reuters"
+      "Crude Oil Strait of Hormuz, 1 Dec 2026: Prices Firm on Mine Threat - CMB News"
     ]
   },
   "events": [
@@ -139,20 +139,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3049426242546578,
-      "trust": 0.880065293664236
+      "score": 0.30500113989488553,
+      "trust": 0.8802341699708095
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10429420918006604,
-      "trust": 1.0429420918006604
+      "score": 0.10428816263850907,
+      "trust": 1.0428816263850906
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.07671678889999234,
-      "trust": 0.7385238831315388
+      "score": 0.06770980844297442,
+      "trust": 0.7388920594686725
     }
   ],
   "record": {
