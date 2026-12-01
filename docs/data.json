@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 12:26 UTC",
+  "updated": "2026-12-01 12:41 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3664.64,
+  "price": 3667.99,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3590.28,
-      "sl": 3585.28,
-      "tp1": 3603.15,
+      "entry_high": 3589.96,
+      "sl": 3584.96,
+      "tp1": 3603.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T12:26:59.528557+00:00"
+      "checked_at": "2026-12-01T12:41:40.055128+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3667.29,
-      "entry_high": 3670.14,
-      "sl": 3672.29,
-      "tp1": 3654.42,
+      "entry_low": 3674.86,
+      "entry_high": 3677.39,
+      "sl": 3679.86,
+      "tp1": 3661.18,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,67 +39,44 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-01T11:43:15.574750+00:00",
-      "checked_at": "2026-12-01T12:26:59.528557+00:00"
+      "created_at": "2026-12-01T12:41:40.055128+00:00",
+      "checked_at": "2026-12-01T12:41:40.055128+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3667.36,
-      "entry_high": 3670.14,
-      "sl": 3672.36,
-      "tp1": 3654.31,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-01T11:43:15.574750+00:00",
-      "checked_at": "2026-12-01T11:44:19.321550+00:00",
-      "entry": 3667.36,
-      "entered_at": "2026-12-01T11:44:19.321550+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3633.172339713191,
-    "atr": 3.9021428571428975,
+    "vwap": 3633.8329806984884,
+    "atr": 4.494999999999989,
     "day_low": 3587.43,
-    "day_high": 3670.14,
-    "range_pos": 0.93350259944384
+    "day_high": 3677.39,
+    "range_pos": 0.8955091151622934
   },
   "dxy": {
     "ok": true,
-    "last": 104.2020034790039,
-    "pct": -0.184868212336226,
+    "last": 104.1760025024414,
+    "pct": -0.20977455593370617,
     "state": "down",
-    "corr": 0.0538310915198505
+    "corr": 0.010331996623816172
   },
   "oil": {
     "ok": true,
-    "last": 83.68000030517578,
-    "pct": 1.6274034817615395,
+    "last": 83.75,
+    "pct": 1.712416474155865,
     "state": "up",
-    "corr": -0.08717699227114269
+    "corr": -0.08216446956490409
   },
   "news": {
-    "usd": 1.0,
-    "oil": 0.7859356370150682,
+    "usd": 0.7793539157378815,
+    "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Gold and silver prices register weekly gains as US Treasury yields fall - News On AIR",
       "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com",
-      "[MARKET ANALYSIS] DXY a little lower into ISM Manufacturing; AUD gains after hawkish RBA commentary - Newsquawk",
-      "Treasury Yields Edge Up as Traders Bet on a December Rate Hike - BigGo Finance"
+      "[MARKET ANALYSIS] DXY a little lower into ISM Manufacturing; AUD gains after hawkish RBA commentary - Newsquawk"
     ],
     "oil_headlines": [
       "Oil Rises After Steep November Decline, With Focus on Supply and OPEC -- Market Talk - Moomoo",
@@ -139,20 +116,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.30500113989488553,
-      "trust": 0.8802341699708095
+      "score": 0.3050597285590059,
+      "trust": 0.880403257024548
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10428816263850907,
-      "trust": 1.0428816263850906
+      "score": 0.10428210855124294,
+      "trust": 1.0428210855124294
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.06770980844297442,
-      "trust": 0.7388920594686725
+      "score": 0.07555565684675425,
+      "trust": 0.7392606952670584
     }
   ],
   "record": {
