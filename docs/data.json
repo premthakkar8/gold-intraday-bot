@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-01 12:41 UTC",
+  "updated": "2026-12-01 12:56 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3667.99,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3664.62,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.96,
-      "sl": 3584.96,
-      "tp1": 3603.64,
+      "entry_high": 3589.91,
+      "sl": 3584.91,
+      "tp1": 3603.71,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
-      "style": "trend_align",
+      "score": 0.3,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T12:41:40.055128+00:00"
+      "checked_at": "2026-12-01T12:56:17.163639+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3674.86,
+      "entry_low": 3674.91,
       "entry_high": 3677.39,
-      "sl": 3679.86,
-      "tp1": 3661.18,
+      "sl": 3679.91,
+      "tp1": 3661.11,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,41 +40,41 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-01T12:41:40.055128+00:00",
-      "checked_at": "2026-12-01T12:41:40.055128+00:00"
+      "checked_at": "2026-12-01T12:56:17.163639+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3633.8329806984884,
-    "atr": 4.494999999999989,
+    "vwap": 3634.3496621483996,
+    "atr": 4.5807142857142935,
     "day_low": 3587.43,
     "day_high": 3677.39,
-    "range_pos": 0.8955091151622934
+    "range_pos": 0.8580480213428193
   },
   "dxy": {
     "ok": true,
-    "last": 104.1760025024414,
-    "pct": -0.20977455593370617,
+    "last": 104.22100067138672,
+    "pct": -0.16667079579933466,
     "state": "down",
-    "corr": 0.010331996623816172
+    "corr": 0.028835156316347813
   },
   "oil": {
     "ok": true,
-    "last": 83.75,
-    "pct": 1.712416474155865,
+    "last": 84.0,
+    "pct": 2.0160356278100617,
     "state": "up",
-    "corr": -0.08216446956490409
+    "corr": -0.12495417623414228
   },
   "news": {
-    "usd": 0.7793539157378815,
+    "usd": 0.7166308812732396,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "Gold and silver prices register weekly gains as US Treasury yields fall - News On AIR",
+      "US Dollar Falls Early Tuesday Ahead of Busy Data Release Day - marketscreener.com",
       "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com",
       "[MARKET ANALYSIS] DXY a little lower into ISM Manufacturing; AUD gains after hawkish RBA commentary - Newsquawk"
     ],
@@ -102,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4048000000000001,
-      "trust": 1.0
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.402537429405102,
-      "trust": 0.7188168382233964
+      "score": 0.36729580686783453,
+      "trust": 0.6558853694068473
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3050597285590059,
-      "trust": 0.880403257024548
+      "score": 0.2988472837166013,
+      "trust": 0.8624741232802345
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10428210855124294,
-      "trust": 1.0428210855124294
+      "score": 0.08461119855549933,
+      "trust": 0.8461119855549932
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.07555565684675425,
-      "trust": 0.7392606952670584
+      "score": 0.0667171849664565,
+      "trust": 0.7950468925579304
     }
   ],
   "record": {
