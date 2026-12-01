@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 04:37 UTC",
+  "updated": "2026-12-01 04:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3638.86,
+  "price": 3639.95,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.35,
-      "sl": 3584.35,
-      "tp1": 3604.55,
+      "entry_high": 3589.96,
+      "sl": 3584.96,
+      "tp1": 3603.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T04:37:28.276323+00:00"
+      "checked_at": "2026-12-01T04:52:05.124666+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3641.01,
+      "entry_low": 3640.4,
       "entry_high": 3642.93,
-      "sl": 3646.01,
-      "tp1": 3625.81,
+      "sl": 3645.4,
+      "tp1": 3626.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -38,9 +38,9 @@
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.49 (Trade with the dollar), hawkish dollar news +0.90, price above VWAP.",
+      "reason": "Score 0.49 (Trade with the dollar), hawkish dollar news +0.89, price above VWAP.",
       "created_at": "2026-12-01T04:08:03.697792+00:00",
-      "checked_at": "2026-12-01T04:37:28.276323+00:00"
+      "checked_at": "2026-12-01T04:52:05.124666+00:00"
     }
   ],
   "active": [
@@ -72,34 +72,34 @@
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3613.7460342647496,
-    "atr": 5.5978571428571025,
+    "vwap": 3614.6946973728877,
+    "atr": 4.497857142857096,
     "day_low": 3587.43,
     "day_high": 3642.93,
-    "range_pos": 0.9266666666666719
+    "range_pos": 0.946306306306306
   },
   "dxy": {
     "ok": true,
-    "last": 104.35199737548828,
-    "pct": -0.04118901188832107,
+    "last": 104.37200164794922,
+    "pct": -0.02202691302899214,
     "state": "flat",
-    "corr": 0.019668241011249265
+    "corr": 0.05271385707272626
   },
   "oil": {
     "ok": true,
-    "last": 83.58000183105469,
-    "pct": 1.5059576734441094,
+    "last": 83.69000244140625,
+    "pct": 1.639550842309655,
     "state": "up",
-    "corr": 0.3360592305479083
+    "corr": 0.3514683688729838
   },
   "news": {
-    "usd": 0.900045358472091,
+    "usd": 0.8910312877852474,
     "oil": 0.0,
     "shock": false,
     "usd_headlines": [
       "Ringgit Opens Flat Against US Dollar As Hawkish Fed Expectations Support Greenback - BusinessToday Malaysia",
       "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to bu...",
-      "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to bu..."
+      "CBOT soybeans rally fall back as US dollar gains steam - TradingView"
     ],
     "oil_headlines": [
       "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
@@ -126,8 +126,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.48997550491285774,
-      "trust": 0.8375227559379482
+      "score": 0.48520063677305486,
+      "trust": 0.8377511860080734
     },
     {
       "style": "Stand aside",
@@ -138,20 +138,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.24531870463752428,
-      "trust": 0.7428837578615268
+      "score": 0.2463829293921456,
+      "trust": 0.7432452428286129
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.0942516591777002,
+      "score": 0.1915406125113486,
       "trust": 0.6868947911470273
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0860842664245411,
-      "trust": 0.860842664245411
+      "score": 0.08610383083809843,
+      "trust": 0.8610383083809843
     }
   ],
   "record": {
