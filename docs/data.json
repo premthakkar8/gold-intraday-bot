@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-01 00:42 UTC",
+  "updated": "2026-12-01 00:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3612.32,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
+  "price": 3611.79,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3605.37,
-      "entry_high": 3607.56,
-      "sl": 3602.56,
-      "tp1": 3622.09,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_high": 3607.73,
+      "sl": 3602.73,
+      "tp1": 3611.8,
+      "tp2": 3621.84,
+      "rr": 1.4,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,26 +21,26 @@
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-01T00:13:18.131874+00:00",
-      "checked_at": "2026-12-01T00:42:41.993011+00:00"
+      "checked_at": "2026-12-01T00:57:17.394584+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3642.39,
-      "entry_high": 3644.58,
-      "sl": 3647.39,
-      "tp1": 3629.24,
-      "tp2": 3627.86,
-      "rr": 3.6,
+      "entry_low": 3621.07,
+      "entry_high": 3623.43,
+      "sl": 3626.07,
+      "tp1": 3611.8,
+      "tp2": 3606.96,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
+      "score": 0.35,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.30 (Trade with the dollar), dollar firmer +0.36%, hawkish dollar news +0.86.",
-      "created_at": "2026-12-01T00:13:18.131874+00:00",
-      "checked_at": "2026-12-01T00:42:41.993011+00:00"
+      "reason": "Score 0.35 (Trade with the dollar), hawkish dollar news +0.82.",
+      "created_at": "2026-12-01T00:57:17.394584+00:00",
+      "checked_at": "2026-12-01T00:57:17.394584+00:00"
     }
   ],
   "active": [
@@ -72,38 +72,38 @@
     "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3629.243179805203,
-    "atr": 5.115000000000042,
+    "vwap": 3611.7950937593014,
+    "atr": 4.806428571428602,
     "day_low": 3605.37,
-    "day_high": 3644.58,
-    "range_pos": 0.1772507013517028
+    "day_high": 3623.43,
+    "range_pos": 0.35548172757475593
   },
   "dxy": {
     "ok": true,
-    "last": 104.4229965209961,
-    "pct": 0.3565472657010725,
-    "state": "up",
-    "corr": -0.27091509596977603
+    "last": 104.38300323486328,
+    "pct": -0.01723905090072762,
+    "state": "flat",
+    "corr": 0.15561528210837983
   },
   "oil": {
     "ok": true,
-    "last": 82.5199966430664,
-    "pct": 0.21860616125987123,
+    "last": 82.58000183105469,
+    "pct": 0.2914810588273229,
     "state": "flat",
-    "corr": 0.2946207582685295
+    "corr": 0.22155654949822334
   },
   "news": {
-    "usd": 0.8577910342374753,
+    "usd": 0.8227173005591163,
     "oil": 0.0,
     "shock": true,
     "usd_headlines": [
       "CBOT soybeans rally fall back as US dollar gains steam - TradingView",
-      "Swiss Franc Weakens as AI Stock Fears Recede and US Dollar Strengthens - www.tmgm.com",
-      "Federal Reserve outlook maintains pressure on gold as dollar strengthens - Traders Union"
+      "Federal Reserve outlook maintains pressure on gold as dollar strengthens - Traders Union",
+      "US Dollar Nudges Higher Against The Loonie as Treasury Yields Rise - marketscreener.com"
     ],
     "oil_headlines": [
       "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
-      "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving - CNBC"
+      "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com"
     ]
   },
   "events": [
@@ -126,32 +126,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.35854837739139683,
-      "trust": 0.6402649596274943
+      "score": 0.3749690504277526,
+      "trust": 0.5681349248905342
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.29626621021792243,
-      "trust": 0.9495525385246434
+      "score": 0.3476727035291857,
+      "trust": 0.8668527767502312
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.18436702058704044,
-      "trust": 0.9032959037224605
+      "score": 0.18141392784693453,
+      "trust": 0.8892839600339927
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0889701302732609,
-      "trust": 0.889701302732609
+      "score": 0.0840670814654334,
+      "trust": 0.8406708146543339
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07869082669290971,
-      "trust": 0.9836353336613712
+      "score": 0.07960508294242244,
+      "trust": 0.9950635367802805
     }
   ],
   "record": {
