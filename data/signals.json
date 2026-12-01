@@ -1,80 +1,58 @@
 {
-  "updated_at": "2026-12-01T13:11:03.480096+00:00",
-  "atr": 5.093571428571424,
-  "price": 3655.64,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-01T13:25:55.943517+00:00",
+  "atr": 5.531428571428543,
+  "price": 3646.48,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.63,
-      "sl": 3584.63,
-      "tp1": 3604.13,
+      "entry_high": 3589.39,
+      "sl": 3584.39,
+      "tp1": 3604.49,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
+      "score": 0.51,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T13:24:11.804013+00:00"
+      "checked_at": "2026-12-01T13:39:05.067174+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3675.19,
+      "entry_low": 3675.43,
       "entry_high": 3677.39,
-      "sl": 3680.19,
-      "tp1": 3660.69,
+      "sl": 3680.43,
+      "tp1": 3660.33,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.28. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-01T12:41:40.055128+00:00",
-      "checked_at": "2026-12-01T13:24:11.804013+00:00"
-    }
-  ],
-  "research": [
-    "Gold 3665.55 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3635.05, ATR 5.09, day range 3587.43-3677.39.",
-    "DXY 104.27 (-0.12% today, down), gold-dollar corr +0.05.",
-    "WTI 84.12 (+2.16% today, up), gold-oil corr -0.07.",
-    "Headlines: dollar +0.75, oil +1.00, fresh shock.",
-    "Dollar: U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data -- 2nd Update - marketscreener.com",
-    "Oil: WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
-    "No high-impact US release in the next 24 hours."
-  ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3604.2,
-      "entry_high": 3605.82,
-      "sl": 3600.82,
-      "tp1": 3613.08,
-      "tp2": 3621.77,
-      "rr": 1.9,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.34,
+      "score": 0.4,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.34 (Trade with the intraday trend), price below VWAP.",
-      "created_at": "2026-12-01T00:13:18.131874+00:00",
-      "checked_at": "2026-12-01T01:27:38.230808+00:00",
-      "entry": 3605.82,
-      "entered_at": "2026-12-01T01:27:38.230808+00:00",
-      "closed": "sl"
-    },
+      "reason": "Score 0.40 (Trade with the intraday trend), hawkish dollar news +0.76, price above VWAP.",
+      "created_at": "2026-12-01T12:41:40.055128+00:00",
+      "checked_at": "2026-12-01T13:39:05.067174+00:00"
+    }
+  ],
+  "research": [
+    "Gold 3654.06 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3635.61, ATR 5.53, day range 3587.43-3677.39.",
+    "DXY 104.28 (-0.11% today, down), gold-dollar corr +0.06.",
+    "WTI 84.43 (+2.54% today, up), gold-oil corr -0.09.",
+    "Headlines: dollar +0.76, oil +1.00, fresh shock.",
+    "Dollar: U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
+    "Oil: WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
+    "No high-impact US release in the next 24 hours."
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3633.25,
@@ -317,5 +295,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-01T13:24:11.804013+00:00"
+  "last_check": "2026-12-01T13:39:05.067174+00:00"
 }
