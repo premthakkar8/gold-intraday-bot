@@ -1,59 +1,59 @@
 {
-  "updated": "2026-11-30 23:58 UTC",
+  "updated": "2026-12-01 00:13 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3619.77,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.31). Take an entry only if price reaches it.",
+  "price": 3612.81,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3608.59,
-      "entry_high": 3611.34,
-      "sl": 3606.34,
-      "tp1": 3624.46,
+      "entry_low": 3606.58,
+      "entry_high": 3608.74,
+      "sl": 3603.74,
+      "tp1": 3623.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T23:58:28.931214+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-01T00:13:18.131874+00:00",
+      "checked_at": "2026-12-01T00:13:18.131874+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.92,
-      "entry_high": 3704.67,
-      "sl": 3706.92,
-      "tp1": 3688.8,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3642.42,
+      "entry_high": 3644.58,
+      "sl": 3647.42,
+      "tp1": 3631.05,
+      "tp2": 3627.82,
+      "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-11-30T15:58:58.086002+00:00",
-      "checked_at": "2026-11-30T23:58:28.931214+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-01T00:13:18.131874+00:00",
+      "checked_at": "2026-12-01T00:13:18.131874+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
-    "session": "late",
-    "vwap": 3650.3516784338444,
-    "atr": 4.0828571428571,
-    "day_low": 3608.59,
-    "day_high": 3704.67,
-    "range_pos": 0.11636136552872445
+    "session": "asia",
+    "vwap": 3631.053644914947,
+    "atr": 5.168571428571405,
+    "day_low": 3606.58,
+    "day_high": 3644.58,
+    "range_pos": 0.16394736842105312
   },
   "dxy": {
     "ok": true,
@@ -64,13 +64,13 @@
   },
   "oil": {
     "ok": true,
-    "last": 82.37000274658203,
-    "pct": -1.0213872406308433,
-    "state": "down",
-    "corr": 0.23410799134090363
+    "last": 82.37999725341797,
+    "pct": -0.15756257356272002,
+    "state": "flat",
+    "corr": 0.3206596820230082
   },
   "news": {
-    "usd": 0.8665483519650876,
+    "usd": 0.867214515976725,
     "oil": 0.0,
     "shock": true,
     "usd_headlines": [
@@ -80,7 +80,7 @@
     ],
     "oil_headlines": [
       "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
-      "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving - CNBC"
+      "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com"
     ]
   },
   "events": [
@@ -103,32 +103,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5683149145117187,
-      "trust": 0.6458124028542258
+      "score": 0.3852383657206091,
+      "trust": 0.6879256530725162
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.31272860601775615,
-      "trust": 1.0
+      "score": 0.23898302200228566,
+      "trust": 0.764052364282919
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.26,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11810419890729598,
-      "trust": 0.9842016575607999
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09719963211320708,
+      "trust": 0.9719963211320707
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07627335981566187,
+      "trust": 0.9534169976957734
     }
   ],
   "record": {
