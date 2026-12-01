@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-01 07:33 UTC",
+  "updated": "2026-12-01 07:48 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3639.04,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
+  "price": 3645.05,
+  "stance": "Strategy: the SELL plan from 07:33 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.91,
-      "sl": 3584.91,
-      "tp1": 3603.71,
+      "entry_high": 3589.99,
+      "sl": 3584.99,
+      "tp1": 3603.59,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
+      "score": 0.37,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T07:33:32.087654+00:00"
+      "checked_at": "2026-12-01T07:48:20.424293+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3648.26,
+      "entry_low": 3648.18,
       "entry_high": 3650.74,
-      "sl": 3653.26,
-      "tp1": 3634.46,
+      "sl": 3653.18,
+      "tp1": 3634.58,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.69,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.69 (Trade with the dollar), hawkish dollar news +0.91, price above VWAP.",
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-01T06:49:20.451049+00:00",
-      "checked_at": "2026-12-01T07:33:32.087654+00:00"
+      "checked_at": "2026-12-01T07:48:20.424293+00:00"
     }
   ],
   "active": [
@@ -72,36 +72,37 @@
     "structure": "up",
     "htf": "down",
     "session": "london",
-    "vwap": 3622.2142023503698,
-    "atr": 4.577142857142917,
+    "vwap": 3622.8515045421505,
+    "atr": 4.435000000000043,
     "day_low": 3587.43,
     "day_high": 3650.74,
-    "range_pos": 0.8151950718685859
+    "range_pos": 0.9101247828147274
   },
   "dxy": {
     "ok": true,
-    "last": 104.37699890136719,
-    "pct": -0.01724004241386611,
-    "state": "flat",
-    "corr": -0.3507247785920316
+    "last": 104.29299926757812,
+    "pct": -0.09770331794445783,
+    "state": "down",
+    "corr": -0.20627096240168913
   },
   "oil": {
     "ok": true,
-    "last": 84.18000030517578,
-    "pct": 2.234641789069933,
+    "last": 83.93000030517578,
+    "pct": 1.9310226354157363,
     "state": "up",
-    "corr": -0.13517357888952844
+    "corr": -0.2583007232629102
   },
   "news": {
-    "usd": 0.9066169582140784,
+    "usd": 0.8904284385605898,
     "oil": 1.0,
-    "shock": false,
+    "shock": true,
     "usd_headlines": [
       "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen - www.tmgm.com",
       "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations - WSJ",
       "Japanese Yen weakens as Fed rate hike bets support US Dollar - FXStreet"
     ],
     "oil_headlines": [
+      "Crude oil prices rise on reports of attacks in Strait of Hormuz - BusinessLine",
       "Oil gains over $1 as Mideast disruptions counter supply glut concern - Reuters"
     ]
   },
@@ -123,34 +124,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.685598873592192,
-      "trust": 0.9628458011342778
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.29926012346687575,
-      "trust": 0.6801366442428995
+      "score": 0.5569942696085689,
+      "trust": 0.8191092200126013
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.2960469047690248,
-      "trust": 0.9786674537819
+      "score": 0.37272188417585833,
+      "trust": 1.0756764334079605
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.26877818575102425,
-      "trust": 0.9638808884741767
+      "score": 0.09007080045096133,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0697360235332729,
-      "trust": 0.6973602353327291
+      "score": 0.08731170347323339,
+      "trust": 0.8731170347323338
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.07741445523905248,
+      "trust": 0.9864426044140456
     }
   ],
   "record": {
