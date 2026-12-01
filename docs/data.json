@@ -1,37 +1,76 @@
 {
-  "updated": "2026-12-01 15:38 UTC",
+  "updated": "2026-12-01 15:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3613.21,
-  "stance": "Strategy: the SELL plan from 13:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
-  "setups": [],
+  "price": 3606.31,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.50). Take an entry only if price reaches it.",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3587.43,
+      "entry_high": 3587.6,
+      "sl": 3582.6,
+      "tp1": 3607.17,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.5,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.50 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "created_at": "2026-12-01T15:53:06.190523+00:00",
+      "checked_at": "2026-12-01T15:53:06.190523+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3677.22,
+      "entry_high": 3677.39,
+      "sl": 3682.22,
+      "tp1": 3657.65,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.22,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 70.91 away from the entry (8.1 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-01T15:53:06.190523+00:00",
+      "checked_at": "2026-12-01T15:53:06.190523+00:00"
+    }
+  ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3635.5357002084907,
-    "atr": 9.381428571428614,
+    "vwap": 3635.046404190261,
+    "atr": 8.78000000000007,
     "day_low": 3587.43,
     "day_high": 3677.39,
-    "range_pos": 0.28657180969319906
+    "range_pos": 0.20987105380169077
   },
   "dxy": {
     "ok": true,
-    "last": 104.6259994506836,
-    "pct": 0.22127766180883346,
+    "last": 104.58000183105469,
+    "pct": 0.17721652755143674,
     "state": "up",
-    "corr": -0.5510784436494693
+    "corr": -0.5180126713283422
   },
   "oil": {
     "ok": true,
-    "last": 86.30000305175781,
-    "pct": 4.8093355477171675,
+    "last": 86.43000030517578,
+    "pct": 4.9672141719577025,
     "state": "up",
-    "corr": -0.1243508331895759
+    "corr": -0.12633392743272107
   },
   "news": {
-    "usd": 0.8240916693707587,
+    "usd": 0.8236709472976522,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -40,9 +79,9 @@
       "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet"
     ],
     "oil_headlines": [
+      "Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague",
       "WTI Oil climbs back above $83.00 amid mounting attacks on the Strait of Hormuz - www.tmgm.com",
-      "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
-      "Oil Rises After Steep November Decline, With Focus on Supply and OPEC - WSJ"
+      "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet"
     ]
   },
   "events": [],
@@ -62,8 +101,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24573903115877144,
-      "trust": 0.8732553385784448
+      "score": 0.22117930617155096,
+      "trust": 0.8734359821590987
     },
     {
       "style": "Trade with the intraday trend",
@@ -79,10 +118,10 @@
     }
   ],
   "record": {
-    "graded": 324,
+    "graded": 325,
     "wins": 80,
     "losses": 179,
-    "scratches": 65,
-    "avg_r": -0.2097792273734647
+    "scratches": 66,
+    "avg_r": -0.2091337528277002
   }
 }
