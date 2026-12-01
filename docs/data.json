@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 08:17 UTC",
+  "updated": "2026-12-01 08:32 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3644.78,
+  "price": 3646.75,
   "stance": "Strategy: the SELL plan from 07:33 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3590.11,
-      "sl": 3585.11,
-      "tp1": 3603.41,
+      "entry_high": 3590.31,
+      "sl": 3585.31,
+      "tp1": 3603.11,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T08:17:40.750321+00:00"
+      "checked_at": "2026-12-01T08:32:17.767305+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3649.25,
+      "entry_low": 3649.05,
       "entry_high": 3651.93,
-      "sl": 3654.25,
-      "tp1": 3635.95,
+      "sl": 3654.05,
+      "tp1": 3636.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-01T06:49:20.451049+00:00",
-      "checked_at": "2026-12-01T08:17:40.750321+00:00"
+      "checked_at": "2026-12-01T08:32:17.767305+00:00"
     }
   ],
   "active": [
@@ -72,39 +72,39 @@
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3624.0770828437094,
-    "atr": 4.216428571428586,
+    "vwap": 3624.627849923198,
+    "atr": 3.8500000000000716,
     "day_low": 3587.43,
     "day_high": 3651.93,
-    "range_pos": 0.8891472868217111
+    "range_pos": 0.9196899224806226
   },
   "dxy": {
     "ok": true,
     "last": 104.20600128173828,
     "pct": -0.18103871584412518,
     "state": "down",
-    "corr": -0.37039480357132726
+    "corr": -0.3287815994067871
   },
   "oil": {
     "ok": true,
-    "last": 83.75,
-    "pct": 1.712416474155865,
+    "last": 84.01000213623047,
+    "pct": 2.0281829883581772,
     "state": "up",
-    "corr": -0.3419096918823889
+    "corr": -0.4134088199782879
   },
   "news": {
-    "usd": 0.9043409304285838,
+    "usd": 0.8857036778046613,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen - www.tmgm.com",
       "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations - WSJ",
-      "Japanese Yen weakens as Fed rate hike bets support US Dollar | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
+      "Japanese Yen weakens as Fed rate hike bets support US Dollar - FXStreet"
     ],
     "oil_headlines": [
+      "Crude Oil Prices Rise As Strait Of Hormuz Attacks Persist - MarketForces Africa",
       "Crude Oil Strait of Hormuz, 1 Dec 2026: Prices Firm on Mine Threat - CMB News",
-      "Crude oil prices rise on reports of attacks in Strait of Hormuz - BusinessLine",
-      "Oil gains over $1 as Mideast disruptions counter supply glut concern - Reuters"
+      "Oil gains more than $1 as Mideast disruptions counter supply glut concern - Reuters"
     ]
   },
   "events": [
@@ -133,26 +133,26 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3726479261106944,
-      "trust": 1.0754629902184543
+      "score": 0.37261115714294607,
+      "trust": 1.075356874871417
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.14837201423003615,
+      "score": 0.34123636363637294,
       "trust": 1.0
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.13099749472239008,
-      "trust": 0.9864808426557934
+      "score": 0.1262585801936794,
+      "trust": 0.9864998531676891
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08734749044624618,
-      "trust": 0.8734749044624617
+      "score": 0.08736528228617063,
+      "trust": 0.8736528228617063
     }
   ],
   "record": {
