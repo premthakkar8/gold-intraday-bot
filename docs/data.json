@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 11:28 UTC",
+  "updated": "2026-12-01 11:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3663.32,
+  "price": 3668.84,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3590.25,
-      "sl": 3585.25,
-      "tp1": 3603.2,
+      "entry_high": 3590.21,
+      "sl": 3585.21,
+      "tp1": 3603.26,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T11:28:30.515636+00:00"
+      "checked_at": "2026-12-01T11:43:15.574750+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3661.71,
-      "entry_high": 3664.53,
-      "sl": 3666.71,
-      "tp1": 3648.76,
+      "entry_low": 3667.36,
+      "entry_high": 3670.14,
+      "sl": 3672.36,
+      "tp1": 3654.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,8 +39,8 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-01T11:28:30.515636+00:00",
-      "checked_at": "2026-12-01T11:28:30.515636+00:00"
+      "created_at": "2026-12-01T11:43:15.574750+00:00",
+      "checked_at": "2026-12-01T11:43:15.574750+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3630.960794161291,
-    "atr": 3.9685714285714897,
+    "vwap": 3631.5786652212096,
+    "atr": 4.038571428571491,
     "day_low": 3587.43,
-    "day_high": 3664.53,
-    "range_pos": 0.9843060959792473
+    "day_high": 3670.14,
+    "range_pos": 0.98428243259582
   },
   "dxy": {
     "ok": true,
-    "last": 104.19100189208984,
-    "pct": -0.19540663588891566,
+    "last": 104.19999694824219,
+    "pct": -0.1867902687816888,
     "state": "down",
-    "corr": -0.07940443927446271
+    "corr": -0.08203779107811726
   },
   "oil": {
     "ok": true,
-    "last": 83.38999938964844,
-    "pct": 1.2752041516361226,
+    "last": 83.30000305175781,
+    "pct": 1.1659057038668077,
     "state": "up",
-    "corr": -0.14028087484605145
+    "corr": -0.1601197124645795
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.712883140636723,
+    "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com",
@@ -104,8 +104,8 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.48603654299858384,
-      "trust": 0.8679223982117568
+      "score": 0.4525898129609903,
+      "trust": 0.808196094573197
     },
     {
       "style": "Trade with the intraday trend",
@@ -116,27 +116,27 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.36597465821903186,
-      "trust": 1.0740892988980466
+      "score": 0.3721355116307302,
+      "trust": 1.0739841605504479
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08757781053434568,
-      "trust": 0.8757781053434568
+      "score": 0.0875954385655648,
+      "trust": 0.875954385655648
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.07343417257157059,
-      "trust": 0.6975166360971691
+      "score": 0.07114009359329322,
+      "trust": 0.6979458829861243
     }
   ],
   "record": {
-    "graded": 322,
+    "graded": 323,
     "wins": 80,
-    "losses": 177,
+    "losses": 178,
     "scratches": 65,
-    "avg_r": -0.20487102381677813
+    "avg_r": -0.20733272343344444
   }
 }
