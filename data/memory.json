@@ -10102,7 +10102,7 @@
     {
       "id": "58e43c00",
       "opened_at": "2026-12-01T05:50:44.256324+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-01T06:49:20.451049+00:00",
       "horizon_minutes": 120,
       "regime": {
         "dxy": "flat",
@@ -10119,12 +10119,39 @@
       "target": 3626.3601964285717,
       "price_at_plan": 3634.75,
       "atr": 5.066428571428527,
+      "outcome": "loss",
+      "r_multiple": -1.0,
+      "tier": "normal",
+      "units": 1.0,
+      "risk_usd": 5.0,
+      "confidence": 0.633237314132943
+    },
+    {
+      "id": "2605bdd0",
+      "opened_at": "2026-12-01T06:49:20.451049+00:00",
+      "resolved_at": null,
+      "horizon_minutes": 120,
+      "regime": {
+        "dxy": "flat",
+        "oil": "up",
+        "structure": "sideways",
+        "news": "mixed",
+        "session": "asia"
+      },
+      "style": "range_fade",
+      "bias": "short",
+      "entry_low": 3644.90875,
+      "entry_high": 3646.54,
+      "invalidation": 3649.90875,
+      "target": 3628.9868749999987,
+      "price_at_plan": 3645.13,
+      "atr": 6.125,
       "outcome": null,
       "r_multiple": null,
       "tier": "normal",
       "units": 1.0,
       "risk_usd": 5.0,
-      "confidence": 0.633237314132943
+      "confidence": 0.6150287852800609
     }
   ]
 }
