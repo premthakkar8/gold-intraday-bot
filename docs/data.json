@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-01 17:36 UTC",
+  "updated": "2026-12-01 17:50 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3604.66,
+  "price": 3605.74,
   "stance": "Strategy: the BUY plan from 17:06 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.58,
-      "sl": 3584.58,
-      "tp1": 3604.21,
+      "entry_high": 3589.84,
+      "sl": 3584.84,
+      "tp1": 3603.81,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.55,
       "style": "oil_shock",
-      "favored": true,
-      "ready": false,
+      "favored": false,
+      "ready": true,
       "status": "invalid",
-      "reason": "Dollar is up +0.29% with hawkish news (+0.83) and gold is moving against it (corr -0.57). Buying fights the dollar.",
+      "reason": "Dollar is up +0.28% with hawkish news (+0.82) and gold is moving against it (corr -0.58). Buying fights the dollar.",
       "created_at": "2026-12-01T15:53:06.190523+00:00",
-      "checked_at": "2026-12-01T17:36:16.228903+00:00"
+      "checked_at": "2026-12-01T17:50:54.349977+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3675.24,
+      "entry_low": 3674.98,
       "entry_high": 3677.39,
-      "sl": 3680.24,
-      "tp1": 3660.61,
+      "sl": 3679.98,
+      "tp1": 3661.01,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
+      "score": 0.3,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "far",
+      "reason": "Price is 69.24 away from the entry (14.7 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-01T15:53:06.190523+00:00",
-      "checked_at": "2026-12-01T17:36:16.228903+00:00"
+      "checked_at": "2026-12-01T17:50:54.349977+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3631.8298157833037,
-    "atr": 5.185714285714279,
+    "vwap": 3631.4958866037223,
+    "atr": 4.7042857142857235,
     "day_low": 3587.43,
     "day_high": 3677.39,
-    "range_pos": 0.1915295686971989
+    "range_pos": 0.20353490440195574
   },
   "dxy": {
     "ok": true,
-    "last": 104.69599914550781,
-    "pct": 0.28833039141765987,
+    "last": 104.68800354003906,
+    "pct": 0.28067139843345823,
     "state": "up",
-    "corr": -0.5664635002507806
+    "corr": -0.5842328599357441
   },
   "oil": {
     "ok": true,
-    "last": 86.0,
-    "pct": 4.444988857043635,
+    "last": 86.05000305175781,
+    "pct": 4.50571639406297,
     "state": "up",
-    "corr": -0.1757053303085049
+    "corr": -0.1776047767242495
   },
   "news": {
-    "usd": 0.8331829467508935,
+    "usd": 0.819810552457478,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "US Treasury Yields Rise as Traders Price a December Fed Rate Increase - kalkine.ca",
-      "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet",
-      "Federal Reserve: AI risks complicate rate hike outlook - BNY - FXStreet"
+      "Federal Reserve: AI risks complicate rate hike outlook - BNY - www.tmgm.com",
+      "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet"
     ],
     "oil_headlines": [
       "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates - Benzinga",
-      "Above $83.00 again: WTI Oil climbs amid mounting attacks on the Strait of Hormuz - www.tmgm.com",
-      "Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague"
+      "Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague",
+      "WTI Oil climbs back above $83.00 amid mounting attacks on the Strait of Hormuz - www.tmgm.com"
     ]
   },
   "events": [],
@@ -89,32 +89,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5471753154039914,
-      "trust": 0.8685322466730023
+      "score": 0.5470904968043427,
+      "trust": 0.8683976139751471
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5120447115846127,
-      "trust": 0.6737430415587009
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.44800000000000006,
-      "trust": 1.0
+      "score": 0.406582164757031,
+      "trust": 0.7260395799232696
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24885678092413205,
-      "trust": 0.7778260937788393
+      "score": 0.3034538599998977,
+      "trust": 0.9562448750607815
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0999490616126664,
-      "trust": 0.9994906161266639
+      "score": 0.09039768972899959,
+      "trust": 0.9039768972899958
     }
   ],
   "record": {
