@@ -1,86 +1,86 @@
 {
-  "updated": "2026-12-01 03:09 UTC",
+  "updated": "2026-12-01 03:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3619.99,
+  "price": 3613.08,
   "stance": "Strategy: the SELL plan from 02:25 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3588.51,
-      "sl": 3583.51,
-      "tp1": 3605.82,
+      "entry_high": 3589.02,
+      "sl": 3584.02,
+      "tp1": 3605.04,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.21. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T03:09:20.973904+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3626.6,
-      "entry_high": 3627.68,
-      "sl": 3631.6,
-      "tp1": 3609.29,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.35,
-      "style": "dollar_lead",
+      "score": 0.36,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.35 (Trade with the dollar), hawkish dollar news +0.85, price above VWAP.",
+      "reason": "Score 0.36 (Trade the oil shock).",
+      "created_at": "2026-12-01T02:10:31.474579+00:00",
+      "checked_at": "2026-12-01T03:24:01.146616+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3626.09,
+      "entry_high": 3627.68,
+      "sl": 3631.09,
+      "tp1": 3610.07,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.34,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T01:11:59.468610+00:00",
-      "checked_at": "2026-12-01T03:09:20.973904+00:00"
+      "checked_at": "2026-12-01T03:24:01.146616+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3608.64102332587,
-    "atr": 7.134999999999991,
+    "vwap": 3609.154194483558,
+    "atr": 6.198571428571378,
     "day_low": 3587.43,
     "day_high": 3627.68,
-    "range_pos": 0.8089440993788807
+    "range_pos": 0.6372670807453439
   },
   "dxy": {
     "ok": true,
-    "last": 104.36900329589844,
-    "pct": -0.024899035398067756,
+    "last": 104.35700225830078,
+    "pct": -0.03639483307378263,
     "state": "flat",
-    "corr": 0.014227491091804809
+    "corr": 0.06261384221443828
   },
   "oil": {
     "ok": true,
-    "last": 83.05999755859375,
-    "pct": 0.8744246450394849,
+    "last": 83.05000305175781,
+    "pct": 0.8622865502126111,
     "state": "up",
-    "corr": 0.2947592932109615
+    "corr": 0.39569765767765913
   },
   "news": {
-    "usd": 0.8488697239622294,
+    "usd": 0.8808489877030361,
     "oil": 0.0,
     "shock": true,
     "usd_headlines": [
       "Ringgit Opens Flat Against US Dollar As Hawkish Fed Expectations Support Greenback - BusinessToday Malaysia",
-      "CBOT soybeans rally fall back as US dollar gains steam - TradingView",
-      "Federal Reserve outlook maintains pressure on gold as dollar strengthens - Traders Union"
+      "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to bu...",
+      "CBOT soybeans rally fall back as US dollar gains steam - TradingView"
     ],
     "oil_headlines": [
       "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
-      "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving - CNBC"
+      "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com"
     ]
   },
   "events": [
@@ -103,32 +103,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5505008087631024,
-      "trust": 0.7057702676450031
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.34601417657356615,
-      "trust": 0.8361385143782982
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.21215031018915162,
-      "trust": 0.9510055145649614
+      "score": 0.41641252326097017,
+      "trust": 0.6309280655469245
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.16872216283757763,
-      "trust": 0.7406932296427371
+      "score": 0.3649146713363802,
+      "trust": 0.8603065498336947
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.34367079844469584,
+      "trust": 0.800325311422216
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08596570990384574,
-      "trust": 0.8596570990384573
+      "score": 0.10183606709267318,
+      "trust": 1.0183606709267317
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
