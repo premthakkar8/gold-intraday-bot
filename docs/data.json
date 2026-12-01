@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-01 14:39 UTC",
+  "updated": "2026-12-01 14:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3628.12,
+  "price": 3644.1,
   "stance": "Strategy: the SELL plan from 13:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.32,
-      "sl": 3584.32,
-      "tp1": 3604.59,
+      "entry_high": 3589.08,
+      "sl": 3584.08,
+      "tp1": 3604.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.45,
       "style": "oil_shock",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T14:39:28.163558+00:00"
+      "checked_at": "2026-12-01T14:54:14.659057+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3675.5,
+      "entry_low": 3675.74,
       "entry_high": 3677.39,
-      "sl": 3680.5,
-      "tp1": 3660.23,
+      "sl": 3680.74,
+      "tp1": 3659.86,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
-      "style": "trend_align",
-      "favored": true,
+      "score": 0.27,
+      "style": "dollar_lead",
+      "favored": false,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 47.38 away from the entry (8.4 ATR). Unlikely to fill soon.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T12:41:40.055128+00:00",
-      "checked_at": "2026-12-01T14:39:28.163558+00:00"
+      "checked_at": "2026-12-01T14:54:14.659057+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "down",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3636.2844429982174,
-    "atr": 5.652857142857101,
+    "vwap": 3636.3389261426983,
+    "atr": 6.096428571428565,
     "day_low": 3587.43,
     "day_high": 3677.39,
-    "range_pos": 0.4523121387283241
+    "range_pos": 0.6299466429524239
   },
   "dxy": {
     "ok": true,
-    "last": 104.41500091552734,
-    "pct": 0.019162098859328926,
+    "last": 104.4280014038086,
+    "pct": 0.03161527065806901,
     "state": "flat",
-    "corr": -0.07733058905328148
+    "corr": -0.0002612530313548623
   },
   "oil": {
     "ok": true,
-    "last": 85.43000030517578,
-    "pct": 3.7527375573409163,
+    "last": 85.87999725341797,
+    "pct": 4.299248327629973,
     "state": "up",
-    "corr": -0.2719769152516579
+    "corr": -0.3768041965676899
   },
   "news": {
-    "usd": 0.8384687393392046,
+    "usd": 0.8328259768646754,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "US Treasury Yields Rise as Traders Price a December Fed Rate Increase - kalkine.ca",
       "Federal Reserve: AI risks complicate rate hike outlook - BNY - www.tmgm.com",
-      "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet",
-      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ"
+      "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet"
     ],
     "oil_headlines": [
+      "WTI Oil climbs back above $83.00 amid mounting attacks on the Strait of Hormuz - www.tmgm.com",
       "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
-      "Oil Rises After Steep November Decline, With Focus on Supply and OPEC - WSJ",
-      "Oil Rises After Steep November Decline, With Focus on Supply and OPEC -- Market Talk - Moomoo"
+      "Oil Rises After Steep November Decline, With Focus on Supply and OPEC - WSJ"
     ]
   },
   "events": [
@@ -110,26 +110,26 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.44716107431940555,
-      "trust": 0.7097794830466755
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.3628697709701009,
-      "trust": 0.8946493367112942
+      "score": 0.4474209574434746,
+      "trust": 0.7101919959420232
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2828769067324002,
-      "trust": 0.6593055989603698
+      "score": 0.2679216860166731,
+      "trust": 0.659789854295854
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.09071744274252523,
+      "trust": 0.8946493367112942
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08455907764596221,
-      "trust": 0.845590776459622
+      "score": 0.08458102502464504,
+      "trust": 0.8458102502464504
     }
   ],
   "record": {
