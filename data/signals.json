@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-01T17:06:45.155633+00:00",
-  "atr": 4.899999999999993,
-  "price": 3603.8,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 55%).",
+  "updated_at": "2026-12-01T17:21:30.957628+00:00",
+  "atr": 5.217857142857123,
+  "price": 3604.4,
+  "stance": "Strategy: the BUY plan from 17:06 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.73,
-      "sl": 3584.73,
-      "tp1": 3603.97,
+      "entry_high": 3589.56,
+      "sl": 3584.56,
+      "tp1": 3604.23,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -17,39 +17,39 @@
       "score": 0.55,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.55 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "ready": false,
+      "status": "invalid",
+      "reason": "Dollar is up +0.28% with hawkish news (+0.82) and gold is moving against it (corr -0.53). Buying fights the dollar.",
       "created_at": "2026-12-01T15:53:06.190523+00:00",
-      "checked_at": "2026-12-01T17:19:51.979348+00:00"
+      "checked_at": "2026-12-01T17:34:37.960479+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3675.09,
+      "entry_low": 3675.26,
       "entry_high": 3677.39,
-      "sl": 3680.09,
-      "tp1": 3660.85,
+      "sl": 3680.26,
+      "tp1": 3660.59,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 64.83 away from the entry (13.2 ATR). Unlikely to fill soon.",
+      "status": "invalid",
+      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-01T15:53:06.190523+00:00",
-      "checked_at": "2026-12-01T17:19:51.979348+00:00"
+      "checked_at": "2026-12-01T17:34:37.960479+00:00"
     }
   ],
   "research": [
-    "Gold 3610.26 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3632.60, ATR 4.90, day range 3587.43-3677.39.",
-    "DXY 104.64 (+0.23% today, up), gold-dollar corr -0.53.",
-    "WTI 86.45 (+4.99% today, up), gold-oil corr -0.11.",
+    "Gold 3601.67 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3632.22, ATR 5.22, day range 3587.43-3677.39.",
+    "DXY 104.69 (+0.28% today, up), gold-dollar corr -0.53.",
+    "WTI 85.89 (+4.31% today, up), gold-oil corr -0.16.",
     "Headlines: dollar +0.82, oil +1.00, fresh shock.",
     "Dollar: US Treasury Yields Rise as Traders Price a December Fed Rate Increase - kalkine.ca",
-    "Oil: Above $83.00 again: WTI Oil climbs amid mounting attacks on the Strait of Hormuz - www.tmgm.com",
+    "Oil: Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -251,5 +251,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-01T17:19:51.979348+00:00"
+  "last_check": "2026-12-01T17:34:37.960479+00:00"
 }
