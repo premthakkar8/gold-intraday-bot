@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-01 18:05 UTC",
+  "updated": "2026-12-01 18:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3598.29,
+  "price": 3599.5,
   "stance": "Strategy: the BUY plan from 17:06 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.74,
-      "sl": 3584.74,
-      "tp1": 3603.97,
+      "entry_high": 3590.05,
+      "sl": 3585.05,
+      "tp1": 3603.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.55,
+      "score": 0.5,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.30% with hawkish news (+0.84) and gold is moving against it (corr -0.58). Buying fights the dollar.",
+      "reason": "Dollar is up +0.27% with hawkish news (+0.85) and gold is moving against it (corr -0.57). Buying fights the dollar.",
       "created_at": "2026-12-01T15:53:06.190523+00:00",
-      "checked_at": "2026-12-01T18:05:38.503723+00:00"
+      "checked_at": "2026-12-01T18:20:18.794340+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3675.08,
+      "entry_low": 3674.77,
       "entry_high": 3677.39,
-      "sl": 3680.08,
-      "tp1": 3660.85,
+      "sl": 3679.77,
+      "tp1": 3661.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.32,
+      "score": 0.31,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T15:53:06.190523+00:00",
-      "checked_at": "2026-12-01T18:05:38.503723+00:00"
+      "checked_at": "2026-12-01T18:20:18.794340+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3631.0841734887877,
-    "atr": 4.894285714285745,
+    "vwap": 3630.69643217955,
+    "atr": 4.326428571428551,
     "day_low": 3587.43,
     "day_high": 3677.39,
-    "range_pos": 0.12072032014228683
+    "range_pos": 0.1341707425522472
   },
   "dxy": {
     "ok": true,
-    "last": 104.70899963378906,
-    "pct": 0.30078356321639993,
+    "last": 104.6780014038086,
+    "pct": 0.27109034900379375,
     "state": "up",
-    "corr": -0.5807033958093726
+    "corr": -0.568831489568788
   },
   "oil": {
     "ok": true,
-    "last": 85.94000244140625,
-    "pct": 4.3721232251974245,
+    "last": 86.08000183105469,
+    "pct": 4.542149209986075,
     "state": "up",
-    "corr": -0.16425631507980928
+    "corr": -0.13627761549796835
   },
   "news": {
-    "usd": 0.8442165509764492,
+    "usd": 0.8530546399206476,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Edges Lower Against Canada's Loonie as Treasury Yields Climb - marketscreener.com",
       "Federal Reserve: Rate hike outlook complicated by AI risks - BNY - www.tmgm.com",
-      "US Treasury Yields Rise as Traders Price a December Fed Rate Increase - kalkine.ca",
-      "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet"
+      "US Treasury Yields Rise as Traders Price a December Fed Rate Increase - kalkine.ca"
     ],
     "oil_headlines": [
       "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates - Benzinga",
@@ -87,34 +87,34 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.5470904968043426,
-      "trust": 0.868397613975147
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40658216475703096,
-      "trust": 0.7260395799232695
+      "score": 0.52433321715175,
+      "trust": 0.7710782605172792
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.4977966135262481,
+      "trust": 0.7901533548035684
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.31511233337447636,
-      "trust": 0.9563069034378614
+      "score": 0.3127767570537449,
+      "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
+      "bias": "short",
+      "score": 0.2089890044576644,
       "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09039768972899959,
-      "trust": 0.9039768972899958
+      "score": 0.09994927713499646,
+      "trust": 0.9994927713499646
     }
   ],
   "record": {
