@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 14:10 UTC",
+  "updated": "2026-12-01 14:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3637.53,
+  "price": 3640.6,
   "stance": "Strategy: the SELL plan from 13:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.74,
-      "sl": 3584.74,
-      "tp1": 3603.96,
+      "entry_high": 3589.37,
+      "sl": 3584.37,
+      "tp1": 3604.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T14:10:01.020965+00:00"
+      "checked_at": "2026-12-01T14:24:42.532654+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3675.08,
+      "entry_low": 3675.45,
       "entry_high": 3677.39,
-      "sl": 3680.08,
-      "tp1": 3660.86,
+      "sl": 3680.45,
+      "tp1": 3660.3,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -38,9 +38,9 @@
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 37.55 away from the entry (7.7 ATR). Unlikely to fill soon.",
+      "reason": "Price is 34.85 away from the entry (6.3 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-01T12:41:40.055128+00:00",
-      "checked_at": "2026-12-01T14:10:01.020965+00:00"
+      "checked_at": "2026-12-01T14:24:42.532654+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3636.256754947186,
-    "atr": 4.889285714285604,
+    "vwap": 3636.351747591779,
+    "atr": 5.566428571428495,
     "day_low": 3587.43,
     "day_high": 3677.39,
-    "range_pos": 0.5569141840818179
+    "range_pos": 0.5910404624277462
   },
   "dxy": {
     "ok": true,
-    "last": 104.38700103759766,
-    "pct": -0.007658992984201646,
+    "last": 104.43099975585938,
+    "pct": 0.034487393027144625,
     "state": "flat",
-    "corr": -0.025422303024178427
+    "corr": -0.13451456571710893
   },
   "oil": {
     "ok": true,
-    "last": 85.0,
-    "pct": 3.230512242426848,
+    "last": 85.79000091552734,
+    "pct": 4.1899498798606585,
     "state": "up",
-    "corr": -0.14212866400040558
+    "corr": -0.24926762530379748
   },
   "news": {
-    "usd": 0.7486856689628253,
+    "usd": 0.817002273274487,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-      "US Dollar Falls Early Tuesday Ahead of Busy Data Release Day - marketscreener.com",
-      "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com"
+      "Federal Reserve: AI risks complicate rate hike outlook - BNY - www.tmgm.com",
+      "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet",
+      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ"
     ],
     "oil_headlines": [
       "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
@@ -104,14 +104,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5437573868436406,
-      "trust": 0.6971248549277443
+      "score": 0.5437573868436405,
+      "trust": 0.6971248549277442
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4466419183965865,
-      "trust": 0.7089554260263278
+      "score": 0.44690107528151835,
+      "trust": 0.7093667861611402
     },
     {
       "style": "Trade with the intraday trend",
@@ -122,14 +122,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2446764168515069,
-      "trust": 0.6583382255440549
+      "score": 0.2856639724335755,
+      "trust": 0.6588211276359287
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08451523443115416,
-      "trust": 0.8451523443115415
+      "score": 0.08453712047824644,
+      "trust": 0.8453712047824643
     }
   ],
   "record": {
