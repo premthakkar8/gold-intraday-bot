@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-01 04:52 UTC",
+  "updated": "2026-12-01 05:06 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3639.95,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
+  "price": 3636.29,
+  "stance": "Strategy: SELL is the trade (Fade the session range, confidence 55%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3589.96,
-      "sl": 3584.96,
-      "tp1": 3603.64,
+      "entry_high": 3590.28,
+      "sl": 3585.28,
+      "tp1": 3603.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
+      "score": 0.28,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T04:52:05.124666+00:00"
+      "checked_at": "2026-12-01T05:06:46.075764+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3640.4,
-      "entry_high": 3642.93,
-      "sl": 3645.4,
-      "tp1": 3626.72,
+      "entry_low": 3640.19,
+      "entry_high": 3643.04,
+      "sl": 3645.19,
+      "tp1": 3627.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.49,
-      "style": "dollar_lead",
+      "score": 0.55,
+      "style": "range_fade",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.49 (Trade with the dollar), hawkish dollar news +0.89, price above VWAP.",
+      "reason": "Score 0.55 (Fade the session range), hawkish dollar news +0.87, price above VWAP.",
       "created_at": "2026-12-01T04:08:03.697792+00:00",
-      "checked_at": "2026-12-01T04:52:05.124666+00:00"
+      "checked_at": "2026-12-01T05:06:46.075764+00:00"
     }
   ],
   "active": [
@@ -69,36 +69,36 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3614.6946973728877,
-    "atr": 4.497857142857096,
+    "vwap": 3615.58265414483,
+    "atr": 3.902857142857069,
     "day_low": 3587.43,
-    "day_high": 3642.93,
-    "range_pos": 0.946306306306306
+    "day_high": 3643.04,
+    "range_pos": 0.8786189534256431
   },
   "dxy": {
     "ok": true,
-    "last": 104.37200164794922,
-    "pct": -0.02202691302899214,
+    "last": 104.37100219726562,
+    "pct": -0.022984287152017346,
     "state": "flat",
-    "corr": 0.05271385707272626
+    "corr": 0.21273529402914193
   },
   "oil": {
     "ok": true,
-    "last": 83.69000244140625,
-    "pct": 1.639550842309655,
+    "last": 83.73999786376953,
+    "pct": 1.7002691136077492,
     "state": "up",
-    "corr": 0.3514683688729838
+    "corr": 0.2718404701811767
   },
   "news": {
-    "usd": 0.8910312877852474,
+    "usd": 0.8659781971729518,
     "oil": 0.0,
     "shock": false,
     "usd_headlines": [
       "Ringgit Opens Flat Against US Dollar As Hawkish Fed Expectations Support Greenback - BusinessToday Malaysia",
-      "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to bu...",
+      "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
       "CBOT soybeans rally fall back as US dollar gains steam - TradingView"
     ],
     "oil_headlines": [
@@ -124,34 +124,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
+      "style": "Fade the session range",
       "bias": "short",
-      "score": 0.48520063677305486,
-      "trust": 0.8377511860080734
+      "score": 0.5465170525560774,
+      "trust": 1.0183606709267317
     },
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.2873733851879509,
-      "trust": 0.6531213299726157
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.45159806054386886,
+      "trust": 0.8022906919119694
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.2463829293921456,
-      "trust": 0.7432452428286129
+      "score": 0.2795366876277485,
+      "trust": 0.8603065498336948
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.18928149836213343,
+      "trust": 0.591504682381667
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.1915406125113486,
-      "trust": 0.6868947911470273
-    },
-    {
-      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08610383083809843,
-      "trust": 0.8610383083809843
+      "score": 0.07087318844916794,
+      "trust": 0.7087318844916795
     }
   ],
   "record": {
