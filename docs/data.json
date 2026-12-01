@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-01 11:43 UTC",
+  "updated": "2026-12-01 11:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3668.84,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3660.41,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3590.21,
-      "sl": 3585.21,
-      "tp1": 3603.26,
+      "entry_high": 3590.13,
+      "sl": 3585.13,
+      "tp1": 3603.38,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
-      "style": "trend_align",
+      "score": 0.37,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T11:43:15.574750+00:00"
+      "checked_at": "2026-12-01T11:57:45.756924+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3667.44,
+      "entry_high": 3670.14,
+      "sl": 3672.44,
+      "tp1": 3654.19,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-01T11:43:15.574750+00:00",
+      "checked_at": "2026-12-01T11:57:45.756924+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3667.36,
@@ -40,38 +61,40 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-01T11:43:15.574750+00:00",
-      "checked_at": "2026-12-01T11:43:15.574750+00:00"
+      "checked_at": "2026-12-01T11:44:19.321550+00:00",
+      "entry": 3667.36,
+      "entered_at": "2026-12-01T11:44:19.321550+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3631.5786652212096,
-    "atr": 4.038571428571491,
+    "vwap": 3632.095928827806,
+    "atr": 4.177142857142891,
     "day_low": 3587.43,
     "day_high": 3670.14,
-    "range_pos": 0.98428243259582
+    "range_pos": 0.8823600531979203
   },
   "dxy": {
     "ok": true,
-    "last": 104.19999694824219,
-    "pct": -0.1867902687816888,
+    "last": 104.19100189208984,
+    "pct": -0.19540663588891566,
     "state": "down",
-    "corr": -0.08203779107811726
+    "corr": -0.022815255680061635
   },
   "oil": {
     "ok": true,
-    "last": 83.30000305175781,
-    "pct": 1.1659057038668077,
+    "last": 83.44999694824219,
+    "pct": 1.3480697834823323,
     "state": "up",
-    "corr": -0.1601197124645795
+    "corr": -0.06779935742595326
   },
   "news": {
     "usd": 1.0,
-    "oil": 1.0,
+    "oil": 0.7613359784379571,
     "shock": true,
     "usd_headlines": [
       "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com",
@@ -81,7 +104,7 @@
     "oil_headlines": [
       "Crude Oil Prices Rise As Strait Of Hormuz Attacks Persist - MarketForces Africa",
       "Crude Oil Strait of Hormuz, 1 Dec 2026: Prices Firm on Mine Threat - CMB News",
-      "Oil rises as Mideast disruptions counter supply glut concern - Reuters"
+      "Crude oil prices rise on reports of attacks in Strait of Hormuz - BusinessLine"
     ]
   },
   "events": [
@@ -104,39 +127,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4525898129609903,
-      "trust": 0.808196094573197
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4048000000000001,
-      "trust": 1.0
+      "score": 0.42747693943815773,
+      "trust": 0.7633516775681387
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3721355116307302,
-      "trust": 1.0739841605504479
+      "score": 0.3720997439535324,
+      "trust": 1.0738809349308294
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.1180519835841432,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0875954385655648,
-      "trust": 0.875954385655648
+      "score": 0.08761274589906211,
+      "trust": 0.876127458990621
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.07114009359329322,
-      "trust": 0.6979458829861243
+      "score": 0.06895916797611094,
+      "trust": 0.6983673208068024
     }
   ],
   "record": {
-    "graded": 323,
+    "graded": 324,
     "wins": 80,
-    "losses": 178,
+    "losses": 179,
     "scratches": 65,
-    "avg_r": -0.20733272343344444
+    "avg_r": -0.2097792273734647
   }
 }
