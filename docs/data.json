@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-01 05:21 UTC",
+  "updated": "2026-12-01 05:36 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3632.22,
+  "price": 3634.0,
   "stance": "Strategy: the SELL plan from 05:06 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3587.43,
-      "entry_high": 3590.56,
-      "sl": 3585.56,
-      "tp1": 3602.74,
+      "entry_high": 3589.9,
+      "sl": 3584.9,
+      "tp1": 3603.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.29,
+      "score": 0.35,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-01T02:10:31.474579+00:00",
-      "checked_at": "2026-12-01T05:21:31.587184+00:00"
+      "checked_at": "2026-12-01T05:36:13.553335+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3639.91,
+      "entry_low": 3640.57,
       "entry_high": 3643.04,
-      "sl": 3644.91,
-      "tp1": 3627.73,
+      "sl": 3645.57,
+      "tp1": 3626.75,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.52,
+      "score": 0.31,
       "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.52 (Trade with the dollar), hawkish dollar news +0.87, price above VWAP.",
+      "reason": "Score 0.31 (Trade with the dollar), hawkish dollar news +0.89, price above VWAP.",
       "created_at": "2026-12-01T04:08:03.697792+00:00",
-      "checked_at": "2026-12-01T05:21:31.587184+00:00"
+      "checked_at": "2026-12-01T05:36:13.553335+00:00"
     }
   ],
   "active": [
@@ -72,38 +72,37 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3616.232796592834,
-    "atr": 3.4021428571427674,
+    "vwap": 3617.16150428035,
+    "atr": 4.592142857142757,
     "day_low": 3587.43,
     "day_high": 3643.04,
-    "range_pos": 0.8054306779356206
+    "range_pos": 0.8374393094767139
   },
   "dxy": {
     "ok": true,
-    "last": 104.37300109863281,
-    "pct": -0.021069538905966932,
+    "last": 104.38899993896484,
+    "pct": -0.0057442447381512345,
     "state": "flat",
-    "corr": -0.22854524959699463
+    "corr": 0.1748721587249894
   },
   "oil": {
     "ok": true,
-    "last": 83.69000244140625,
-    "pct": 1.639550842309655,
+    "last": 83.80999755859375,
+    "pct": 1.7852821060020747,
     "state": "up",
-    "corr": 0.3545042365742476
+    "corr": 0.26689730738940165
   },
   "news": {
-    "usd": 0.8688138858641423,
-    "oil": 0.0,
-    "shock": false,
+    "usd": 0.8857086916082769,
+    "oil": 1.0,
+    "shock": true,
     "usd_headlines": [
       "Ringgit Opens Flat Against US Dollar As Hawkish Fed Expectations Support Greenback - BusinessToday Malaysia",
-      "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
+      "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to bu...",
       "What a wobbling stock market means for Fed rate hikes - Axios"
     ],
     "oil_headlines": [
-      "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
-      "RANKED: The Top Crude Oil Producers in 2025 \u2013 Visual Capitalist \u2013 See How Countries Rank - EnergyNow.com"
+      "Crude oil prices rise on reports of attacks in Strait of Hormuz - BusinessLine"
     ]
   },
   "events": [
@@ -124,34 +123,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.5174337230186604,
-      "trust": 0.8025713997301012
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "short",
-      "score": 0.49166145541573286,
-      "trust": 1.0183606709267317
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.41662842312522413,
+      "trust": 0.6312551865533699
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.2854037724498537,
-      "trust": 0.8603065498336947
+      "score": 0.3470468603634195,
+      "trust": 0.9417338973758901
     },
     {
-      "style": "Stand aside",
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.309458620276223,
+      "trust": 0.7166994288319256
+    },
+    {
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.18928149836213343,
-      "trust": 0.591504682381667
+      "score": 0.1020884715188984,
+      "trust": 1.020884715188984
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.07091454271720236,
-      "trust": 0.7091454271720237
+      "score": 0.074563821750997,
+      "trust": 0.7456382175099701
     }
   ],
   "record": {
