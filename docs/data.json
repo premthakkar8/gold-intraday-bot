@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 04:37 UTC",
+  "updated": "2026-12-02 04:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3599.9,
+  "price": 3604.07,
   "stance": "Strategy: the BUY plan from 04:07 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3573.35,
-      "sl": 3568.35,
-      "tp1": 3585.37,
-      "tp2": 3586.98,
-      "rr": 3.6,
+      "entry_high": 3573.47,
+      "sl": 3568.47,
+      "tp1": 3586.07,
+      "tp2": 3586.79,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.38,
       "style": "oil_shock",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T04:37:23.102580+00:00"
+      "checked_at": "2026-12-02T04:52:03.815620+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3600.91,
-      "entry_high": 3603.46,
-      "sl": 3605.91,
-      "tp1": 3587.28,
+      "entry_low": 3603.8,
+      "entry_high": 3606.47,
+      "sl": 3608.8,
+      "tp1": 3590.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.38,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-02T00:56:46.969916+00:00",
-      "checked_at": "2026-12-02T04:37:23.102580+00:00"
+      "status": "valid",
+      "reason": "Score 0.38 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-02T04:52:03.815620+00:00",
+      "checked_at": "2026-12-02T04:52:03.815620+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3585.3713953215224,
-    "atr": 4.456428571428562,
+    "vwap": 3586.0661742721636,
+    "atr": 4.232142857142792,
     "day_low": 3570.8,
-    "day_high": 3603.46,
-    "range_pos": 0.890998162890387
+    "day_high": 3606.47,
+    "range_pos": 0.9327165685450053
   },
   "dxy": {
     "ok": true,
-    "last": 104.72100067138672,
-    "pct": -0.018137476389412637,
+    "last": 104.70999908447266,
+    "pct": -0.028641187615731124,
     "state": "flat",
-    "corr": -0.29442115780644657
+    "corr": -0.2961921091686005
   },
   "oil": {
     "ok": true,
-    "last": 86.68000030517578,
-    "pct": 0.5801810144226365,
+    "last": 86.7300033569336,
+    "pct": 0.6382026570087869,
     "state": "up",
-    "corr": 0.09027401362913758
+    "corr": 0.07518883534884317
   },
   "news": {
     "usd": 1.0,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets - Global Banking & Finance Review",
-      "Spot gold falls 0.4% on 1 December as US dollar strengthens - Nation Thailand",
-      "Ringgit Opens Flat Against US Dollar Amid Hawkish Fed Expectations - Bernama"
+      "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett\u2019s legacy in focus - TradingView",
+      "Nifty faces gap-down start as crude oil prices and US yields rise - TradingView",
+      "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets - Global Banking & Finance Review"
     ],
     "oil_headlines": [
       "WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - CME Group",
@@ -97,26 +97,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4633426865973433,
-      "trust": 0.5940290853812094
+      "score": 0.4633426865973434,
+      "trust": 0.5940290853812095
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.37839170672261174,
-      "trust": 0.6699741239723724
+      "score": 0.3787883856414454,
+      "trust": 0.6701248976344618
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3780966842640481,
-      "trust": 1.068227832938518
+      "score": 0.3767672456614804,
+      "trust": 1.0682278329385178
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.17601287829835272,
-      "trust": 0.7890123646151725
+      "score": 0.1760128782983527,
+      "trust": 0.7890123646151724
     },
     {
       "style": "Fade the session range",
