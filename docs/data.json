@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 03:38 UTC",
+  "updated": "2026-12-02 03:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3575.7,
+  "price": 3584.87,
   "stance": "Strategy: the BUY plan from 02:54 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3572.65,
-      "sl": 3567.65,
-      "tp1": 3584.08,
-      "tp2": 3588.02,
-      "rr": 3.0,
+      "entry_high": 3572.89,
+      "sl": 3567.89,
+      "tp1": 3583.97,
+      "tp2": 3587.66,
+      "rr": 3.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.52,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.52 (Trade the oil shock), oil supply news +1.00.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T03:38:23.233722+00:00"
+      "checked_at": "2026-12-02T03:53:00.203097+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3601.61,
+      "entry_low": 3601.37,
       "entry_high": 3603.46,
-      "sl": 3606.61,
-      "tp1": 3586.24,
+      "sl": 3606.37,
+      "tp1": 3586.6,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T00:56:46.969916+00:00",
-      "checked_at": "2026-12-02T03:38:23.233722+00:00"
+      "checked_at": "2026-12-02T03:53:00.203097+00:00"
     }
   ],
   "active": [
@@ -69,28 +69,28 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3584.078850128717,
-    "atr": 5.725000000000007,
+    "vwap": 3583.974046895991,
+    "atr": 5.282857142857178,
     "day_low": 3570.8,
     "day_high": 3603.46,
-    "range_pos": 0.15003061849355964
+    "range_pos": 0.43080220453153006
   },
   "dxy": {
     "ok": true,
-    "last": 104.76899719238281,
-    "pct": 0.027686966970344354,
+    "last": 104.74299621582031,
+    "pct": 0.002862661936160308,
     "state": "flat",
-    "corr": -0.3302660853752363
+    "corr": -0.3220194495349907
   },
   "oil": {
     "ok": true,
-    "last": 86.61000061035156,
-    "pct": 0.49895602651785603,
+    "last": 86.6500015258789,
+    "pct": 0.5453715700148329,
     "state": "up",
-    "corr": 0.13071179059728558
+    "corr": 0.11796493649766442
   },
   "news": {
     "usd": 1.0,
@@ -120,32 +120,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4418388867960099,
-      "trust": 0.6801636130659745
+      "score": 0.5239695417526423,
+      "trust": 0.8089760638918606
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4119148069797543,
-      "trust": 0.6241133439087186
+      "score": 0.4166284231252242,
+      "trust": 0.63125518655337
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24281783353672032,
-      "trust": 0.7688800623297039
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.22279401529094614,
-      "trust": 0.8318631302032167
+      "score": 0.36845655095876945,
+      "trust": 0.6441209079980474
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09281334096656436,
-      "trust": 0.9281334096656436
+      "score": 0.08875030173996445,
+      "trust": 0.8875030173996445
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.07763537787173952,
+      "trust": 0.7763537787173952
     }
   ],
   "record": {
