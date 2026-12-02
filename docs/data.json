@@ -1,73 +1,73 @@
 {
-  "updated": "2026-12-02 06:05 UTC",
+  "updated": "2026-12-02 06:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3600.86,
-  "stance": "Strategy: the BUY plan from 04:07 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3599.91,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 64%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3572.94,
-      "sl": 3567.94,
-      "tp1": 3587.59,
+      "entry_high": 3572.79,
+      "sl": 3567.79,
+      "tp1": 3587.82,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.7,
+      "score": 0.64,
       "style": "oil_shock",
       "favored": false,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T06:05:28.822515+00:00"
+      "checked_at": "2026-12-02T06:20:02.578766+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3617.43,
+      "entry_low": 3617.58,
       "entry_high": 3619.57,
-      "sl": 3622.43,
-      "tp1": 3602.78,
+      "sl": 3622.58,
+      "tp1": 3602.55,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.34 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-02T05:36:03.420349+00:00",
-      "checked_at": "2026-12-02T06:05:28.822515+00:00"
+      "checked_at": "2026-12-02T06:20:02.578766+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3589.603734161677,
-    "atr": 5.1957142857143355,
+    "vwap": 3589.959045924903,
+    "atr": 5.480000000000018,
     "day_low": 3570.8,
     "day_high": 3619.57,
-    "range_pos": 0.6163625179413565
+    "range_pos": 0.5968833299159254
   },
   "dxy": {
     "ok": true,
     "last": 104.70500183105469,
     "pct": -0.03341229084266497,
     "state": "flat",
-    "corr": -0.0540948111334204
+    "corr": -0.319517250402771
   },
   "oil": {
     "ok": true,
-    "last": 87.0199966430664,
-    "pct": 0.974699854857365,
+    "last": 87.27999877929688,
+    "pct": 1.2763964611578567,
     "state": "up",
-    "corr": 0.19600300585505975
+    "corr": 0.24477047500084437
   },
   "news": {
     "usd": 1.0,
@@ -75,13 +75,13 @@
     "shock": true,
     "usd_headlines": [
       "Nifty faces gap-down start as crude oil prices and US yields rise - TradingView",
-      "Expectations of further interest rate hikes by the Federal Reserve have intensified, putting downward pressure on gold prices; investors should guard against...",
-      "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets - Global Banking & Finance Review"
+      "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets - Global Banking & Finance Review",
+      "Spot gold falls 0.4% on 1 December as US dollar strengthens - Nation Thailand"
     ],
     "oil_headlines": [
-      "IndiGo, Asian Paints fall 2% as crude oil surges; oil marketing, aviation and tyre stocks slide - Moneycontrol.com",
       "Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz - BusinessLine",
-      "WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - CME Group"
+      "WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - CME Group",
+      "CME : WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - www.marketscreener.com"
     ]
   },
   "events": [
@@ -97,39 +97,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.704389914680364,
-      "trust": 1.0682278329385178
+      "score": 0.6410552663774406,
+      "trust": 0.9615123660235328
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4633426865973434,
-      "trust": 0.5940290853812095
+      "score": 0.4166284231252241,
+      "trust": 0.6312551865533698
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.33736718186752684,
-      "trust": 0.6724481906195405
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.2698925194357353,
-      "trust": 0.7890123646151724
+      "score": 0.3680334747797971,
+      "trust": 0.6441209079980474
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09281334096656436,
-      "trust": 0.9281334096656436
+      "score": 0.08875030173996445,
+      "trust": 0.8875030173996445
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.0779497315956055,
+      "trust": 0.779497315956055
     }
   ],
   "record": {
-    "graded": 332,
+    "graded": 333,
     "wins": 81,
     "losses": 182,
-    "scratches": 69,
-    "avg_r": -0.20427181066584812
+    "scratches": 70,
+    "avg_r": -0.2036583818049897
   }
 }
