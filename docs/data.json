@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-02 23:29 UTC",
+  "updated": "2026-12-02 23:44 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3654.52,
+  "price": 3650.85,
   "stance": "Strategy: the SELL plan from 22:01 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.55,
-      "sl": 3569.55,
-      "tp1": 3585.18,
+      "entry_high": 3574.14,
+      "sl": 3569.14,
+      "tp1": 3585.79,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.33,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T23:29:29.757341+00:00"
+      "checked_at": "2026-12-02T23:44:11.898768+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3676.11,
+      "entry_low": 3676.52,
       "entry_high": 3679.86,
-      "sl": 3681.11,
-      "tp1": 3665.48,
+      "sl": 3681.52,
+      "tp1": 3664.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T13:57:01.093441+00:00",
-      "checked_at": "2026-12-02T23:29:29.757341+00:00"
+      "checked_at": "2026-12-02T23:44:11.898768+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "up",
     "htf": "down",
     "session": "late",
-    "vwap": 3625.756776303685,
-    "atr": 2.2749999999999284,
+    "vwap": 3625.990050726873,
+    "atr": 3.013571428571335,
     "day_low": 3570.8,
     "day_high": 3679.86,
-    "range_pos": 0.7676508344030795
+    "range_pos": 0.7339996332294129
   },
   "dxy": {
     "ok": true,
@@ -64,14 +64,14 @@
   },
   "oil": {
     "ok": true,
-    "last": 87.37000274658203,
-    "pct": 1.3808336472409841,
+    "last": 87.38999938964844,
+    "pct": 1.4040369925596141,
     "state": "up",
-    "corr": 0.14853222690423548
+    "corr": 0.12820402489468347
   },
   "news": {
-    "usd": 0.8067523652336724,
-    "oil": -0.07448645723018876,
+    "usd": 0.8094544255211609,
+    "oil": -0.17506496201909358,
     "shock": false,
     "usd_headlines": [
       "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
@@ -97,7 +97,7 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.46927612135396674,
+      "score": 0.4698165334114644,
       "trust": 1.0
     },
     {
@@ -109,14 +109,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.17875000000000002,
+      "score": 0.325,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1171876148285852,
-      "trust": 0.9765634569048767
+      "score": 0.11719159266955982,
+      "trust": 0.9765966055796652
     },
     {
       "style": "Fade the session range",
