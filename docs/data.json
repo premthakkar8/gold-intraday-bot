@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 02:24 UTC",
+  "updated": "2026-12-02 02:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3581.47,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
+  "price": 3575.18,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3571.66,
-      "entry_high": 3572.76,
-      "sl": 3567.76,
-      "tp1": 3587.02,
-      "tp2": 3590.01,
-      "rr": 3.3,
+      "entry_high": 3572.98,
+      "sl": 3567.98,
+      "tp1": 3586.16,
+      "tp2": 3589.67,
+      "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.49,
+      "score": 0.44,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T02:24:50.291875+00:00"
+      "checked_at": "2026-12-02T02:39:34.471272+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3602.36,
+      "entry_low": 3602.14,
       "entry_high": 3603.46,
-      "sl": 3607.36,
-      "tp1": 3587.02,
-      "tp2": 3585.11,
-      "rr": 3.6,
+      "sl": 3607.14,
+      "tp1": 3586.16,
+      "tp2": 3585.45,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
-      "style": "dollar_lead",
+      "score": 0.31,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.31 (Trade with the intraday trend), hawkish dollar news +1.00.",
       "created_at": "2026-12-02T00:56:46.969916+00:00",
-      "checked_at": "2026-12-02T02:24:50.291875+00:00"
+      "checked_at": "2026-12-02T02:39:34.471272+00:00"
     }
   ],
   "active": [],
@@ -49,25 +49,25 @@
     "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3587.015111185971,
-    "atr": 7.087857142857176,
+    "vwap": 3586.1565487622925,
+    "atr": 6.682142857142837,
     "day_low": 3571.66,
     "day_high": 3603.46,
-    "range_pos": 0.3084905660377324
+    "range_pos": 0.11069182389936986
   },
   "dxy": {
     "ok": true,
-    "last": 104.7300033569336,
-    "pct": -0.009542206453867693,
+    "last": 104.7509994506836,
+    "pct": 0.010503711226318484,
     "state": "flat",
-    "corr": -0.27465121362951994
+    "corr": -0.2609446532393448
   },
   "oil": {
     "ok": true,
-    "last": 86.45999908447266,
-    "pct": 0.3248999516191216,
-    "state": "flat",
-    "corr": 0.06669282971589807
+    "last": 86.52999877929688,
+    "pct": 0.40612493952390205,
+    "state": "up",
+    "corr": 0.13543723433000443
   },
   "news": {
     "usd": 1.0,
@@ -76,7 +76,7 @@
     "usd_headlines": [
       "Gold falls 0.4% as US dollar strengthens - IDNFinancials",
       "Spot gold falls 0.4% on 1 December as US dollar strengthens - Nation Thailand",
-      "Ringgit Opens Flat Against US Dollar Amid Hawkish Fed Expectations - Bernama"
+      "Treasury Yields Surge as 10-Year Note Tops 5.06% - cwibc.co.id"
     ],
     "oil_headlines": [
       "WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - CME Group",
@@ -89,32 +89,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4909391358566908,
-      "trust": 0.7670876960214335
+      "score": 0.44232099802839775,
+      "trust": 0.6801636130659744
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.41868069749325637,
-      "trust": 0.6343646931716005
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.27413489546102265,
-      "trust": 0.8906910215784192
+      "score": 0.4119148069797544,
+      "trust": 0.6241133439087188
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.18007694803324423,
-      "trust": 0.7943886528565511
+      "score": 0.30745661292310894,
+      "trust": 0.8318631302032167
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.23472136676567223,
+      "trust": 0.7675677669465539
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07543078943629065,
-      "trust": 0.7543078943629065
+      "score": 0.09281334096656436,
+      "trust": 0.9281334096656436
     }
   ],
   "record": {
