@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02 12:13 UTC",
+  "updated": "2026-12-02 12:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3636.72,
+  "price": 3637.27,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.45,
-      "sl": 3569.45,
-      "tp1": 3585.33,
+      "entry_high": 3574.31,
+      "sl": 3569.31,
+      "tp1": 3585.53,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T12:13:32.676015+00:00"
+      "checked_at": "2026-12-02T12:28:29.179074+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3633.34,
-      "entry_high": 3636.99,
-      "sl": 3638.34,
-      "tp1": 3622.46,
+      "entry_low": 3636.31,
+      "entry_high": 3639.82,
+      "sl": 3641.31,
+      "tp1": 3625.09,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,58 +39,35 @@
       "ready": false,
       "status": "valid",
       "reason": "Score 0.40 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-02T11:44:07.427002+00:00",
-      "checked_at": "2026-12-02T12:13:32.676015+00:00"
+      "created_at": "2026-12-02T12:28:29.179074+00:00",
+      "checked_at": "2026-12-02T12:28:29.179074+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3632.87,
-      "entry_high": 3636.44,
-      "sl": 3637.87,
-      "tp1": 3621.8,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-02T11:44:07.427002+00:00",
-      "checked_at": "2026-12-02T11:45:13.054891+00:00",
-      "entry": 3632.87,
-      "entered_at": "2026-12-02T11:45:13.054891+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3603.4272843083254,
-    "atr": 2.4599999999999715,
+    "vwap": 3603.9924173436866,
+    "atr": 2.7028571428571206,
     "day_low": 3570.8,
-    "day_high": 3636.99,
-    "range_pos": 0.9959208339628345
+    "day_high": 3639.82,
+    "range_pos": 0.9630541871921156
   },
   "dxy": {
     "ok": true,
-    "last": 104.70099639892578,
-    "pct": -0.03723645755127607,
+    "last": 104.74500274658203,
+    "pct": 0.004778387353997868,
     "state": "flat",
-    "corr": -0.327025908322323
+    "corr": -0.3170699157264334
   },
   "oil": {
     "ok": true,
-    "last": 87.80000305175781,
-    "pct": 1.8797896737588402,
+    "last": 87.87000274658203,
+    "pct": 1.9610146616636206,
     "state": "up",
-    "corr": -0.4097657948762581
+    "corr": -0.3936214805613959
   },
   "news": {
     "usd": 1.0,
@@ -102,9 +79,9 @@
       "Oil prices and U.S. Treasury yields rise in tandem; this may not signal a crisis - Moomoo"
     ],
     "oil_headlines": [
+      "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow.com",
       "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajans\u0131",
-      "US Crude Oil Rises +1.07% and Trades Near Its Session High - Kalkine",
-      "IndiGo, Asian Paints fall 2% as crude oil surges; oil marketing, aviation and tyre stocks slide - Moneycontrol.com"
+      "US Crude Oil Rises +1.07% and Trades Near Its Session High - Kalkine"
     ]
   },
   "events": [
@@ -120,14 +97,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39672384934657356,
-      "trust": 0.6010967414342023
+      "score": 0.3967238493465735,
+      "trust": 0.6010967414342022
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.39662047344482704,
-      "trust": 0.6917666623672636
+      "score": 0.39506544419174233,
+      "trust": 0.6922097205704443
     },
     {
       "style": "Trade the oil shock",
