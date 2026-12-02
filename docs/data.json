@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02 13:42 UTC",
+  "updated": "2026-12-02 13:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3667.31,
+  "price": 3666.55,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3572.45,
-      "sl": 3567.45,
-      "tp1": 3588.32,
+      "entry_high": 3571.38,
+      "sl": 3566.38,
+      "tp1": 3589.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T13:42:15.503159+00:00"
+      "checked_at": "2026-12-02T13:57:01.093441+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3668.55,
-      "entry_high": 3670.2,
-      "sl": 3673.55,
-      "tp1": 3652.68,
+      "entry_low": 3679.28,
+      "entry_high": 3679.86,
+      "sl": 3684.28,
+      "tp1": 3660.73,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-02T13:42:15.503159+00:00",
-      "checked_at": "2026-12-02T13:42:15.503159+00:00"
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-02T13:57:01.093441+00:00",
+      "checked_at": "2026-12-02T13:57:01.093441+00:00"
     }
   ],
   "active": [],
@@ -49,38 +49,38 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3607.9031631336375,
-    "atr": 6.089999999999983,
+    "vwap": 3609.483725870628,
+    "atr": 8.042142857142867,
     "day_low": 3570.8,
-    "day_high": 3670.2,
-    "range_pos": 0.9709255533199207
+    "day_high": 3679.86,
+    "range_pos": 0.8779570878415556
   },
   "dxy": {
     "ok": true,
-    "last": 104.7490005493164,
-    "pct": 0.008595269935544946,
+    "last": 104.76699829101562,
+    "pct": 0.025778525679570813,
     "state": "flat",
-    "corr": -0.2981971324374401
+    "corr": -0.2361843981381579
   },
   "oil": {
     "ok": true,
-    "last": 87.19999694824219,
-    "pct": 1.1835653741639027,
+    "last": 87.04000091552734,
+    "pct": 0.9979120530357121,
     "state": "up",
-    "corr": -0.17312514220507957
+    "corr": -0.13516592564195978
   },
   "news": {
-    "usd": 0.528818115127482,
+    "usd": 0.5792308821656871,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Citigroup adds January Fed hike after run of hawkish data - Reuters",
       "US dollar drops to 166,000 dinar range across Baghdad, Erbil, and Basra - IraqiNews",
-      "US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com",
-      "US Dollar Strengthens To 21-Month High - Forbes Middle East"
+      "US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com"
     ],
     "oil_headlines": [
       "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength - Investing.com",
-      "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow.com",
+      "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow",
       "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajans\u0131"
     ]
   },
@@ -97,7 +97,7 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.37116845386325803,
+      "score": 0.43744853491026836,
       "trust": 0.6628008104701035
     },
     {
@@ -109,8 +109,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23336682335914058,
-      "trust": 0.6943879245182566
+      "score": 0.2392782116296039,
+      "trust": 0.6948218713789232
     },
     {
       "style": "Fade the session range",
