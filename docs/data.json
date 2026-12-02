@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 13:57 UTC",
+  "updated": "2026-12-02 14:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3666.55,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "price": 3651.67,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 56%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3571.38,
-      "sl": 3566.38,
-      "tp1": 3589.93,
+      "entry_high": 3571.11,
+      "sl": 3566.11,
+      "tp1": 3590.33,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
+      "score": 0.56,
       "style": "oil_shock",
       "favored": false,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T13:57:01.093441+00:00"
+      "checked_at": "2026-12-02T14:11:44.092033+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3679.28,
+      "entry_low": 3679.55,
       "entry_high": 3679.86,
-      "sl": 3684.28,
-      "tp1": 3660.73,
+      "sl": 3684.55,
+      "tp1": 3660.33,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
+      "score": 0.28,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.28. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-02T13:57:01.093441+00:00",
-      "checked_at": "2026-12-02T13:57:01.093441+00:00"
+      "checked_at": "2026-12-02T14:11:44.092033+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3609.483725870628,
-    "atr": 8.042142857142867,
+    "vwap": 3610.5843419981725,
+    "atr": 8.519285714285713,
     "day_low": 3570.8,
     "day_high": 3679.86,
-    "range_pos": 0.8779570878415556
+    "range_pos": 0.7415184302218956
   },
   "dxy": {
     "ok": true,
-    "last": 104.76699829101562,
-    "pct": 0.025778525679570813,
-    "state": "flat",
-    "corr": -0.2361843981381579
+    "last": 104.86900329589844,
+    "pct": 0.12316730452553346,
+    "state": "up",
+    "corr": -0.28831303526616553
   },
   "oil": {
     "ok": true,
-    "last": 87.04000091552734,
-    "pct": 0.9979120530357121,
+    "last": 86.97000122070312,
+    "pct": 0.9166870651309316,
     "state": "up",
-    "corr": -0.13516592564195978
+    "corr": -0.15360356930518948
   },
   "news": {
-    "usd": 0.5792308821656871,
+    "usd": 0.5888796698467912,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Japanese Yen: Intervention Risk Rises as US Dollar Strengthens - ING - www.tmgm.com",
       "Citigroup adds January Fed hike after run of hawkish data - Reuters",
-      "US dollar drops to 166,000 dinar range across Baghdad, Erbil, and Basra - IraqiNews",
-      "US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com"
+      "US dollar drops to 166,000 dinar range across Baghdad, Erbil, and Basra - IraqiNews"
     ],
     "oil_headlines": [
       "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength - Investing.com",
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.43744853491026836,
-      "trust": 0.6628008104701035
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.34483612646470085,
-      "trust": 0.9951980561751828
+      "score": 0.5636715599622683,
+      "trust": 0.8947167618448703
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.4009635785845422,
+      "trust": 0.7160063903295395
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2392782116296039,
-      "trust": 0.6948218713789232
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09343406112104885,
-      "trust": 0.9343406112104884
+      "score": 0.27798213221174917,
+      "trust": 0.8887391342722359
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08427009133775192,
-      "trust": 0.8427009133775191
+      "score": 0.1,
+      "trust": 1.0
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08656291920874251,
+      "trust": 0.8656291920874251
     }
   ],
   "record": {
