@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-02T12:58:02.364169+00:00",
-  "atr": 2.6607142857142208,
-  "price": 3633.73,
+  "updated_at": "2026-12-02T13:12:51.957914+00:00",
+  "atr": 3.3564285714285558,
+  "price": 3645.46,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.34,
-      "sl": 3569.34,
-      "tp1": 3585.5,
+      "entry_high": 3573.95,
+      "sl": 3568.95,
+      "tp1": 3586.07,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,60 +21,38 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T13:11:12.927113+00:00"
+      "checked_at": "2026-12-02T13:25:59.847036+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3638.48,
+      "entry_low": 3638.87,
       "entry_high": 3642.02,
-      "sl": 3643.48,
-      "tp1": 3627.32,
+      "sl": 3643.87,
+      "tp1": 3626.75,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.3,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.30 (Trade with the dollar), hawkish dollar news +0.74, price above VWAP.",
       "created_at": "2026-12-02T12:58:02.364169+00:00",
-      "checked_at": "2026-12-02T13:11:12.927113+00:00"
+      "checked_at": "2026-12-02T13:25:59.847036+00:00"
     }
   ],
   "research": [
-    "Gold 3640.41 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3605.05, ATR 2.66, day range 3570.80-3642.02.",
-    "DXY 104.76 (+0.02% today, flat), gold-dollar corr -0.24.",
-    "WTI 87.78 (+1.86% today, up), gold-oil corr -0.46.",
+    "Gold 3632.68 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3605.72, ATR 3.36, day range 3570.80-3642.02.",
+    "DXY 104.80 (+0.06% today, flat), gold-dollar corr -0.43.",
+    "WTI 87.69 (+1.75% today, up), gold-oil corr -0.43.",
     "Headlines: dollar +0.74, oil +1.00, fresh shock.",
     "Dollar: US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com",
     "Oil: Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow.com",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3579.23,
-      "entry_high": 3580.94,
-      "sl": 3575.94,
-      "tp1": 3591.61,
-      "tp2": 3596.67,
-      "rr": 2.8,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.48,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.48 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-02T01:11:28.508193+00:00",
-      "checked_at": "2026-12-02T01:12:32.475164+00:00",
-      "entry": 3580.94,
-      "entered_at": "2026-12-02T01:12:32.475164+00:00",
-      "closed": "tp"
-    },
     {
       "side": "BUY",
       "entry_low": 3571.66,
@@ -378,8 +356,29 @@
       "checked_at": "2026-12-02T12:59:08.287297+00:00",
       "entry": 3638.48,
       "entered_at": "2026-12-02T12:59:08.287297+00:00",
-      "closed": null
+      "closed": "sl"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3638.87,
+      "entry_high": 3642.02,
+      "sl": 3643.87,
+      "tp1": 3626.75,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.3,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.30 (Trade with the dollar), hawkish dollar news +0.74, price above VWAP.",
+      "created_at": "2026-12-02T12:58:02.364169+00:00",
+      "checked_at": "2026-12-02T13:16:56.814177+00:00",
+      "entered_at": "2026-12-02T13:16:56.814177+00:00",
+      "closed": "skipped"
     }
   ],
-  "last_check": "2026-12-02T13:11:12.927113+00:00"
+  "last_check": "2026-12-02T13:25:59.847036+00:00"
 }
