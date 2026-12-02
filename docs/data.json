@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 23:14 UTC",
+  "updated": "2026-12-02 23:29 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3657.92,
+  "price": 3654.52,
   "stance": "Strategy: the SELL plan from 22:01 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.56,
-      "sl": 3569.56,
-      "tp1": 3585.16,
+      "entry_high": 3574.55,
+      "sl": 3569.55,
+      "tp1": 3585.18,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
-      "style": "oil_shock",
+      "score": 0.18,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T23:14:52.771452+00:00"
+      "checked_at": "2026-12-02T23:29:29.757341+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3676.1,
+      "entry_low": 3676.11,
       "entry_high": 3679.86,
-      "sl": 3681.1,
-      "tp1": 3665.5,
+      "sl": 3681.11,
+      "tp1": 3665.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.47,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T13:57:01.093441+00:00",
-      "checked_at": "2026-12-02T23:14:52.771452+00:00"
+      "checked_at": "2026-12-02T23:29:29.757341+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "up",
     "htf": "down",
     "session": "late",
-    "vwap": 3625.5481499801203,
-    "atr": 2.2585714285713885,
+    "vwap": 3625.756776303685,
+    "atr": 2.2749999999999284,
     "day_low": 3570.8,
     "day_high": 3679.86,
-    "range_pos": 0.7988263341280023
+    "range_pos": 0.7676508344030795
   },
   "dxy": {
     "ok": true,
-    "last": 104.83999633789062,
-    "pct": 0.09547305342812508,
+    "last": 104.84200286865234,
+    "pct": 0.09738877884596264,
     "state": "up",
-    "corr": -0.4039212913687729
+    "corr": -0.40774715450488247
   },
   "oil": {
     "ok": true,
-    "last": 87.38999938964844,
-    "pct": 1.4040369925596141,
+    "last": 87.37000274658203,
+    "pct": 1.3808336472409841,
     "state": "up",
-    "corr": 0.14415695781653465
+    "corr": 0.14853222690423548
   },
   "news": {
-    "usd": 0.6906803222078857,
-    "oil": 0.02686500338394961,
+    "usd": 0.8067523652336724,
+    "oil": -0.07448645723018876,
     "shock": false,
     "usd_headlines": [
       "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
       "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
-      "Gold and silver prices register weekly gains as US Treasury yields fall - News On AIR"
+      "US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil - marketscreener.com"
     ],
     "oil_headlines": [
       "Nasdaq Down Over 100 Points; US Crude Oil Inventories Rise - Benzinga",
@@ -97,26 +97,26 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4422595851139513,
+      "score": 0.46927612135396674,
       "trust": 1.0
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4303893622965287,
-      "trust": 0.7970173375861642
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.30701428968762773,
-      "trust": 0.9765304554213453
+      "score": 0.43038936229652863,
+      "trust": 0.7970173375861641
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
       "score": 0.17875000000000002,
       "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.1171876148285852,
+      "trust": 0.9765634569048767
     },
     {
       "style": "Fade the session range",
