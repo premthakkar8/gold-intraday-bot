@@ -1,105 +1,82 @@
 {
-  "updated": "2026-12-02 12:43 UTC",
+  "updated": "2026-12-02 12:58 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3639.21,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "price": 3640.41,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.31,
-      "sl": 3569.31,
-      "tp1": 3585.53,
+      "entry_high": 3574.34,
+      "sl": 3569.34,
+      "tp1": 3585.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
+      "score": 0.35,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T12:43:14.268413+00:00"
+      "checked_at": "2026-12-02T12:58:02.364169+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3636.31,
-      "entry_high": 3639.82,
-      "sl": 3641.31,
-      "tp1": 3625.09,
+      "entry_low": 3638.48,
+      "entry_high": 3642.02,
+      "sl": 3643.48,
+      "tp1": 3627.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.31 (Trade with the dollar), hawkish dollar news +0.78, price above VWAP.",
-      "created_at": "2026-12-02T12:28:29.179074+00:00",
-      "checked_at": "2026-12-02T12:43:14.268413+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-02T12:58:02.364169+00:00",
+      "checked_at": "2026-12-02T12:58:02.364169+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3636.31,
-      "entry_high": 3639.82,
-      "sl": 3641.31,
-      "tp1": 3625.09,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.4,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.40 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-02T12:28:29.179074+00:00",
-      "checked_at": "2026-12-02T12:29:32.398272+00:00",
-      "entry": 3636.31,
-      "entered_at": "2026-12-02T12:29:32.398272+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3604.5102333125324,
-    "atr": 2.7049999999999597,
+    "vwap": 3605.049179015525,
+    "atr": 2.6607142857142208,
     "day_low": 3570.8,
-    "day_high": 3639.82,
-    "range_pos": 0.9911619820341911
+    "day_high": 3642.02,
+    "range_pos": 0.9773939904521184
   },
   "dxy": {
     "ok": true,
-    "last": 104.75499725341797,
-    "pct": 0.014320593807865562,
+    "last": 104.76000213623047,
+    "pct": 0.019098981161863426,
     "state": "flat",
-    "corr": -0.2542466368253219
+    "corr": -0.23797776942027102
   },
   "oil": {
     "ok": true,
-    "last": 87.79000091552734,
-    "pct": 1.8681835746696667,
+    "last": 87.77999877929688,
+    "pct": 1.856577475580493,
     "state": "up",
-    "corr": -0.3904633521165591
+    "corr": -0.4598684273083307
   },
   "news": {
-    "usd": 0.7778848353208949,
+    "usd": 0.7407086286070285,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com",
       "US Dollar Strengthens To 21-Month High - Forbes Middle East",
-      "Premarket: Global stocks mixed as U.S. dollar holds gains on hawkish Fed bets - The Globe and Mail"
+      "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ"
     ],
     "oil_headlines": [
       "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow.com",
@@ -120,39 +97,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39672384934657356,
-      "trust": 0.6010967414342023
+      "score": 0.4327718911836215,
+      "trust": 0.6557149866418508
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.34483612646470085,
-      "trust": 0.9951980561751828
+      "score": 0.34878248617581425,
+      "trust": 1.0065872616906615
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.30889166893230985,
-      "trust": 0.6926465132814648
+      "score": 0.26873012410880315,
+      "trust": 0.6344489384545497
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.10868479227126823,
+      "trust": 0.827550307452135
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09343406112104885,
-      "trust": 0.9343406112104884
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.08427009133775192,
-      "trust": 0.8427009133775191
+      "score": 0.08642599516357706,
+      "trust": 0.8642599516357705
     }
   ],
   "record": {
-    "graded": 335,
-    "wins": 81,
+    "graded": 336,
+    "wins": 82,
     "losses": 183,
     "scratches": 71,
-    "avg_r": -0.2054275854957062
+    "avg_r": -0.2018400033960166
   }
 }
