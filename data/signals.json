@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-02T05:21:25.720159+00:00",
-  "atr": 3.4350000000000103,
-  "price": 3607.24,
+  "updated_at": "2026-12-02T05:36:03.420349+00:00",
+  "atr": 4.331428571428627,
+  "price": 3600.68,
   "stance": "Strategy: the BUY plan from 04:07 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3573.91,
-      "sl": 3568.91,
-      "tp1": 3586.13,
+      "entry_high": 3573.42,
+      "sl": 3568.42,
+      "tp1": 3586.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.43,
+      "score": 0.78,
       "style": "oil_shock",
       "favored": false,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T05:34:33.712863+00:00"
+      "checked_at": "2026-12-02T05:49:10.712094+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3607.47,
-      "entry_high": 3610.58,
-      "sl": 3612.47,
-      "tp1": 3595.25,
+      "entry_low": 3616.95,
+      "entry_high": 3619.57,
+      "sl": 3621.95,
+      "tp1": 3603.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,14 +39,14 @@
       "ready": false,
       "status": "valid",
       "reason": "Score 0.43 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-02T05:21:25.720159+00:00",
-      "checked_at": "2026-12-02T05:34:33.712863+00:00"
+      "created_at": "2026-12-02T05:36:03.420349+00:00",
+      "checked_at": "2026-12-02T05:49:10.712094+00:00"
     }
   ],
   "research": [
-    "Gold 3609.90 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3587.49, ATR 3.44, day range 3570.80-3610.58.",
-    "DXY 104.69 (-0.05% today, flat), gold-dollar corr -0.58.",
-    "WTI 86.74 (+0.65% today, up), gold-oil corr +0.69.",
+    "Gold 3606.72 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3588.55, ATR 4.33, day range 3570.80-3619.57.",
+    "DXY 104.68 (-0.06% today, flat), gold-dollar corr -0.60.",
+    "WTI 86.74 (+0.65% today, up), gold-oil corr +0.66.",
     "Headlines: dollar +1.00, oil +1.00, fresh shock.",
     "Dollar: Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett\u2019s legacy in focus - TradingView",
     "Oil: Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz - BusinessLine",
@@ -183,7 +183,29 @@
       "entry": 3607.47,
       "entered_at": "2026-12-02T05:22:29.459500+00:00",
       "closed": "sl"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3616.95,
+      "entry_high": 3619.57,
+      "sl": 3621.95,
+      "tp1": 3603.5,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.43,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.43 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-02T05:36:03.420349+00:00",
+      "checked_at": "2026-12-02T05:37:06.840606+00:00",
+      "entry": 3616.95,
+      "entered_at": "2026-12-02T05:37:06.840606+00:00",
+      "closed": "tp"
     }
   ],
-  "last_check": "2026-12-02T05:34:33.712863+00:00"
+  "last_check": "2026-12-02T05:49:10.712094+00:00"
 }
