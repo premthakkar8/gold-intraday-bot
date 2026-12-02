@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-02T10:15:54.370135+00:00",
-  "atr": 2.7164285714285206,
-  "price": 3630.15,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-02T10:30:30.954579+00:00",
+  "atr": 2.844999999999995,
+  "price": 3629.54,
+  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 57%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.31,
-      "sl": 3569.31,
-      "tp1": 3585.54,
+      "entry_high": 3574.24,
+      "sl": 3569.24,
+      "tp1": 3585.65,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,32 +21,32 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T10:29:03.479832+00:00"
+      "checked_at": "2026-12-02T10:43:37.613696+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3625.2,
-      "entry_high": 3628.71,
-      "sl": 3630.2,
-      "tp1": 3613.97,
+      "entry_low": 3626.96,
+      "entry_high": 3630.4,
+      "sl": 3631.96,
+      "tp1": 3615.55,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
+      "score": 0.57,
+      "style": "trend_align",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-02T08:33:05.056819+00:00",
-      "checked_at": "2026-12-02T10:29:03.479832+00:00"
+      "reason": "Score 0.57 (Trade with the intraday trend), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-02T10:30:30.954579+00:00",
+      "checked_at": "2026-12-02T10:43:37.613696+00:00"
     }
   ],
   "research": [
-    "Gold 3623.52 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3599.25, ATR 2.72, day range 3570.80-3628.71.",
-    "DXY 104.75 (+0.00% today, flat), gold-dollar corr -0.12.",
-    "WTI 87.72 (+1.79% today, up), gold-oil corr -0.12.",
+    "Gold 3629.95 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3599.77, ATR 2.84, day range 3570.80-3630.40.",
+    "DXY 104.78 (+0.04% today, flat), gold-dollar corr -0.16.",
+    "WTI 87.72 (+1.79% today, up), gold-oil corr -0.10.",
     "Headlines: dollar +1.00, oil +1.00, fresh shock.",
     "Dollar: Premarket: Global stocks mixed as U.S. dollar holds gains on hawkish Fed bets - The Globe and Mail",
     "Oil: Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajans\u0131",
@@ -248,7 +248,29 @@
       "checked_at": "2026-12-02T10:29:03.479832+00:00",
       "entered_at": "2026-12-02T10:29:03.479832+00:00",
       "closed": "skipped"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3626.96,
+      "entry_high": 3630.4,
+      "sl": 3631.96,
+      "tp1": 3615.55,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.57,
+      "style": "trend_align",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.57 (Trade with the intraday trend), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-02T10:30:30.954579+00:00",
+      "checked_at": "2026-12-02T10:31:34.354258+00:00",
+      "entry": 3626.96,
+      "entered_at": "2026-12-02T10:31:34.354258+00:00",
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-02T10:29:03.479832+00:00"
+  "last_check": "2026-12-02T10:43:37.613696+00:00"
 }
