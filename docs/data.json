@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 00:56 UTC",
+  "updated": "2026-12-02 01:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3587.64,
-  "stance": "Strategy: the BUY plan from 00:42 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3581.2,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3583.25,
-      "entry_high": 3585.31,
-      "sl": 3580.31,
-      "tp1": 3593.88,
-      "tp2": 3600.16,
-      "rr": 2.4,
+      "entry_low": 3579.23,
+      "entry_high": 3580.94,
+      "sl": 3575.94,
+      "tp1": 3591.61,
+      "tp2": 3596.67,
+      "rr": 2.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.53,
+      "score": 0.48,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.53 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-02T00:42:05.818373+00:00",
-      "checked_at": "2026-12-02T00:56:46.969916+00:00"
+      "reason": "Score 0.48 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "created_at": "2026-12-02T01:11:28.508193+00:00",
+      "checked_at": "2026-12-02T01:11:28.508193+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3601.4,
+      "entry_low": 3601.75,
       "entry_high": 3603.46,
-      "sl": 3606.4,
-      "tp1": 3593.88,
-      "tp2": 3586.55,
-      "rr": 2.2,
+      "sl": 3606.75,
+      "tp1": 3591.61,
+      "tp2": 3586.02,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
+      "score": 0.25,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.22. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.25. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-02T00:56:46.969916+00:00",
-      "checked_at": "2026-12-02T00:56:46.969916+00:00"
+      "checked_at": "2026-12-02T01:11:28.508193+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3593.884821944069,
-    "atr": 5.349999999999974,
-    "day_low": 3583.25,
+    "vwap": 3591.605237163127,
+    "atr": 5.986428571428503,
+    "day_low": 3579.23,
     "day_high": 3603.46,
-    "range_pos": 0.21721919841661874
+    "range_pos": 0.08130416838628966
   },
   "dxy": {
     "ok": true,
-    "last": 104.74500274658203,
-    "pct": 0.04680561002728761,
+    "last": 104.75800323486328,
+    "pct": 0.017190539871089892,
     "state": "flat",
-    "corr": -0.32417194500529084
+    "corr": -0.40226480721882907
   },
   "oil": {
     "ok": true,
-    "last": 86.19000244140625,
-    "pct": 0.011606099089173528,
+    "last": 86.51000213623047,
+    "pct": 0.38292159420527216,
     "state": "flat",
-    "corr": -0.07787204850072238
+    "corr": 0.03010518674212007
   },
   "news": {
-    "usd": 0.912252409400346,
+    "usd": 1.0,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "Spot gold falls 0.4% on 1 December as US dollar strengthens - Nation Thailand",
-      "Treasury Yields Surge as 10-Year Note Tops 5.06% - cwibc.co.id",
-      "US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil - marketscreener.com"
+      "US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil - marketscreener.com",
+      "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal"
     ],
     "oil_headlines": [
       "CME : WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - www.marketscreener.com",
@@ -89,19 +89,19 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5254116706851287,
-      "trust": 0.8339867788652836
+      "score": 0.4759476577722257,
+      "trust": 0.7500958593400591
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.43767700131472914,
-      "trust": 0.6631469716889835
+      "score": 0.4376770013147292,
+      "trust": 0.6631469716889836
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22135870924208412,
+      "score": 0.24779563875353217,
       "trust": 0.7596386679872495
     },
     {
@@ -113,15 +113,15 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08727009445393615,
-      "trust": 0.8727009445393614
+      "score": 0.08728808734561964,
+      "trust": 0.8728808734561964
     }
   ],
   "record": {
-    "graded": 330,
+    "graded": 331,
     "wins": 80,
-    "losses": 181,
+    "losses": 182,
     "scratches": 69,
-    "avg_r": -0.21202566566364411
+    "avg_r": -0.21440625277644276
   }
 }
