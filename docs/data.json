@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02 18:06 UTC",
+  "updated": "2026-12-02 18:21 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3654.52,
+  "price": 3653.46,
   "stance": "Strategy: the BUY plan from 16:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3573.95,
-      "sl": 3568.95,
-      "tp1": 3586.07,
+      "entry_high": 3574.18,
+      "sl": 3569.18,
+      "tp1": 3585.73,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.17,
-      "style": "oil_shock",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T18:06:23.682166+00:00"
+      "checked_at": "2026-12-02T18:21:11.114746+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3676.71,
+      "entry_low": 3676.48,
       "entry_high": 3679.86,
-      "sl": 3681.71,
-      "tp1": 3664.59,
+      "sl": 3681.48,
+      "tp1": 3664.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.38,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T13:57:01.093441+00:00",
-      "checked_at": "2026-12-02T18:06:23.682166+00:00"
+      "checked_at": "2026-12-02T18:21:11.114746+00:00"
     }
   ],
   "active": [],
@@ -49,33 +49,33 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3619.7774528809555,
-    "atr": 3.3614285714286,
+    "vwap": 3620.1636771408453,
+    "atr": 2.9435714285713988,
     "day_low": 3570.8,
     "day_high": 3679.86,
-    "range_pos": 0.7676508344030795
+    "range_pos": 0.7579314139006043
   },
   "dxy": {
     "ok": true,
-    "last": 104.81800079345703,
-    "pct": 0.07447291510255213,
+    "last": 104.80699920654297,
+    "pct": 0.06396920387623366,
     "state": "flat",
-    "corr": -0.25597339297275934
+    "corr": -0.3165763945148156
   },
   "oil": {
     "ok": true,
-    "last": 86.80999755859375,
-    "pct": 0.7310248911430237,
+    "last": 86.87000274658203,
+    "pct": 0.8006526328183476,
     "state": "up",
-    "corr": -0.20475487545495713
+    "corr": -0.15192015268218487
   },
   "news": {
-    "usd": 0.6925439773035591,
-    "oil": 0.027582206980217544,
+    "usd": 0.6991566695642127,
+    "oil": -0.022416854764864404,
     "shock": true,
     "usd_headlines": [
+      "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts - Kitco",
       "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-      "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
       "US Treasury Yields Surge as Strong Data Challenge Easing Expectations - kalkine.ca"
     ],
     "oil_headlines": [
@@ -103,13 +103,13 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3623534452037938,
-      "trust": 0.895123767488971
+      "score": 0.37954219405800915,
+      "trust": 0.8952729936625884
     },
     {
       "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.16522575423790523,
+      "bias": "flat",
+      "score": 0.11655872753920687,
       "trust": 0.9713227294933906
     },
     {
@@ -121,8 +121,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08235782068838299,
-      "trust": 0.8235782068838299
+      "score": 0.08238292337227915,
+      "trust": 0.8238292337227915
     }
   ],
   "record": {
