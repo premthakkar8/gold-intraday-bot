@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-02 11:44 UTC",
+  "updated": "2026-12-02 11:58 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3634.23,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
+  "price": 3633.3,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3574.37,
-      "sl": 3569.37,
-      "tp1": 3585.44,
+      "entry_high": 3574.45,
+      "sl": 3569.45,
+      "tp1": 3585.33,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
+      "score": 0.37,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T11:44:07.427002+00:00"
+      "checked_at": "2026-12-02T11:58:51.203596+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3632.79,
+      "entry_high": 3636.44,
+      "sl": 3637.79,
+      "tp1": 3621.91,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-02T11:44:07.427002+00:00",
+      "checked_at": "2026-12-02T11:58:51.203596+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3632.87,
@@ -40,34 +61,36 @@
       "status": "valid",
       "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-02T11:44:07.427002+00:00",
-      "checked_at": "2026-12-02T11:44:07.427002+00:00"
+      "checked_at": "2026-12-02T11:45:13.054891+00:00",
+      "entry": 3632.87,
+      "entered_at": "2026-12-02T11:45:13.054891+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3602.397011480924,
-    "atr": 2.5957142857143287,
+    "vwap": 3602.878532230949,
+    "atr": 2.4549999999999597,
     "day_low": 3570.8,
     "day_high": 3636.44,
-    "range_pos": 0.9663315051797678
+    "range_pos": 0.9521633150517995
   },
   "dxy": {
     "ok": true,
-    "last": 104.69300079345703,
-    "pct": -0.044870222714370224,
+    "last": 104.68599700927734,
+    "pct": -0.051557051359141626,
     "state": "flat",
-    "corr": -0.2738318110511147
+    "corr": -0.2890285128475703
   },
   "oil": {
     "ok": true,
-    "last": 87.41999816894531,
-    "pct": 1.4388464369674174,
+    "last": 87.58999633789062,
+    "pct": 1.6361058571847817,
     "state": "up",
-    "corr": -0.3266667209531581
+    "corr": -0.3398964586854587
   },
   "news": {
     "usd": 1.0,
@@ -81,7 +104,7 @@
     "oil_headlines": [
       "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajans\u0131",
       "US Crude Oil Rises +1.07% and Trades Near Its Session High - Kalkine",
-      "Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz - BusinessLine"
+      "IndiGo, Asian Paints fall 2% as crude oil surges; oil marketing, aviation and tyre stocks slide - Moneycontrol.com"
     ]
   },
   "events": [
@@ -97,32 +120,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.439356716322053,
-      "trust": 0.6656919944273529
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.37642109925645956,
-      "trust": 1.086352378806521
+      "score": 0.4022233551117793,
+      "trust": 0.6094293259269383
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3659379217573852,
-      "trust": 0.6541838561243407
+      "score": 0.3742915133196305,
+      "trust": 0.6643795792039617
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.2505743265909826,
-      "trust": 0.7301116742161496
+      "score": 0.3651415648719812,
+      "trust": 1.0537996100201477
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.074281659874874,
-      "trust": 0.7428165987487401
+      "score": 0.09038468019418827,
+      "trust": 0.9038468019418826
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.0743840455553649,
+      "trust": 0.743840455553649
     }
   ],
   "record": {
