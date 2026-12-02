@@ -1,80 +1,58 @@
 {
-  "updated_at": "2026-12-02T16:38:19.542128+00:00",
-  "atr": 4.358571428571395,
-  "price": 3645.74,
+  "updated_at": "2026-12-02T16:52:57.914997+00:00",
+  "atr": 3.9542857142856582,
+  "price": 3642.78,
   "stance": "Strategy: the BUY plan from 16:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3573.4,
-      "sl": 3568.4,
-      "tp1": 3586.9,
+      "entry_high": 3573.63,
+      "sl": 3568.63,
+      "tp1": 3586.56,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.52,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T16:51:27.324947+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3677.26,
-      "entry_high": 3679.86,
-      "sl": 3682.26,
-      "tp1": 3663.76,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.26,
-      "style": "dollar_lead",
+      "score": 0.23,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-02T13:57:01.093441+00:00",
-      "checked_at": "2026-12-02T16:51:27.324947+00:00"
-    }
-  ],
-  "research": [
-    "Gold 3641.13 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3617.57, ATR 4.36, day range 3570.80-3679.86.",
-    "DXY 104.80 (+0.05% today, flat), gold-dollar corr -0.25.",
-    "WTI 86.70 (+0.60% today, up), gold-oil corr -0.19.",
-    "Headlines: dollar +0.68, oil +0.40, fresh shock.",
-    "Dollar: US Treasury Yields Surge as Strong Data Challenge Easing Expectations - kalkine.ca",
-    "Oil: WTI extends rally as Hormuz supply fears outweigh U.S. inventory build. Price stretches toward key MA targets. - investingLive",
-    "No high-impact US release in the next 24 hours."
-  ],
-  "active": [
+      "created_at": "2026-12-02T02:24:50.291875+00:00",
+      "checked_at": "2026-12-02T17:06:05.686455+00:00"
+    },
     {
       "side": "SELL",
-      "entry_low": 3603.8,
-      "entry_high": 3606.47,
-      "sl": 3608.8,
-      "tp1": 3590.48,
+      "entry_low": 3677.03,
+      "entry_high": 3679.86,
+      "sl": 3682.03,
+      "tp1": 3664.1,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
+      "score": 0.28,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.38 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-02T04:52:03.815620+00:00",
-      "checked_at": "2026-12-02T04:53:08.792105+00:00",
-      "entry": 3603.8,
-      "entered_at": "2026-12-02T04:53:08.792105+00:00",
-      "closed": "sl"
-    },
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-02T13:57:01.093441+00:00",
+      "checked_at": "2026-12-02T17:06:05.686455+00:00"
+    }
+  ],
+  "research": [
+    "Gold 3645.09 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3617.93, ATR 3.95, day range 3570.80-3679.86.",
+    "DXY 104.84 (+0.09% today, up), gold-dollar corr -0.26.",
+    "WTI 86.77 (+0.68% today, up), gold-oil corr -0.19.",
+    "Headlines: dollar +0.67, oil +0.18, fresh shock.",
+    "Dollar: US Treasury Yields Surge as Strong Data Challenge Easing Expectations - kalkine.ca",
+    "Oil: US Crude Oil Inventories Rise More Than Expected, Up 3.28 Million Barrels in EIA Weekly Report - BigGo Finance",
+    "No high-impact US release in the next 24 hours."
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3603.62,
@@ -402,5 +380,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-02T16:51:27.324947+00:00"
+  "last_check": "2026-12-02T17:06:05.686455+00:00"
 }
