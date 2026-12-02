@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02 17:36 UTC",
+  "updated": "2026-12-02 17:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3647.25,
+  "price": 3649.33,
   "stance": "Strategy: the BUY plan from 16:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3570.8,
-      "entry_high": 3573.99,
-      "sl": 3568.99,
-      "tp1": 3586.02,
+      "entry_high": 3574.02,
+      "sl": 3569.02,
+      "tp1": 3585.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T02:24:50.291875+00:00",
-      "checked_at": "2026-12-02T17:36:54.458124+00:00"
+      "checked_at": "2026-12-02T17:51:36.898583+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3676.67,
+      "entry_low": 3676.64,
       "entry_high": 3679.86,
-      "sl": 3681.67,
-      "tp1": 3664.64,
+      "sl": 3681.64,
+      "tp1": 3664.7,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.32,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-02T13:57:01.093441+00:00",
-      "checked_at": "2026-12-02T17:36:54.458124+00:00"
+      "checked_at": "2026-12-02T17:51:36.898583+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3618.9403397669935,
-    "atr": 3.2935714285714375,
+    "vwap": 3619.3465613429494,
+    "atr": 3.2285714285714158,
     "day_low": 3570.8,
     "day_high": 3679.86,
-    "range_pos": 0.7009902805794962
+    "range_pos": 0.7200623509994478
   },
   "dxy": {
     "ok": true,
-    "last": 104.86799621582031,
-    "pct": 0.12220579975308266,
-    "state": "up",
-    "corr": -0.24651350625460425
+    "last": 104.80500030517578,
+    "pct": 0.06206076258546011,
+    "state": "flat",
+    "corr": -0.29749740824029625
   },
   "oil": {
     "ok": true,
-    "last": 86.56999969482422,
-    "pct": 0.452540483020879,
+    "last": 86.75,
+    "pct": 0.6614060023274168,
     "state": "up",
-    "corr": -0.223629232993447
+    "corr": -0.23182934094660165
   },
   "news": {
-    "usd": 0.7149890048197375,
-    "oil": -0.04759669704083054,
+    "usd": 0.6920958205823051,
+    "oil": -0.04833983735447185,
     "shock": true,
     "usd_headlines": [
       "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40433403116092664,
-      "trust": 0.7220250556445118
+      "score": 0.4771342711369194,
+      "trust": 0.7229307138438172
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.31979945301955254,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09987964210667587,
-      "trust": 0.9987964210667586
+      "score": 0.37185273433613636,
+      "trust": 0.8949744380473591
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07283695543146901,
-      "trust": 0.9104619428933626
+      "score": 0.11655872753920687,
+      "trust": 0.9713227294933906
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08919974696229482,
+      "trust": 0.8919974696229482
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.08233270063284377,
+      "trust": 0.8233270063284377
     }
   ],
   "record": {
