@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-02 00:27 UTC",
+  "updated": "2026-12-02 00:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3598.45,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 65%).",
+  "price": 3590.76,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 56%).",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3594.23,
-      "entry_high": 3597.02,
-      "sl": 3592.02,
-      "tp1": 3607.06,
-      "tp2": 3610.04,
-      "rr": 3.2,
+      "entry_low": 3584.23,
+      "entry_high": 3586.62,
+      "sl": 3581.62,
+      "tp1": 3600.65,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.65,
+      "score": 0.56,
       "style": "oil_shock",
       "favored": false,
       "ready": true,
       "status": "invalid",
-      "reason": "Dollar is up +0.32% with hawkish news (+1.00) and gold is moving against it (corr -0.32). Buying fights the dollar.",
-      "created_at": "2026-12-02T00:12:47.451370+00:00",
-      "checked_at": "2026-12-02T00:27:28.518067+00:00"
+      "reason": "Dollar is up +0.32% with hawkish news (+0.90) and gold is moving against it (corr -0.32). Buying fights the dollar.",
+      "created_at": "2026-12-02T00:42:05.818373+00:00",
+      "checked_at": "2026-12-02T00:42:05.818373+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3617.33,
+      "entry_low": 3617.73,
       "entry_high": 3620.12,
-      "sl": 3622.33,
-      "tp1": 3607.06,
-      "tp2": 3604.31,
-      "rr": 3.2,
+      "sl": 3622.73,
+      "tp1": 3606.27,
+      "tp2": 3603.7,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.28,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.28. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-02T00:12:47.451370+00:00",
-      "checked_at": "2026-12-02T00:27:28.518067+00:00"
+      "checked_at": "2026-12-02T00:42:05.818373+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3607.0602969464467,
-    "atr": 4.014285714285799,
-    "day_low": 3594.23,
+    "vwap": 3606.2744324711384,
+    "atr": 4.751428571428603,
+    "day_low": 3584.23,
     "day_high": 3620.12,
-    "range_pos": 0.16299729625337275
+    "range_pos": 0.18194483142937373
   },
   "dxy": {
     "ok": true,
@@ -64,19 +64,19 @@
   },
   "oil": {
     "ok": true,
-    "last": 86.16999816894531,
-    "pct": -0.011606099089173528,
+    "last": 86.13999938964844,
+    "pct": -0.04641554349697697,
     "state": "flat",
-    "corr": -0.11140295194692201
+    "corr": -0.03059600707024044
   },
   "news": {
-    "usd": 1.0,
+    "usd": 0.9011530946983699,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Ringgit Opens Flat Against US Dollar Amid Hawkish Fed Expectations - Bernama",
       "US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil - marketscreener.com",
-      "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal",
-      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ"
+      "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal"
     ],
     "oil_headlines": [
       "CME : WTI Crude Oil futures rally toward $87 on Strait of Hormuz risk. - www.marketscreener.com",
@@ -89,39 +89,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.6526910437141055,
-      "trust": 1.0360175297049292
+      "score": 0.5594364211314792,
+      "trust": 0.8879943192563162
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3877422616000274,
-      "trust": 0.6923968957143346
+      "score": 0.3877422616000275,
+      "trust": 0.6923968957143347
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2827848045610939,
-      "trust": 0.8977325653782083
+      "score": 0.27550805320117855,
+      "trust": 0.8978764193074391
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09999178503268413,
-      "trust": 0.9999178503268413
+      "score": 0.09999179658822312,
+      "trust": 0.9999179658822311
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08101945175029647,
-      "trust": 0.8101945175029647
+      "score": 0.08101945175029646,
+      "trust": 0.8101945175029646
     }
   ],
   "record": {
-    "graded": 329,
+    "graded": 330,
     "wins": 80,
-    "losses": 180,
+    "losses": 181,
     "scratches": 69,
-    "avg_r": -0.20963060689666432
+    "avg_r": -0.21202566566364411
   }
 }
