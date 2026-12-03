@@ -1,82 +1,43 @@
 {
-  "updated": "2026-12-03 12:13 UTC",
+  "updated": "2026-12-03 12:27 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3725.61,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.17). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3637.83,
-      "entry_high": 3638.77,
-      "sl": 3633.77,
-      "tp1": 3656.42,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 86.84 away from the entry (11.8 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T12:13:08.828028+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3746.55,
-      "entry_high": 3747.49,
-      "sl": 3751.55,
-      "tp1": 3728.9,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.17,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.17. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T12:13:08.828028+00:00"
-    }
-  ],
+  "price": 3747.2,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.21). Take an entry only if price reaches it.",
+  "setups": [],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3674.0799238239897,
-    "atr": 7.386428571428594,
+    "vwap": 3675.718927394409,
+    "atr": 9.142142857142842,
     "day_low": 3637.83,
-    "day_high": 3747.49,
-    "range_pos": 0.8004741929600613
+    "day_high": 3756.72,
+    "range_pos": 0.9199259820001683
   },
   "dxy": {
     "ok": true,
-    "last": 104.90699768066406,
-    "pct": 0.0619931041313139,
-    "state": "flat",
-    "corr": -0.2582027280436276
+    "last": 104.93199920654297,
+    "pct": 0.08583996435414705,
+    "state": "up",
+    "corr": -0.21184037575478185
   },
   "oil": {
     "ok": true,
-    "last": 85.55999755859375,
-    "pct": -1.8019049056754448,
+    "last": 85.44999694824219,
+    "pct": -1.9281537451326818,
     "state": "down",
-    "corr": -0.02587376959759199
+    "corr": 0.003954183814057571
   },
   "news": {
-    "usd": 0.44617415113434883,
-    "oil": -0.05806795203960344,
+    "usd": 0.4573114844641734,
+    "oil": -0.05232879765781677,
     "shock": true,
     "usd_headlines": [
-      "US Dollar: Strong data keep rate hike expectations alive - Commerzbank - FXStreet",
-      "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades - WSJ",
-      "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision - CNBC"
+      "US dollar rallies ahead of jobs data; traders watch for yen intervention - The Business Times",
+      "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News - Breaking News, Latest News and Videos",
+      "US Dollar: Strong data keep rate hike expectations alive - Commerzbank - FXStreet"
     ],
     "oil_headlines": [
       "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive",
@@ -132,14 +93,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39061451882022197,
-      "trust": 0.697525926464682
+      "score": 0.4587133034580249,
+      "trust": 0.8191308990321873
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.17106788829385633,
-      "trust": 0.5996320190909826
+      "score": 0.2072632111384231,
+      "trust": 0.8746055456439945
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.10395352667659163,
+      "trust": 0.866279388971597
     },
     {
       "style": "Trade with the intraday trend",
@@ -148,16 +115,10 @@
       "trust": 1.0
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.09743221970974654,
-      "trust": 0.8119351642478878
-    },
-    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.095227172383237,
-      "trust": 0.9522717238323699
+      "score": 0.09911568687192669,
+      "trust": 0.9911568687192669
     }
   ],
   "record": {
