@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03 22:01 UTC",
+  "updated": "2026-12-03 22:15 UTC",
   "symbol": "VANTAGE:XAUUSD",
   "price": 3733.46,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 74%).",
+  "stance": "Strategy: the SELL plan from 22:01 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
@@ -21,7 +21,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T22:01:10.134497+00:00"
+      "checked_at": "2026-12-03T22:15:44.363342+00:00"
     },
     {
       "side": "SELL",
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T22:01:10.134497+00:00"
+      "checked_at": "2026-12-03T22:15:44.363342+00:00"
     }
   ],
   "active": [],
@@ -57,21 +57,21 @@
   },
   "dxy": {
     "ok": true,
-    "last": 105.0530014038086,
-    "pct": 0.2012538194454299,
+    "last": 105.03900146484375,
+    "pct": 0.18790045096544855,
     "state": "up",
-    "corr": -0.419816507984874
+    "corr": -0.41494160301180194
   },
   "oil": {
     "ok": true,
-    "last": 84.33000183105469,
-    "pct": -3.2135837376644036,
+    "last": 84.37000274658203,
+    "pct": -3.167674272740399,
     "state": "down",
-    "corr": -0.0866682007229941
+    "corr": -0.1405710420383801
   },
   "news": {
-    "usd": 0.5162701316049457,
-    "oil": -0.6340729535034993,
+    "usd": 0.41556906326779325,
+    "oil": -0.2077234057814172,
     "shock": true,
     "usd_headlines": [
       "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
@@ -80,8 +80,8 @@
     ],
     "oil_headlines": [
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com",
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper"
+      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper",
+      "IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8% - Inshorts"
     ]
   },
   "events": [
@@ -131,26 +131,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5215503815843697,
-      "trust": 0.9313399671149459
+      "score": 0.41592529748413964,
+      "trust": 0.7427237455073922
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4117085361234359,
+      "score": 0.3824472508545924,
       "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.11868594125480363,
+      "trust": 0.9890495104566969
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.09243075636756573,
-      "trust": 0.7702563030630478
     }
   ],
   "record": {
