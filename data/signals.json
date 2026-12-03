@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-03T01:56:08.703116+00:00",
-  "atr": 7.52285714285709,
-  "price": 3667.41,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-03T02:10:46.439517+00:00",
+  "atr": 7.752142857142839,
+  "price": 3659.66,
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.69,
-      "sl": 3633.69,
-      "tp1": 3646.12,
-      "tp2": 3656.54,
-      "rr": 1.7,
+      "entry_high": 3638.57,
+      "sl": 3633.57,
+      "tp1": 3648.91,
+      "tp2": 3656.73,
+      "rr": 2.3,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,35 +21,35 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T02:09:15.597896+00:00"
+      "checked_at": "2026-12-03T02:23:54.875077+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3665.72,
-      "entry_high": 3666.58,
-      "sl": 3670.72,
-      "tp1": 3647.87,
+      "entry_low": 3670.78,
+      "entry_high": 3671.52,
+      "sl": 3675.78,
+      "tp1": 3652.62,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.59,
       "style": "dollar_lead",
       "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-03T01:56:08.703116+00:00",
-      "checked_at": "2026-12-03T02:09:15.597896+00:00"
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.59 (Trade with the dollar), hawkish dollar news +0.92, price above VWAP.",
+      "created_at": "2026-12-03T02:10:46.439517+00:00",
+      "checked_at": "2026-12-03T02:23:54.875077+00:00"
     }
   ],
   "research": [
-    "Gold 3663.11 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3646.12, ATR 7.52, day range 3637.83-3666.58.",
-    "DXY 104.93 (+0.09% today, up), gold-dollar corr -0.18.",
-    "WTI 87.13 (+0.00% today, flat), gold-oil corr -0.04.",
-    "Headlines: dollar +0.79, oil +0.08, fresh shock.",
+    "Gold 3665.35 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3648.91, ATR 7.75, day range 3637.83-3671.52.",
+    "DXY 104.90 (+0.06% today, flat), gold-dollar corr -0.37.",
+    "WTI 87.19 (+0.07% today, flat), gold-oil corr +0.01.",
+    "Headlines: dollar +0.92, oil -0.02.",
     "Dollar: Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing",
-    "Oil: WTI declines to near $86.50 on larger-than-expected US inventory build - FXStreet",
+    "Oil: WTI declines to near $86.50 on larger-than-expected US inventory build | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -162,7 +162,29 @@
       "entry": 3665.72,
       "entered_at": "2026-12-03T01:57:11.717959+00:00",
       "closed": "tp"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3670.78,
+      "entry_high": 3671.52,
+      "sl": 3675.78,
+      "tp1": 3652.62,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.59,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.59 (Trade with the dollar), hawkish dollar news +0.92, price above VWAP.",
+      "created_at": "2026-12-03T02:10:46.439517+00:00",
+      "checked_at": "2026-12-03T02:14:51.630722+00:00",
+      "entry": 3670.78,
+      "entered_at": "2026-12-03T02:14:51.630722+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-03T02:09:15.597896+00:00"
+  "last_check": "2026-12-03T02:23:54.875077+00:00"
 }
