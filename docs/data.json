@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03 16:39 UTC",
+  "updated": "2026-12-03 16:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3743.72,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 58%).",
+  "price": 3741.43,
+  "stance": "Strategy: the SELL plan from 16:39 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.19,
-      "sl": 3633.19,
-      "tp1": 3657.29,
+      "entry_high": 3638.85,
+      "sl": 3633.85,
+      "tp1": 3656.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": false,
       "ready": false,
       "status": "far",
-      "reason": "Price is 105.53 away from the entry (12.5 ATR). Unlikely to fill soon.",
+      "reason": "Price is 102.58 away from the entry (14.2 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T16:39:19.842887+00:00"
+      "checked_at": "2026-12-03T16:54:00.165088+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3777.66,
+      "entry_low": 3777.0,
       "entry_high": 3778.02,
-      "sl": 3782.66,
-      "tp1": 3758.56,
+      "sl": 3782.0,
+      "tp1": 3759.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.6,
+      "score": 0.48,
       "style": "trend_align",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.60 (Trade with the intraday trend), dollar firmer +0.18%, hawkish dollar news +0.49, price above VWAP.",
+      "reason": "Score 0.48 (Trade with the intraday trend), dollar firmer +0.21%, hawkish dollar news +0.52, price above VWAP.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T16:39:19.842887+00:00"
+      "checked_at": "2026-12-03T16:54:00.165088+00:00"
     }
   ],
   "active": [],
@@ -49,40 +49,36 @@
     "structure": "down",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3700.057178981496,
-    "atr": 8.431428571428569,
+    "vwap": 3700.682157024656,
+    "atr": 7.243571428571419,
     "day_low": 3637.83,
     "day_high": 3778.02,
-    "range_pos": 0.7553320493615795
+    "range_pos": 0.7389970753976737
   },
   "dxy": {
     "ok": true,
-    "last": 105.02899932861328,
-    "pct": 0.17836025146830659,
+    "last": 105.06700134277344,
+    "pct": 0.2146071879254112,
     "state": "up",
-    "corr": -0.39937421511163235
+    "corr": -0.3915572070459602
   },
   "oil": {
     "ok": true,
-    "last": 85.37000274658203,
-    "pct": -2.0199639186455913,
+    "last": 85.5,
+    "pct": -1.8707647248939017,
     "state": "down",
-    "corr": -0.2700932438796008
+    "corr": -0.2695360722767598
   },
   "news": {
-    "usd": 0.49328859786008017,
-    "oil": -0.2147179700688113,
-    "shock": false,
+    "usd": 0.5224332207449801,
+    "oil": 0.0,
+    "shock": true,
     "usd_headlines": [
+      "Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet",
       "US Treasury yields rise, 10-year tops 5.09% - Crypto Briefing",
-      "US dollar index climbs to 21-month high as rate hike expectations strengthen - The Jerusalem Post",
-      "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com"
+      "US dollar index climbs to 21-month high as rate hike expectations strengthen - The Jerusalem Post"
     ],
-    "oil_headlines": [
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper",
-      "IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8% - Inshorts",
-      "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive"
-    ]
+    "oil_headlines": []
   },
   "events": [
     {
@@ -125,26 +121,26 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.5980000000000001,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.5077590181774815,
+      "score": 0.4784000000000001,
       "trust": 1.0
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.22224205734748254,
-      "trust": 0.6536531098455369
+      "score": 0.44448411469496507,
+      "trust": 0.6536531098455368
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.41809139546081525,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10027005836381069,
-      "trust": 0.8355838196984224
+      "score": 0.10029790690746279,
+      "trust": 0.8358158908955233
     },
     {
       "style": "Fade the session range",
