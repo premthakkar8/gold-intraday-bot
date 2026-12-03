@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-03T18:22:18.739449+00:00",
-  "atr": 3.9178571428572013,
-  "price": 3752.21,
+  "updated_at": "2026-12-03T18:37:07.026211+00:00",
+  "atr": 4.502857142857173,
+  "price": 3753.45,
   "stance": "Strategy: the SELL plan from 16:39 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3640.68,
-      "sl": 3635.68,
-      "tp1": 3653.56,
+      "entry_high": 3640.35,
+      "sl": 3635.35,
+      "tp1": 3654.04,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-03T15:54:06.828350+00:00",
+      "checked_at": "2026-12-03T18:50:15.502287+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3775.5,
+      "entry_high": 3778.02,
+      "sl": 3780.5,
+      "tp1": 3761.81,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T18:35:29.555773+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3775.17,
-      "entry_high": 3778.02,
-      "sl": 3780.17,
-      "tp1": 3762.29,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.4,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T18:35:29.555773+00:00"
+      "checked_at": "2026-12-03T18:50:15.502287+00:00"
     }
   ],
   "research": [
-    "Gold 3742.24 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3704.02, ATR 3.92, day range 3637.83-3778.02.",
-    "DXY 105.06 (+0.21% today, up), gold-dollar corr -0.30.",
-    "WTI 84.97 (-2.48% today, down), gold-oil corr -0.23.",
-    "Headlines: dollar +0.56, oil -0.29, fresh shock.",
+    "Gold 3752.26 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3704.60, ATR 4.50, day range 3637.83-3778.02.",
+    "DXY 105.08 (+0.22% today, up), gold-dollar corr -0.29.",
+    "WTI 84.94 (-2.51% today, down), gold-oil corr -0.18.",
+    "Headlines: dollar +0.53, oil -0.52, fresh shock.",
     "Dollar: Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet",
     "Oil: WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
     "Next high-impact US release: Average Hourly Earnings m/m Fri 13:30 UTC."
@@ -164,5 +164,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-03T18:35:29.555773+00:00"
+  "last_check": "2026-12-03T18:50:15.502287+00:00"
 }
