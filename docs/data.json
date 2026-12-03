@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03 17:23 UTC",
+  "updated": "2026-12-03 17:38 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3743.81,
+  "price": 3746.04,
   "stance": "Strategy: the SELL plan from 16:39 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3640.09,
-      "sl": 3635.09,
-      "tp1": 3654.45,
+      "entry_high": 3640.52,
+      "sl": 3635.52,
+      "tp1": 3653.79,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": false,
       "ready": false,
       "status": "far",
-      "reason": "Price is 103.72 away from the entry (20.8 ATR). Unlikely to fill soon.",
+      "reason": "Price is 105.52 away from the entry (25.2 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T17:23:20.984724+00:00"
+      "checked_at": "2026-12-03T17:38:09.154494+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3775.76,
+      "entry_low": 3775.33,
       "entry_high": 3778.02,
-      "sl": 3780.76,
-      "tp1": 3761.4,
+      "sl": 3780.33,
+      "tp1": 3762.06,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
-      "style": "dollar_lead",
+      "score": 0.48,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 31.95 away from the entry (6.4 ATR). Unlikely to fill soon.",
+      "reason": "Price is 29.29 away from the entry (7.0 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T17:23:20.984724+00:00"
+      "checked_at": "2026-12-03T17:38:09.154494+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "down",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3701.827009913675,
-    "atr": 4.990000000000074,
+    "vwap": 3702.378992634318,
+    "atr": 4.192857142857227,
     "day_low": 3637.83,
     "day_high": 3778.02,
-    "range_pos": 0.7559740352378913
+    "range_pos": 0.7718810186175904
   },
   "dxy": {
     "ok": true,
-    "last": 105.02200317382812,
-    "pct": 0.17168720574833768,
+    "last": 105.0270004272461,
+    "pct": 0.17645366697688689,
     "state": "up",
-    "corr": -0.43440526502929744
+    "corr": -0.37854516950879774
   },
   "oil": {
     "ok": true,
-    "last": 85.62000274658203,
-    "pct": -1.7330363301218892,
+    "last": 85.25,
+    "pct": -2.157692313417604,
     "state": "down",
-    "corr": -0.22812432222030213
+    "corr": -0.17215981124634663
   },
   "news": {
-    "usd": 0.5088807927789578,
-    "oil": -0.2395115118092109,
+    "usd": 0.5466986498388015,
+    "oil": -0.5009206027337983,
     "shock": true,
     "usd_headlines": [
       "Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet",
       "US Treasury yields rise, 10-year tops 5.09% - Crypto Briefing",
-      "US dollar index climbs to 21-month high as rate hike expectations strengthen - The Jerusalem Post"
+      "Dollar rallies on Fed rate hike expectations, safe-haven appeal - Reuters"
     ],
     "oil_headlines": [
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper",
-      "IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8% - Inshorts"
+      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com",
+      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper"
     ]
   },
   "events": [
@@ -125,26 +125,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5066368582381384,
-      "trust": 0.74505420329138
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.38591902081578844,
-      "trust": 1.0
+      "score": 0.5723185910538879,
+      "trust": 0.8416449868439528
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.11960000000000003,
+      "score": 0.4784000000000001,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.3815246547710206,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.118648426990493,
-      "trust": 0.9887368915874417
+      "score": 0.10723794389608443,
+      "trust": 0.8936495324673703
     },
     {
       "style": "Fade the session range",
