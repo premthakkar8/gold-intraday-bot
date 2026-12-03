@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-03 00:57 UTC",
+  "updated": "2026-12-03 01:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3640.44,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.21). Take an entry only if price reaches it.",
+  "price": 3643.16,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3640.36,
-      "sl": 3635.36,
-      "tp1": 3644.39,
-      "tp2": 3651.9,
-      "rr": 1.4,
+      "entry_high": 3639.77,
+      "sl": 3634.77,
+      "tp1": 3645.33,
+      "tp2": 3654.51,
+      "rr": 1.6,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,80 +21,57 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T00:57:34.771532+00:00"
+      "checked_at": "2026-12-03T01:12:17.472713+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3649.38,
-      "entry_high": 3651.9,
-      "sl": 3654.38,
-      "tp1": 3644.39,
+      "entry_low": 3652.57,
+      "entry_high": 3654.51,
+      "sl": 3657.57,
+      "tp1": 3645.33,
       "tp2": 3637.83,
-      "rr": 1.7,
+      "rr": 2.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.21. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-03T00:57:34.771532+00:00",
-      "checked_at": "2026-12-03T00:57:34.771532+00:00"
+      "reason": "Strategy score is only 0.20. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-03T01:12:17.472713+00:00",
+      "checked_at": "2026-12-03T01:12:17.472713+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3637.83,
-      "entry_high": 3640.38,
-      "sl": 3635.38,
-      "tp1": 3654.0,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.29,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T00:14:45.783837+00:00",
-      "entry": 3640.38,
-      "entered_at": "2026-12-03T00:14:45.783837+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3644.38598181164,
-    "atr": 4.5,
+    "vwap": 3645.3322383992736,
+    "atr": 5.556428571428634,
     "day_low": 3637.83,
-    "day_high": 3651.9,
-    "range_pos": 0.18550106609808792
+    "day_high": 3654.51,
+    "range_pos": 0.31954436450838336
   },
   "dxy": {
     "ok": true,
-    "last": 104.84200286865234,
-    "pct": 0.01049459299210089,
+    "last": 104.88899993896484,
+    "pct": 0.044826566668493203,
     "state": "flat",
-    "corr": -0.23060953608978357
+    "corr": -0.3214598994111695
   },
   "oil": {
     "ok": true,
-    "last": 87.1500015258789,
-    "pct": 0.022959110629551596,
+    "last": 87.41999816894531,
+    "pct": 0.33283705344770625,
     "state": "flat",
-    "corr": 0.10827409297134101
+    "corr": 0.26628290304563185
   },
   "news": {
-    "usd": 0.8512054170776716,
-    "oil": -0.047217760527341626,
+    "usd": 0.7663054948726802,
+    "oil": 0.050149384734349406,
     "shock": true,
     "usd_headlines": [
       "Dollar climbs as traders bet on US growth, interest rate hikes - Reuters",
@@ -126,8 +103,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.21073175603929167,
-      "trust": 0.8057845336132456
+      "score": 0.20302736870375057,
+      "trust": 0.8060594063867114
     },
     {
       "style": "Fade the session range",
@@ -138,8 +115,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.07480028741898317,
-      "trust": 0.7480028741898317
+      "score": 0.07483595252339813,
+      "trust": 0.7483595252339812
     },
     {
       "style": "Trade the oil shock",
