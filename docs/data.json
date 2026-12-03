@@ -1,100 +1,38 @@
 {
-  "updated": "2026-12-03 12:57 UTC",
+  "updated": "2026-12-03 13:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3752.21,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3637.83,
-      "entry_high": 3638.28,
-      "sl": 3633.28,
-      "tp1": 3657.16,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.19,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 113.93 away from the entry (13.8 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-03T12:42:38.541760+00:00",
-      "checked_at": "2026-12-03T12:57:18.590710+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3759.39,
-      "entry_high": 3759.84,
-      "sl": 3764.39,
-      "tp1": 3740.51,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.26,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-03T12:42:38.541760+00:00",
-      "checked_at": "2026-12-03T12:57:18.590710+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3759.81,
-      "entry_high": 3759.84,
-      "sl": 3764.81,
-      "tp1": 3739.89,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-03T12:42:38.541760+00:00",
-      "checked_at": "2026-12-03T12:43:42.246963+00:00",
-      "entry": 3759.81,
-      "entered_at": "2026-12-03T12:43:42.246963+00:00",
-      "closed": null
-    }
-  ],
+  "price": 3772.44,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
+  "setups": [],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3678.7568050550744,
-    "atr": 8.277142857142865,
+    "vwap": 3680.723462407874,
+    "atr": 9.762857142857197,
     "day_low": 3637.83,
-    "day_high": 3759.84,
-    "range_pos": 0.9374641422834186
+    "day_high": 3776.15,
+    "range_pos": 0.9731781376518216
   },
   "dxy": {
     "ok": true,
-    "last": 104.86499786376953,
-    "pct": 0.02193299869136989,
+    "last": 104.88700103759766,
+    "pct": 0.042919982177073525,
     "state": "flat",
-    "corr": -0.2052904779184539
+    "corr": -0.22902617165666636
   },
   "oil": {
     "ok": true,
-    "last": 85.37999725341797,
-    "pct": -2.0084931196659146,
+    "last": 85.29000091552734,
+    "pct": -2.1117828484935997,
     "state": "down",
-    "corr": 0.027163522667592276
+    "corr": 0.03941548843800417
   },
   "news": {
-    "usd": 0.5110006619081611,
-    "oil": -0.22194453778517406,
+    "usd": 0.5203703387217317,
+    "oil": -0.2576209834519121,
     "shock": true,
     "usd_headlines": [
       "US Dollar: Rate hike expectations persist on strong data - Commerzbank - www.tmgm.com",
@@ -153,6 +91,12 @@
   ],
   "scorecard": [
     {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.35983171254707136,
+      "trust": 0.9735706508308205
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.3290864784476018,
@@ -161,14 +105,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2572796359844729,
-      "trust": 0.8491033010935676
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.19046870662755386,
-      "trust": 0.9735334274425449
+      "score": 0.26651513602237914,
+      "trust": 0.8493155267756314
     },
     {
       "style": "Trade the oil shock",
@@ -179,15 +117,15 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09911819171254983,
-      "trust": 0.9911819171254983
+      "score": 0.09911943191440056,
+      "trust": 0.9911943191440056
     }
   ],
   "record": {
-    "graded": 353,
-    "wins": 85,
+    "graded": 354,
+    "wins": 86,
     "losses": 193,
     "scratches": 75,
-    "avg_r": -0.2119496916177382
+    "avg_r": -0.20852610491825305
   }
 }
