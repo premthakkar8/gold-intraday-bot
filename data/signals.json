@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T07:33:36.888969+00:00",
-  "atr": 7.514285714285734,
-  "price": 3662.26,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-03T07:48:10.636773+00:00",
+  "atr": 6.815714285714291,
+  "price": 3665.61,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.25). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.7,
-      "sl": 3633.7,
-      "tp1": 3656.53,
+      "entry_high": 3639.08,
+      "sl": 3634.08,
+      "tp1": 3655.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,33 +21,35 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T07:46:57.034751+00:00"
+      "checked_at": "2026-12-03T08:01:18.591910+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3689.61,
+      "entry_low": 3689.23,
       "entry_high": 3690.48,
-      "sl": 3694.61,
-      "tp1": 3671.78,
+      "sl": 3694.23,
+      "tp1": 3672.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
+      "score": 0.25,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.45 (Trade with the dollar), dollar firmer +0.15%, price above VWAP.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.25. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T06:49:36.083148+00:00",
-      "checked_at": "2026-12-03T07:46:57.034751+00:00"
+      "checked_at": "2026-12-03T08:01:18.591910+00:00"
     }
   ],
   "research": [
-    "Gold 3664.36 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3659.59, ATR 7.51, day range 3637.83-3690.48.",
-    "DXY 105.00 (+0.15% today, up), gold-dollar corr -0.63.",
-    "WTI 86.84 (-0.33% today, flat), gold-oil corr +0.21.",
-    "Headlines: dollar +0.00, oil +0.00.",
+    "Gold 3661.58 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3659.71, ATR 6.82, day range 3637.83-3690.48.",
+    "DXY 104.99 (+0.14% today, up), gold-dollar corr -0.23.",
+    "WTI 86.88 (-0.29% today, flat), gold-oil corr +0.26.",
+    "Headlines: dollar +0.64, oil -0.02, fresh shock.",
+    "Dollar: Shafaq News..US dollar drops in Baghdad, Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+    "Oil: Strait of Hormuz Attacks Push Crude Oil Higher, Revive Supply Concerns - APAC Media",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -228,5 +230,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-03T07:46:57.034751+00:00"
+  "last_check": "2026-12-03T08:01:18.591910+00:00"
 }
