@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03 04:37 UTC",
+  "updated": "2026-12-03 04:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3664.43,
+  "price": 3656.62,
   "stance": "Strategy: the SELL plan from 02:54 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3640.22,
-      "sl": 3635.22,
-      "tp1": 3654.25,
+      "entry_high": 3640.51,
+      "sl": 3635.51,
+      "tp1": 3653.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T04:37:26.311945+00:00"
+      "checked_at": "2026-12-03T04:52:03.647404+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3676.38,
+      "entry_low": 3676.09,
       "entry_high": 3678.77,
-      "sl": 3681.38,
-      "tp1": 3662.35,
+      "sl": 3681.09,
+      "tp1": 3662.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T02:54:52.674227+00:00",
-      "checked_at": "2026-12-03T04:37:26.311945+00:00"
+      "checked_at": "2026-12-03T04:52:03.647404+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3658.0293874550266,
-    "atr": 4.750714285714333,
+    "vwap": 3658.1130084653782,
+    "atr": 4.21071428571437,
     "day_low": 3637.83,
     "day_high": 3678.77,
-    "range_pos": 0.6497313141182187
+    "range_pos": 0.45896433805568976
   },
   "dxy": {
     "ok": true,
-    "last": 105.05699920654297,
-    "pct": 0.20506698842826923,
+    "last": 105.06800079345703,
+    "pct": 0.21556048017112106,
     "state": "up",
-    "corr": -0.4954482838223711
+    "corr": -0.46675524361080767
   },
   "oil": {
     "ok": true,
-    "last": 86.98999786376953,
-    "pct": -0.16067874906646523,
+    "last": 87.02999877929688,
+    "pct": -0.11476928414246101,
     "state": "flat",
-    "corr": -0.015860032897715776
+    "corr": -0.0016148283107360211
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.07342469293671194,
+    "oil": -0.0006362315149413,
     "shock": true,
     "usd_headlines": [
+      "Dollar Rallies to 21-Month High on US Growth and Interest Rate Bets - Global Banking & Finance Review",
       "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
-      "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing",
-      "Dollar climbs as traders bet on US growth, interest rate hikes - Lexington Herald Leader"
+      "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing"
     ],
     "oil_headlines": [
+      "Crude Oil Rises As Fresh Hormuz Shipping Attacks Stoke Supply Disruption Fears By Kedia Advisory - Investing.com India",
       "$86.50 area: WTI slips as US inventory build exceeds forecasts - www.tmgm.com",
-      "Crude Oil Trading Alert: Larger-than-expected EIA inventory build fails to offset geopolitical premium; U.S. crude prices continue to rise - Moomoo",
-      "Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters"
+      "Crude Oil Trading Alert: Larger-than-expected EIA inventory build fails to offset geopolitical premium; U.S. crude prices continue to rise - Moomoo"
     ]
   },
   "events": [
@@ -132,13 +132,13 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3876268348407241,
-      "trust": 0.6921907765012929
+      "score": 0.38762683484072397,
+      "trust": 0.6921907765012927
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.28902976330593655,
+      "score": 0.29050212438942774,
       "trust": 0.5691821722284212
     },
     {
@@ -150,8 +150,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09802428953149893,
-      "trust": 0.9802428953149892
+      "score": 0.09802428953149891,
+      "trust": 0.9802428953149891
     },
     {
       "style": "Trade the oil shock",
