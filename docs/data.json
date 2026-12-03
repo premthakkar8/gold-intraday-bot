@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03 14:40 UTC",
+  "updated": "2026-12-03 14:55 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3769.57,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
+  "price": 3763.96,
+  "stance": "Strategy: wait. A setup cleared the bar, but it does not fit the risk limit. Take an entry only if price reaches it.",
   "setups": [],
   "active": [],
   "blackout": null,
@@ -10,40 +10,32 @@
     "structure": "sideways",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3689.9631486159146,
-    "atr": 9.617857142857149,
+    "vwap": 3691.482818975837,
+    "atr": 9.474285714285704,
     "day_low": 3637.83,
     "day_high": 3778.02,
-    "range_pos": 0.939724659390828
+    "range_pos": 0.8997075397674589
   },
   "dxy": {
     "ok": true,
-    "last": 105.05899810791016,
-    "pct": 0.2069735729196889,
+    "last": 105.072998046875,
+    "pct": 0.22032694139967027,
     "state": "up",
-    "corr": -0.24785950388364178
+    "corr": -0.28788791513296413
   },
   "oil": {
     "ok": true,
-    "last": 85.04000091552734,
-    "pct": -2.398710437017302,
+    "last": 84.94999694824219,
+    "pct": -2.5020089221800856,
     "state": "down",
-    "corr": 0.07008366631092232
+    "corr": 0.06651861815540015
   },
   "news": {
-    "usd": 0.10353768069303668,
-    "oil": -0.3303656742852156,
-    "shock": true,
-    "usd_headlines": [
-      "US Treasury yields fall after job data - Breakingthenews.net",
-      "Gold rises to two-week high as US Dollar weakens, with attention on US employment data - www.tmgm.com",
-      "US Dollar: Rate hike expectations persist on strong data - Commerzbank - www.tmgm.com"
-    ],
-    "oil_headlines": [
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper",
-      "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive",
-      "US: Oil Inventories Rise, Analysts Caught Off Guard - marketscreener.com"
-    ]
+    "usd": 0.0,
+    "oil": 0.0,
+    "shock": false,
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [
     {
@@ -91,41 +83,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.40791489921302987,
-      "trust": 0.7284194628804104
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.5902032060030751,
+      "trust": 1.008591780024662
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.293183065961096,
-      "trust": 0.9452169198809068
+      "score": 0.40084134271973715,
+      "trust": 0.945295211538284
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.15113020059599683,
+      "trust": 0.686955457254531
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10309101141238389,
-      "trust": 0.8590917617698658
+      "score": 0.1045975368740421,
+      "trust": 0.8716461406170175
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
     }
   ],
   "record": {
-    "graded": 359,
+    "graded": 360,
     "wins": 86,
-    "losses": 198,
+    "losses": 199,
     "scratches": 75,
-    "avg_r": -0.21954941822022722
+    "avg_r": -0.22171733650294884
   }
 }
