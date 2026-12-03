@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-03 15:09 UTC",
+  "updated": "2026-12-03 15:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3763.7,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
+  "price": 3762.57,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3692.932153810941,
-    "atr": 9.718571428571424,
+    "vwap": 3694.433155640994,
+    "atr": 9.357857142857126,
     "day_low": 3637.83,
     "day_high": 3778.02,
-    "range_pos": 0.8978529139025597
+    "range_pos": 0.8897924245666609
   },
   "dxy": {
     "ok": true,
-    "last": 105.03900146484375,
-    "pct": 0.18790045096544855,
+    "last": 105.01399993896484,
+    "pct": 0.16405359074261538,
     "state": "up",
-    "corr": -0.2868336445897352
+    "corr": -0.30865165614393925
   },
   "oil": {
     "ok": true,
-    "last": 84.68000030517578,
-    "pct": -2.8118868649982405,
+    "last": 84.62999725341797,
+    "pct": -2.8692758852370206,
     "state": "down",
-    "corr": 0.0070597133166249715
+    "corr": -0.02996473665432444
   },
   "news": {
-    "usd": 0.175551203565394,
-    "oil": -0.29900345073945206,
+    "usd": 0.3425560391324371,
+    "oil": -0.29844328404436,
     "shock": true,
     "usd_headlines": [
       "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
-      "US Treasury yields fall after job data - Breakingthenews.net",
-      "Gold rises to two-week high as US Dollar weakens, with attention on US employment data - www.tmgm.com"
+      "Canadian dollar slips as U.S. dollar strengthens, jobs data and BoC decision loom - Investing.com Canada",
+      "US Treasury yields fall after job data - Breakingthenews.net"
     ],
     "oil_headlines": [
       "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper",
@@ -93,31 +93,31 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39338778133121927,
-      "trust": 0.7024781809486058
+      "score": 0.5407082526498976,
+      "trust": 0.711458227170918
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.29572792074543747,
-      "trust": 0.9453726812246545
+      "score": 0.3205989995380288,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10313908769393094,
-      "trust": 0.8594923974494246
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.11874888811583315,
+      "trust": 0.9895740676319429
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
       "score": 0.1,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.0814,
       "trust": 1.0
     }
   ],
