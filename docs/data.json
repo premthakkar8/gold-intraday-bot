@@ -1,28 +1,10 @@
 {
-  "updated": "2026-12-03 10:15 UTC",
+  "updated": "2026-12-03 10:30 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3714.47,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.22). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3637.83,
-      "entry_high": 3638.36,
-      "sl": 3633.36,
-      "tp1": 3657.04,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T10:15:35.662007+00:00"
-    },
+  "price": 3719.48,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
+  "setups": [],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3724.1,
@@ -40,38 +22,40 @@
       "status": "weak",
       "reason": "Strategy score is only 0.22. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T10:15:35.662007+00:00",
-      "checked_at": "2026-12-03T10:15:35.662007+00:00"
+      "checked_at": "2026-12-03T10:16:40.415041+00:00",
+      "entry": 3724.1,
+      "entered_at": "2026-12-03T10:16:40.415041+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "up",
     "session": "london",
-    "vwap": 3662.1113041602302,
-    "atr": 8.133571428571388,
+    "vwap": 3663.68206503105,
+    "atr": 9.109999999999998,
     "day_low": 3637.83,
-    "day_high": 3724.63,
-    "range_pos": 0.8829493087557571
+    "day_high": 3726.44,
+    "range_pos": 0.9214535605462134
   },
   "dxy": {
     "ok": true,
-    "last": 104.87100219726562,
-    "pct": 0.02766002920567251,
+    "last": 104.88500213623047,
+    "pct": 0.041013397685653846,
     "state": "flat",
-    "corr": -0.4364246653548468
+    "corr": -0.378081568899391
   },
   "oil": {
     "ok": true,
-    "last": 85.62999725341797,
-    "pct": -1.7215655311422124,
+    "last": 85.83999633789062,
+    "pct": -1.4805474075425145,
     "state": "down",
-    "corr": -0.0743088510356381
+    "corr": -0.09145137028066681
   },
   "news": {
-    "usd": 0.4563889682637343,
-    "oil": -0.31059985199427925,
+    "usd": 0.46383510030327296,
+    "oil": -0.42975285724994716,
     "shock": true,
     "usd_headlines": [
       "US Dollar: Strong data keep rate hike expectations alive - Commerzbank - FXStreet",
@@ -80,8 +64,8 @@
     ],
     "oil_headlines": [
       "US: Oil Inventories Rise, Analysts Caught Off Guard - marketscreener.com",
-      "US Crude Oil Falls to 87.360 as Brent Also Retreats - Kalkine",
-      "Strait of Hormuz Attacks Push Crude Oil Higher, Revive Supply Concerns - APAC Media"
+      "US crude oil inventories rise 3.29 million barrels, missing forecast - scanx.trade",
+      "US Crude Oil Falls to 87.360 as Brent Also Retreats - Kalkine"
     ]
   },
   "events": [
@@ -132,39 +116,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3906817899175943,
-      "trust": 0.6976460534242754
+      "score": 0.42144329084200277,
+      "trust": 0.7525773050750049
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.2854579009908608,
+      "trust": 0.7723428057112034
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.21870362185772493,
-      "trust": 0.6488737880079583
+      "score": 0.23549442777082974,
+      "trust": 0.7237830964344762
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10303261958951707,
-      "trust": 0.8586051632459756
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.11856951393788771,
+      "trust": 0.988079282815731
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09137190447658597,
-      "trust": 0.9137190447658596
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
-    "graded": 351,
-    "wins": 84,
+    "graded": 352,
+    "wins": 85,
     "losses": 192,
     "scratches": 75,
-    "avg_r": -0.2131573821682666
+    "avg_r": -0.2097109123325613
   }
 }
