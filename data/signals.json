@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T09:46:09.387147+00:00",
-  "atr": 5.1635714285714585,
-  "price": 3699.68,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-03T10:00:53.863736+00:00",
+  "atr": 7.4628571428571115,
+  "price": 3716.95,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3639.99,
-      "sl": 3634.99,
-      "tp1": 3654.59,
+      "entry_high": 3638.73,
+      "sl": 3633.73,
+      "tp1": 3656.49,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,34 +21,34 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T09:59:21.166376+00:00"
+      "checked_at": "2026-12-03T10:14:01.783350+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3688.32,
-      "entry_high": 3690.48,
-      "sl": 3693.32,
-      "tp1": 3673.72,
+      "entry_low": 3713.44,
+      "entry_high": 3714.34,
+      "sl": 3718.44,
+      "tp1": 3695.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.32,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-03T06:49:36.083148+00:00",
-      "checked_at": "2026-12-03T09:59:21.166376+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-03T10:00:53.863736+00:00",
+      "checked_at": "2026-12-03T10:14:01.783350+00:00"
     }
   ],
   "research": [
-    "Gold 3674.95 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3659.57, ATR 5.16, day range 3637.83-3690.48.",
-    "DXY 105.01 (+0.16% today, up), gold-dollar corr -0.25.",
-    "WTI 86.18 (-1.09% today, down), gold-oil corr +0.11.",
-    "Headlines: dollar +0.63, oil -0.31, fresh shock.",
-    "Dollar: Swiss Franc continues to slide against US Dollar amid hawkish Fed bets - FXStreet",
+    "Gold 3710.69 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3660.43, ATR 7.46, day range 3637.83-3714.34.",
+    "DXY 104.96 (+0.11% today, up), gold-dollar corr -0.32.",
+    "WTI 86.11 (-1.17% today, down), gold-oil corr +0.10.",
+    "Headlines: dollar +0.45, oil -0.31, fresh shock.",
+    "Dollar: Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades - WSJ",
     "Oil: US: Oil Inventories Rise, Analysts Caught Off Guard - marketscreener.com",
     "No high-impact US release in the next 24 hours."
   ],
@@ -228,7 +228,29 @@
       "entry": 3689.55,
       "entered_at": "2026-12-03T06:50:40.431230+00:00",
       "closed": "tp"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3713.44,
+      "entry_high": 3714.34,
+      "sl": 3718.44,
+      "tp1": 3695.68,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.27,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-03T10:00:53.863736+00:00",
+      "checked_at": "2026-12-03T10:01:57.268086+00:00",
+      "entry": 3713.44,
+      "entered_at": "2026-12-03T10:01:57.268086+00:00",
+      "closed": "tp"
     }
   ],
-  "last_check": "2026-12-03T09:59:21.166376+00:00"
+  "last_check": "2026-12-03T10:14:01.783350+00:00"
 }
