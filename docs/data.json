@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03 18:37 UTC",
+  "updated": "2026-12-03 18:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3752.26,
-  "stance": "Strategy: the SELL plan from 16:39 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3751.97,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3640.35,
-      "sl": 3635.35,
+      "entry_high": 3640.36,
+      "sl": 3635.36,
       "tp1": 3654.04,
       "tp2": null,
       "rr": 4.0,
@@ -21,13 +21,13 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T18:37:07.026211+00:00"
+      "checked_at": "2026-12-03T18:51:58.638422+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3775.5,
+      "entry_low": 3775.49,
       "entry_high": 3778.02,
-      "sl": 3780.5,
+      "sl": 3780.49,
       "tp1": 3761.81,
       "tp2": null,
       "rr": 4.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T18:37:07.026211+00:00"
+      "checked_at": "2026-12-03T18:51:58.638422+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3704.5965296488216,
-    "atr": 4.502857142857173,
+    "vwap": 3705.1895227099503,
+    "atr": 4.49857142857143,
     "day_low": 3637.83,
     "day_high": 3778.02,
-    "range_pos": 0.8162493758470665
+    "range_pos": 0.8141807546900622
   },
   "dxy": {
     "ok": true,
-    "last": 105.07599639892578,
-    "pct": 0.22318681813679975,
+    "last": 105.06800079345703,
+    "pct": 0.21556048017112106,
     "state": "up",
-    "corr": -0.2876685942062135
+    "corr": -0.2841144365721043
   },
   "oil": {
     "ok": true,
-    "last": 84.94000244140625,
-    "pct": -2.5134797211597624,
+    "last": 84.9800033569336,
+    "pct": -2.4675702562357587,
     "state": "down",
-    "corr": -0.17541779832760182
+    "corr": -0.2657656458478609
   },
   "news": {
-    "usd": 0.5289991698182741,
-    "oil": -0.5212560585091514,
+    "usd": 0.5579222805937768,
+    "oil": -0.2899298685739744,
     "shock": true,
     "usd_headlines": [
       "Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet",
@@ -81,7 +81,7 @@
     "oil_headlines": [
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
       "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
-      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com"
+      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper"
     ]
   },
   "events": [
@@ -125,39 +125,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4387716455888716,
-      "trust": 0.7835207956944135
+      "score": 0.419290400687291,
+      "trust": 0.7487328583701625
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3748747587285561,
-      "trust": 0.9370024436783576
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.10364049699475975,
-      "trust": 1.0364049699475975
+      "score": 0.3694426144152388,
+      "trust": 0.932629085259202
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10053787538090525,
-      "trust": 0.8378156281742104
+      "score": 0.11196851274704267,
+      "trust": 0.9330709395586889
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0978135830156166,
+      "trust": 0.978135830156166
     }
   ],
   "record": {
-    "graded": 360,
+    "graded": 361,
     "wins": 86,
     "losses": 199,
-    "scratches": 75,
-    "avg_r": -0.22171733650294884
+    "scratches": 76,
+    "avg_r": -0.22110316105557223
   }
 }
