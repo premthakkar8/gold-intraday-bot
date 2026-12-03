@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-03 11:58 UTC",
+  "updated": "2026-12-03 12:13 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3737.35,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.22). Take an entry only if price reaches it.",
+  "price": 3725.61,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.17). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.47,
-      "sl": 3633.47,
-      "tp1": 3656.87,
+      "entry_high": 3638.77,
+      "sl": 3633.77,
+      "tp1": 3656.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.12,
-      "style": "trend_align",
-      "favored": true,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
       "ready": false,
       "status": "far",
-      "reason": "Price is 98.88 away from the entry (12.5 ATR). Unlikely to fill soon.",
+      "reason": "Price is 86.84 away from the entry (11.8 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T11:58:31.057414+00:00"
+      "checked_at": "2026-12-03T12:13:08.828028+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3746.85,
+      "entry_low": 3746.55,
       "entry_high": 3747.49,
-      "sl": 3751.85,
-      "tp1": 3728.45,
+      "sl": 3751.55,
+      "tp1": 3728.9,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
+      "score": 0.17,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.17. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T11:58:31.057414+00:00"
+      "checked_at": "2026-12-03T12:13:08.828028+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "up",
-    "session": "london",
-    "vwap": 3672.743357870139,
-    "atr": 7.921428571428611,
+    "session": "overlap",
+    "vwap": 3674.0799238239897,
+    "atr": 7.386428571428594,
     "day_low": 3637.83,
     "day_high": 3747.49,
-    "range_pos": 0.9075323727886204
+    "range_pos": 0.8004741929600613
   },
   "dxy": {
     "ok": true,
-    "last": 104.87999725341797,
-    "pct": 0.03623965941706106,
+    "last": 104.90699768066406,
+    "pct": 0.0619931041313139,
     "state": "flat",
-    "corr": -0.27027955177916657
+    "corr": -0.2582027280436276
   },
   "oil": {
     "ok": true,
-    "last": 85.36000061035156,
-    "pct": -2.031443473960367,
+    "last": 85.55999755859375,
+    "pct": -1.8019049056754448,
     "state": "down",
-    "corr": 0.014505719342950604
+    "corr": -0.02587376959759199
   },
   "news": {
-    "usd": 0.4655808506412727,
-    "oil": -0.002181224898966647,
+    "usd": 0.44617415113434883,
+    "oil": -0.05806795203960344,
     "shock": true,
     "usd_headlines": [
-      "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News - Breaking News, Latest News and Videos",
       "US Dollar: Strong data keep rate hike expectations alive - Commerzbank - FXStreet",
-      "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades - WSJ"
+      "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades - WSJ",
+      "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision - CNBC"
     ],
     "oil_headlines": [
-      "IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8% - Inshorts",
       "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive",
-      "US: Oil Inventories Rise, Analysts Caught Off Guard - marketscreener.com"
+      "US: Oil Inventories Rise, Analysts Caught Off Guard - marketscreener.com",
+      "US Crude Oil Falls to 87.360 as Brent Also Retreats - Kalkine"
     ]
   },
   "events": [
@@ -132,32 +132,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.47037313888405574,
-      "trust": 0.839952033721528
+      "score": 0.39061451882022197,
+      "trust": 0.697525926464682
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22044664262460795,
-      "trust": 0.7399548461990987
+      "score": 0.17106788829385633,
+      "trust": 0.5996320190909826
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.1219269104020895,
-      "trust": 0.973383203151786
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12,
-      "trust": 1.0
+      "score": 0.09743221970974654,
+      "trust": 0.8119351642478878
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09772479975077125,
-      "trust": 0.9772479975077125
+      "score": 0.095227172383237,
+      "trust": 0.9522717238323699
     }
   ],
   "record": {
