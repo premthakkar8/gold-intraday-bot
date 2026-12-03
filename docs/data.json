@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-03 02:10 UTC",
+  "updated": "2026-12-03 02:25 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3665.35,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
+  "price": 3659.76,
+  "stance": "Strategy: the SELL plan from 02:10 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.57,
-      "sl": 3633.57,
-      "tp1": 3648.91,
-      "tp2": 3656.73,
-      "rr": 2.3,
+      "entry_high": 3638.47,
+      "sl": 3633.47,
+      "tp1": 3650.52,
+      "tp2": 3656.86,
+      "rr": 2.6,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T02:10:46.439517+00:00"
+      "checked_at": "2026-12-03T02:25:24.979310+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3671.66,
+      "entry_high": 3672.3,
+      "sl": 3676.66,
+      "tp1": 3653.27,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.62,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.62 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-03T02:10:46.439517+00:00",
+      "checked_at": "2026-12-03T02:25:24.979310+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3670.78,
@@ -40,48 +61,50 @@
       "status": "valid",
       "reason": "Score 0.59 (Trade with the dollar), hawkish dollar news +0.92, price above VWAP.",
       "created_at": "2026-12-03T02:10:46.439517+00:00",
-      "checked_at": "2026-12-03T02:10:46.439517+00:00"
+      "checked_at": "2026-12-03T02:14:51.630722+00:00",
+      "entry": 3670.78,
+      "entered_at": "2026-12-03T02:14:51.630722+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3648.9123905149904,
-    "atr": 7.752142857142839,
+    "vwap": 3650.5225841493557,
+    "atr": 7.918571428571438,
     "day_low": 3637.83,
-    "day_high": 3671.52,
-    "range_pos": 0.8168596022558604
+    "day_high": 3672.3,
+    "range_pos": 0.6362053959965225
   },
   "dxy": {
     "ok": true,
-    "last": 104.90499877929688,
-    "pct": 0.06008651963989421,
+    "last": 104.91999816894531,
+    "pct": 0.0743931803655854,
     "state": "flat",
-    "corr": -0.3653736540775752
+    "corr": -0.32329118851304406
   },
   "oil": {
     "ok": true,
-    "last": 87.19000244140625,
-    "pct": 0.0688685755535558,
+    "last": 87.01000213623047,
+    "pct": -0.13771963843691365,
     "state": "flat",
-    "corr": 0.013736356380310545
+    "corr": 0.023224080442355806
   },
   "news": {
-    "usd": 0.9222795484265734,
-    "oil": -0.017217044009580924,
+    "usd": 1.0,
+    "oil": -0.04217447015429896,
     "shock": false,
     "usd_headlines": [
+      "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
       "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing",
-      "US Dollar Hits 21-Month High Amid Interest Rate Hike Expectations - Global Banking & Finance Review",
-      "US Treasury yields rise with equities in focus - Metrobank Wealth Insights"
+      "US Dollar Hits 21-Month High Amid Interest Rate Hike Expectations - Global Banking & Finance Review"
     ],
     "oil_headlines": [
+      "Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters",
       "WTI declines to near $86.50 on larger-than-expected US inventory build | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "WTI declines to near $86.50 on larger-than-expected US inventory build - FXStreet",
-      "Commodity Corner: Crude oil rises for third day on US-Iran tensions; gold gains on weak US jobs data - TradingView"
+      "WTI declines to near $86.50 on larger-than-expected US inventory build - FXStreet"
     ]
   },
   "events": [
@@ -118,13 +141,13 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5870893611955545,
-      "trust": 0.807148255479693
+      "score": 0.6161840530959036,
+      "trust": 0.8074199123315873
     },
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.48911009216465645,
+      "score": 0.33954422391576117,
       "trust": 0.8419264117149827
     },
     {
@@ -136,8 +159,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.07497723212742616,
-      "trust": 0.7497723212742615
+      "score": 0.07501247996178123,
+      "trust": 0.7501247996178123
     },
     {
       "style": "Trade the oil shock",
