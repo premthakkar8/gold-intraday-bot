@@ -1,78 +1,78 @@
 {
-  "updated": "2026-12-03 03:24 UTC",
+  "updated": "2026-12-03 03:38 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3660.52,
+  "price": 3671.78,
   "stance": "Strategy: the SELL plan from 02:54 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.8,
-      "sl": 3633.8,
-      "tp1": 3655.55,
-      "tp2": 3656.38,
-      "rr": 3.8,
+      "entry_high": 3639.06,
+      "sl": 3634.06,
+      "tp1": 3655.99,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.5,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T03:24:07.979146+00:00"
+      "checked_at": "2026-12-03T03:38:49.111747+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3677.8,
+      "entry_low": 3677.54,
       "entry_high": 3678.77,
-      "sl": 3682.8,
-      "tp1": 3660.22,
+      "sl": 3682.54,
+      "tp1": 3660.61,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.41 (Trade with the dollar), dollar firmer +0.11%, hawkish dollar news +1.00, price above VWAP.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T02:54:52.674227+00:00",
-      "checked_at": "2026-12-03T03:24:07.979146+00:00"
+      "checked_at": "2026-12-03T03:38:49.111747+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3655.5498214749805,
-    "atr": 7.335714285714305,
+    "vwap": 3656.2693780154623,
+    "atr": 6.854999999999985,
     "day_low": 3637.83,
     "day_high": 3678.77,
-    "range_pos": 0.5542256961406943
+    "range_pos": 0.8292623351245781
   },
   "dxy": {
     "ok": true,
-    "last": 104.95999908447266,
-    "pct": 0.11254670131410971,
+    "last": 105.01899719238281,
+    "pct": 0.1688200519711646,
     "state": "up",
-    "corr": -0.504065148224712
+    "corr": -0.4980169561862932
   },
   "oil": {
     "ok": true,
-    "last": 86.94000244140625,
-    "pct": -0.21805901297014624,
+    "last": 87.01000213623047,
+    "pct": -0.13771963843691365,
     "state": "flat",
-    "corr": 0.03266300513697896
+    "corr": 0.02584757140609115
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.036788096588231414,
-    "shock": false,
+    "oil": -0.14221731523067768,
+    "shock": true,
     "usd_headlines": [
       "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
       "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing",
@@ -130,34 +130,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4954449865165299,
-      "trust": 0.9908899730330598
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.387626834840724,
+      "trust": 0.6921907765012928
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.41183163819246177,
-      "trust": 0.7339382879337184
+      "score": 0.26951926479525284,
+      "trust": 0.5691821722284212
     },
     {
-      "style": "Stand aside",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.27986391920771697,
-      "trust": 0.6663426647802785
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09176982799610348,
-      "trust": 0.9176982799610347
+      "score": 0.09802428953149891,
+      "trust": 0.9802428953149891
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.04949423579913054,
-      "trust": 0.6186779474891317
+      "score": 0.0555086311318475,
+      "trust": 0.6938578891480938
     }
   ],
   "record": {
