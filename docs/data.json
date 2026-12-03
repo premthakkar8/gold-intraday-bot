@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03 06:49 UTC",
+  "updated": "2026-12-03 07:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3679.07,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.22). Take an entry only if price reaches it.",
+  "price": 3682.7,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.76,
-      "sl": 3633.76,
-      "tp1": 3656.43,
+      "entry_high": 3638.51,
+      "sl": 3633.51,
+      "tp1": 3656.82,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,8 +21,29 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-03T00:13:42.762827+00:00",
-      "checked_at": "2026-12-03T06:49:36.083148+00:00"
+      "checked_at": "2026-12-03T07:04:16.803631+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3689.8,
+      "entry_high": 3690.48,
+      "sl": 3694.8,
+      "tp1": 3671.49,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.37 (Trade with the dollar), dollar firmer +0.17%, hawkish dollar news +0.82, price above VWAP.",
+      "created_at": "2026-12-03T06:49:36.083148+00:00",
+      "checked_at": "2026-12-03T07:04:16.803631+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3689.55,
@@ -40,48 +61,50 @@
       "status": "weak",
       "reason": "Strategy score is only 0.22. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-03T06:49:36.083148+00:00",
-      "checked_at": "2026-12-03T06:49:36.083148+00:00"
+      "checked_at": "2026-12-03T06:50:40.431230+00:00",
+      "entry": 3689.55,
+      "entered_at": "2026-12-03T06:50:40.431230+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
-    "session": "asia",
-    "vwap": 3658.047272029343,
-    "atr": 7.3992857142857575,
+    "session": "london",
+    "vwap": 3658.970024480901,
+    "atr": 7.8614285714286,
     "day_low": 3637.83,
     "day_high": 3690.48,
-    "range_pos": 0.7832858499525197
+    "range_pos": 0.852231718898382
   },
   "dxy": {
     "ok": true,
-    "last": 105.02200317382812,
-    "pct": 0.17168720574833768,
+    "last": 105.01599884033203,
+    "pct": 0.16596017523403508,
     "state": "up",
-    "corr": -0.2558472055040672
+    "corr": -0.5926097182429456
   },
   "oil": {
     "ok": true,
-    "last": 86.87999725341797,
-    "pct": -0.28692758852370204,
+    "last": 86.80999755859375,
+    "pct": -0.3672669630569347,
     "state": "flat",
-    "corr": 0.19978377215412893
+    "corr": 0.24773840263565902
   },
   "news": {
-    "usd": 0.799365471331084,
-    "oil": 0.017228272083664634,
+    "usd": 0.8220696999996304,
+    "oil": 0.16109679042685932,
     "shock": true,
     "usd_headlines": [
       "Canadian Dollar weakens against US Dollar, US-Canada job data eyed - FXStreet",
       "Rupee Gains Even As The US Dollar Firms Up - Finimize",
-      "Dollar Rallies to 21-Month High on US Growth, Rate Expectations - Global Banking & Finance Review"
+      "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - Forex Factory"
     ],
     "oil_headlines": [
       "Strait of Hormuz Attacks Push Crude Oil Higher, Revive Supply Concerns - APAC Media",
-      "Crude Oil Rises As Fresh Hormuz Shipping Attacks Stoke Supply Disruption Fears By Kedia Advisory - Investing.com India",
-      "$86.50 area: WTI slips as US inventory build exceeds forecasts - www.tmgm.com"
+      "Tanker attacks stoke supply fears as WTI trades near $87 and Brent near $98, while US inventories rise. - Pluang",
+      "Crude Oil Rises As Fresh Hormuz Shipping Attacks Stoke Supply Disruption Fears By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -132,14 +155,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.387626834840724,
-      "trust": 0.6921907765012928
+      "score": 0.38102051665379455,
+      "trust": 0.6803937797389188
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.21778061477306795,
-      "trust": 0.5691821722284212
+      "score": 0.3683704056759725,
+      "trust": 0.7855995538810223
     },
     {
       "style": "Trade with the intraday trend",
@@ -150,14 +173,14 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09877314184830283,
-      "trust": 0.9877314184830281
+      "score": 0.08371389191058512,
+      "trust": 0.8371389191058511
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.055508631131847494,
-      "trust": 0.6938578891480937
+      "score": 0.051918171935683696,
+      "trust": 0.6489771491960462
     }
   ],
   "record": {
