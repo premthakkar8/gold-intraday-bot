@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-03 11:29 UTC",
+  "updated": "2026-12-03 11:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3738.06,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.19). Take an entry only if price reaches it.",
+  "price": 3730.44,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.18). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3637.83,
-      "entry_high": 3638.75,
-      "sl": 3633.75,
-      "tp1": 3656.44,
+      "entry_high": 3638.63,
+      "sl": 3633.63,
+      "tp1": 3656.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.11,
+      "score": 0.18,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 99.31 away from the entry (13.4 ATR). Unlikely to fill soon.",
+      "reason": "Price is 91.81 away from the entry (12.0 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T11:29:08.594972+00:00"
+      "checked_at": "2026-12-03T11:43:49.919254+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3746.57,
+      "entry_low": 3746.69,
       "entry_high": 3747.49,
-      "sl": 3751.57,
-      "tp1": 3728.88,
+      "sl": 3751.69,
+      "tp1": 3728.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.19,
+      "score": 0.18,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T11:29:08.594972+00:00"
+      "checked_at": "2026-12-03T11:43:49.919254+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "up",
     "session": "london",
-    "vwap": 3669.9089255067397,
-    "atr": 7.410000000000082,
+    "vwap": 3671.3144707513297,
+    "atr": 7.644285714285778,
     "day_low": 3637.83,
     "day_high": 3747.49,
-    "range_pos": 0.9140069305124945
+    "range_pos": 0.8445194236731739
   },
   "dxy": {
     "ok": true,
-    "last": 104.88500213623047,
-    "pct": 0.041013397685653846,
+    "last": 104.8499984741211,
+    "pct": 0.007626337965678714,
     "state": "flat",
-    "corr": -0.2855353510526739
+    "corr": -0.25174255169617765
   },
   "oil": {
     "ok": true,
-    "last": 85.61000061035156,
-    "pct": -1.744515885436665,
+    "last": 85.31999969482422,
+    "pct": -2.077352938884371,
     "state": "down",
-    "corr": -0.07584851262622669
+    "corr": 0.0006021565487715599
   },
   "news": {
-    "usd": 0.36197861973804113,
-    "oil": -0.2601230086495532,
+    "usd": 0.3598874119331785,
+    "oil": -0.26035075061542673,
     "shock": true,
     "usd_headlines": [
       "US Dollar: Strong data keep rate hike expectations alive - Commerzbank - FXStreet",
@@ -136,10 +136,16 @@
       "trust": 0.8399520337215282
     },
     {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.1834121342016393,
+      "trust": 0.9733455459061393
+    },
+    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.18585252802978594,
-      "trust": 0.73921842791674
+      "score": 0.17863060825456006,
+      "trust": 0.7395869362551732
     },
     {
       "style": "Trade the oil shock",
@@ -148,16 +154,10 @@
       "trust": 1.0
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.10920513823563878,
-      "trust": 0.9733078274121101
-    },
-    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09771835664258383,
-      "trust": 0.9771835664258381
+      "score": 0.09772158081442933,
+      "trust": 0.9772158081442932
     }
   ],
   "record": {
