@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-04 00:27 UTC",
+  "updated": "2026-12-04 00:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3732.42,
+  "price": 3737.52,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.19). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3726.41,
-      "entry_high": 3729.13,
-      "sl": 3724.13,
-      "tp1": 3742.33,
+      "entry_high": 3729.04,
+      "sl": 3724.04,
+      "tp1": 3742.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.1,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.10. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-04T00:13:06.669343+00:00",
-      "checked_at": "2026-12-04T00:27:49.740747+00:00"
+      "checked_at": "2026-12-04T00:42:28.470101+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3763.63,
+      "entry_low": 3763.72,
       "entry_high": 3766.35,
-      "sl": 3768.63,
-      "tp1": 3750.43,
+      "sl": 3768.72,
+      "tp1": 3750.29,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -38,50 +38,50 @@
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 31.21 away from the entry (7.5 ATR). Unlikely to fill soon.",
+      "reason": "Price is 26.20 away from the entry (6.1 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-04T00:13:06.669343+00:00",
-      "checked_at": "2026-12-04T00:27:49.740747+00:00"
+      "checked_at": "2026-12-04T00:42:28.470101+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3746.708676128067,
-    "atr": 4.143571428571347,
+    "vwap": 3746.5653694743714,
+    "atr": 4.309285714285644,
     "day_low": 3726.41,
     "day_high": 3766.35,
-    "range_pos": 0.1504757135703608
+    "range_pos": 0.2781672508763173
   },
   "dxy": {
     "ok": true,
     "last": 105.0510025024414,
     "pct": 0.19934723495401022,
     "state": "up",
-    "corr": -0.4172483438973925
+    "corr": -0.4172483438973924
   },
   "oil": {
     "ok": true,
-    "last": 84.4000015258789,
-    "pct": 0.0,
+    "last": 84.41000366210938,
+    "pct": 0.011850872096728427,
     "state": "flat",
-    "corr": -0.059146373029561064
+    "corr": -0.08805670223317694
   },
   "news": {
-    "usd": 0.883395105591127,
-    "oil": -0.7483547886544353,
+    "usd": 0.7620792325211497,
+    "oil": -0.34207948500760094,
     "shock": true,
     "usd_headlines": [
-      "Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union",
       "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
-      "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters"
+      "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
+      "Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet"
     ],
     "oil_headlines": [
+      "Renewed Strait of Hormuz attacks put Brent crude oil at center of geopolitical supply concerns - Traders Union",
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com",
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper"
+      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com"
     ]
   },
   "events": [
@@ -125,32 +125,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.407243486926756,
-      "trust": 0.727220512369207
+      "score": 0.5647406291400895,
+      "trust": 0.7430797751843283
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.18595457102828136,
-      "trust": 0.7282467494889233
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.10943538656522686,
-      "trust": 0.9119615547102239
+      "score": 0.18762071754316254,
+      "trust": 0.7647469414431262
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.09999377443096935,
-      "trust": 0.9999377443096935
+      "bias": "long",
+      "score": 0.09919448698917853,
+      "trust": 0.9919448698917852
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08788631883501985,
-      "trust": 0.8788631883501985
+      "score": 0.09272284192517159,
+      "trust": 0.9272284192517158
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.052456264369805224,
+      "trust": 0.6557033046225653
     }
   ],
   "record": {
