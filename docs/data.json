@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03 23:58 UTC",
+  "updated": "2026-12-04 00:13 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3728.89,
-  "stance": "Strategy: the SELL plan from 22:01 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3738.56,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3637.83,
-      "entry_high": 3640.77,
-      "sl": 3635.77,
-      "tp1": 3653.42,
+      "entry_low": 3726.41,
+      "entry_high": 3729.19,
+      "sl": 3724.19,
+      "tp1": 3742.24,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,29 +18,29 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T23:58:26.986130+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T00:13:06.669343+00:00",
+      "checked_at": "2026-12-04T00:13:06.669343+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3775.08,
-      "entry_high": 3778.02,
-      "sl": 3780.08,
-      "tp1": 3762.43,
+      "entry_low": 3763.57,
+      "entry_high": 3766.35,
+      "sl": 3768.57,
+      "tp1": 3750.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
-      "style": "dollar_lead",
+      "score": 0.39,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-03T23:58:26.986130+00:00"
+      "status": "far",
+      "reason": "Price is 25.01 away from the entry (6.2 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-04T00:13:06.669343+00:00",
+      "checked_at": "2026-12-04T00:13:06.669343+00:00"
     }
   ],
   "active": [],
@@ -48,35 +48,35 @@
   "chart": {
     "structure": "down",
     "htf": "sideways",
-    "session": "late",
-    "vwap": 3710.888407143072,
-    "atr": 3.7514285714285376,
-    "day_low": 3637.83,
-    "day_high": 3778.02,
-    "range_pos": 0.6495470432983801
+    "session": "asia",
+    "vwap": 3746.756543139827,
+    "atr": 4.036428571428522,
+    "day_low": 3726.41,
+    "day_high": 3766.35,
+    "range_pos": 0.30420630946419813
   },
   "dxy": {
     "ok": true,
     "last": 105.0510025024414,
     "pct": 0.19934723495401022,
     "state": "up",
-    "corr": -0.4172483438973925
+    "corr": -0.4172483438973924
   },
   "oil": {
     "ok": true,
-    "last": 84.37000274658203,
-    "pct": -3.167674272740399,
-    "state": "down",
-    "corr": -0.29011091482199264
+    "last": 84.47000122070312,
+    "pct": 0.16601373960469007,
+    "state": "flat",
+    "corr": -0.19059033827215374
   },
   "news": {
-    "usd": 0.7614756103497872,
-    "oil": -0.23596930623111512,
+    "usd": 0.7919723383281195,
+    "oil": -0.409638899537059,
     "shock": true,
     "usd_headlines": [
+      "Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union",
       "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
-      "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
-      "Australian Dollar caught between hawkish Fed, slowing domestic growth - FXStreet"
+      "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters"
     ],
     "oil_headlines": [
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
@@ -123,41 +123,41 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.44597672267404354,
-      "trust": 1.0
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4159252974841397,
-      "trust": 0.7427237455073923
+      "score": 0.4249092383340497,
+      "trust": 0.7587664970250887
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.4013016686284049,
-      "trust": 1.0
+      "score": 0.38741088730529216,
+      "trust": 0.9570427057937057
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.11869887060514953,
-      "trust": 0.9891572550429127
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.23141735233279262,
+      "trust": 0.9338756453426414
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.10870902131080065,
+      "trust": 1.0870902131080065
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07806728651465102,
+      "trust": 0.6505607209554252
     }
   ],
   "record": {
-    "graded": 363,
+    "graded": 364,
     "wins": 87,
     "losses": 200,
-    "scratches": 76,
-    "avg_r": -0.21988496182110628
+    "scratches": 77,
+    "avg_r": -0.21928088225566367
   }
 }

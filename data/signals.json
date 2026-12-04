@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T23:58:26.986130+00:00",
-  "atr": 3.7514285714285376,
-  "price": 3737.55,
-  "stance": "Strategy: the SELL plan from 22:01 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "updated_at": "2026-12-04T00:13:06.669343+00:00",
+  "atr": 4.036428571428522,
+  "price": 3735.67,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3637.83,
-      "entry_high": 3640.77,
-      "sl": 3635.77,
-      "tp1": 3653.42,
+      "entry_low": 3726.41,
+      "entry_high": 3729.19,
+      "sl": 3724.19,
+      "tp1": 3742.24,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,63 +18,41 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-04T00:11:34.259540+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T00:13:06.669343+00:00",
+      "checked_at": "2026-12-04T00:26:15.376406+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3775.08,
-      "entry_high": 3778.02,
-      "sl": 3780.08,
-      "tp1": 3762.43,
+      "entry_low": 3763.57,
+      "entry_high": 3766.35,
+      "sl": 3768.57,
+      "tp1": 3750.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
-      "style": "dollar_lead",
+      "score": 0.39,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-03T15:54:06.828350+00:00",
-      "checked_at": "2026-12-04T00:11:34.259540+00:00"
+      "status": "far",
+      "reason": "Price is 24.33 away from the entry (6.0 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-04T00:13:06.669343+00:00",
+      "checked_at": "2026-12-04T00:26:15.376406+00:00"
     }
   ],
   "research": [
-    "Gold 3728.89 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3710.89, ATR 3.75, day range 3637.83-3778.02.",
+    "Gold 3738.56 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3746.76, ATR 4.04, day range 3726.41-3766.35.",
     "DXY 105.05 (+0.20% today, up), gold-dollar corr -0.42.",
-    "WTI 84.37 (-3.17% today, down), gold-oil corr -0.29.",
-    "Headlines: dollar +0.76, oil -0.24, fresh shock.",
-    "Dollar: US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
+    "WTI 84.47 (+0.17% today, flat), gold-oil corr -0.19.",
+    "Headlines: dollar +0.79, oil -0.41, fresh shock.",
+    "Dollar: Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union",
     "Oil: WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
     "Next high-impact US release: Average Hourly Earnings m/m Fri 13:30 UTC."
   ],
   "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3746.55,
-      "entry_high": 3747.49,
-      "sl": 3751.55,
-      "tp1": 3728.9,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.17,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.17. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-03T11:14:28.504581+00:00",
-      "checked_at": "2026-12-03T12:20:14.222272+00:00",
-      "entry": 3746.55,
-      "entered_at": "2026-12-03T12:20:14.222272+00:00",
-      "closed": "tp"
-    },
     {
       "side": "SELL",
       "entry_low": 3759.81,
@@ -98,5 +76,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-04T00:11:34.259540+00:00"
+  "last_check": "2026-12-04T00:26:15.376406+00:00"
 }
