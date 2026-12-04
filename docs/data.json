@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-04 19:08 UTC",
+  "updated": "2026-12-04 19:22 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3773.07,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
+  "price": 3787.15,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.15). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3633.15,
-      "sl": 3628.15,
-      "tp1": 3647.08,
+      "entry_high": 3632.96,
+      "sl": 3627.96,
+      "tp1": 3647.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.16,
+      "score": 0.15,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T19:08:11.947547+00:00"
+      "checked_at": "2026-12-04T19:22:51.008489+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3772.73,
-      "entry_high": 3775.16,
-      "sl": 3777.73,
-      "tp1": 3758.8,
+      "entry_low": 3785.56,
+      "entry_high": 3787.8,
+      "sl": 3790.56,
+      "tp1": 3771.16,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,67 +39,44 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T17:25:32.986381+00:00",
-      "checked_at": "2026-12-04T19:08:11.947547+00:00"
+      "created_at": "2026-12-04T19:22:51.008489+00:00",
+      "checked_at": "2026-12-04T19:22:51.008489+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3770.75,
-      "entry_high": 3773.37,
-      "sl": 3775.75,
-      "tp1": 3757.29,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T17:25:32.986381+00:00",
-      "checked_at": "2026-12-04T19:04:44.511182+00:00",
-      "entry": 3770.75,
-      "entered_at": "2026-12-04T19:04:44.511182+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3696.8182138849575,
-    "atr": 4.674285714285751,
+    "vwap": 3697.990750400261,
+    "atr": 5.019285714285778,
     "day_low": 3630.72,
-    "day_high": 3775.16,
-    "range_pos": 0.9855303240099716
+    "day_high": 3787.8,
+    "range_pos": 0.9958619811560983
   },
   "dxy": {
     "ok": true,
-    "last": 104.88600158691406,
-    "pct": -0.22355248279556,
+    "last": 104.89299774169922,
+    "pct": -0.21689714785875303,
     "state": "down",
-    "corr": 0.03674589203370398
+    "corr": 0.034698014388276154
   },
   "oil": {
     "ok": true,
-    "last": 83.30000305175781,
-    "pct": -1.3033157040688086,
+    "last": 83.29000091552734,
+    "pct": -1.315166576165537,
     "state": "down",
-    "corr": 0.07543340656400932
+    "corr": 0.0012223660695062106
   },
   "news": {
-    "usd": -0.31890546078966225,
+    "usd": -0.26159014502659844,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "US Dollar Weakens Against The Loonie on Lower US Nonfarm Payrolls Report as Treasury Yields Fall - marketscreener.com",
-      "Gold Rebounds Past $3,700 as Weak Jobs Data Pulls Treasury Yields Lower - BigGo Finance",
-      "Fed rate hike bets fuel DXY rally - FXStreet"
+      "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+      "Gold Rebounds Past $3,700 as Weak Jobs Data Pulls Treasury Yields Lower - BigGo Finance"
     ],
     "oil_headlines": [
       "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
@@ -112,20 +89,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.425987156283555,
-      "trust": 0.7606913505063482
+      "score": 0.39878032467809393,
+      "trust": 0.7121077226394534
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.16137235656922094,
+      "score": 0.15311413859692588,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11468964380591708,
-      "trust": 0.9557470317159756
+      "score": 0.11469712856988527,
+      "trust": 0.955809404749044
     },
     {
       "style": "Trade with the intraday trend",
@@ -141,10 +118,10 @@
     }
   ],
   "record": {
-    "graded": 383,
+    "graded": 384,
     "wins": 94,
-    "losses": 212,
+    "losses": 213,
     "scratches": 77,
-    "avg_r": -0.2136246504988553
+    "avg_r": -0.21567250297151452
   }
 }

@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-04T19:08:11.947547+00:00",
-  "atr": 4.674285714285751,
-  "price": 3786.42,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-04T19:22:51.008489+00:00",
+  "atr": 5.019285714285778,
+  "price": 3777.29,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.15). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3633.15,
-      "sl": 3628.15,
-      "tp1": 3647.08,
+      "entry_high": 3632.96,
+      "sl": 3627.96,
+      "tp1": 3647.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.16,
+      "score": 0.15,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T19:21:20.012342+00:00"
+      "checked_at": "2026-12-04T19:35:57.805061+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3772.73,
-      "entry_high": 3775.16,
-      "sl": 3777.73,
-      "tp1": 3758.8,
+      "entry_low": 3785.56,
+      "entry_high": 3787.8,
+      "sl": 3790.56,
+      "tp1": 3771.16,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,17 +37,17 @@
       "style": "range_fade",
       "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Price 3784.52 broke above the SL 3777.73 before the entry triggered.",
-      "created_at": "2026-12-04T17:25:32.986381+00:00",
-      "checked_at": "2026-12-04T19:21:20.012342+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T19:22:51.008489+00:00",
+      "checked_at": "2026-12-04T19:35:57.805061+00:00"
     }
   ],
   "research": [
-    "Gold 3773.07 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3696.82, ATR 4.67, day range 3630.72-3775.16.",
-    "DXY 104.89 (-0.22% today, down), gold-dollar corr +0.04.",
-    "WTI 83.30 (-1.30% today, down), gold-oil corr +0.08.",
-    "Headlines: dollar -0.32, oil -1.00, fresh shock.",
+    "Gold 3787.15 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3697.99, ATR 5.02, day range 3630.72-3787.80.",
+    "DXY 104.89 (-0.22% today, down), gold-dollar corr +0.03.",
+    "WTI 83.29 (-1.32% today, down), gold-oil corr +0.00.",
+    "Headlines: dollar -0.26, oil -1.00, fresh shock.",
     "Dollar: US Dollar Weakens Against The Loonie on Lower US Nonfarm Payrolls Report as Treasury Yields Fall - marketscreener.com",
     "Oil: WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
     "No high-impact US release in the next 24 hours."
@@ -162,7 +162,29 @@
       "entry": 3770.75,
       "entered_at": "2026-12-04T19:04:44.511182+00:00",
       "closed": "sl"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3785.56,
+      "entry_high": 3787.8,
+      "sl": 3790.56,
+      "tp1": 3771.16,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T19:22:51.008489+00:00",
+      "checked_at": "2026-12-04T19:23:54.409095+00:00",
+      "entry": 3785.56,
+      "entered_at": "2026-12-04T19:23:54.409095+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-04T19:21:20.012342+00:00"
+  "last_check": "2026-12-04T19:35:57.805061+00:00"
 }
