@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-04 16:56 UTC",
+  "updated": "2026-12-04 17:10 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3766.14,
+  "price": 3766.27,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3631.7,
-      "sl": 3626.7,
-      "tp1": 3649.25,
+      "entry_high": 3632.33,
+      "sl": 3627.33,
+      "tp1": 3648.3,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,10 +19,31 @@
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 134.44 away from the entry (18.4 ATR). Unlikely to fill soon.",
+      "reason": "Price is 133.94 away from the entry (21.7 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T16:56:20.795792+00:00"
+      "checked_at": "2026-12-04T17:10:54.703211+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3767.93,
+      "entry_high": 3769.54,
+      "sl": 3772.93,
+      "tp1": 3751.96,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T16:56:20.795792+00:00",
+      "checked_at": "2026-12-04T17:10:54.703211+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3768.52,
@@ -40,37 +61,39 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-04T16:56:20.795792+00:00",
-      "checked_at": "2026-12-04T16:56:20.795792+00:00"
+      "checked_at": "2026-12-04T16:57:24.261544+00:00",
+      "entry": 3768.52,
+      "entered_at": "2026-12-04T16:57:24.261544+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
-    "session": "overlap",
-    "vwap": 3687.8292871960134,
-    "atr": 7.303571428571461,
+    "session": "newyork",
+    "vwap": 3689.094274731667,
+    "atr": 6.1635714285714585,
     "day_low": 3630.72,
-    "day_high": 3769.5,
-    "range_pos": 0.9757890185905741
+    "day_high": 3769.54,
+    "range_pos": 0.9764443163809251
   },
   "dxy": {
     "ok": true,
-    "last": 104.83100128173828,
-    "pct": -0.27587343106103607,
+    "last": 104.8010025024414,
+    "pct": -0.30441081052834795,
     "state": "down",
-    "corr": -0.7986662318461311
+    "corr": -0.8025233957738593
   },
   "oil": {
     "ok": true,
-    "last": 83.1500015258789,
-    "pct": -1.481042627252468,
+    "last": 82.7699966430664,
+    "pct": -1.9312853712599811,
     "state": "down",
-    "corr": 0.057621181782993115
+    "corr": 0.07841957002070937
   },
   "news": {
-    "usd": 0.05228823101277962,
+    "usd": 0.05218451087840546,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
@@ -79,7 +102,6 @@
       "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ"
     ],
     "oil_headlines": [
-      "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - www.tmgm.com",
       "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
       "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam"
     ]
@@ -87,28 +109,28 @@
   "events": [],
   "scorecard": [
     {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.5124178480954115,
+      "trust": 0.9150318715989489
+    },
+    {
       "style": "Trade with the intraday trend",
       "bias": "long",
       "score": 0.4048000000000001,
       "trust": 1.0
     },
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.3735678944568837,
-      "trust": 0.6670855258158637
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.27811888191051326,
+      "score": 0.2938107629914926,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.14078132482059752,
-      "trust": 1.1731777068383127
+      "score": 0.11617890163115553,
+      "trust": 0.9681575135929628
     },
     {
       "style": "Fade the session range",
