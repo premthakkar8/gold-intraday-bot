@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-04 04:12 UTC",
+  "updated": "2026-12-04 04:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3689.56,
+  "price": 3689.83,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.19). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3688.21,
-      "entry_high": 3690.79,
-      "sl": 3685.79,
-      "tp1": 3704.34,
+      "entry_low": 3685.25,
+      "entry_high": 3688.23,
+      "sl": 3683.23,
+      "tp1": 3700.77,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,15 +20,15 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T03:28:25.853441+00:00",
-      "checked_at": "2026-12-04T04:12:18.100636+00:00"
+      "created_at": "2026-12-04T04:26:56.879459+00:00",
+      "checked_at": "2026-12-04T04:26:56.879459+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3751.77,
+      "entry_low": 3751.37,
       "entry_high": 3754.35,
-      "sl": 3756.77,
-      "tp1": 3738.22,
+      "sl": 3756.37,
+      "tp1": 3738.83,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,71 +40,48 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T01:16:06.436393+00:00",
-      "checked_at": "2026-12-04T04:12:18.100636+00:00"
+      "checked_at": "2026-12-04T04:26:56.879459+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3689.63,
-      "entry_high": 3691.07,
-      "sl": 3686.07,
-      "tp1": 3707.47,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T03:28:25.853441+00:00",
-      "checked_at": "2026-12-04T03:29:29.512091+00:00",
-      "entry": 3691.07,
-      "entered_at": "2026-12-04T03:29:29.512091+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3720.312303485361,
-    "atr": 4.394999999999982,
-    "day_low": 3688.21,
+    "vwap": 3718.9608297066643,
+    "atr": 3.6642857142856946,
+    "day_low": 3685.25,
     "day_high": 3754.35,
-    "range_pos": 0.020411248866040396
+    "range_pos": 0.06628075253256054
   },
   "dxy": {
     "ok": true,
-    "last": 105.07499694824219,
-    "pct": -0.0437640890610099,
+    "last": 105.0999984741211,
+    "pct": -0.019980520262845813,
     "state": "flat",
-    "corr": 0.20616461988581258
+    "corr": 0.21980537171519163
   },
   "oil": {
     "ok": true,
-    "last": 83.62000274658203,
-    "pct": -0.9241691530748494,
+    "last": 83.63999938964844,
+    "pct": -0.9004764484482092,
     "state": "down",
-    "corr": 0.3635597923235938
+    "corr": 0.35794378205752303
   },
   "news": {
-    "usd": 1.0,
-    "oil": 0.045206064378082784,
-    "shock": true,
+    "usd": 0.7454131517698783,
+    "oil": -0.19999999999999998,
+    "shock": false,
     "usd_headlines": [
       "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
-      "Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union",
-      "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory"
+      "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
+      "Dollar Climbs on Fed Rate Hike Expectations, Safe-Haven Boost - GV Wire"
     ],
     "oil_headlines": [
-      "Renewed Strait of Hormuz attacks put Brent crude oil at center of geopolitical supply concerns - Traders Union",
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive"
+      "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive",
+      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com"
     ]
   },
   "events": [
@@ -146,34 +123,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.38079579189861934,
-      "trust": 0.5769633210585141
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.18799165553188202,
-      "trust": 0.7011343796060866
+      "score": 0.18695415504426788,
+      "trust": 0.7015554852994526
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.1434828139013581,
-      "trust": 0.8052494727454429
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.1846282627387245,
+      "trust": 0.5769633210585141
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10343357521739419,
-      "trust": 0.8619464601449516
+      "score": 0.10345691753353439,
+      "trust": 0.86214097944612
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09081903259503217,
-      "trust": 0.9081903259503217
+      "score": 0.09083196870203486,
+      "trust": 0.9083196870203485
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.08636300595194876,
+      "trust": 0.8052494727454429
     }
   ],
   "record": {
