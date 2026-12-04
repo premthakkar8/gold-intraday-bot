@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-04 20:36 UTC",
+  "updated": "2026-12-04 20:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3786.16,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.18). Take an entry only if price reaches it.",
+  "price": 3786.31,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3632.75,
-      "sl": 3627.75,
-      "tp1": 3647.68,
+      "entry_high": 3632.91,
+      "sl": 3627.91,
+      "tp1": 3647.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T20:36:27.218087+00:00"
+      "checked_at": "2026-12-04T20:51:18.364144+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3787.53,
+      "entry_low": 3787.37,
       "entry_high": 3789.56,
-      "sl": 3792.53,
-      "tp1": 3772.6,
+      "sl": 3792.37,
+      "tp1": 3772.84,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-04T19:22:51.008489+00:00",
-      "checked_at": "2026-12-04T20:36:27.218087+00:00"
+      "checked_at": "2026-12-04T20:51:18.364144+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3703.314882222234,
-    "atr": 5.401428571428531,
+    "vwap": 3704.387441929958,
+    "atr": 5.112142857142804,
     "day_low": 3630.72,
     "day_high": 3789.56,
-    "range_pos": 0.9785948123898257
+    "range_pos": 0.9795391589020398
   },
   "dxy": {
     "ok": true,
-    "last": 104.88999938964844,
-    "pct": -0.21974943426024174,
+    "last": 104.9020004272461,
+    "pct": -0.20833303092807448,
     "state": "down",
-    "corr": -0.255085460295644
+    "corr": -0.3344499114896471
   },
   "oil": {
     "ok": true,
-    "last": 82.9800033569336,
-    "pct": -1.6824622550627677,
+    "last": 83.16999816894531,
+    "pct": -1.4573499226258277,
     "state": "down",
-    "corr": -0.13704197228822063
+    "corr": -0.07888130450933745
   },
   "news": {
-    "usd": -0.4150487996503597,
-    "oil": -1.0,
+    "usd": -0.3470873308042497,
+    "oil": -0.5340680472024772,
     "shock": true,
     "usd_headlines": [
       "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - WSJ",
@@ -104,7 +104,7 @@
     "oil_headlines": [
       "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
       "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam",
-      "WTI Crude Falls 1.8% Intraday as Brent Drops 2% on Dec. 4 - www.tokenpost.com"
+      "Sensex falls 493 points, Nifty declines for sixth straight day as crude oil rises to USD 91/barrel - DD News"
     ]
   },
   "events": [],
@@ -112,20 +112,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.38111015947156623,
-      "trust": 0.6805538561992254
+      "score": 0.39878032467809393,
+      "trust": 0.7121077226394534
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.18322988603115292,
-      "trust": 0.8976789171247602
+      "score": 0.20391182180845077,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11712788305689412,
-      "trust": 0.9760656921407843
+      "score": 0.11474209445604797,
+      "trust": 0.9561841204670665
     },
     {
       "style": "Trade with the intraday trend",
@@ -136,8 +136,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06271619605288058,
-      "trust": 0.6271619605288058
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
