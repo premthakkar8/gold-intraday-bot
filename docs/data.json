@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-04 15:57 UTC",
+  "updated": "2026-12-04 16:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3738.69,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3753.65,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3630.95,
-      "sl": 3625.95,
-      "tp1": 3650.37,
+      "entry_high": 3630.78,
+      "sl": 3625.78,
+      "tp1": 3650.63,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
+      "score": 0.29,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 107.74 away from the entry (12.4 ATR). Unlikely to fill soon.",
+      "reason": "Price is 122.87 away from the entry (13.7 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T15:57:25.470613+00:00"
+      "checked_at": "2026-12-04T16:12:17.497111+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3755.01,
+      "entry_high": 3755.07,
+      "sl": 3760.01,
+      "tp1": 3735.16,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T15:42:43.081552+00:00",
+      "checked_at": "2026-12-04T16:12:17.497111+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3754.12,
@@ -40,48 +61,50 @@
       "status": "valid",
       "reason": "Score 0.40 (Trade with the intraday trend), price above VWAP.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T15:57:25.470613+00:00"
+      "checked_at": "2026-12-04T16:08:31.110429+00:00",
+      "entry": 3754.12,
+      "entered_at": "2026-12-04T16:08:31.110429+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3683.065146485688,
-    "atr": 8.66500000000003,
+    "vwap": 3684.2395312196827,
+    "atr": 8.98214285714289,
     "day_low": 3630.72,
-    "day_high": 3754.35,
-    "range_pos": 0.8733317156030103
+    "day_high": 3755.07,
+    "range_pos": 0.9885806192199431
   },
   "dxy": {
     "ok": true,
-    "last": 104.8499984741211,
-    "pct": -0.2578016927920618,
+    "last": 104.79199981689453,
+    "pct": -0.31297492745902655,
     "state": "down",
-    "corr": -0.8463080999545208
+    "corr": -0.8259090736876632
   },
   "oil": {
     "ok": true,
-    "last": 81.9000015258789,
-    "pct": -2.962085254504936,
+    "last": 82.2300033569336,
+    "pct": -2.571087831414248,
     "state": "down",
-    "corr": 0.1221481646068696
+    "corr": 0.11667986362835417
   },
   "news": {
-    "usd": -0.059583398364527695,
+    "usd": 0.09055403806162535,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
+      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
       "Dollar drops after jobs report but still up for the week - Reuters",
-      "Fed seen sticking to rate hike next week - Reuters",
-      "US Treasury yields fall after payrolls show unexpected decline - TradingView"
+      "Fed seen sticking to rate hike next week - Reuters"
     ],
     "oil_headlines": [
+      "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - www.tmgm.com",
       "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
-      "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam",
-      "WTI Crude Falls 1.8% Intraday as Brent Drops 2% on Dec. 4 - www.tokenpost.com"
+      "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam"
     ]
   },
   "events": [],
@@ -89,26 +112,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4382071176624236,
-      "trust": 0.5765883127137152
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.4,
-      "trust": 1.0
+      "score": 0.3179470570267175,
+      "trust": 0.5677626018334241
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.2803283315089403,
-      "trust": 1.0
+      "score": 0.2874662519647561,
+      "trust": 0.9527295897206919
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11486903048288048,
-      "trust": 0.9572419206906707
+      "score": 0.11716614909241174,
+      "trust": 0.9763845757700979
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
