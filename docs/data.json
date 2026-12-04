@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-04 01:01 UTC",
+  "updated": "2026-12-04 01:16 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3747.79,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
+  "price": 3734.29,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3728.09,
-      "entry_high": 3730.46,
-      "sl": 3725.46,
-      "tp1": 3737.55,
-      "tp2": 3744.53,
-      "rr": 2.2,
+      "entry_high": 3729.8,
+      "sl": 3724.8,
+      "tp1": 3740.34,
+      "tp2": 3745.52,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
+      "score": 0.12,
       "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T00:13:06.669343+00:00",
-      "checked_at": "2026-12-04T01:01:15.591928+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3746.14,
-      "entry_high": 3748.51,
-      "sl": 3751.14,
-      "tp1": 3737.55,
-      "tp2": 3732.07,
-      "rr": 2.6,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.21,
-      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.21. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T01:01:15.591928+00:00",
-      "checked_at": "2026-12-04T01:01:15.591928+00:00"
+      "reason": "Strategy score is only 0.12. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T00:13:06.669343+00:00",
+      "checked_at": "2026-12-04T01:16:06.436393+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3752.64,
+      "entry_high": 3754.35,
+      "sl": 3757.64,
+      "tp1": 3740.34,
+      "tp2": 3736.92,
+      "rr": 3.2,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.16,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.16. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T01:16:06.436393+00:00",
+      "checked_at": "2026-12-04T01:16:06.436393+00:00"
     }
   ],
   "active": [],
@@ -49,36 +49,40 @@
     "structure": "up",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3737.5526503815345,
-    "atr": 4.77285714285709,
+    "vwap": 3740.3409544031992,
+    "atr": 5.980714285714287,
     "day_low": 3728.09,
-    "day_high": 3748.51,
-    "range_pos": 0.9647404505386752
+    "day_high": 3754.35,
+    "range_pos": 0.2361005331302313
   },
   "dxy": {
     "ok": true,
-    "last": 105.14700317382812,
-    "pct": 0.024734330931993655,
+    "last": 105.15499877929688,
+    "pct": 0.0323404280026302,
     "state": "flat",
-    "corr": -0.048877603751486365
+    "corr": -0.09490883253160083
   },
   "oil": {
     "ok": true,
-    "last": 84.29000091552734,
-    "pct": -0.13033247436356252,
+    "last": 84.4800033569336,
+    "pct": 0.09478889764019396,
     "state": "flat",
-    "corr": -0.12101249049645904
+    "corr": 0.3330921833290068
   },
   "news": {
-    "usd": 0.6424106189337245,
-    "oil": 0.0,
+    "usd": 0.8877768540036832,
+    "oil": -0.1947811569560433,
     "shock": true,
     "usd_headlines": [
-      "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
+      "Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union",
       "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
-      "Australian Dollar weakens as US Dollar benefits from monetary policy divergence - www.tmgm.com"
+      "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory"
     ],
-    "oil_headlines": []
+    "oil_headlines": [
+      "Renewed Strait of Hormuz attacks put Brent crude oil at center of geopolitical supply concerns - Traders Union",
+      "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
+      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com"
+    ]
   },
   "events": [
     {
@@ -121,20 +125,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4122865448838795,
-      "trust": 0.6246765831573932
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.25854508149431177,
-      "trust": 0.7533364845405353
+      "score": 0.41228654488387956,
+      "trust": 0.6246765831573933
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2075928249548733,
-      "trust": 0.6367769702385028
+      "score": 0.16043132988114406,
+      "trust": 0.6372957781986177
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.11757545361889299,
+      "trust": 0.7536888052493139
     },
     {
       "style": "Fade the session range",
@@ -145,8 +149,8 @@
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0797345660804578,
-      "trust": 0.9966820760057226
+      "score": 0.07973494521178777,
+      "trust": 0.996686815147347
     }
   ],
   "record": {
