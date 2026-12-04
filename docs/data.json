@@ -1,111 +1,80 @@
 {
-  "updated": "2026-12-04 06:53 UTC",
+  "updated": "2026-12-04 07:08 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3645.81,
-  "stance": "Strategy: the BUY plan from 06:09 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3640.93,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3642.03,
-      "entry_high": 3644.04,
-      "sl": 3639.04,
-      "tp1": 3659.02,
+      "entry_low": 3633.09,
+      "entry_high": 3634.83,
+      "sl": 3629.83,
+      "tp1": 3650.48,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.45,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.45 (Fade the session range), price below VWAP.",
+      "created_at": "2026-12-04T07:08:31.930844+00:00",
+      "checked_at": "2026-12-04T07:08:31.930844+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3752.61,
+      "entry_high": 3754.35,
+      "sl": 3757.61,
+      "tp1": 3736.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T05:40:13.229322+00:00",
-      "checked_at": "2026-12-04T06:53:46.695819+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3752.34,
-      "entry_high": 3754.35,
-      "sl": 3757.34,
-      "tp1": 3737.36,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.12,
-      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T01:16:06.436393+00:00",
-      "checked_at": "2026-12-04T06:53:46.695819+00:00"
+      "checked_at": "2026-12-04T07:08:31.930844+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3645.33,
-      "entry_high": 3646.97,
-      "sl": 3641.97,
-      "tp1": 3662.87,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T05:40:13.229322+00:00",
-      "checked_at": "2026-12-04T05:56:57.725474+00:00",
-      "entry": 3646.97,
-      "entered_at": "2026-12-04T05:56:57.725474+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
-    "session": "asia",
-    "vwap": 3697.593428526009,
-    "atr": 5.43714285714285,
-    "day_low": 3642.03,
+    "session": "london",
+    "vwap": 3695.7458511800373,
+    "atr": 5.921428571428513,
+    "day_low": 3633.09,
     "day_high": 3754.35,
-    "range_pos": 0.03365384615384397
+    "range_pos": 0.06465446148770992
   },
   "dxy": {
     "ok": true,
-    "last": 105.13800048828125,
-    "pct": 0.0161702140013151,
+    "last": 105.14299774169922,
+    "pct": 0.02092402467046294,
     "state": "flat",
-    "corr": 0.2503820613106914
+    "corr": -0.04662352822863692
   },
   "oil": {
     "ok": true,
-    "last": 84.02999877929688,
-    "pct": -0.4383918719107845,
+    "last": 83.98999786376953,
+    "pct": -0.48578632073088157,
     "state": "down",
-    "corr": 0.22379002283080723
+    "corr": 0.17487104157764116
   },
   "news": {
-    "usd": 1.0,
-    "oil": -0.49999999999999994,
-    "shock": true,
-    "usd_headlines": [
-      "U.S. dollar at 21-month high on Fed rate hike bets - Ticker News",
-      "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
-      "Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union"
-    ],
-    "oil_headlines": [
-      "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com",
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper"
-    ]
+    "usd": 0.0,
+    "oil": 0.0,
+    "shock": false,
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [
     {
@@ -146,41 +115,41 @@
   ],
   "scorecard": [
     {
+      "style": "Fade the session range",
+      "bias": "long",
+      "score": 0.4462684041971568,
+      "trust": 0.514341533212479
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5149551545315578,
-      "trust": 0.7802350826235724
+      "score": 0.17442352002749548,
+      "trust": 0.7928341819431612
     },
     {
       "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.12388289267331375,
-      "trust": 0.6600487122121279
-    },
-    {
-      "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11226751055844886,
-      "trust": 0.9355625879870738
+      "score": 0.10759115290226982,
+      "trust": 0.8965929408522486
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09681251858704881,
-      "trust": 0.968125185870488
+      "score": 0.1,
+      "trust": 1.0
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07001485812848632,
-      "trust": 0.7001485812848631
+      "score": 0.08,
+      "trust": 1.0
     }
   ],
   "record": {
-    "graded": 371,
+    "graded": 372,
     "wins": 89,
-    "losses": 205,
+    "losses": 206,
     "scratches": 77,
-    "avg_r": -0.22322976048803658
+    "avg_r": -0.22531785252973544
   }
 }
