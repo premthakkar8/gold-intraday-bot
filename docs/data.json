@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-04 16:41 UTC",
+  "updated": "2026-12-04 16:56 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3751.72,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
+  "price": 3766.14,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3631.89,
-      "sl": 3626.89,
-      "tp1": 3648.96,
+      "entry_high": 3631.7,
+      "sl": 3626.7,
+      "tp1": 3649.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
-      "style": "dollar_lead",
+      "score": 0.4,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 119.83 away from the entry (17.2 ATR). Unlikely to fill soon.",
+      "reason": "Price is 134.44 away from the entry (18.4 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T16:41:41.692111+00:00"
+      "checked_at": "2026-12-04T16:56:20.795792+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3759.23,
-      "entry_high": 3760.4,
-      "sl": 3764.23,
-      "tp1": 3742.16,
+      "entry_low": 3768.52,
+      "entry_high": 3769.5,
+      "sl": 3773.52,
+      "tp1": 3750.97,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,99 +39,76 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T16:27:00.376614+00:00",
-      "checked_at": "2026-12-04T16:41:41.692111+00:00"
+      "created_at": "2026-12-04T16:56:20.795792+00:00",
+      "checked_at": "2026-12-04T16:56:20.795792+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3759.93,
-      "entry_high": 3760.4,
-      "sl": 3764.93,
-      "tp1": 3741.1,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T16:27:00.376614+00:00",
-      "checked_at": "2026-12-04T16:28:04.694314+00:00",
-      "entry": 3759.93,
-      "entered_at": "2026-12-04T16:28:04.694314+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3686.616246628183,
-    "atr": 6.959285714285768,
+    "vwap": 3687.8292871960134,
+    "atr": 7.303571428571461,
     "day_low": 3630.72,
-    "day_high": 3760.4,
-    "range_pos": 0.9330660086366419
+    "day_high": 3769.5,
+    "range_pos": 0.9757890185905741
   },
   "dxy": {
     "ok": true,
-    "last": 104.875,
-    "pct": -0.23401812399389768,
+    "last": 104.83100128173828,
+    "pct": -0.27587343106103607,
     "state": "down",
-    "corr": -0.8163030115222467
+    "corr": -0.7986662318461311
   },
   "oil": {
     "ok": true,
-    "last": 82.80999755859375,
-    "pct": -1.883890922439884,
+    "last": 83.1500015258789,
+    "pct": -1.481042627252468,
     "state": "down",
-    "corr": 0.06971223023026012
+    "corr": 0.057621181782993115
   },
   "news": {
-    "usd": 0.11478949976753397,
+    "usd": 0.05228823101277962,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
-      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-      "Dollar drops after jobs report but still up for the week - Reuters",
-      "Fed seen sticking to rate hike next week - Reuters"
+      "US Treasury yields fall after payrolls show unexpected decline - Zawya",
+      "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+      "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ"
     ],
     "oil_headlines": [
+      "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - www.tmgm.com",
       "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
-      "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam",
-      "WTI Crude Falls 1.8% Intraday as Brent Drops 2% on Dec. 4 - www.tokenpost.com"
+      "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam"
     ]
   },
   "events": [],
   "scorecard": [
     {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.4048000000000001,
+      "trust": 1.0
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3018178577543838,
-      "trust": 0.5389604602756853
+      "score": 0.3735678944568837,
+      "trust": 0.6670855258158637
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.2584669309067165,
+      "score": 0.27811888191051326,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1408106581508436,
-      "trust": 1.17342215125703
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.10628676998872055,
-      "trust": 1.0
+      "score": 0.14078132482059752,
+      "trust": 1.1731777068383127
     },
     {
       "style": "Fade the session range",
@@ -141,10 +118,10 @@
     }
   ],
   "record": {
-    "graded": 381,
-    "wins": 92,
+    "graded": 382,
+    "wins": 93,
     "losses": 212,
     "scratches": 77,
-    "avg_r": -0.2199953835723401
+    "avg_r": -0.21680167837974235
   }
 }
