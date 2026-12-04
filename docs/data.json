@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-04 09:50 UTC",
+  "updated": "2026-12-04 10:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3638.43,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.18). Take an entry only if price reaches it.",
+  "price": 3637.85,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3633.5,
-      "sl": 3628.5,
-      "tp1": 3646.56,
+      "entry_high": 3633.63,
+      "sl": 3628.63,
+      "tp1": 3646.35,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,56 +18,56 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-04T07:08:31.930844+00:00",
-      "checked_at": "2026-12-04T09:50:16.540510+00:00"
+      "checked_at": "2026-12-04T10:04:59.891049+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3751.57,
+      "entry_low": 3751.44,
       "entry_high": 3754.35,
-      "sl": 3756.57,
-      "tp1": 3738.51,
+      "sl": 3756.44,
+      "tp1": 3738.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
-      "style": "dollar_lead",
+      "score": 0.34,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T01:16:06.436393+00:00",
-      "checked_at": "2026-12-04T09:50:16.540510+00:00"
+      "checked_at": "2026-12-04T10:04:59.891049+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
-    "htf": "sideways",
+    "htf": "down",
     "session": "london",
-    "vwap": 3681.575104471509,
-    "atr": 4.043571428571503,
+    "vwap": 3680.701694426725,
+    "atr": 3.7950000000000728,
     "day_low": 3630.72,
     "day_high": 3754.35,
-    "range_pos": 0.06236350400388279
+    "range_pos": 0.05767208606325409
   },
   "dxy": {
     "ok": true,
-    "last": 105.22599792480469,
-    "pct": 0.09988082813559174,
+    "last": 105.23400115966797,
+    "pct": 0.10749418293244074,
     "state": "up",
-    "corr": -0.2169158857342271
+    "corr": -0.24199506847543803
   },
   "oil": {
     "ok": true,
-    "last": 82.76000213623047,
-    "pct": -1.9431272037898926,
+    "last": 82.8499984741211,
+    "pct": -1.836496473619787,
     "state": "down",
-    "corr": -0.01766100189101982
+    "corr": 0.04976585817124214
   },
   "news": {
     "usd": 1.0,
@@ -79,6 +79,7 @@
       "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance"
     ],
     "oil_headlines": [
+      "WTI Crude Falls 1.8% Intraday as Brent Drops 2% on Dec. 4 - www.tokenpost.com",
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive"
     ]
   },
@@ -127,28 +128,28 @@
       "trust": 0.8965223533513298
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.1832897416390768,
-      "trust": 1.0
-    },
-    {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.14257846537066163,
+      "score": 0.3442491030371766,
       "trust": 0.9215572392941823
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.1909483457449537,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.09737031116820594,
-      "trust": 0.8114192597350495
+      "score": 0.09737031116820592,
+      "trust": 0.8114192597350494
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09172653864835646,
-      "trust": 0.9172653864835646
+      "score": 0.09173825667009765,
+      "trust": 0.9173825667009764
     }
   ],
   "record": {
