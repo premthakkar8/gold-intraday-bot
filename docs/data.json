@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-04 12:02 UTC",
+  "updated": "2026-12-04 12:17 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3658.13,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
+  "price": 3650.29,
+  "stance": "Strategy: the BUY plan from 12:02 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3634.13,
-      "sl": 3629.13,
-      "tp1": 3645.61,
+      "entry_high": 3633.93,
+      "sl": 3628.93,
+      "tp1": 3645.91,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.65,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": true,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-04T07:08:31.930844+00:00",
-      "checked_at": "2026-12-04T12:02:50.102835+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3750.94,
-      "entry_high": 3754.35,
-      "sl": 3755.94,
-      "tp1": 3739.46,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.16,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-04T07:08:31.930844+00:00",
+      "checked_at": "2026-12-04T12:17:29.897475+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3751.14,
+      "entry_high": 3754.35,
+      "sl": 3756.14,
+      "tp1": 3739.16,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.13,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T01:16:06.436393+00:00",
-      "checked_at": "2026-12-04T12:02:50.102835+00:00"
+      "checked_at": "2026-12-04T12:17:29.897475+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3676.6397842186384,
-    "atr": 2.892857142857013,
+    "vwap": 3676.298601815228,
+    "atr": 3.2549999999998818,
     "day_low": 3630.72,
     "day_high": 3754.35,
-    "range_pos": 0.22170994095284546
+    "range_pos": 0.15829491223813108
   },
   "dxy": {
     "ok": true,
-    "last": 105.177001953125,
-    "pct": 0.05327171039930559,
+    "last": 105.17900085449219,
+    "pct": 0.05517323466696472,
     "state": "flat",
-    "corr": -0.18617878893284168
+    "corr": -0.22213798839563637
   },
   "oil": {
     "ok": true,
-    "last": 82.30999755859375,
-    "pct": -2.4763079733408713,
+    "last": 82.2300033569336,
+    "pct": -2.571087831414248,
     "state": "down",
-    "corr": 0.1148300017347151
+    "corr": 0.12604996066756555
   },
   "news": {
-    "usd": 0.6632837960469476,
-    "oil": 1.0,
+    "usd": 0.4356281658104778,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report - WSJ",
       "US Treasury Yields Rise on Stronger Economic Data - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
-      "Strong U.S. Jobs and Economy Make Federal Reserve Rate Hike Likely - \ub9e4\uc77c\uacbd\uc81c"
+      "U.S. dollar hits 21-month high as traders expect Fed rate hike - Ticker News"
     ],
     "oil_headlines": [
-      "Renewed Strait of Hormuz attacks put Brent crude oil at center of geopolitical supply concerns - Traders Union"
+      "WTI Crude Falls 1.8% Intraday as Brent Drops 2% on Dec. 4 - www.tokenpost.com"
     ]
   },
   "events": [
@@ -121,34 +121,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.6471866556801458,
-      "trust": 0.9999415278932637
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5447194368234849,
-      "trust": 0.6983582523378011
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.39305056916892045,
-      "trust": 0.9690595886807702
+      "score": 0.40178635180085887,
+      "trust": 0.7174756282158193
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.15618365826473316,
-      "trust": 0.7629041019972417
+      "score": 0.12619972531975712,
+      "trust": 0.8476950127774581
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.12306992629992695,
+      "trust": 1.025582719166058
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09768710341806647,
+      "trust": 0.9768710341806647
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.060335481858905166,
-      "trust": 0.6033548185890516
+      "score": 0.05663484973983182,
+      "trust": 0.5663484973983182
     }
   ],
   "record": {
