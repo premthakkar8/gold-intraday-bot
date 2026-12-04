@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-04 04:41 UTC",
+  "updated": "2026-12-04 04:56 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3684.98,
-  "stance": "Strategy: BUY is the trade (Fade the session range, confidence 68%).",
+  "price": 3675.82,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.15). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3682.63,
-      "entry_high": 3685.62,
-      "sl": 3680.62,
-      "tp1": 3698.15,
+      "entry_low": 3675.1,
+      "entry_high": 3678.17,
+      "sl": 3673.17,
+      "tp1": 3690.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.68,
+      "score": 0.0,
       "style": "range_fade",
       "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.68 (Fade the session range), price below VWAP.",
-      "created_at": "2026-12-04T04:41:35.168689+00:00",
-      "checked_at": "2026-12-04T04:41:35.168689+00:00"
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-04T04:56:14.821782+00:00",
+      "checked_at": "2026-12-04T04:56:14.821782+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3751.36,
+      "entry_low": 3751.28,
       "entry_high": 3754.35,
-      "sl": 3756.36,
-      "tp1": 3738.83,
+      "sl": 3756.28,
+      "tp1": 3738.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.15,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T01:16:06.436393+00:00",
-      "checked_at": "2026-12-04T04:41:35.168689+00:00"
+      "checked_at": "2026-12-04T04:56:14.821782+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3717.580316742806,
-    "atr": 3.659285714285683,
-    "day_low": 3682.63,
+    "vwap": 3716.0142101224037,
+    "atr": 3.5142857142857014,
+    "day_low": 3675.1,
     "day_high": 3754.35,
-    "range_pos": 0.03276631344115889
+    "range_pos": 0.0090851735015805
   },
   "dxy": {
     "ok": true,
-    "last": 105.10199737548828,
-    "pct": -0.018078995995186677,
+    "last": 105.08399963378906,
+    "pct": -0.035199972130331346,
     "state": "flat",
-    "corr": 0.2267043849812358
+    "corr": 0.02258070653426794
   },
   "oil": {
     "ok": true,
-    "last": 83.58000183105469,
-    "pct": -0.9715636018949463,
+    "last": 83.55999755859375,
+    "pct": -0.9952653460884031,
     "state": "down",
-    "corr": 0.3686277632700721
+    "corr": 0.36877254864932985
   },
   "news": {
-    "usd": 0.8759609625146715,
-    "oil": -0.49999999999999994,
-    "shock": false,
+    "usd": 1.0,
+    "oil": -0.33333333333333337,
+    "shock": true,
     "usd_headlines": [
       "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
-      "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
-      "Dollar Climbs on Fed Rate Hike Expectations, Safe-Haven Boost - GV Wire"
+      "Gold rises with Federal Reserve rate hike expectations amid strong US economic data and Dollar strength - Traders Union",
+      "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory"
     ],
     "oil_headlines": [
       "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com",
-      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper"
+      "Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper",
+      "IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8% - Inshorts"
     ]
   },
   "events": [
@@ -123,41 +123,41 @@
   ],
   "scorecard": [
     {
-      "style": "Fade the session range",
-      "bias": "long",
-      "score": 0.6820964045794521,
-      "trust": 0.9066151114355228
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.2718459627848111,
-      "trust": 0.8495186337025347
+      "score": 0.47148405937282845,
+      "trust": 0.7143697869285279
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20669824362898603,
-      "trust": 0.6600487122121279
+      "score": 0.15462492554263893,
+      "trust": 0.5766896989935251
     },
     {
       "style": "Trade the oil shock",
-      "bias": "short",
-      "score": 0.1699559748302738,
-      "trust": 0.9355625879870738
+      "bias": "flat",
+      "score": 0.12405252894073818,
+      "trust": 1.0337710745061515
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09677169486693615,
-      "trust": 0.9677169486693614
+      "score": 0.08315973429187591,
+      "trust": 0.8315973429187591
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.07600363542806848,
+      "trust": 0.7600363542806847
     }
   ],
   "record": {
-    "graded": 367,
+    "graded": 368,
     "wins": 89,
-    "losses": 201,
+    "losses": 202,
     "scratches": 77,
-    "avg_r": -0.21476359983940485
+    "avg_r": -0.21689739440505865
   }
 }
