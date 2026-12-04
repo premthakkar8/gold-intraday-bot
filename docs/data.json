@@ -1,86 +1,85 @@
 {
-  "updated": "2026-12-04 09:20 UTC",
+  "updated": "2026-12-04 09:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3635.67,
+  "price": 3638.75,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3630.72,
-      "entry_high": 3633.31,
-      "sl": 3628.31,
-      "tp1": 3646.84,
+      "entry_high": 3633.49,
+      "sl": 3628.49,
+      "tp1": 3646.57,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-04T07:08:31.930844+00:00",
+      "checked_at": "2026-12-04T09:35:39.766661+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3751.58,
+      "entry_high": 3754.35,
+      "sl": 3756.58,
+      "tp1": 3738.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.28,
-      "style": "range_fade",
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-04T07:08:31.930844+00:00",
-      "checked_at": "2026-12-04T09:20:59.883949+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3751.76,
-      "entry_high": 3754.35,
-      "sl": 3756.76,
-      "tp1": 3738.23,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.22,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-04T01:16:06.436393+00:00",
-      "checked_at": "2026-12-04T09:20:59.883949+00:00"
+      "checked_at": "2026-12-04T09:35:39.766661+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3683.499996696621,
-    "atr": 4.38857142857153,
+    "vwap": 3682.506525756147,
+    "atr": 4.061428571428613,
     "day_low": 3630.72,
     "day_high": 3754.35,
-    "range_pos": 0.04003882552778669
+    "range_pos": 0.064951872522852
   },
   "dxy": {
     "ok": true,
-    "last": 105.21399688720703,
-    "pct": 0.08846442480342448,
+    "last": 105.22799682617188,
+    "pct": 0.10178235240325087,
     "state": "up",
-    "corr": -0.22949313341657593
+    "corr": -0.21681077819752392
   },
   "oil": {
     "ok": true,
-    "last": 83.04000091552734,
-    "pct": -1.6113751016160305,
+    "last": 82.81999969482422,
+    "pct": -1.8720400503431556,
     "state": "down",
-    "corr": -0.0660845075183582
+    "corr": -0.05763433253046056
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.0,
-    "shock": false,
+    "oil": -1.0,
+    "shock": true,
     "usd_headlines": [
       "U.S. dollar at 21-month high on Fed rate hike bets - Ticker News",
       "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
       "US dollar index climbs to 21-month high as rate hike expectations strengthen - The Jerusalem Post"
     ],
     "oil_headlines": [
-      "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive",
-      "Renewed Strait of Hormuz attacks put Brent crude oil at center of geopolitical supply concerns - Traders Union"
+      "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks - investingLive"
     ]
   },
   "events": [
@@ -122,34 +121,34 @@
   ],
   "scorecard": [
     {
-      "style": "Fade the session range",
-      "bias": "long",
-      "score": 0.2844856540291767,
-      "trust": 0.6936722828302329
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.5178518382047282,
+      "trust": 0.9247354253655861
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.27805809789814934,
+      "trust": 0.9215572392941823
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22393658998957688,
-      "trust": 0.9380155376932663
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.1719823313889253,
-      "trust": 0.7817378699496604
+      "score": 0.18428305371613452,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11143327006171566,
-      "trust": 0.9286105838476305
+      "score": 0.09737031116820592,
+      "trust": 0.8114192597350494
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09171489143419638,
+      "trust": 0.9171489143419638
     }
   ],
   "record": {
