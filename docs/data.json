@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-04 20:51 UTC",
+  "updated": "2026-12-06 23:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3786.31,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
+  "price": 3812.48,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.14). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3630.72,
-      "entry_high": 3632.91,
-      "sl": 3627.91,
-      "tp1": 3647.44,
+      "entry_low": 3748.71,
+      "entry_high": 3749.29,
+      "sl": 3744.29,
+      "tp1": 3767.84,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
-      "style": "dollar_lead",
-      "favored": false,
+      "score": 0.14,
+      "style": "trend_align",
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-04T15:42:43.081552+00:00",
-      "checked_at": "2026-12-04T20:51:18.364144+00:00"
+      "status": "far",
+      "reason": "Price is 63.19 away from the entry (7.9 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-06T23:51:38.056845+00:00",
+      "checked_at": "2026-12-06T23:51:38.056845+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3787.37,
-      "entry_high": 3789.56,
-      "sl": 3792.37,
-      "tp1": 3772.84,
+      "entry_low": 3811.93,
+      "entry_high": 3812.51,
+      "sl": 3816.93,
+      "tp1": 3793.38,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T19:22:51.008489+00:00",
-      "checked_at": "2026-12-04T20:51:18.364144+00:00"
+      "created_at": "2026-12-06T23:51:38.056845+00:00",
+      "checked_at": "2026-12-06T23:51:38.056845+00:00"
     }
   ],
   "active": [
@@ -69,42 +69,42 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
-    "session": "newyork",
-    "vwap": 3704.387441929958,
-    "atr": 5.112142857142804,
-    "day_low": 3630.72,
-    "day_high": 3789.56,
-    "range_pos": 0.9795391589020398
+    "session": "late",
+    "vwap": 3776.984829982761,
+    "atr": 8.034285714285813,
+    "day_low": 3748.71,
+    "day_high": 3812.51,
+    "range_pos": 0.9995297805642602
   },
   "dxy": {
     "ok": true,
-    "last": 104.9020004272461,
-    "pct": -0.20833303092807448,
-    "state": "down",
-    "corr": -0.3344499114896471
+    "last": 104.97100067138672,
+    "pct": 0.024775812700090313,
+    "state": "flat",
+    "corr": -0.505447173497841
   },
   "oil": {
     "ok": true,
-    "last": 83.16999816894531,
-    "pct": -1.4573499226258277,
-    "state": "down",
-    "corr": -0.07888130450933745
+    "last": 83.04000091552734,
+    "pct": 0.16887742710684253,
+    "state": "flat",
+    "corr": -0.3373831251099445
   },
   "news": {
-    "usd": -0.3470873308042497,
-    "oil": -0.5340680472024772,
+    "usd": -0.3136956394289877,
+    "oil": 0.26974650932740557,
     "shock": true,
     "usd_headlines": [
-      "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - WSJ",
-      "US Dollar Weakens Against The Loonie on Lower US Nonfarm Payrolls Report as Treasury Yields Fall - marketscreener.com",
-      "Fed rate hike seen next week, with two on tap in 2027 - Reuters"
+      "US Treasury yields fall as tech stocks tumble - Business Recorder",
+      "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
+      "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike - JournalArta"
     ],
     "oil_headlines": [
-      "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - FXStreet",
-      "Grain Markets Under Pressure as Dollar Rises and Crude Oil Falls - AgroLatam",
-      "Sensex falls 493 points, Nifty declines for sixth straight day as crude oil rises to USD 91/barrel - DD News"
+      "Petrol Diesel Price Today, 6 December 2026: Crude Oil Falls Nearly 20%, Will Fuel Rates Become Cheaper in India? - theopenpress.in",
+      "Five oil tankers catch fire in Strait of Hormuz - Tabnak",
+      "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com"
     ]
   },
   "events": [],
@@ -112,39 +112,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39878032467809393,
-      "trust": 0.7121077226394534
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.20391182180845077,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.11474209445604797,
-      "trust": 0.9561841204670665
+      "score": 0.27221815146918105,
+      "trust": 0.4861038419092518
     },
     {
       "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.13596415557627797,
+      "trust": 0.9946595214173856
+    },
+    {
+      "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.10201766252458565,
+      "trust": 0.8501471877048804
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09603052872652844,
+      "trust": 0.9603052872652843
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07944950697016254,
+      "trust": 0.9931188371270318
     }
   ],
   "record": {
-    "graded": 384,
-    "wins": 94,
+    "graded": 385,
+    "wins": 95,
     "losses": 213,
     "scratches": 77,
-    "avg_r": -0.21567250297151452
+    "avg_r": -0.2125149120547054
   }
 }
