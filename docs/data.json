@@ -1,48 +1,87 @@
 {
-  "updated": "2026-12-07 02:17 UTC",
+  "updated": "2026-12-07 02:32 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3769.18,
-  "stance": "Strategy: wait. A setup cleared the bar, but it does not fit the risk limit. Take an entry only if price reaches it.",
-  "setups": [],
+  "price": 3769.46,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3754.63,
+      "entry_high": 3755.17,
+      "sl": 3750.17,
+      "tp1": 3773.83,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.58,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.58 (Trade the oil shock), price below VWAP.",
+      "created_at": "2026-12-07T02:32:18.002476+00:00",
+      "checked_at": "2026-12-07T02:32:18.002476+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3822.65,
+      "entry_high": 3823.19,
+      "sl": 3827.65,
+      "tp1": 3803.99,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 53.19 away from the entry (6.6 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-07T02:32:18.002476+00:00",
+      "checked_at": "2026-12-07T02:32:18.002476+00:00"
+    }
+  ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3787.7265314714314,
-    "atr": 11.157142857142942,
+    "vwap": 3786.1607857417334,
+    "atr": 8.11571428571431,
     "day_low": 3754.63,
     "day_high": 3823.19,
-    "range_pos": 0.21222287047840926
+    "range_pos": 0.2163068844807459
   },
   "dxy": {
     "ok": true,
-    "last": 105.00199890136719,
-    "pct": 0.010478600256660305,
+    "last": 105.02899932861328,
+    "pct": 0.03619549783524618,
     "state": "flat",
-    "corr": -0.17372945619701624
+    "corr": -0.17259546280942578
   },
   "oil": {
     "ok": true,
-    "last": 84.01000213623047,
-    "pct": 1.2168700436511672,
+    "last": 84.16000366210938,
+    "pct": 1.397594773625753,
     "state": "up",
-    "corr": -0.12500639485934098
+    "corr": -0.1373143746576194
   },
   "news": {
-    "usd": -0.3998045446250743,
-    "oil": 0.03714440194023243,
+    "usd": -0.32459941512551116,
+    "oil": 0.04105943997661415,
     "shock": true,
     "usd_headlines": [
+      "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
       "Donald Trump urges Federal Reserve to deliver \u2018giant\u2019 rate cut - JournalArta",
-      "Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
-      "US President Donald Trump demands Fed make \u2018giant\u2019 rate cut ahead of expected hike - FXStreet"
+      "U.S. rate hike fear hits gold, silver prices - The Hindu"
     ],
     "oil_headlines": [
       "Petrol Diesel Price Today, 6 December 2026: Crude Oil Falls Nearly 20%, Will Fuel Rates Become Cheaper in India? - theopenpress.in",
-      "Five oil tankers catch fire in Strait of Hormuz - Tabnak",
-      "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com"
+      "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com",
+      "Five oil tankers catch fire in Strait of Hormuz - Tabnak"
     ]
   },
   "events": [],
@@ -50,32 +89,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5099975782683395,
-      "trust": 0.9906142629204931
+      "score": 0.5802720857963581,
+      "trust": 1.0550401559933784
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3510619062116636,
-      "trust": 0.6268962610922564
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.2433942629011852,
-      "trust": 0.709190742719071
+      "score": 0.3730286670342374,
+      "trust": 0.6661226197039953
     },
     {
       "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.19451504136837935,
-      "trust": 0.8087651015655234
+      "bias": "flat",
+      "score": 0.08925724419338713,
+      "trust": 0.7438103682782261
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.08713187678960997,
+      "trust": 0.8713187678960996
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07239227328290132,
-      "trust": 0.7239227328290132
+      "score": 0.07451936425378757,
+      "trust": 0.7451936425378756
     }
   ],
   "record": {
