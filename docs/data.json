@@ -1,100 +1,38 @@
 {
-  "updated": "2026-12-06 23:51 UTC",
+  "updated": "2026-12-07 00:06 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3812.48,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.14). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3748.71,
-      "entry_high": 3749.29,
-      "sl": 3744.29,
-      "tp1": 3767.84,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.14,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 63.19 away from the entry (7.9 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-06T23:51:38.056845+00:00",
-      "checked_at": "2026-12-06T23:51:38.056845+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3811.93,
-      "entry_high": 3812.51,
-      "sl": 3816.93,
-      "tp1": 3793.38,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-06T23:51:38.056845+00:00",
-      "checked_at": "2026-12-06T23:51:38.056845+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3785.56,
-      "entry_high": 3787.8,
-      "sl": 3790.56,
-      "tp1": 3771.16,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-04T19:22:51.008489+00:00",
-      "checked_at": "2026-12-04T19:23:54.409095+00:00",
-      "entry": 3785.56,
-      "entered_at": "2026-12-04T19:23:54.409095+00:00",
-      "closed": null
-    }
-  ],
+  "price": 3816.24,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
+  "setups": [],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
-    "session": "late",
-    "vwap": 3776.984829982761,
-    "atr": 8.034285714285813,
-    "day_low": 3748.71,
-    "day_high": 3812.51,
-    "range_pos": 0.9995297805642602
+    "session": "asia",
+    "vwap": 3779.608896130654,
+    "atr": 9.096428571428598,
+    "day_low": 3749.86,
+    "day_high": 3819.22,
+    "range_pos": 0.9570357554786616
   },
   "dxy": {
     "ok": true,
-    "last": 104.97100067138672,
-    "pct": 0.024775812700090313,
+    "last": 104.98799896240234,
+    "pct": 0.04097314565073621,
     "state": "flat",
-    "corr": -0.505447173497841
+    "corr": -0.39895554350279583
   },
   "oil": {
     "ok": true,
-    "last": 83.04000091552734,
-    "pct": 0.16887742710684253,
+    "last": 83.06999969482422,
+    "pct": 0.20506413246837416,
     "state": "flat",
-    "corr": -0.3373831251099445
+    "corr": -0.33727521586431886
   },
   "news": {
-    "usd": -0.3136956394289877,
-    "oil": 0.26974650932740557,
+    "usd": -0.3434213889453717,
+    "oil": 0.26871745433277344,
     "shock": true,
     "usd_headlines": [
       "US Treasury yields fall as tech stocks tumble - Business Recorder",
@@ -112,32 +50,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.27221815146918105,
-      "trust": 0.4861038419092518
+      "score": 0.3615439788411177,
+      "trust": 0.6456142479305673
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.13596415557627797,
-      "trust": 0.9946595214173856
+      "score": 0.2870522183236499,
+      "trust": 0.8363992375397723
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.10201766252458565,
-      "trust": 0.8501471877048804
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09603052872652844,
-      "trust": 0.9603052872652843
+      "score": 0.0910908695184666,
+      "trust": 0.759090579320555
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07944950697016254,
-      "trust": 0.9931188371270318
+      "score": 0.07982394967679342,
+      "trust": 0.9977993709599178
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0790379479213455,
+      "trust": 0.7903794792134549
     }
   ],
   "record": {
