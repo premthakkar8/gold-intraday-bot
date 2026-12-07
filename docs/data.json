@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-07 00:50 UTC",
+  "updated": "2026-12-07 01:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3807.49,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.10). Take an entry only if price reaches it.",
+  "price": 3796.22,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3755.16,
-      "entry_high": 3756.81,
-      "sl": 3751.81,
-      "tp1": 3772.69,
+      "entry_low": 3786.98,
+      "entry_high": 3787.81,
+      "sl": 3782.81,
+      "tp1": 3805.74,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.1,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 50.68 away from the entry (8.3 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-07T00:20:55.524411+00:00",
-      "checked_at": "2026-12-07T00:50:03.770746+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.20. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-07T01:04:41.198404+00:00",
+      "checked_at": "2026-12-07T01:04:41.198404+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3821.54,
+      "entry_low": 3822.36,
       "entry_high": 3823.19,
-      "sl": 3826.54,
-      "tp1": 3805.66,
-      "tp2": null,
-      "rr": 4.0,
+      "sl": 3827.36,
+      "tp1": 3811.57,
+      "tp2": 3804.43,
+      "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -40,66 +40,43 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-07T00:20:55.524411+00:00",
-      "checked_at": "2026-12-07T00:50:03.770746+00:00"
+      "checked_at": "2026-12-07T01:04:41.198404+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3818.75,
-      "entry_high": 3819.81,
-      "sl": 3823.75,
-      "tp1": 3801.4,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-07T00:20:55.524411+00:00",
-      "checked_at": "2026-12-07T00:21:59.546682+00:00",
-      "entry": 3818.75,
-      "entered_at": "2026-12-07T00:21:59.546682+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3786.081029745508,
-    "atr": 6.0978571428572,
-    "day_low": 3755.16,
+    "vwap": 3811.565714897872,
+    "atr": 7.584285714285735,
+    "day_low": 3786.98,
     "day_high": 3823.19,
-    "range_pos": 0.7692194620020546
+    "range_pos": 0.2551781275890575
   },
   "dxy": {
     "ok": true,
-    "last": 104.94200134277344,
-    "pct": -0.04666683137882974,
+    "last": 104.96399688720703,
+    "pct": -0.02571689757858587,
     "state": "flat",
-    "corr": -0.3132821323877266
+    "corr": -0.29302841017483255
   },
   "oil": {
     "ok": true,
-    "last": 83.08000183105469,
-    "pct": 0.09638774825865963,
-    "state": "flat",
-    "corr": -0.06909528367192551
+    "last": 83.3499984741211,
+    "pct": 0.42168490857963103,
+    "state": "up",
+    "corr": 0.010962249752067254
   },
   "news": {
-    "usd": -0.36657485064909373,
-    "oil": 0.26543458891230587,
+    "usd": -0.384131222033305,
+    "oil": 0.2642623006919266,
     "shock": true,
     "usd_headlines": [
+      "Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
       "US President Donald Trump demands Fed make \u2018giant\u2019 rate cut ahead of expected hike - FXStreet",
-      "US Treasury yields fall as tech stocks tumble - Business Recorder",
-      "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera"
+      "US Treasury yields fall as tech stocks tumble - Business Recorder"
     ],
     "oil_headlines": [
       "Petrol Diesel Price Today, 6 December 2026: Crude Oil Falls Nearly 20%, Will Fuel Rates Become Cheaper in India? - theopenpress.in",
@@ -112,32 +89,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3599979140000894,
-      "trust": 0.6428534178573024
+      "score": 0.3730286670342374,
+      "trust": 0.6661226197039953
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.0969078371768799,
-      "trust": 0.6752312890088445
+      "score": 0.19592946839794523,
+      "trust": 0.7416403775035594
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0855160885452392,
-      "trust": 0.855160885452392
+      "score": 0.08702288054153329,
+      "trust": 0.8702288054153329
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07424214094395389,
-      "trust": 0.9280267617994236
+      "score": 0.08440321247947027,
+      "trust": 1.0550401559933784
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0704563376563042,
-      "trust": 0.7045633765630419
+      "score": 0.07451936425378757,
+      "trust": 0.7451936425378756
     }
   ],
   "record": {
