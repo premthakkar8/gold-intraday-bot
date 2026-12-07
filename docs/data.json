@@ -1,82 +1,43 @@
 {
-  "updated": "2026-12-07 01:04 UTC",
+  "updated": "2026-12-07 01:19 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3796.22,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3786.98,
-      "entry_high": 3787.81,
-      "sl": 3782.81,
-      "tp1": 3805.74,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.2,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.20. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-07T01:04:41.198404+00:00",
-      "checked_at": "2026-12-07T01:04:41.198404+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3822.36,
-      "entry_high": 3823.19,
-      "sl": 3827.36,
-      "tp1": 3811.57,
-      "tp2": 3804.43,
-      "rr": 2.4,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-07T00:20:55.524411+00:00",
-      "checked_at": "2026-12-07T01:04:41.198404+00:00"
-    }
-  ],
+  "price": 3771.68,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.17). Take an entry only if price reaches it.",
+  "setups": [],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3811.565714897872,
-    "atr": 7.584285714285735,
-    "day_low": 3786.98,
+    "vwap": 3803.7807814097882,
+    "atr": 9.839285714285747,
+    "day_low": 3757.25,
     "day_high": 3823.19,
-    "range_pos": 0.2551781275890575
+    "range_pos": 0.2188353048225633
   },
   "dxy": {
     "ok": true,
-    "last": 104.96399688720703,
-    "pct": -0.02571689757858587,
-    "state": "flat",
-    "corr": -0.29302841017483255
+    "last": 104.9000015258789,
+    "pct": -0.08667008686628812,
+    "state": "down",
+    "corr": -0.22539751043703882
   },
   "oil": {
     "ok": true,
-    "last": 83.3499984741211,
-    "pct": 0.42168490857963103,
-    "state": "up",
-    "corr": 0.010962249752067254
+    "last": 83.26000213623047,
+    "pct": 0.31325558581984186,
+    "state": "flat",
+    "corr": -0.04239448347996631
   },
   "news": {
-    "usd": -0.384131222033305,
-    "oil": 0.2642623006919266,
+    "usd": -0.39449015311388635,
+    "oil": 0.263132786017149,
     "shock": true,
     "usd_headlines": [
+      "Trump turns up heat on Fed, demands \u2018giant\u2019 rate cut as inflation refuses to cool - The Economic Times",
       "Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
-      "US President Donald Trump demands Fed make \u2018giant\u2019 rate cut ahead of expected hike - FXStreet",
-      "US Treasury yields fall as tech stocks tumble - Business Recorder"
+      "US President Donald Trump demands Fed make \u2018giant\u2019 rate cut ahead of expected hike - FXStreet"
     ],
     "oil_headlines": [
       "Petrol Diesel Price Today, 6 December 2026: Crude Oil Falls Nearly 20%, Will Fuel Rates Become Cheaper in India? - theopenpress.in",
@@ -89,32 +50,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3730286670342374,
-      "trust": 0.6661226197039953
+      "score": 0.36036660091186284,
+      "trust": 0.6435117873426122
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.19592946839794523,
-      "trust": 0.7416403775035594
+      "score": 0.16607236125949124,
+      "trust": 0.7160912078087829
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08702288054153329,
-      "trust": 0.8702288054153329
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.08440321247947027,
-      "trust": 1.0550401559933784
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07451936425378757,
-      "trust": 0.7451936425378756
+      "score": 0.08050150839219537,
+      "trust": 0.8050150839219536
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.06454866217558672,
+      "trust": 0.8068582771948339
     }
   ],
   "record": {
