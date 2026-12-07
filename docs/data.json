@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-07 08:52 UTC",
+  "updated": "2026-12-07 09:07 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3794.56,
+  "price": 3791.16,
   "stance": "Strategy: the BUY plan from 08:23 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3753.2,
-      "entry_high": 3755.13,
-      "sl": 3750.13,
-      "tp1": 3770.31,
+      "entry_high": 3754.81,
+      "sl": 3749.81,
+      "tp1": 3770.79,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.63,
+      "score": 0.55,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-07T02:32:18.002476+00:00",
-      "checked_at": "2026-12-07T08:52:55.015273+00:00"
+      "checked_at": "2026-12-07T09:07:33.153722+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3821.26,
+      "entry_low": 3821.58,
       "entry_high": 3823.19,
-      "sl": 3826.26,
-      "tp1": 3806.08,
+      "sl": 3826.58,
+      "tp1": 3805.6,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-07T02:32:18.002476+00:00",
-      "checked_at": "2026-12-07T08:52:55.015273+00:00"
+      "checked_at": "2026-12-07T09:07:33.153722+00:00"
     }
   ],
   "active": [],
@@ -49,36 +49,37 @@
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3775.735526883276,
-    "atr": 5.590000000000048,
+    "vwap": 3776.13633117071,
+    "atr": 6.16571428571433,
     "day_low": 3753.2,
     "day_high": 3823.19,
-    "range_pos": 0.5909415630804399
+    "range_pos": 0.5423631947421047
   },
   "dxy": {
     "ok": true,
-    "last": 104.6969985961914,
-    "pct": -0.2800227884122086,
+    "last": 104.72899627685547,
+    "pct": -0.24954619376835754,
     "state": "down",
-    "corr": -0.412428725342297
+    "corr": -0.36489498194146053
   },
   "oil": {
     "ok": true,
-    "last": 84.66999816894531,
-    "pct": 2.0120459866810996,
+    "last": 84.72000122070312,
+    "pct": 2.0599916160299814,
     "state": "up",
-    "corr": -0.010440757382916185
+    "corr": -0.0025434740436769726
   },
   "news": {
-    "usd": -0.20586995466850674,
-    "oil": 1.0,
+    "usd": -0.21575604589195377,
+    "oil": 0.22639066727523358,
     "shock": true,
     "usd_headlines": [
+      "Trump steps up pressure on US Federal Reserve for sharp rate cuts - \u8054\u5408\u65e9\u62a5",
       "US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes - The Business Times",
-      "Dollar weakens against dong - VnExpress International",
-      "A Federal Reserve rate hike this week is all but certain, with more than 40% of economists even urging an aggressive 50-basis-point increase. - \u5bcc\u9014\u725b\u725b"
+      "Dollar weakens against dong - VnExpress International"
     ],
     "oil_headlines": [
+      "Crude Oil Falls For Third Straight Day, Why Prices Are Sliding Despite Gulf Tanker Attacks - Free Press Journal",
       "Crude Oil Declines As Rising US Crude And Fuel Stocks Ease Supply Disruption Fears By Kedia Advisory - Investing.com India",
       "Crude Oil Rises After Holding Above Key Support \u2013 Analysis \u201307-12-2026 - Economies.com"
     ]
@@ -88,7 +89,7 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.63,
+      "score": 0.55,
       "trust": 1.0
     },
     {
@@ -100,13 +101,13 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.3970756791450263,
-      "trust": 0.9041605587477854
+      "score": 0.36061692101456777,
+      "trust": 0.9042954994793276
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.18400000000000002,
+      "score": 0.29299856769734106,
       "trust": 1.0
     },
     {
