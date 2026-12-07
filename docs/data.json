@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-07 00:20 UTC",
+  "updated": "2026-12-07 00:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3818.3,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
+  "price": 3818.51,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.07). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3755.16,
-      "entry_high": 3756.22,
-      "sl": 3751.22,
-      "tp1": 3773.57,
+      "entry_high": 3756.56,
+      "sl": 3751.56,
+      "tp1": 3773.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.29,
+      "score": 0.07,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 62.08 away from the entry (8.7 ATR). Unlikely to fill soon.",
+      "reason": "Price is 61.95 away from the entry (9.5 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-07T00:20:55.524411+00:00",
-      "checked_at": "2026-12-07T00:20:55.524411+00:00"
+      "checked_at": "2026-12-07T00:35:30.224774+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3821.79,
+      "entry_high": 3823.19,
+      "sl": 3826.79,
+      "tp1": 3805.3,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-07T00:20:55.524411+00:00",
+      "checked_at": "2026-12-07T00:35:30.224774+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3818.75,
@@ -40,38 +61,40 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-07T00:20:55.524411+00:00",
-      "checked_at": "2026-12-07T00:20:55.524411+00:00"
+      "checked_at": "2026-12-07T00:21:59.546682+00:00",
+      "entry": 3818.75,
+      "entered_at": "2026-12-07T00:21:59.546682+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3781.9325967224736,
-    "atr": 7.16428571428576,
+    "vwap": 3784.1841488601194,
+    "atr": 6.538571428571491,
     "day_low": 3755.16,
-    "day_high": 3819.81,
-    "range_pos": 0.9766434648105219
+    "day_high": 3823.19,
+    "range_pos": 0.9312068205203613
   },
   "dxy": {
     "ok": true,
-    "last": 104.97200012207031,
-    "pct": -0.018094115561084718,
+    "last": 104.96700286865234,
+    "pct": -0.022853812626349973,
     "state": "flat",
-    "corr": -0.4012440841730424
+    "corr": -0.39298214815162397
   },
   "oil": {
     "ok": true,
-    "last": 83.1500015258789,
-    "pct": 0.18072472997458586,
+    "last": 83.0999984741211,
+    "pct": 0.12048008930252259,
     "state": "flat",
-    "corr": -0.1748430198214667
+    "corr": -0.1392788750176246
   },
   "news": {
-    "usd": -0.33131690119449986,
-    "oil": 0.26765558608956386,
+    "usd": -0.3304772234936771,
+    "oil": 0.26656281885155586,
     "shock": true,
     "usd_headlines": [
       "US President Donald Trump demands Fed make \u2018giant\u2019 rate cut ahead of expected hike - FXStreet",
@@ -93,28 +116,28 @@
       "trust": 0.6456142479305673
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.2871312891133801,
-      "trust": 0.8366296302837414
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.09113158114961821,
-      "trust": 0.7594298429134851
+      "score": 0.09117206849442386,
+      "trust": 0.7597672374535321
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07982419760178125,
-      "trust": 0.9978024700222655
+      "score": 0.07982444416091396,
+      "trust": 0.9978055520114244
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
       "score": 0.0790379479213455,
       "trust": 0.7903794792134549
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.07180248107263368,
+      "trust": 0.8368587537602992
     }
   ],
   "record": {
