@@ -1,43 +1,82 @@
 {
-  "updated": "2026-12-07 00:06 UTC",
+  "updated": "2026-12-07 00:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3816.24,
+  "price": 3818.3,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
-  "setups": [],
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3755.16,
+      "entry_high": 3756.22,
+      "sl": 3751.22,
+      "tp1": 3773.57,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.29,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 62.08 away from the entry (8.7 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-07T00:20:55.524411+00:00",
+      "checked_at": "2026-12-07T00:20:55.524411+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3818.75,
+      "entry_high": 3819.81,
+      "sl": 3823.75,
+      "tp1": 3801.4,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-07T00:20:55.524411+00:00",
+      "checked_at": "2026-12-07T00:20:55.524411+00:00"
+    }
+  ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3779.608896130654,
-    "atr": 9.096428571428598,
-    "day_low": 3749.86,
-    "day_high": 3819.22,
-    "range_pos": 0.9570357554786616
+    "vwap": 3781.9325967224736,
+    "atr": 7.16428571428576,
+    "day_low": 3755.16,
+    "day_high": 3819.81,
+    "range_pos": 0.9766434648105219
   },
   "dxy": {
     "ok": true,
-    "last": 104.98799896240234,
-    "pct": 0.04097314565073621,
+    "last": 104.97200012207031,
+    "pct": -0.018094115561084718,
     "state": "flat",
-    "corr": -0.39895554350279583
+    "corr": -0.4012440841730424
   },
   "oil": {
     "ok": true,
-    "last": 83.06999969482422,
-    "pct": 0.20506413246837416,
+    "last": 83.1500015258789,
+    "pct": 0.18072472997458586,
     "state": "flat",
-    "corr": -0.33727521586431886
+    "corr": -0.1748430198214667
   },
   "news": {
-    "usd": -0.3434213889453717,
-    "oil": 0.26871745433277344,
+    "usd": -0.33131690119449986,
+    "oil": 0.26765558608956386,
     "shock": true,
     "usd_headlines": [
+      "US President Donald Trump demands Fed make \u2018giant\u2019 rate cut ahead of expected hike - FXStreet",
       "US Treasury yields fall as tech stocks tumble - Business Recorder",
-      "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
-      "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike - JournalArta"
+      "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera"
     ],
     "oil_headlines": [
       "Petrol Diesel Price Today, 6 December 2026: Crude Oil Falls Nearly 20%, Will Fuel Rates Become Cheaper in India? - theopenpress.in",
@@ -56,20 +95,20 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.2870522183236499,
-      "trust": 0.8363992375397723
+      "score": 0.2871312891133801,
+      "trust": 0.8366296302837414
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.0910908695184666,
-      "trust": 0.759090579320555
+      "score": 0.09113158114961821,
+      "trust": 0.7594298429134851
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07982394967679342,
-      "trust": 0.9977993709599178
+      "score": 0.07982419760178125,
+      "trust": 0.9978024700222655
     },
     {
       "style": "Fade the session range",
