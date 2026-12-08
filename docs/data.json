@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-08 23:14 UTC",
+  "updated": "2026-12-08 23:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3752.71,
+  "price": 3756.22,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3751.16,
+      "entry_high": 3754.54,
+      "sl": 3749.54,
+      "tp1": 3766.1,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-08T23:14:00.935594+00:00",
+      "checked_at": "2026-12-08T23:28:41.988958+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3798.02,
+      "entry_high": 3801.4,
+      "sl": 3803.02,
+      "tp1": 3786.46,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.2,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-08T14:44:30.995864+00:00",
+      "checked_at": "2026-12-08T23:28:41.988958+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3752.2,
@@ -21,62 +61,45 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T23:14:00.935594+00:00",
-      "checked_at": "2026-12-08T23:14:00.935594+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3797.69,
-      "entry_high": 3801.4,
-      "sl": 3802.69,
-      "tp1": 3786.96,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.2,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T23:14:00.935594+00:00"
+      "checked_at": "2026-12-08T23:15:05.078480+00:00",
+      "entry": 3755.91,
+      "entered_at": "2026-12-08T23:15:05.078480+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3776.468688311083,
-    "atr": 2.354285714285782,
-    "day_low": 3752.2,
+    "vwap": 3776.3194386634455,
+    "atr": 2.9535714285714545,
+    "day_low": 3751.16,
     "day_high": 3801.4,
-    "range_pos": 0.010365853658540964
+    "range_pos": 0.10071656050955258
   },
   "dxy": {
     "ok": true,
-    "last": 104.75,
-    "pct": 0.09842310152044008,
+    "last": 104.75299835205078,
+    "pct": 0.10128830736470178,
     "state": "up",
-    "corr": -0.3507964996553964
+    "corr": -0.35398048888951134
   },
   "oil": {
     "ok": true,
     "last": 82.16000366210938,
-    "pct": 1.2071980207557498,
+    "pct": 1.219669231855209,
     "state": "up",
-    "corr": -0.20544118753833943
+    "corr": -0.15676320427701593
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.18857672029820072,
+    "oil": -0.19826157619727194,
     "shock": true,
     "usd_headlines": [
       "Dollar Index Hits Highest Since March 2025 on FOMC Rate Hike Expectations and AI Investment; Yen Weakens into Upper 160s - BigGo Finance",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury"
+      "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? - FOREX.com",
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News"
     ],
     "oil_headlines": [
       "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
@@ -124,7 +147,7 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.201845639551267,
+      "score": 0.20382491038220255,
       "trust": 1.0
     },
     {
@@ -142,8 +165,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09993865733920779,
-      "trust": 0.9993865733920778
+      "score": 0.09993874399540016,
+      "trust": 0.9993874399540016
     }
   ],
   "record": {
