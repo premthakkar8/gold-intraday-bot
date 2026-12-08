@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 10:05 UTC",
+  "updated": "2026-12-08 10:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3782.75,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "price": 3781.66,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3761.57,
-      "entry_high": 3764.31,
-      "sl": 3759.31,
-      "tp1": 3777.46,
+      "entry_high": 3764.49,
+      "sl": 3759.49,
+      "tp1": 3777.18,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T10:05:52.005090+00:00"
+      "checked_at": "2026-12-08T10:20:22.780353+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3790.64,
+      "entry_low": 3790.46,
       "entry_high": 3793.38,
-      "sl": 3795.64,
-      "tp1": 3779.88,
-      "tp2": 3777.49,
-      "rr": 3.3,
+      "sl": 3795.46,
+      "tp1": 3779.93,
+      "tp2": 3777.77,
+      "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
+      "score": 0.35,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T10:05:52.005090+00:00"
+      "checked_at": "2026-12-08T10:20:22.780353+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3779.8841715014405,
-    "atr": 4.10571428571432,
+    "vwap": 3779.931695439413,
+    "atr": 3.7735714285714885,
     "day_low": 3761.57,
     "day_high": 3793.38,
-    "range_pos": 0.6658283558629322
+    "range_pos": 0.6315624017604441
   },
   "dxy": {
     "ok": true,
-    "last": 104.83999633789062,
-    "pct": 0.1844230204489668,
+    "last": 104.81400299072266,
+    "pct": 0.1595839458652528,
     "state": "up",
-    "corr": -0.33289583464491806
+    "corr": -0.3479130514164696
   },
   "oil": {
     "ok": true,
-    "last": 81.94000244140625,
-    "pct": 0.9361938080480808,
+    "last": 81.73999786376953,
+    "pct": 0.7022295277595484,
     "state": "up",
-    "corr": -0.20952116044893787
+    "corr": -0.19667307063782558
   },
   "news": {
-    "usd": 0.7662254218216206,
-    "oil": -0.791092869171987,
+    "usd": 0.7797942345946275,
+    "oil": -0.8358153579104164,
     "shock": true,
     "usd_headlines": [
+      "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
       "104.50 in focus: United States Dollar Index trades steadily nearby ahead of expected Fed rate hike - www.tmgm.com",
-      "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches - www.tmgm.com"
+      "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
     ],
     "oil_headlines": [
+      "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed - Kotak Neo",
       "IndiGo, Asian Paints, HPCL gain as crude oil falls 4.6% - Inshorts",
-      "GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty; crude oil falls, Asian markets weak - Moneycontrol.com",
-      "Canadian Dollar weakens as crude oil drops on robust global supply | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
+      "GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty; crude oil falls, Asian markets weak - Moneycontrol.com"
     ]
   },
   "events": [
@@ -124,8 +124,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3711894420695482,
-      "trust": 0.9049969677728162
+      "score": 0.354974482093802,
+      "trust": 0.9051296100316258
     },
     {
       "style": "Trade the oil shock",
@@ -136,14 +136,14 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0918353237052282,
-      "trust": 0.918353237052282
+      "score": 0.09184672314249667,
+      "trust": 0.9184672314249667
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09038754221270287,
-      "trust": 0.9038754221270286
+      "score": 0.09040096302763612,
+      "trust": 0.9040096302763612
     }
   ],
   "record": {
