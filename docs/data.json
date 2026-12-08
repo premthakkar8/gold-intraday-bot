@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 15:57 UTC",
+  "updated": "2026-12-08 16:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3776.92,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
+  "price": 3774.72,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3757.12,
-      "entry_high": 3758.5,
-      "sl": 3753.5,
-      "tp1": 3775.05,
+      "entry_high": 3758.91,
+      "sl": 3753.91,
+      "tp1": 3774.43,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,60 +18,60 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T15:57:39.316289+00:00"
+      "checked_at": "2026-12-08T16:12:19.516775+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3800.02,
+      "entry_low": 3799.61,
       "entry_high": 3801.4,
-      "sl": 3805.02,
-      "tp1": 3783.47,
+      "sl": 3804.61,
+      "tp1": 3784.09,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.35,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.36 (Trade with the dollar), dollar firmer +0.15%, hawkish dollar news +0.79.",
+      "reason": "Score 0.35 (Trade with the dollar), hawkish dollar news +0.79.",
       "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T15:57:39.316289+00:00"
+      "checked_at": "2026-12-08T16:12:19.516775+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
-    "htf": "down",
+    "structure": "sideways",
+    "htf": "sideways",
     "session": "overlap",
-    "vwap": 3778.7452852894935,
-    "atr": 6.58142857142866,
+    "vwap": 3778.6697070738046,
+    "atr": 5.833571428571466,
     "day_low": 3757.12,
     "day_high": 3801.4,
-    "range_pos": 0.44715447154471755
+    "range_pos": 0.3974706413730765
   },
   "dxy": {
     "ok": true,
-    "last": 104.80799865722656,
-    "pct": 0.15384624357661678,
-    "state": "up",
-    "corr": -0.2693158257450485
+    "last": 104.68099975585938,
+    "pct": 0.03248691410185785,
+    "state": "flat",
+    "corr": -0.17360646937173635
   },
   "oil": {
     "ok": true,
-    "last": 81.6500015258789,
-    "pct": 0.5913556335612158,
-    "state": "up",
-    "corr": -0.21090636205620164
+    "last": 81.38999938964844,
+    "pct": 0.2710376070789353,
+    "state": "flat",
+    "corr": -0.1838016690541455
   },
   "news": {
-    "usd": 0.7878650456225949,
-    "oil": -1.0,
+    "usd": 0.7867678366245324,
+    "oil": -0.451889381769994,
     "shock": true,
     "usd_headlines": [
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
@@ -79,9 +79,9 @@
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Citizens' Voice"
     ],
     "oil_headlines": [
+      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ...",
       "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive",
-      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
-      "Crude oil falls for third straight session as resilient supply outweighs attacks on shipping - Seeking Alpha"
+      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media"
     ]
   },
   "events": [
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46314672285477826,
-      "trust": 0.8270477193835325
+      "score": 0.5531384916238778,
+      "trust": 0.8380886236725421
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3628334702254379,
-      "trust": 0.9880362092167381
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.25882705185574667,
-      "trust": 0.8102487190093857
+      "score": 0.3524386944181501,
+      "trust": 0.8213037329122178
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10705524326403533,
-      "trust": 0.8921270272002945
+      "score": 0.12597113970329427,
+      "trust": 1.0497594975274522
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09999673512972018,
+      "trust": 0.9999673512972018
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1015728013475744,
-      "trust": 1.015728013475744
+      "score": 0.06993890625938681,
+      "trust": 0.6993890625938681
     }
   ],
   "record": {
