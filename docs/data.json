@@ -1,127 +1,127 @@
 {
-  "updated": "2026-12-07 19:02 UTC",
+  "updated": "2026-12-08 06:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3760.83,
-  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
+  "price": 3780.23,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3747.47,
-      "entry_high": 3750.34,
-      "sl": 3745.34,
-      "tp1": 3763.17,
+      "entry_low": 3761.57,
+      "entry_high": 3763.67,
+      "sl": 3758.67,
+      "tp1": 3778.43,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.62,
-      "style": "oil_shock",
+      "score": 0.4,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.62 (Trade the oil shock), dollar softer -0.37%, oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-07T18:17:41.718232+00:00",
-      "checked_at": "2026-12-07T19:02:32.966817+00:00"
+      "reason": "Score 0.40 (Trade with the intraday trend).",
+      "created_at": "2026-12-08T06:11:43.218322+00:00",
+      "checked_at": "2026-12-08T06:11:43.218322+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3820.32,
-      "entry_high": 3823.19,
-      "sl": 3825.32,
-      "tp1": 3807.49,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3791.28,
+      "entry_high": 3793.38,
+      "sl": 3796.28,
+      "tp1": 3779.05,
+      "tp2": 3776.52,
+      "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.23,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-07T02:32:18.002476+00:00",
-      "checked_at": "2026-12-07T19:02:32.966817+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-08T06:11:43.218322+00:00",
+      "checked_at": "2026-12-08T06:11:43.218322+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
-    "htf": "down",
-    "session": "newyork",
-    "vwap": 3770.6703893598506,
-    "atr": 3.8799999999999466,
-    "day_low": 3747.47,
-    "day_high": 3823.19,
-    "range_pos": 0.17643951399894456
+    "htf": "sideways",
+    "session": "asia",
+    "vwap": 3779.0485175977515,
+    "atr": 5.280714285714274,
+    "day_low": 3761.57,
+    "day_high": 3793.38,
+    "range_pos": 0.586607984910402
   },
   "dxy": {
     "ok": true,
-    "last": 104.5989990234375,
-    "pct": -0.37336371788294487,
-    "state": "down",
-    "corr": -0.2647704393676263
+    "last": 104.73999786376953,
+    "pct": 0.08886512477278845,
+    "state": "up",
+    "corr": 0.0214556909191462
   },
   "oil": {
     "ok": true,
-    "last": 82.04000091552734,
-    "pct": -1.168535352054592,
-    "state": "down",
-    "corr": -0.11909095183617686
+    "last": 81.27999877929688,
+    "pct": 0.13551880353946766,
+    "state": "flat",
+    "corr": 0.039763955769070145
   },
   "news": {
-    "usd": 0.18185848245798297,
-    "oil": 1.0,
-    "shock": true,
+    "usd": 0.4492452139272527,
+    "oil": -0.7602698623243944,
+    "shock": false,
     "usd_headlines": [
-      "Trump demands \u2018giant\u2019 Fed rate cut days before expected hike, claiming no inflation and \u2018dead\u2019 housing market - Florida\u2019s Voice",
-      "Economists: Markets are pricing in multiple Federal Reserve rate hikes in 2027, but a single hike may be the optimal path - Moomoo",
-      "US Treasury Yields Ease as Bond Traders Reassess Growth and Policy - kalkine.ca"
+      "Bank of America advises buying US dollar on dips, expects three consecutive Fed rate hikes - \u8054\u5408\u65e9\u62a5",
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+      "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday\u2014But the Bigger Question Is What Comes Next - Latin Times"
     ],
     "oil_headlines": [
-      "Crude Oil Gains Over 1% as Gold and Silver Remain Under Pressure Ahead of US Federal Reserve Meeting - Hindusthan Samachar English",
-      "WTI Crude Oil Rises More Than 2% to $84.70 a Barrel - www.tokenpost.com",
-      "Crude Oil Declines As Rising US Crude And Fuel Stocks Ease Supply Disruption Fears By Kedia Advisory - Investing.com India"
+      "GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty; crude oil falls, Asian markets weak - Moneycontrol.com",
+      "Canadian Dollar weakens as crude oil drops on robust global supply | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "Canadian Dollar weakens as crude oil drops on robust global supply - FXStreet"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
+      "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.6169063121915714,
-      "trust": 0.9792163685580499
+      "score": 0.3997099791128741,
+      "trust": 0.9817461380669306
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5691348887434499,
-      "trust": 0.8369630716815439
+      "score": 0.3723171911883699,
+      "trust": 0.8864695028294521
     },
     {
       "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.4370022403340019,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.11960000000000003,
-      "trust": 1.0
+      "bias": "short",
+      "score": 0.23061415572448488,
+      "trust": 0.944736521100994
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.10483227907713939,
+      "trust": 1.048322790771394
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.0849616816123708,
+      "trust": 0.7080140134364235
     }
   ],
   "record": {
-    "graded": 397,
+    "graded": 398,
     "wins": 99,
-    "losses": 218,
+    "losses": 219,
     "scratches": 80,
-    "avg_r": -0.20105350413365636
+    "avg_r": -0.20306090738960195
   }
 }
