@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-08 14:29 UTC",
+  "updated": "2026-12-08 14:44 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3783.43,
-  "stance": "Strategy: the SELL plan from 12:47 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3781.3,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3757.12,
-      "entry_high": 3759.16,
-      "sl": 3754.16,
-      "tp1": 3774.05,
+      "entry_high": 3758.51,
+      "sl": 3753.51,
+      "tp1": 3775.04,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T14:29:56.480529+00:00"
+      "checked_at": "2026-12-08T14:44:30.995864+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3791.34,
-      "entry_high": 3793.38,
-      "sl": 3796.34,
-      "tp1": 3778.55,
-      "tp2": 3776.45,
-      "rr": 3.5,
+      "entry_low": 3800.01,
+      "entry_high": 3801.4,
+      "sl": 3805.01,
+      "tp1": 3783.48,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
+      "score": 0.29,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T14:29:56.480529+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-08T14:44:30.995864+00:00",
+      "checked_at": "2026-12-08T14:44:30.995864+00:00"
     }
   ],
   "active": [],
@@ -49,42 +49,49 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3778.5512345926118,
-    "atr": 5.374285714285731,
+    "vwap": 3778.7523610422877,
+    "atr": 6.56785714285713,
     "day_low": 3757.12,
-    "day_high": 3793.38,
-    "range_pos": 0.7255929398786483
+    "day_high": 3801.4,
+    "range_pos": 0.5460704607046112
   },
   "dxy": {
     "ok": true,
-    "last": 104.79199981689453,
-    "pct": 0.13855785514044175,
+    "last": 104.74299621582031,
+    "pct": 0.09173033061705015,
     "state": "up",
-    "corr": -0.20782119172751984
+    "corr": -0.2560893577196776
   },
   "oil": {
     "ok": true,
-    "last": 81.62999725341797,
-    "pct": 0.5543199637232535,
+    "last": 81.62000274658203,
+    "pct": 0.5543976688284382,
     "state": "up",
-    "corr": -0.280477774264442
+    "corr": -0.2649335002032323
   },
   "news": {
-    "usd": 0.6972634521703274,
-    "oil": -0.5448236726540856,
+    "usd": 0.7711411076163565,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
-      "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY - www.tmgm.com",
-      "Federal Reserve: Hawkish market pricing poses downside risks for US Dollar - BNY - FXStreet"
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Orange County Register",
+      "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY - www.tmgm.com"
     ],
     "oil_headlines": [
-      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ...",
+      "Rupee Rises 26 Paise To 92.46 Against US Dollar As Crude Oil Slips Below $90 - News18",
       "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive",
       "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media"
     ]
   },
   "events": [
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "when": "Tue 14:30 UTC",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
     {
       "title": "Federal Funds Rate",
       "when": "Wed 19:00 UTC",
@@ -118,14 +125,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.38060247259952434,
-      "trust": 0.6796472724991506
+      "score": 0.3806024725995244,
+      "trust": 0.6796472724991507
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3071487258823855,
-      "trust": 0.9516557048771366
+      "score": 0.2868007989132712,
+      "trust": 0.9517234923928375
     },
     {
       "style": "Trade the oil shock",
@@ -134,23 +141,23 @@
       "trust": 0.9180990386605127
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
-    },
-    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09411741325447864,
-      "trust": 0.9411741325447864
+      "score": 0.09412566171358558,
+      "trust": 0.9412566171358557
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.07864814933960367,
+      "trust": 0.7864814933960366
     }
   ],
   "record": {
-    "graded": 401,
+    "graded": 402,
     "wins": 101,
-    "losses": 220,
+    "losses": 221,
     "scratches": 80,
-    "avg_r": -0.1990479828954154
+    "avg_r": -0.20104040084841188
   }
 }
