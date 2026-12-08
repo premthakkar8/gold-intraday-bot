@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T22:30:07.483877+00:00",
-  "atr": 2.240000000000074,
-  "price": 3752.76,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-08T23:14:00.935594+00:00",
+  "atr": 2.354285714285782,
+  "price": 3758.11,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3754.85,
-      "entry_high": 3758.62,
-      "sl": 3753.62,
-      "tp1": 3769.2,
+      "entry_low": 3752.2,
+      "entry_high": 3755.91,
+      "sl": 3750.91,
+      "tp1": 3766.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,34 +20,34 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-08T22:00:45.151617+00:00",
-      "checked_at": "2026-12-08T23:12:25.824821+00:00"
+      "created_at": "2026-12-08T23:14:00.935594+00:00",
+      "checked_at": "2026-12-08T23:27:09.704573+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3797.63,
+      "entry_low": 3797.69,
       "entry_high": 3801.4,
-      "sl": 3802.63,
-      "tp1": 3787.05,
+      "sl": 3802.69,
+      "tp1": 3786.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
-      "style": "trend_align",
+      "score": 0.2,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T23:12:25.824821+00:00"
+      "checked_at": "2026-12-08T23:27:09.704573+00:00"
     }
   ],
   "research": [
-    "Gold 3758.65 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3776.60, ATR 2.24, day range 3754.85-3801.40.",
-    "DXY 104.74 (+0.09% today, up), gold-dollar corr -0.34.",
-    "WTI 82.28 (+1.37% today, up), gold-oil corr -0.34.",
-    "Headlines: dollar +0.89, oil -0.16, fresh shock.",
+    "Gold 3752.71 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3776.47, ATR 2.35, day range 3752.20-3801.40.",
+    "DXY 104.75 (+0.10% today, up), gold-dollar corr -0.35.",
+    "WTI 82.16 (+1.21% today, up), gold-oil corr -0.21.",
+    "Headlines: dollar +1.00, oil -0.19, fresh shock.",
     "Dollar: Dollar Index Hits Highest Since March 2025 on FOMC Rate Hike Expectations and AI Investment; Yen Weakens into Upper 160s - BigGo Finance",
     "Oil: Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
     "Next high-impact US release: Federal Funds Rate Wed 19:00 UTC."
@@ -96,7 +96,29 @@
       "entry": 3758.62,
       "entered_at": "2026-12-08T22:01:49.461228+00:00",
       "closed": "sl"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3752.2,
+      "entry_high": 3755.91,
+      "sl": 3750.91,
+      "tp1": 3766.64,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-08T23:14:00.935594+00:00",
+      "checked_at": "2026-12-08T23:15:05.078480+00:00",
+      "entry": 3755.91,
+      "entered_at": "2026-12-08T23:15:05.078480+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-08T23:12:25.824821+00:00"
+  "last_check": "2026-12-08T23:27:09.704573+00:00"
 }
