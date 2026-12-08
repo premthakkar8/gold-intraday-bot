@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 07:53 UTC",
+  "updated": "2026-12-08 08:08 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3776.82,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
+  "price": 3778.2,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3761.57,
-      "entry_high": 3764.5,
-      "sl": 3759.5,
-      "tp1": 3777.17,
+      "entry_high": 3764.14,
+      "sl": 3759.14,
+      "tp1": 3777.71,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T07:53:54.331412+00:00"
+      "checked_at": "2026-12-08T08:08:28.415165+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3790.45,
+      "entry_low": 3790.81,
       "entry_high": 3793.38,
-      "sl": 3795.45,
-      "tp1": 3779.99,
-      "tp2": 3777.78,
-      "rr": 3.4,
+      "sl": 3795.81,
+      "tp1": 3780.0,
+      "tp2": 3777.24,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
+      "score": 0.32,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.32 (Trade with the dollar), hawkish dollar news +0.68.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T07:53:54.331412+00:00"
+      "checked_at": "2026-12-08T08:08:28.415165+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3779.989170306224,
-    "atr": 3.7585714285714533,
+    "vwap": 3779.9959613548403,
+    "atr": 4.415000000000061,
     "day_low": 3761.57,
     "day_high": 3793.38,
-    "range_pos": 0.47940899088337086
+    "range_pos": 0.5227915749764125
   },
   "dxy": {
     "ok": true,
-    "last": 104.69400024414062,
-    "pct": 0.04491009669377117,
+    "last": 104.7229995727539,
+    "pct": 0.07262166772185952,
     "state": "flat",
-    "corr": -0.21768447758667958
+    "corr": -0.16780161619113282
   },
   "oil": {
     "ok": true,
-    "last": 81.73999786376953,
-    "pct": 0.7022295277595484,
+    "last": 82.1500015258789,
+    "pct": 1.2073467771846416,
     "state": "up",
-    "corr": -0.23674528271922837
+    "corr": -0.16413978815313582
   },
   "news": {
-    "usd": 0.5065266131914031,
-    "oil": -0.823308301695444,
+    "usd": 0.6832970390260793,
+    "oil": -0.8202481746251915,
     "shock": true,
     "usd_headlines": [
+      "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
       "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike - FXStreet",
-      "Bank of America advises buying US dollar on dips, expects three consecutive Fed rate hikes - \u8054\u5408\u65e9\u62a5",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News"
+      "Bank of America advises buying US dollar on dips, expects three consecutive Fed rate hikes - \u8054\u5408\u65e9\u62a5"
     ],
     "oil_headlines": [
       "IndiGo, Asian Paints, HPCL gain as crude oil falls 4.6% - Inshorts",
@@ -118,14 +118,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40290833027238754,
-      "trust": 0.719479161200692
+      "score": 0.4748562463924568,
+      "trust": 0.7194791612006921
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2584190212668322,
-      "trust": 0.8498559786420847
+      "score": 0.3206069908158425,
+      "trust": 0.8500664041082312
     },
     {
       "style": "Trade the oil shock",
@@ -136,8 +136,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08701952920337155,
-      "trust": 0.8701952920337155
+      "score": 0.0870377212139057,
+      "trust": 0.8703772121390569
     },
     {
       "style": "Fade the session range",
