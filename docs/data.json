@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 15:13 UTC",
+  "updated": "2026-12-08 15:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3778.75,
+  "price": 3774.76,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3757.12,
-      "entry_high": 3757.98,
-      "sl": 3752.98,
-      "tp1": 3775.84,
+      "entry_high": 3757.78,
+      "sl": 3752.78,
+      "tp1": 3776.13,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T15:13:44.819383+00:00"
+      "checked_at": "2026-12-08T15:28:24.373934+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3800.54,
+      "entry_low": 3800.74,
       "entry_high": 3801.4,
-      "sl": 3805.54,
-      "tp1": 3782.68,
+      "sl": 3805.74,
+      "tp1": 3782.39,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -38,9 +38,9 @@
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.38 (Trade with the dollar), dollar firmer +0.22%, hawkish dollar news +0.68.",
+      "reason": "Score 0.38 (Trade with the dollar), dollar firmer +0.22%, hawkish dollar news +0.73.",
       "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T15:13:44.819383+00:00"
+      "checked_at": "2026-12-08T15:28:24.373934+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3778.919339881151,
-    "atr": 7.535000000000049,
+    "vwap": 3778.867574638229,
+    "atr": 7.893571428571477,
     "day_low": 3757.12,
     "day_high": 3801.4,
-    "range_pos": 0.4884823848238485
+    "range_pos": 0.398373983739843
   },
   "dxy": {
     "ok": true,
-    "last": 104.87200164794922,
-    "pct": 0.2150070879214295,
+    "last": 104.8740005493164,
+    "pct": 0.21691722515093728,
     "state": "up",
-    "corr": -0.22637779920095338
+    "corr": -0.17580456251840718
   },
   "oil": {
     "ok": true,
-    "last": 81.75,
-    "pct": 0.7021430065058492,
+    "last": 81.80999755859375,
+    "pct": 0.7884679118956709,
     "state": "up",
-    "corr": -0.1992703514008334
+    "corr": -0.25080406733030847
   },
   "news": {
-    "usd": 0.677917831704348,
-    "oil": -0.5512479987995615,
+    "usd": 0.732092637387428,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Orange County Register",
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Orlando Sentinel",
       "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY - www.tmgm.com"
     ],
     "oil_headlines": [
-      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ...",
       "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive",
-      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media"
+      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
+      "Crude oil falls for third straight session as resilient supply outweighs attacks on shipping - Seeking Alpha"
     ]
   },
   "events": [
@@ -118,14 +118,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.38060247259952434,
-      "trust": 0.6796472724991506
+      "score": 0.3806024725995245,
+      "trust": 0.6796472724991508
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.37925886585332336,
-      "trust": 0.9518591526184652
+      "score": 0.37613757399901926,
+      "trust": 0.951927043556839
     },
     {
       "style": "Trade the oil shock",
@@ -136,8 +136,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09414216899832606,
-      "trust": 0.9414216899832606
+      "score": 0.09415043004201704,
+      "trust": 0.9415043004201703
     },
     {
       "style": "Trade with the intraday trend",
