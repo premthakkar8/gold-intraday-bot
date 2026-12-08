@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 13:46 UTC",
+  "updated": "2026-12-08 14:00 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3763.05,
+  "price": 3767.44,
   "stance": "Strategy: the SELL plan from 12:47 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3757.12,
-      "entry_high": 3759.5,
-      "sl": 3754.5,
-      "tp1": 3773.55,
+      "entry_high": 3759.38,
+      "sl": 3754.38,
+      "tp1": 3773.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,15 +21,15 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T13:46:03.605449+00:00"
+      "checked_at": "2026-12-08T14:00:39.523291+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3791.0,
+      "entry_low": 3791.12,
       "entry_high": 3793.38,
-      "sl": 3796.0,
-      "tp1": 3778.88,
-      "tp2": 3776.95,
+      "sl": 3796.12,
+      "tp1": 3778.68,
+      "tp2": 3776.78,
       "rr": 3.5,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T13:46:03.605449+00:00"
+      "checked_at": "2026-12-08T14:00:39.523291+00:00"
     }
   ],
   "active": [
@@ -72,28 +72,28 @@
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3778.8751752976773,
-    "atr": 4.76642857142867,
+    "vwap": 3778.6758650841407,
+    "atr": 4.9728571428572,
     "day_low": 3757.12,
     "day_high": 3793.38,
-    "range_pos": 0.16354109211252774
+    "range_pos": 0.2846111417540017
   },
   "dxy": {
     "ok": true,
-    "last": 104.83999633789062,
-    "pct": 0.1844230204489668,
+    "last": 104.80599975585938,
+    "pct": 0.15193610634710897,
     "state": "up",
-    "corr": -0.29933897573793605
+    "corr": -0.3099010599684555
   },
   "oil": {
     "ok": true,
-    "last": 82.5199966430664,
-    "pct": 1.6631742079274647,
+    "last": 82.29000091552734,
+    "pct": 1.3798235454568868,
     "state": "up",
-    "corr": 0.007380033464701189
+    "corr": -0.11848045740437525
   },
   "news": {
-    "usd": 0.7686775161650725,
+    "usd": 0.6885953789022654,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
@@ -102,9 +102,9 @@
       "Federal Reserve: Hawkish market pricing poses downside risks for US Dollar - BNY - FXStreet"
     ],
     "oil_headlines": [
-      "Rupee Rises 26 Paise To 92.46 Against US Dollar As Crude Oil Slips Below $90 - News18",
       "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive",
-      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media"
+      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
+      "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed - Kotak Neo"
     ]
   },
   "events": [
@@ -141,8 +141,8 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4631467228547782,
-      "trust": 0.8270477193835324
+      "score": 0.46314672285477826,
+      "trust": 0.8270477193835325
     },
     {
       "style": "Trade with the intraday trend",
@@ -153,8 +153,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.21826600930259257,
-      "trust": 0.9878836790861123
+      "score": 0.19622818076946036,
+      "trust": 0.9879006956045251
     },
     {
       "style": "Trade the oil shock",
@@ -165,8 +165,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10159285348651098,
-      "trust": 1.0159285348651097
+      "score": 0.10159061643609982,
+      "trust": 1.0159061643609981
     }
   ],
   "record": {
