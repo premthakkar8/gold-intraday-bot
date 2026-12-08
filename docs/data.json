@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 19:52 UTC",
+  "updated": "2026-12-08 20:06 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3766.36,
-  "stance": "Strategy: the BUY plan from 17:54 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3762.66,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.18). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3757.12,
-      "entry_high": 3760.57,
-      "sl": 3755.57,
-      "tp1": 3771.95,
+      "entry_high": 3760.41,
+      "sl": 3755.41,
+      "tp1": 3772.18,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T19:52:20.467239+00:00"
+      "checked_at": "2026-12-08T20:06:56.526941+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3797.95,
+      "entry_low": 3798.11,
       "entry_high": 3801.4,
-      "sl": 3802.95,
-      "tp1": 3786.57,
+      "sl": 3803.11,
+      "tp1": 3786.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.15,
+      "score": 0.18,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T19:52:20.467239+00:00"
+      "checked_at": "2026-12-08T20:06:56.526941+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3777.530767462908,
-    "atr": 2.8264285714286155,
+    "vwap": 3777.374844253255,
+    "atr": 3.1050000000000506,
     "day_low": 3757.12,
     "day_high": 3801.4,
-    "range_pos": 0.20867208672087162
+    "range_pos": 0.12511291779584324
   },
   "dxy": {
     "ok": true,
-    "last": 104.73699951171875,
-    "pct": 0.08599991892852675,
+    "last": 104.73200225830078,
+    "pct": 0.08122457585475724,
     "state": "up",
-    "corr": -0.19278731831947774
+    "corr": -0.42920416543174067
   },
   "oil": {
     "ok": true,
-    "last": 82.16999816894531,
-    "pct": 1.2319822872468515,
+    "last": 82.0199966430664,
+    "pct": 1.0471830643040387,
     "state": "up",
-    "corr": -0.3284945534030266
+    "corr": -0.34345963284247083
   },
   "news": {
-    "usd": 0.6967211248401408,
-    "oil": -0.5152708770505843,
+    "usd": 0.7250110430386691,
+    "oil": -0.5156335898921489,
     "shock": true,
     "usd_headlines": [
       "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall - www.marketscreener.com",
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News"
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - WJRT ABC12"
     ],
     "oil_headlines": [
       "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
@@ -124,8 +124,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.14500794149214308,
-      "trust": 0.9836126111601821
+      "score": 0.17838999029892547,
+      "trust": 0.9836356298171309
     },
     {
       "style": "Trade the oil shock",
@@ -142,15 +142,15 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09560444981255811,
-      "trust": 0.956044498125581
+      "score": 0.09561062405195984,
+      "trust": 0.9561062405195984
     }
   ],
   "record": {
-    "graded": 406,
+    "graded": 407,
     "wins": 102,
     "losses": 224,
-    "scratches": 80,
-    "avg_r": -0.20398581561837828
+    "scratches": 81,
+    "avg_r": -0.20348462196821027
   }
 }
