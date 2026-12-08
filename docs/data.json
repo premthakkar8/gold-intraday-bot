@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 18:24 UTC",
+  "updated": "2026-12-08 18:38 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3775.05,
+  "price": 3770.32,
   "stance": "Strategy: the BUY plan from 17:54 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3757.12,
-      "entry_high": 3760.33,
-      "sl": 3755.33,
-      "tp1": 3772.31,
+      "entry_high": 3760.2,
+      "sl": 3755.2,
+      "tp1": 3772.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T18:24:03.192005+00:00"
+      "checked_at": "2026-12-08T18:38:43.518352+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3798.19,
+      "entry_low": 3798.32,
       "entry_high": 3801.4,
-      "sl": 3803.19,
-      "tp1": 3786.21,
+      "sl": 3803.32,
+      "tp1": 3786.02,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.14,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T18:24:03.192005+00:00"
+      "checked_at": "2026-12-08T18:38:43.518352+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3778.115450916253,
-    "atr": 3.261428571428626,
+    "vwap": 3778.033636534567,
+    "atr": 3.492142857142913,
     "day_low": 3757.12,
     "day_high": 3801.4,
-    "range_pos": 0.4049232158988304
+    "range_pos": 0.29810298102981514
   },
   "dxy": {
     "ok": true,
-    "last": 104.7229995727539,
-    "pct": 0.07262166772185952,
-    "state": "flat",
-    "corr": -0.2228145872583507
+    "last": 104.75599670410156,
+    "pct": 0.10415351320896347,
+    "state": "up",
+    "corr": -0.17310848329564288
   },
   "oil": {
     "ok": true,
-    "last": 81.87000274658203,
-    "pct": 0.8499660492884448,
+    "last": 81.80000305175781,
+    "pct": 0.7637382905288087,
     "state": "up",
-    "corr": -0.19839030863692095
+    "corr": -0.1447967410473348
   },
   "news": {
-    "usd": 0.778319919257439,
-    "oil": -0.6125206270197048,
+    "usd": 0.5816433079661251,
+    "oil": -0.5683736217918587,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall - www.marketscreener.com",
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Orlando Sentinel",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Citizens' Voice"
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Orlando Sentinel"
     ],
     "oil_headlines": [
       "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.47675946846465406,
-      "trust": 0.7223628310070516
+      "score": 0.4204215043130616,
+      "trust": 0.7507526862733241
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3868595874535632,
-      "trust": 0.8834028433292455
+      "score": 0.14232827474386045,
+      "trust": 0.9834960607828591
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12267361322920806,
-      "trust": 1.0222801102434005
+      "score": 0.11191718924572841,
+      "trust": 0.9326432437144034
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09083768098787308,
-      "trust": 0.9083768098787307
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07630103988087655,
-      "trust": 0.7630103988087655
+      "score": 0.09557318778308557,
+      "trust": 0.9557318778308557
     }
   ],
   "record": {
