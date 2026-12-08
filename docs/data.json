@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-08 20:50 UTC",
+  "updated": "2026-12-08 22:00 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3764.59,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.21). Take an entry only if price reaches it.",
+  "price": 3758.65,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3757.12,
-      "entry_high": 3760.6,
-      "sl": 3755.6,
-      "tp1": 3771.9,
+      "entry_low": 3754.85,
+      "entry_high": 3758.62,
+      "sl": 3753.62,
+      "tp1": 3769.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.14,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-08T22:00:45.151617+00:00",
+      "checked_at": "2026-12-08T22:00:45.151617+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3797.63,
+      "entry_high": 3801.4,
+      "sl": 3802.63,
+      "tp1": 3787.05,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.23,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T20:50:55.535823+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3797.92,
-      "entry_high": 3801.4,
-      "sl": 3802.92,
-      "tp1": 3786.62,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.21,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T20:50:55.535823+00:00"
+      "checked_at": "2026-12-08T22:00:45.151617+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "down",
     "htf": "sideways",
-    "session": "newyork",
-    "vwap": 3777.048313212464,
-    "atr": 2.765714285714336,
-    "day_low": 3757.12,
+    "session": "late",
+    "vwap": 3776.6028538329892,
+    "atr": 2.240000000000074,
+    "day_low": 3754.85,
     "day_high": 3801.4,
-    "range_pos": 0.16869918699187492
+    "range_pos": 0.08163265306122808
   },
   "dxy": {
     "ok": true,
-    "last": 104.70500183105469,
-    "pct": 0.055423142056176704,
+    "last": 104.7300033569336,
+    "pct": 0.07931443862524945,
     "state": "flat",
-    "corr": -0.34959528032885406
+    "corr": -0.3090463399196283
   },
   "oil": {
     "ok": true,
-    "last": 82.16999816894531,
-    "pct": 1.2319822872468515,
+    "last": 82.29000091552734,
+    "pct": 1.3673326018462608,
     "state": "up",
-    "corr": -0.3694541789861441
+    "corr": -0.33436263812967587
   },
   "news": {
-    "usd": 0.7206023462700527,
-    "oil": -0.512212571859993,
+    "usd": 0.699209810349656,
+    "oil": -0.1458661123968958,
     "shock": true,
     "usd_headlines": [
+      "Dollar Index Hits Highest Since March 2025 on FOMC Rate Hike Expectations and AI Investment; Yen Weakens into Upper 160s - BigGo Finance",
       "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? - FOREX.com",
-      "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall - www.marketscreener.com",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News"
+      "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall - www.marketscreener.com"
     ],
     "oil_headlines": [
       "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
-      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ...",
-      "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive"
+      "Oil prices rise amid risks in the Strait of Hormuz - Inspenet",
+      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ..."
     ]
   },
   "events": [
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.47863437206841675,
-      "trust": 0.7252035940430557
+      "score": 0.5548307280349263,
+      "trust": 0.8406526182347367
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2140216078216352,
-      "trust": 0.8782740122880299
+      "score": 0.2320941957258979,
+      "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.13993012051083004,
-      "trust": 0.8969879519925001
+      "bias": "short",
+      "score": 0.22455989284344036,
+      "trust": 0.8101632521087219
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.13594371348237458,
-      "trust": 1.1328642790197883
+      "score": 0.13844196451575994,
+      "trust": 1.153683037631333
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09565442899459128,
-      "trust": 0.9565442899459128
+      "score": 0.09995703993458264,
+      "trust": 0.9995703993458264
     }
   ],
   "record": {
