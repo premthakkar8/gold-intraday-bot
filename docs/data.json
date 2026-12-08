@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 06:11 UTC",
+  "updated": "2026-12-08 06:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3780.23,
+  "price": 3785.1,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3761.57,
-      "entry_high": 3763.67,
-      "sl": 3758.67,
-      "tp1": 3778.43,
+      "entry_high": 3763.91,
+      "sl": 3758.91,
+      "tp1": 3778.06,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "valid",
       "reason": "Score 0.40 (Trade with the intraday trend).",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T06:11:43.218322+00:00"
+      "checked_at": "2026-12-08T06:26:15.480318+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3791.28,
+      "entry_low": 3791.04,
       "entry_high": 3793.38,
-      "sl": 3796.28,
-      "tp1": 3779.05,
-      "tp2": 3776.52,
+      "sl": 3796.04,
+      "tp1": 3779.22,
+      "tp2": 3776.89,
       "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T06:11:43.218322+00:00"
+      "checked_at": "2026-12-08T06:26:15.480318+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3779.0485175977515,
-    "atr": 5.280714285714274,
+    "vwap": 3779.2223984816064,
+    "atr": 4.841428571428521,
     "day_low": 3761.57,
     "day_high": 3793.38,
-    "range_pos": 0.586607984910402
+    "range_pos": 0.7397044954416783
   },
   "dxy": {
     "ok": true,
-    "last": 104.73999786376953,
-    "pct": 0.08886512477278845,
-    "state": "up",
-    "corr": 0.0214556909191462
+    "last": 104.65799713134766,
+    "pct": 0.0105057547622929,
+    "state": "flat",
+    "corr": -0.06020157289767547
   },
   "oil": {
     "ok": true,
     "last": 81.27999877929688,
     "pct": 0.13551880353946766,
     "state": "flat",
-    "corr": 0.039763955769070145
+    "corr": 0.029540876161374685
   },
   "news": {
-    "usd": 0.4492452139272527,
-    "oil": -0.7602698623243944,
+    "usd": 0.44942910676369696,
+    "oil": -0.7634758020733359,
     "shock": false,
     "usd_headlines": [
       "Bank of America advises buying US dollar on dips, expects three consecutive Fed rate hikes - \u8054\u5408\u65e9\u62a5",
@@ -89,39 +89,39 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.3997099791128741,
-      "trust": 0.9817461380669306
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.3723171911883699,
-      "trust": 0.8864695028294521
+      "score": 0.39523236132812944,
+      "trust": 0.940247552548898
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23061415572448488,
-      "trust": 0.944736521100994
+      "score": 0.23644525683858386,
+      "trust": 0.7549350479618724
     },
     {
-      "style": "Fade the session range",
+      "style": "Stand aside",
       "bias": "flat",
-      "score": 0.10483227907713939,
-      "trust": 1.048322790771394
+      "score": 0.15837168766503637,
+      "trust": 0.7198713075683472
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0849616816123708,
-      "trust": 0.7080140134364235
+      "score": 0.1280833976249045,
+      "trust": 1.0673616468742042
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0643374454359279,
+      "trust": 0.643374454359279
     }
   ],
   "record": {
-    "graded": 398,
+    "graded": 399,
     "wins": 99,
-    "losses": 219,
+    "losses": 220,
     "scratches": 80,
-    "avg_r": -0.20306090738960195
+    "avg_r": -0.20505824847383855
   }
 }
