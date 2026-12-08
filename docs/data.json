@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-08 13:31 UTC",
+  "updated": "2026-12-08 13:46 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3760.81,
+  "price": 3763.05,
   "stance": "Strategy: the SELL plan from 12:47 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3757.12,
+      "entry_high": 3759.5,
+      "sl": 3754.5,
+      "tp1": 3773.55,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-08T13:31:26.891364+00:00",
+      "checked_at": "2026-12-08T13:46:03.605449+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3791.0,
+      "entry_high": 3793.38,
+      "sl": 3796.0,
+      "tp1": 3778.88,
+      "tp2": 3776.95,
+      "rr": 3.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.38,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-08T06:11:43.218322+00:00",
+      "checked_at": "2026-12-08T13:46:03.605449+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3757.7,
@@ -21,67 +61,50 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T13:31:26.891364+00:00",
-      "checked_at": "2026-12-08T13:31:26.891364+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3790.81,
-      "entry_high": 3793.38,
-      "sl": 3795.81,
-      "tp1": 3779.2,
-      "tp2": 3777.23,
-      "rr": 3.5,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.38,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T13:31:26.891364+00:00"
+      "checked_at": "2026-12-08T13:32:30.474213+00:00",
+      "entry": 3760.27,
+      "entered_at": "2026-12-08T13:32:30.474213+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3779.200014633817,
-    "atr": 4.422857142857213,
-    "day_low": 3757.7,
+    "vwap": 3778.8751752976773,
+    "atr": 4.76642857142867,
+    "day_low": 3757.12,
     "day_high": 3793.38,
-    "range_pos": 0.0871636771300477
+    "range_pos": 0.16354109211252774
   },
   "dxy": {
     "ok": true,
-    "last": 104.86299896240234,
-    "pct": 0.20640417978853176,
+    "last": 104.83999633789062,
+    "pct": 0.1844230204489668,
     "state": "up",
-    "corr": -0.2975784615639908
+    "corr": -0.29933897573793605
   },
   "oil": {
     "ok": true,
-    "last": 82.52999877929688,
-    "pct": 1.6754966625980323,
+    "last": 82.5199966430664,
+    "pct": 1.6631742079274647,
     "state": "up",
-    "corr": -0.07031698027475154
+    "corr": 0.007380033464701189
   },
   "news": {
-    "usd": 0.6948123083445147,
-    "oil": -0.8572762495738462,
+    "usd": 0.7686775161650725,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
+      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
       "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY - www.tmgm.com",
-      "Federal Reserve: Hawkish market pricing poses downside risks for US Dollar - BNY - FXStreet",
-      "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply - WSJ"
+      "Federal Reserve: Hawkish market pricing poses downside risks for US Dollar - BNY - FXStreet"
     ],
     "oil_headlines": [
+      "Rupee Rises 26 Paise To 92.46 Against US Dollar As Crude Oil Slips Below $90 - News18",
       "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive",
-      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
-      "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed - Kotak Neo"
+      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media"
     ]
   },
   "events": [
@@ -118,8 +141,8 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4631467228547783,
-      "trust": 0.8270477193835326
+      "score": 0.4631467228547782,
+      "trust": 0.8270477193835324
     },
     {
       "style": "Trade with the intraday trend",
@@ -130,8 +153,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22350762595617546,
-      "trust": 0.9878666231342658
+      "score": 0.21826600930259257,
+      "trust": 0.9878836790861123
     },
     {
       "style": "Trade the oil shock",
@@ -142,8 +165,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1015950957209778,
-      "trust": 1.015950957209778
+      "score": 0.10159285348651098,
+      "trust": 1.0159285348651097
     }
   ],
   "record": {
