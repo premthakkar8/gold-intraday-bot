@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-08 07:24 UTC",
+  "updated": "2026-12-08 07:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3788.08,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
+  "price": 3779.25,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3761.57,
-      "entry_high": 3764.55,
-      "sl": 3759.55,
-      "tp1": 3777.1,
+      "entry_high": 3764.48,
+      "sl": 3759.48,
+      "tp1": 3777.21,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 23.53 away from the entry (6.4 ATR). Unlikely to fill soon.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T07:24:44.511694+00:00"
+      "checked_at": "2026-12-08T07:39:24.934352+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3790.4,
+      "entry_low": 3790.47,
       "entry_high": 3793.38,
-      "sl": 3795.4,
-      "tp1": 3780.0,
-      "tp2": 3777.85,
-      "rr": 3.4,
+      "sl": 3795.47,
+      "tp1": 3780.07,
+      "tp2": 3777.74,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.36 (Trade with the dollar), hawkish dollar news +0.45, price above VWAP.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T07:24:44.511694+00:00"
+      "checked_at": "2026-12-08T07:39:24.934352+00:00"
     }
   ],
   "active": [
@@ -69,32 +69,32 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3779.9977029785055,
-    "atr": 3.6699999999999426,
+    "vwap": 3780.065573544274,
+    "atr": 3.802142857142826,
     "day_low": 3761.57,
     "day_high": 3793.38,
-    "range_pos": 0.8333857277585605
+    "range_pos": 0.5558000628733061
   },
   "dxy": {
     "ok": true,
-    "last": 104.64399719238281,
-    "pct": -0.002872496444374325,
+    "last": 104.63999938964844,
+    "pct": -0.006692770903389925,
     "state": "flat",
-    "corr": -0.33072169152374603
+    "corr": -0.12456851254578605
   },
   "oil": {
     "ok": true,
     "last": 81.16000366210938,
-    "pct": -0.024632474736676405,
+    "pct": -0.012313055391642574,
     "state": "flat",
-    "corr": -0.12483284977925883
+    "corr": -0.11476665277834898
   },
   "news": {
-    "usd": 0.4484765335554002,
-    "oil": -0.8291315886476648,
+    "usd": 0.4235081787860488,
+    "oil": -0.8262503860401559,
     "shock": false,
     "usd_headlines": [
       "Bank of America advises buying US dollar on dips, expects three consecutive Fed rate hikes - \u8054\u5408\u65e9\u62a5",
@@ -128,38 +128,45 @@
       "impact": "High",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "FOMC Press Conference",
+      "when": "Wed 19:30 UTC",
+      "impact": "High",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "scorecard": [
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.35902087573148767,
-      "trust": 0.8815469575465111
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.3514338776656654,
-      "trust": 0.8842467647285391
+      "score": 0.23713208422580356,
+      "trust": 0.7436421476601769
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.1798215622756819,
-      "trust": 0.817370737616736
+      "score": 0.17947335118120333,
+      "trust": 0.8157879599145605
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1342907218307495,
-      "trust": 1.1190893485895792
+      "score": 0.1167738969575929,
+      "trust": 0.9731158079799408
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10196244244650826,
-      "trust": 1.0196244244650825
+      "score": 0.10049777341868968,
+      "trust": 0.6281110838668105
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09024762692683665,
+      "trust": 0.9024762692683664
     }
   ],
   "record": {
