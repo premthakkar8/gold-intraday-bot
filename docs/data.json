@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-08 10:49 UTC",
+  "updated": "2026-12-08 11:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3777.71,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
+  "price": 3781.63,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3761.57,
-      "entry_high": 3764.57,
-      "sl": 3759.57,
-      "tp1": 3777.06,
+      "entry_high": 3764.49,
+      "sl": 3759.49,
+      "tp1": 3777.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T10:49:41.280897+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3790.38,
-      "entry_high": 3793.38,
-      "sl": 3795.38,
-      "tp1": 3779.99,
-      "tp2": 3777.89,
-      "rr": 3.4,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.3,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-08T06:11:43.218322+00:00",
-      "checked_at": "2026-12-08T10:49:41.280897+00:00"
+      "checked_at": "2026-12-08T11:04:24.318105+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3790.46,
+      "entry_high": 3793.38,
+      "sl": 3795.46,
+      "tp1": 3779.99,
+      "tp2": 3777.75,
+      "rr": 3.4,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.32,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-08T06:11:43.218322+00:00",
+      "checked_at": "2026-12-08T11:04:24.318105+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3779.9859606413984,
-    "atr": 3.6278571428572053,
+    "vwap": 3779.9854986226974,
+    "atr": 3.79071428571433,
     "day_low": 3761.57,
     "day_high": 3793.38,
-    "range_pos": 0.5073876139578718
+    "range_pos": 0.6306193021062553
   },
   "dxy": {
     "ok": true,
-    "last": 104.79399871826172,
-    "pct": 0.14046799236994953,
+    "last": 104.7959976196289,
+    "pct": 0.14237812959945736,
     "state": "up",
-    "corr": -0.360001991637936
+    "corr": -0.3400682551036467
   },
   "oil": {
     "ok": true,
-    "last": 82.04000091552734,
-    "pct": 1.071827973645174,
+    "last": 82.37000274658203,
+    "pct": 1.4783843842635769,
     "state": "up",
-    "corr": -0.20399777754944784
+    "corr": -0.19416233059098253
   },
   "news": {
-    "usd": 0.5599720751424744,
-    "oil": -0.8620484249367116,
+    "usd": 0.6340002048786808,
+    "oil": -0.8818597571889906,
     "shock": true,
     "usd_headlines": [
+      "US dollar strengthens ahead of Federal Reserve policy decision - Economies.com",
       "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply -- Update - marketscreener.com",
-      "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
-      "104.50 in focus: United States Dollar Index trades steadily nearby ahead of expected Fed rate hike - www.tmgm.com"
+      "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ"
     ],
     "oil_headlines": [
       "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive",
-      "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed - Kotak Neo",
-      "IndiGo, Asian Paints, HPCL gain as crude oil falls 4.6% - Inshorts"
+      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
+      "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed - Kotak Neo"
     ]
   },
   "events": [
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.6198554326792887,
-      "trust": 0.8155992535253799
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.3617120351886724,
-      "trust": 0.9042800879716809
+      "score": 0.4775404537760067,
+      "trust": 0.8527508103142976
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3043768082019352,
-      "trust": 0.8849510716146289
+      "score": 0.31844001635287333,
+      "trust": 0.9055308546284969
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11086779057881056,
-      "trust": 0.9238982548234214
+      "score": 0.11109187992802437,
+      "trust": 0.9257656660668698
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09840500934844348,
-      "trust": 0.9840500934844347
+      "score": 0.09188120659183167,
+      "trust": 0.9188120659183167
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09044156117128885,
+      "trust": 0.9044156117128884
     }
   ],
   "record": {
