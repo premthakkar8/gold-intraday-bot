@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-09 01:40 UTC",
+  "updated": "2026-12-09 01:55 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3750.94,
+  "price": 3741.73,
   "stance": "Strategy: the SELL plan from 00:27 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3744.63,
-      "entry_high": 3745.87,
-      "sl": 3740.87,
-      "tp1": 3760.05,
-      "tp2": 3762.77,
-      "rr": 3.4,
+      "entry_low": 3739.06,
+      "entry_high": 3739.54,
+      "sl": 3734.54,
+      "tp1": 3758.13,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -20,27 +20,27 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-09T01:11:19.331762+00:00",
-      "checked_at": "2026-12-09T01:40:36.222576+00:00"
+      "created_at": "2026-12-09T01:55:09.490747+00:00",
+      "checked_at": "2026-12-09T01:55:09.490747+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3771.22,
+      "entry_low": 3771.98,
       "entry_high": 3772.46,
-      "sl": 3776.22,
-      "tp1": 3760.05,
-      "tp2": 3754.32,
-      "rr": 2.7,
+      "sl": 3776.98,
+      "tp1": 3758.13,
+      "tp2": 3753.18,
+      "rr": 3.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
+      "score": 0.27,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-09T00:56:41.701162+00:00",
-      "checked_at": "2026-12-09T01:40:36.222576+00:00"
+      "checked_at": "2026-12-09T01:55:09.490747+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3760.0482181853595,
-    "atr": 6.8335714285714335,
-    "day_low": 3744.63,
+    "vwap": 3758.132788664353,
+    "atr": 8.22000000000006,
+    "day_low": 3739.06,
     "day_high": 3772.46,
-    "range_pos": 0.2267337405677313
+    "range_pos": 0.079940119760481
   },
   "dxy": {
     "ok": true,
-    "last": 104.76000213623047,
-    "pct": -0.024813406170776667,
+    "last": 104.74299621582031,
+    "pct": -0.041042597002543445,
     "state": "flat",
-    "corr": 0.21202048769856532
+    "corr": 0.21050384345343845
   },
   "oil": {
     "ok": true,
-    "last": 82.29000091552734,
-    "pct": 0.17041921734393986,
+    "last": 82.33999633789062,
+    "pct": 0.23127791659488472,
     "state": "flat",
-    "corr": 0.12818455644373647
+    "corr": 0.08253364305534212
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.40305185279855194,
+    "oil": -0.47857649770722394,
     "shock": true,
     "usd_headlines": [
       "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
@@ -150,10 +150,16 @@
       "trust": 0.8451940520619173
     },
     {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.2678128592593517,
+      "trust": 0.780340499007435
+    },
+    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23111172082604195,
-      "trust": 0.8619551359479418
+      "score": 0.23116354622866386,
+      "trust": 0.8621484241628488
     },
     {
       "style": "Trade the oil shock",
@@ -164,14 +170,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06808832674308929,
-      "trust": 0.6808832674308929
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.06692678884587057,
-      "trust": 0.7800325040311253
+      "score": 0.06813300895854789,
+      "trust": 0.6813300895854788
     }
   ],
   "record": {
