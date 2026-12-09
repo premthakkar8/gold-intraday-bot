@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09 09:58 UTC",
+  "updated": "2026-12-09 10:13 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3781.84,
+  "price": 3780.68,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.11). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3739.53,
-      "sl": 3734.53,
-      "tp1": 3752.32,
+      "entry_high": 3739.46,
+      "sl": 3734.46,
+      "tp1": 3752.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T09:58:41.547427+00:00"
+      "checked_at": "2026-12-09T10:13:15.946235+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3781.62,
-      "entry_high": 3784.5,
-      "sl": 3786.62,
-      "tp1": 3768.83,
+      "entry_low": 3785.78,
+      "entry_high": 3788.59,
+      "sl": 3790.78,
+      "tp1": 3772.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,8 +39,8 @@
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T09:58:41.547427+00:00"
+      "created_at": "2026-12-09T10:13:15.946235+00:00",
+      "checked_at": "2026-12-09T10:13:15.946235+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "up",
     "session": "london",
-    "vwap": 3763.1017304467036,
-    "atr": 3.846428571428565,
+    "vwap": 3763.580659366376,
+    "atr": 3.9857142857142662,
     "day_low": 3736.65,
-    "day_high": 3784.5,
-    "range_pos": 0.9444096133751335
+    "day_high": 3788.59,
+    "range_pos": 0.8477088948787004
   },
   "dxy": {
     "ok": true,
-    "last": 104.76200103759766,
-    "pct": -0.022905802762107803,
+    "last": 104.74099731445312,
+    "pct": -0.04295020041121231,
     "state": "flat",
-    "corr": -0.10278452188857728
+    "corr": -0.08646141065818963
   },
   "oil": {
     "ok": true,
-    "last": 82.01000213623047,
-    "pct": -0.17041921734393986,
+    "last": 82.19000244140625,
+    "pct": 0.04869253169124124,
     "state": "flat",
-    "corr": 0.16719496628322922
+    "corr": 0.17688710815419229
   },
   "news": {
-    "usd": 0.20794287109463538,
-    "oil": 0.22292943588174996,
+    "usd": 0.15330686613009126,
+    "oil": -0.1807435084013229,
     "shock": true,
     "usd_headlines": [
       "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike - Time Magazine",
@@ -80,8 +80,8 @@
     ],
     "oil_headlines": [
       "Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
-      "Oil Price Today (December 9): Brent crude rises to $91, up for second session as attacks outweigh fuel inv - The Economic Times",
-      "Crude Oil Climbs As Investors Assess Intensifying Supply Disruption Concerns - Nasdaq"
+      "Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
+      "Oil Price Today (December 9): Brent crude rises to $91, up for second session as attacks outweigh fuel inv - The Economic Times"
     ]
   },
   "events": [
@@ -146,20 +146,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5796061436910588,
-      "trust": 1.0350109708768906
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.11051510172476328,
-      "trust": 0.9209591810396941
+      "score": 0.5449364681437536,
+      "trust": 0.9731008359709886
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.10823730579111446,
-      "trust": 0.9646818697960289
+      "score": 0.11177226893131165,
+      "trust": 0.9961877801364672
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "flat",
+      "score": 0.11052839951050382,
+      "trust": 0.9210699959208652
     },
     {
       "style": "Fade the session range",
@@ -170,15 +170,15 @@
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08347833754445846,
-      "trust": 1.0434792193057307
+      "score": 0.08,
+      "trust": 1.0
     }
   ],
   "record": {
-    "graded": 415,
+    "graded": 416,
     "wins": 105,
-    "losses": 227,
+    "losses": 228,
     "scratches": 83,
-    "avg_r": -0.19956202684593152
+    "avg_r": -0.20148615658909033
   }
 }
