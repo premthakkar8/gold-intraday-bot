@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09 07:46 UTC",
+  "updated": "2026-12-09 08:01 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3765.23,
-  "stance": "Strategy: BUY is the trade (Trade with the intraday trend, confidence 57%).",
+  "price": 3764.19,
+  "stance": "Strategy: the BUY plan from 07:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3739.48,
-      "sl": 3734.48,
-      "tp1": 3752.4,
+      "entry_high": 3739.2,
+      "sl": 3734.2,
+      "tp1": 3752.83,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T07:46:48.282321+00:00"
+      "checked_at": "2026-12-09T08:01:22.884901+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3781.67,
+      "entry_low": 3781.95,
       "entry_high": 3784.5,
-      "sl": 3786.67,
-      "tp1": 3768.75,
+      "sl": 3786.95,
+      "tp1": 3768.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T07:46:48.282321+00:00"
+      "checked_at": "2026-12-09T08:01:22.884901+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3760.5461266322172,
-    "atr": 3.9407142857142907,
+    "vwap": 3760.8495184571316,
+    "atr": 4.459285714285735,
     "day_low": 3736.65,
     "day_high": 3784.5,
-    "range_pos": 0.597283176593521
+    "range_pos": 0.5755485893416932
   },
   "dxy": {
     "ok": true,
-    "last": 104.81999969482422,
-    "pct": 0.03244381980545212,
+    "last": 104.76699829101562,
+    "pct": -0.018136794240435645,
     "state": "flat",
-    "corr": -0.24867913114788717
+    "corr": -0.3018899214668898
   },
   "oil": {
     "ok": true,
     "last": 82.62000274658203,
     "pct": 0.5721256384335734,
     "state": "up",
-    "corr": 0.1312724200056585
+    "corr": 0.12850024524615036
   },
   "news": {
-    "usd": -0.07468144703657531,
-    "oil": -0.5029243612894625,
+    "usd": 0.2330105770295088,
+    "oil": -0.49811413897654006,
     "shock": true,
     "usd_headlines": [
       "Canadian Dollar: Rate hike bets support CAD against US Dollar - ING - FXStreet",
@@ -146,26 +146,26 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.568685120969485,
-      "trust": 0.9113543605280207
+      "score": 0.5681580905297625,
+      "trust": 0.91147867026776
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46473893145921435,
-      "trust": 0.8298909490343113
+      "score": 0.4647389314592144,
+      "trust": 0.8298909490343114
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11936746814737595,
-      "trust": 0.994728901228133
+      "score": 0.11936835516077497,
+      "trust": 0.9947362930064582
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.10776781262678693,
-      "trust": 0.8980651052232245
+      "score": 0.10778496609353233,
+      "trust": 0.8982080507794361
     },
     {
       "style": "Fade the session range",
