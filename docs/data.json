@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-09 14:22 UTC",
+  "updated": "2026-12-09 14:36 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3783.54,
+  "price": 3783.13,
   "stance": "Strategy: the BUY plan from 13:09 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3738.97,
-      "sl": 3733.97,
-      "tp1": 3753.17,
+      "entry_high": 3738.8,
+      "sl": 3733.8,
+      "tp1": 3753.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.09,
+      "score": 0.14,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T14:22:18.287223+00:00"
+      "checked_at": "2026-12-09T14:36:45.825552+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3786.27,
-      "entry_high": 3788.59,
-      "sl": 3791.27,
-      "tp1": 3772.07,
+      "entry_low": 3792.27,
+      "entry_high": 3794.42,
+      "sl": 3797.27,
+      "tp1": 3777.65,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-09T10:13:15.946235+00:00",
-      "checked_at": "2026-12-09T14:22:18.287223+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-09T14:36:45.825552+00:00",
+      "checked_at": "2026-12-09T14:36:45.825552+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3767.5069134329856,
-    "atr": 4.874285714285731,
+    "vwap": 3767.9085986788327,
+    "atr": 5.177857142857159,
     "day_low": 3736.65,
-    "day_high": 3788.59,
-    "range_pos": 0.9027724297266042
+    "day_high": 3794.42,
+    "range_pos": 0.8045698459408003
   },
   "dxy": {
     "ok": true,
-    "last": 104.64900207519531,
-    "pct": -0.13074364278422435,
+    "last": 104.60600280761719,
+    "pct": -0.1717789588577271,
     "state": "down",
-    "corr": -0.22125530496516155
+    "corr": -0.2226917289037186
   },
   "oil": {
     "ok": true,
-    "last": 82.94000244140625,
-    "pct": 0.9616566048126943,
+    "last": 82.80000305175781,
+    "pct": 0.7912373874687545,
     "state": "up",
-    "corr": -0.18295692318587445
+    "corr": -0.22774625407238638
   },
   "news": {
-    "usd": 0.43789926061272133,
-    "oil": -0.29592484342416925,
+    "usd": 0.28376891977066593,
+    "oil": -0.5164533409916745,
     "shock": true,
     "usd_headlines": [
       "Trump urges Fed officials to lower borrowing costs amid looming rate hike - CBS News",
       "DXY price forecast: dollar holds near 21-Month high ahead of fed rate hike - Equiti Global",
-      "US Dollar Falls Early Wednesday Ahead of Wholesale Inventories, Existing Home Sales, FOMC - marketscreener.com"
+      "US Dollar Falls Early Wednesday Ahead of Wholesale Inventories, Existing Home Sales, FOMC - Moomoo"
     ],
     "oil_headlines": [
       "Crude Oil Slips as US Inventory Builds Offset Shipping-Security Risks - kalkine.ca",
@@ -146,32 +146,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4404165097382224,
-      "trust": 0.7864580531039684
+      "score": 0.46776681340359244,
+      "trust": 0.8352978810778435
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.1382883733177073,
+      "trust": 0.9895034914907809
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11298589486201019,
-      "trust": 0.9415491238500849
+      "score": 0.12153558927251429,
+      "trust": 1.0127965772709524
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10195588579608061,
-      "trust": 1.0195588579608061
+      "score": 0.10139700364866269,
+      "trust": 1.0139700364866269
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.09323720858183727,
-      "trust": 0.9894888704749996
     }
   ],
   "record": {
