@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09T05:20:33.940299+00:00",
-  "atr": 2.9028571428571013,
-  "price": 3771.29,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.00). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-09T05:35:12.470405+00:00",
+  "atr": 3.5799999999999597,
+  "price": 3757.47,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.13). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3740.05,
-      "sl": 3735.05,
-      "tp1": 3751.54,
+      "entry_high": 3739.68,
+      "sl": 3734.68,
+      "tp1": 3752.1,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,34 +21,34 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T05:33:41.264240+00:00"
+      "checked_at": "2026-12-09T05:48:18.890575+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3781.1,
+      "entry_low": 3781.47,
       "entry_high": 3784.5,
-      "sl": 3786.1,
-      "tp1": 3769.61,
+      "sl": 3786.47,
+      "tp1": 3769.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.13,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Price 3765.49 is back within reach of the entry.",
+      "status": "far",
+      "reason": "Price is 24.08 away from the entry (6.7 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T05:33:41.264240+00:00"
+      "checked_at": "2026-12-09T05:48:18.890575+00:00"
     }
   ],
   "research": [
-    "Gold 3767.15 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3761.30, ATR 2.90, day range 3736.65-3784.50.",
-    "DXY 104.75 (-0.03% today, flat), gold-dollar corr +0.07.",
-    "WTI 82.45 (+0.37% today, flat), gold-oil corr +0.22.",
-    "Headlines: dollar +0.23, oil -0.19, fresh shock.",
-    "Dollar: Ahead of the Federal Reserve's decision, Trump is \"anxious\"! An aide directly emailed board members requesting rate cuts. - \u5bcc\u9014\u725b\u725b",
+    "Gold 3769.27 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3761.47, ATR 3.58, day range 3736.65-3784.50.",
+    "DXY 104.75 (-0.03% today, flat), gold-dollar corr +0.03.",
+    "WTI 82.37 (+0.27% today, flat), gold-oil corr +0.27.",
+    "Headlines: dollar +0.36, oil +0.15, fresh shock.",
+    "Dollar: On the eve of the Federal Reserve's decision, Trump \"panicked\"! An aide sent an email directly to a board member demanding a rate cut. - \u5bcc\u9014\u725b\u725b",
     "Oil: Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
     "Next high-impact US release: Federal Funds Rate Wed 19:00 UTC."
   ],
@@ -295,5 +295,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-09T05:33:41.264240+00:00"
+  "last_check": "2026-12-09T05:48:18.890575+00:00"
 }
