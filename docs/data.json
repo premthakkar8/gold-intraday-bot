@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09 05:35 UTC",
+  "updated": "2026-12-09 05:49 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3769.27,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.13). Take an entry only if price reaches it.",
+  "price": 3757.0,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.00). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3739.68,
-      "sl": 3734.68,
-      "tp1": 3752.1,
+      "entry_high": 3739.0,
+      "sl": 3734.0,
+      "tp1": 3753.13,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T05:35:12.470405+00:00"
+      "checked_at": "2026-12-09T05:49:51.937326+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3781.47,
+      "entry_low": 3782.15,
       "entry_high": 3784.5,
-      "sl": 3786.47,
-      "tp1": 3769.05,
+      "sl": 3787.15,
+      "tp1": 3768.02,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.13,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.13. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T05:35:12.470405+00:00"
+      "checked_at": "2026-12-09T05:49:51.937326+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3761.4722761336657,
-    "atr": 3.5799999999999597,
+    "vwap": 3761.6484977643004,
+    "atr": 4.820714285714238,
     "day_low": 3736.65,
     "day_high": 3784.5,
-    "range_pos": 0.6817136886102394
+    "range_pos": 0.425287356321838
   },
   "dxy": {
     "ok": true,
-    "last": 104.75399780273438,
-    "pct": -0.030543497325823978,
+    "last": 104.75900268554688,
+    "pct": -0.025767207875111095,
     "state": "flat",
-    "corr": 0.02937679839307024
+    "corr": 0.0510573772733737
   },
   "oil": {
     "ok": true,
-    "last": 82.37000274658203,
-    "pct": 0.2678042807264224,
+    "last": 82.27999877929688,
+    "pct": 0.15824376263342735,
     "state": "flat",
-    "corr": 0.2675893194059419
+    "corr": 0.061481278819921575
   },
   "news": {
-    "usd": 0.36080126749322866,
-    "oil": 0.15427862925965383,
+    "usd": 0.16421920584216393,
+    "oil": -0.19814845030423722,
     "shock": true,
     "usd_headlines": [
+      "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
       "On the eve of the Federal Reserve's decision, Trump \"panicked\"! An aide sent an email directly to a board member demanding a rate cut. - \u5bcc\u9014\u725b\u725b",
-      "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com",
-      "Fed Meeting Date: US Federal Reserve Expected to Announce 25 Basis Point Rate Hike on 9 December 2026 - Kotak Neo"
+      "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com"
     ],
     "oil_headlines": [
       "Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
-      "Oil Price Today (December 9): Brent crude rises to $91, up for second session as attacks outweigh fuel inv - The Economic Times",
-      "Crude Oil Climbs As Investors Assess Intensifying Supply Disruption Concerns - Nasdaq"
+      "Crude Oil Climbs As Investors Assess Intensifying Supply Disruption Concerns - Nasdaq",
+      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ..."
     ]
   },
   "events": [
@@ -146,32 +146,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4418122786831097,
-      "trust": 0.7889504976484101
+      "score": 0.43972725770066673,
+      "trust": 0.7852272458940477
     },
     {
       "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.13377113555027983,
-      "trust": 0.760535935032593
+      "bias": "flat",
+      "score": 0.09680762493469305,
+      "trust": 0.8067302077891089
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08932047270502157,
-      "trust": 0.8932047270502156
+      "score": 0.09651189367865326,
+      "trust": 0.9651189367865326
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08311186068139004,
-      "trust": 1.0388982585173754
+      "score": 0.07712765781797247,
+      "trust": 0.9640957227246558
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0704563376563042,
-      "trust": 0.7045633765630419
+      "score": 0.06784041386794158,
+      "trust": 0.6784041386794157
     }
   ],
   "record": {
