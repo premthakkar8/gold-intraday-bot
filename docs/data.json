@@ -1,36 +1,17 @@
 {
-  "updated": "2026-12-09 01:11 UTC",
+  "updated": "2026-12-09 01:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3752.05,
+  "price": 3756.86,
   "stance": "Strategy: the SELL plan from 00:27 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3744.63,
-      "entry_high": 3746.35,
-      "sl": 3741.35,
-      "tp1": 3762.04,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.43,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.43 (Fade the session range), price below VWAP.",
-      "created_at": "2026-12-09T01:11:19.331762+00:00",
-      "checked_at": "2026-12-09T01:11:19.331762+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3770.74,
-      "entry_high": 3772.46,
-      "sl": 3775.74,
-      "tp1": 3763.62,
-      "tp2": 3755.05,
-      "rr": 1.9,
+      "entry_high": 3746.08,
+      "sl": 3741.08,
+      "tp1": 3761.5,
+      "tp2": 3762.45,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -39,8 +20,27 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-09T01:11:19.331762+00:00",
+      "checked_at": "2026-12-09T01:26:00.854219+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3771.01,
+      "entry_high": 3772.46,
+      "sl": 3776.01,
+      "tp1": 3761.5,
+      "tp2": 3754.64,
+      "rr": 2.4,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00.",
       "created_at": "2026-12-09T00:56:41.701162+00:00",
-      "checked_at": "2026-12-09T01:11:19.331762+00:00"
+      "checked_at": "2026-12-09T01:26:00.854219+00:00"
     }
   ],
   "active": [],
@@ -49,35 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3763.6238173632396,
-    "atr": 5.956428571428497,
+    "vwap": 3761.498650340816,
+    "atr": 6.453571428571422,
     "day_low": 3744.63,
     "day_high": 3772.46,
-    "range_pos": 0.26661875673733715
+    "range_pos": 0.43945382680560724
   },
   "dxy": {
     "ok": true,
-    "last": 104.76499938964844,
-    "pct": -0.020044397649104508,
+    "last": 104.76300048828125,
+    "pct": -0.02195200105777337,
     "state": "flat",
-    "corr": 0.25460891364576443
+    "corr": 0.18172080154926445
   },
   "oil": {
     "ok": true,
-    "last": 82.20999908447266,
-    "pct": 0.07303415396145739,
+    "last": 82.11000061035156,
+    "pct": -0.04869253169124124,
     "state": "flat",
-    "corr": 0.15291167714633036
+    "corr": 0.059119941884680935
   },
   "news": {
-    "usd": 0.0,
-    "oil": -0.061080766284700945,
-    "shock": false,
-    "usd_headlines": [],
+    "usd": 1.0,
+    "oil": -0.3988701438594856,
+    "shock": true,
+    "usd_headlines": [
+      "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
+      "US Dollar gains ahead of Fed rate decision put British Pound at risk of weakness - www.tmgm.com",
+      "British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet"
+    ],
     "oil_headlines": [
+      "Crude falls below $90, petrol prices remain high - Punch Newspapers",
       "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
-      "Oil prices rise amid risks in the Strait of Hormuz - Inspenet",
-      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ..."
+      "Oil prices rise amid risks in the Strait of Hormuz - Inspenet"
     ]
   },
   "events": [
@@ -112,34 +116,34 @@
   ],
   "scorecard": [
     {
-      "style": "Fade the session range",
-      "bias": "long",
-      "score": 0.42988789568153,
-      "trust": 0.6784041386794157
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.17338901012448177,
-      "trust": 0.7881318642021898
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.0964170929849195,
-      "trust": 0.964170929849195
+      "score": 0.5488238604371174,
+      "trust": 0.8315513036926021
     },
     {
       "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.09617729631424096,
-      "trust": 0.8014774692853414
+      "bias": "short",
+      "score": 0.3662260781998677,
+      "trust": 0.7512329809228054
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07712765781797247,
-      "trust": 0.9640957227246558
+      "score": 0.1139497583125884,
+      "trust": 0.94958131927157
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09518982329865078,
+      "trust": 0.9518982329865078
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.07176757346861162,
+      "trust": 0.7176757346861162
     }
   ],
   "record": {
