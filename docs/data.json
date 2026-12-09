@@ -1,34 +1,15 @@
 {
-  "updated": "2026-12-09 08:30 UTC",
+  "updated": "2026-12-09 08:45 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3757.97,
+  "price": 3774.74,
   "stance": "Strategy: the BUY plan from 07:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3739.04,
-      "sl": 3734.04,
-      "tp1": 3753.06,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T08:30:46.109142+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3782.11,
-      "entry_high": 3784.5,
-      "sl": 3787.11,
-      "tp1": 3768.09,
+      "entry_high": 3738.75,
+      "sl": 3733.75,
+      "tp1": 3753.49,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,44 +20,63 @@
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-09T02:24:33.308204+00:00",
+      "checked_at": "2026-12-09T08:45:28.457492+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3782.4,
+      "entry_high": 3784.5,
+      "sl": 3787.4,
+      "tp1": 3767.66,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.53,
+      "style": "trend_align",
+      "favored": true,
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T08:30:46.109142+00:00"
+      "checked_at": "2026-12-09T08:45:28.457492+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3760.924407402979,
-    "atr": 4.737142857142836,
+    "vwap": 3761.1228631971408,
+    "atr": 5.264285714285669,
     "day_low": 3736.65,
     "day_high": 3784.5,
-    "range_pos": 0.4455590386624817
+    "range_pos": 0.7960292580982187
   },
   "dxy": {
     "ok": true,
-    "last": 104.78900146484375,
-    "pct": 0.002861405113003295,
+    "last": 104.76599884033203,
+    "pct": -0.019090595944770077,
     "state": "flat",
-    "corr": -0.22844656376773417
+    "corr": -0.17355283875291008
   },
   "oil": {
     "ok": true,
-    "last": 82.8499984741211,
-    "pct": 0.8520960867196994,
+    "last": 82.66000366210938,
+    "pct": 0.6208181701248147,
     "state": "up",
-    "corr": 0.07992703350220745
+    "corr": 0.09935786313152438
   },
   "news": {
-    "usd": 0.2587324001400287,
-    "oil": -0.4881279242265269,
+    "usd": 0.3604816416625356,
+    "oil": -0.4829799560884728,
     "shock": true,
     "usd_headlines": [
+      "Hawkish expectations for the Federal Reserve may be nearing their peak, with the market having already priced in subsequent rate hikes. - \u5bcc\u9014\u725b\u725b",
       "Shafaq News..US dollar gains ground in Baghdad and Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "Canadian Dollar: Rate hike bets support CAD against US Dollar - ING - FXStreet",
-      "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes"
+      "Canadian Dollar: Rate hike bets support CAD against US Dollar - ING - FXStreet"
     ],
     "oil_headlines": [
       "Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
@@ -144,34 +144,34 @@
   ],
   "scorecard": [
     {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.5288306935697799,
+      "trust": 0.8474850858490061
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4969168977336591,
-      "trust": 0.8873516030958197
+      "score": 0.4564695946334408,
+      "trust": 0.8151242761311441
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.19746606269547948,
+      "trust": 0.8923308907931512
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12400924768292786,
-      "trust": 1.0334103973577322
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.11050368293703583,
-      "trust": 0.9208640244752986
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.09155490618338669,
-      "trust": 0.9155490618338669
+      "score": 0.1354598113370544,
+      "trust": 1.1288317611421201
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09003103534828444,
-      "trust": 0.9003103534828443
+      "score": 0.09008551346790424,
+      "trust": 0.9008551346790423
     }
   ],
   "record": {
