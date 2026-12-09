@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-09 12:40 UTC",
+  "updated": "2026-12-09 12:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3775.51,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.25). Take an entry only if price reaches it.",
+  "price": 3776.17,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.21). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3740.1,
-      "sl": 3735.1,
-      "tp1": 3751.48,
+      "entry_high": 3739.9,
+      "sl": 3734.9,
+      "tp1": 3751.78,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.09,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T12:40:06.835077+00:00"
+      "checked_at": "2026-12-09T12:54:39.668021+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3785.14,
+      "entry_low": 3785.34,
       "entry_high": 3788.59,
-      "sl": 3790.14,
-      "tp1": 3773.76,
+      "sl": 3790.34,
+      "tp1": 3773.46,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
-      "style": "dollar_lead",
+      "score": 0.21,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T10:13:15.946235+00:00",
-      "checked_at": "2026-12-09T12:40:06.835077+00:00"
+      "checked_at": "2026-12-09T12:54:39.668021+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3765.8146151363803,
-    "atr": 2.825000000000013,
+    "vwap": 3766.0250117894143,
+    "atr": 3.187857142857183,
     "day_low": 3736.65,
     "day_high": 3788.59,
-    "range_pos": 0.7481709664998092
+    "range_pos": 0.7608779360800912
   },
   "dxy": {
     "ok": true,
-    "last": 104.71399688720703,
-    "pct": -0.06871740828632342,
-    "state": "flat",
-    "corr": -0.07191008161549893
+    "last": 104.68000030517578,
+    "pct": -0.10116122809177552,
+    "state": "down",
+    "corr": -0.11140242211117528
   },
   "oil": {
     "ok": true,
-    "last": 82.44000244140625,
-    "pct": 0.3530138893983923,
-    "state": "flat",
-    "corr": -0.04759343192929323
+    "last": 82.52999877929688,
+    "pct": 0.4625651203405784,
+    "state": "up",
+    "corr": -0.11559851606550935
   },
   "news": {
-    "usd": 0.5338525645811402,
-    "oil": -0.11015491428977074,
+    "usd": 0.28879656225432954,
+    "oil": -0.0946529191692658,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Falls Early Wednesday Ahead of Wholesale Inventories, Existing Home Sales, FOMC - marketscreener.com",
       "Federal Reserve set to decide on interest rate hike today - WJBF",
-      "Morning Business Report: Wall Street rebounds as investors anticipate Federal Reserve interest rate hike - 41NBC News",
-      "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike - Time Magazine"
+      "Morning Business Report: Wall Street rebounds as investors anticipate Federal Reserve interest rate hike - 41NBC News"
     ],
     "oil_headlines": [
       "Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
@@ -145,32 +145,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.6150647097634111,
-      "trust": 0.9045069261226634
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.2507174184704568,
-      "trust": 0.8982117584044271
+      "score": 0.6530307611848938,
+      "trust": 0.7420804104373793
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.21644469387342988,
-      "trust": 0.9012438446151076
+      "score": 0.20733862764044783,
+      "trust": 0.8248950733210978
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09740686780464983,
-      "trust": 0.9740686780464982
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.09284879818399289,
-      "trust": 1.160609977299911
+      "score": 0.08738281242024334,
+      "trust": 1.0922851552530417
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.08623530459097474,
+      "trust": 1.0
     }
   ],
   "record": {
