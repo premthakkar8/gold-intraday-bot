@@ -1,34 +1,15 @@
 {
-  "updated": "2026-12-09 17:20 UTC",
+  "updated": "2026-12-09 17:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3783.31,
+  "price": 3781.82,
   "stance": "Strategy: the BUY plan from 15:49 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3739.62,
-      "sl": 3734.62,
-      "tp1": 3752.2,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.19,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T17:20:41.504012+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3813.88,
-      "entry_high": 3816.85,
-      "sl": 3818.88,
-      "tp1": 3801.3,
+      "entry_high": 3739.87,
+      "sl": 3734.87,
+      "tp1": 3751.82,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,10 +18,29 @@
       "style": "range_fade",
       "favored": true,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 30.57 away from the entry (8.3 ATR). Unlikely to fill soon.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-09T02:24:33.308204+00:00",
+      "checked_at": "2026-12-09T17:35:16.868680+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3813.63,
+      "entry_high": 3816.85,
+      "sl": 3818.63,
+      "tp1": 3801.68,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T15:20:44.038251+00:00",
-      "checked_at": "2026-12-09T17:20:41.504012+00:00"
+      "checked_at": "2026-12-09T17:35:16.868680+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3772.2030509620436,
-    "atr": 3.69857142857141,
+    "vwap": 3772.3507531932346,
+    "atr": 3.233571428571395,
     "day_low": 3736.65,
     "day_high": 3816.85,
-    "range_pos": 0.5817955112219446
+    "range_pos": 0.5632169576059872
   },
   "dxy": {
     "ok": true,
-    "last": 104.68399810791016,
-    "pct": -0.0973460212744378,
-    "state": "down",
-    "corr": -0.2884721400664042
+    "last": 104.72799682617188,
+    "pct": -0.05535690349660064,
+    "state": "flat",
+    "corr": -0.26555476492050517
   },
   "oil": {
     "ok": true,
-    "last": 82.30999755859375,
-    "pct": 0.19476083961415602,
+    "last": 82.37999725341797,
+    "pct": 0.279970448286126,
     "state": "flat",
-    "corr": 0.19166073308694836
+    "corr": 0.17332400194906517
   },
   "news": {
-    "usd": 0.11289235316663372,
-    "oil": -0.4833398525880384,
+    "usd": 0.20317941559655153,
+    "oil": -0.4839651245175955,
     "shock": true,
     "usd_headlines": [
-      "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
       "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-      "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com"
+      "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com",
+      "Trump puts pressure on Federal Reserve ahead of expected interest rate hike - AP News"
     ],
     "oil_headlines": [
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
@@ -146,32 +146,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4111407314875135,
-      "trust": 0.734179877656274
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.19387421162518043,
-      "trust": 0.9713462206075271
+      "score": 0.4567913391949233,
+      "trust": 0.8156988199909344
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1253823827736391,
-      "trust": 1.044853189780326
+      "score": 0.12835489927826715,
+      "trust": 1.0696241606522263
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "flat",
+      "score": 0.11046491539360477,
+      "trust": 0.9205409616133732
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10161314880762601,
-      "trust": 1.01613148807626
+      "score": 0.09943234575286783,
+      "trust": 0.9943234575286782
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09674372862149709,
+      "trust": 0.9674372862149708
     }
   ],
   "record": {
