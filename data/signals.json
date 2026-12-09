@@ -1,15 +1,34 @@
 {
-  "updated_at": "2026-12-09T09:00:06.551485+00:00",
-  "atr": 5.1778571428570945,
-  "price": 3778.81,
+  "updated_at": "2026-12-09T09:14:44.112136+00:00",
+  "atr": 5.002142857142839,
+  "price": 3776.84,
   "stance": "Strategy: the BUY plan from 07:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3738.8,
-      "sl": 3733.8,
-      "tp1": 3753.42,
+      "entry_high": 3738.9,
+      "sl": 3733.9,
+      "tp1": 3753.28,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-09T02:24:33.308204+00:00",
+      "checked_at": "2026-12-09T09:27:50.542487+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3782.25,
+      "entry_high": 3784.5,
+      "sl": 3787.25,
+      "tp1": 3767.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,34 +39,15 @@
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T09:13:13.349889+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3782.35,
-      "entry_high": 3784.5,
-      "sl": 3787.35,
-      "tp1": 3767.73,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.33,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T09:13:13.349889+00:00"
+      "checked_at": "2026-12-09T09:27:50.542487+00:00"
     }
   ],
   "research": [
-    "Gold 3778.05 (VANTAGE:XAUUSD). 5m down, 1h up. VWAP 3761.47, ATR 5.18, day range 3736.65-3784.50.",
-    "DXY 104.77 (-0.02% today, flat), gold-dollar corr -0.19.",
-    "WTI 82.46 (+0.38% today, flat), gold-oil corr +0.13.",
-    "Headlines: dollar +0.24, oil -0.01, fresh shock.",
+    "Gold 3783.07 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3761.89, ATR 5.00, day range 3736.65-3784.50.",
+    "DXY 104.77 (-0.02% today, flat), gold-dollar corr -0.18.",
+    "WTI 82.25 (+0.12% today, flat), gold-oil corr +0.06.",
+    "Headlines: dollar +0.24, oil -0.47, fresh shock.",
     "Dollar: Hawkish expectations for the Federal Reserve may be nearing their peak, with the market having already priced in subsequent rate hikes. - \u5bcc\u9014\u725b\u725b",
     "Oil: Crude Oil Trading Alert: Expectations of inventory build-ups are weighing on oil prices, keeping U.S. crude trading at low levels as the market awaits the re...",
     "Next high-impact US release: Federal Funds Rate Wed 19:00 UTC."
@@ -295,5 +295,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-09T09:13:13.349889+00:00"
+  "last_check": "2026-12-09T09:27:50.542487+00:00"
 }
