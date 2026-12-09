@@ -1,111 +1,51 @@
 {
-  "updated": "2026-12-09 19:18 UTC",
+  "updated": "2026-12-09 19:33 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3727.41,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3717.91,
-      "entry_high": 3717.96,
-      "sl": 3712.96,
-      "tp1": 3737.84,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.45,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "paused",
-      "reason": "FOMC Press Conference at 19:30 UTC is a high-impact US release. Wait until it passes.",
-      "created_at": "2026-12-09T19:18:38.349049+00:00",
-      "checked_at": "2026-12-09T19:18:38.349049+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3816.8,
-      "entry_high": 3816.85,
-      "sl": 3821.8,
-      "tp1": 3796.92,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.33,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "paused",
-      "reason": "FOMC Press Conference at 19:30 UTC is a high-impact US release. Wait until it passes.",
-      "created_at": "2026-12-09T15:20:44.038251+00:00",
-      "checked_at": "2026-12-09T19:18:38.349049+00:00"
-    }
-  ],
+  "price": 3743.32,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
+  "setups": [],
   "active": [],
   "blackout": "FOMC Press Conference at 19:30 UTC",
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3771.989595358202,
-    "atr": 9.008571428571454,
+    "vwap": 3771.2698700385577,
+    "atr": 11.650000000000025,
     "day_low": 3717.91,
     "day_high": 3816.85,
-    "range_pos": 0.09601778855872241
+    "range_pos": 0.25682231655549115
   },
   "dxy": {
     "ok": true,
-    "last": 105.1240005493164,
-    "pct": 0.32255971836201525,
+    "last": 105.15899658203125,
+    "pct": 0.3559573398718018,
     "state": "up",
-    "corr": -0.8207057565648506
+    "corr": -0.7696069536555411
   },
   "oil": {
     "ok": true,
-    "last": 82.43000030517578,
-    "pct": 0.3408384346878797,
+    "last": 82.08999633789062,
+    "pct": -0.07304344111226634,
     "state": "flat",
-    "corr": 0.03935127121162577
+    "corr": 0.06417856530489147
   },
   "news": {
-    "usd": 0.3143409367012894,
-    "oil": -0.5596984711774853,
+    "usd": 0.6688819602117085,
+    "oil": -0.5214992091808046,
     "shock": true,
     "usd_headlines": [
+      "Federal Reserve Raises Rates, Hints At More Rate Hikes In 2027 - NewsRadio 740 KTRH",
       "Federal Reserve rate hike increases urgency around loan resolutions - PEI PERE",
-      "Fed policymakers see two more rate hikes in 2027, forecasts show - Reuters",
-      "Federal Reserve rate hike talk and Treasury buyback concerns spark debate over gold and debt - WDAY Radio"
+      "Fed policymakers see two more rate hikes in 2027, forecasts show - Reuters"
     ],
     "oil_headlines": [
-      "Brent Crude Holds Near $91 After Saudi Drone Strike and US Oil Inventory Build - FinanceFeeds",
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
-      "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 - marketscreener.com"
+      "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 - marketscreener.com",
+      "Explosion injures two violating oil tankers while transporting crude oil east of Strait of Hormuz - \u0648\u0643\u0627\u0644\u0629 \u0633\u0628\u0623"
     ]
   },
   "events": [
-    {
-      "title": "Federal Funds Rate",
-      "when": "Wed 19:00 UTC",
-      "impact": "High",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "title": "FOMC Economic Projections",
-      "when": "Wed 19:00 UTC",
-      "impact": "High",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "FOMC Statement",
-      "when": "Wed 19:00 UTC",
-      "impact": "High",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "title": "FOMC Press Conference",
       "when": "Wed 19:30 UTC",
@@ -146,32 +86,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.49040305237372517,
-      "trust": 0.6452671741759541
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.44639198816623105,
-      "trust": 0.9964106878710514
+      "score": 0.44139640868749797,
+      "trust": 0.7882078726562463
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.33199437151318983,
+      "score": 0.3590907999662613,
+      "trust": 0.9746784332574373
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.10210694762334833,
+      "trust": 1.0210694762334833
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11810779296823365,
-      "trust": 0.9842316080686138
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09655202560148311,
+      "trust": 0.8046002133456926
     }
   ],
   "record": {
