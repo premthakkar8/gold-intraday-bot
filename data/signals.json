@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-09T15:35:19.309663+00:00",
-  "atr": 7.606428571428588,
-  "price": 3784.89,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-09T15:49:49.635167+00:00",
+  "atr": 7.6721428571428145,
+  "price": 3792.03,
+  "stance": "Strategy: BUY is the trade (Trade with the intraday trend, confidence 78%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3737.47,
-      "sl": 3732.47,
-      "tp1": 3755.43,
+      "entry_high": 3737.43,
+      "sl": 3732.43,
+      "tp1": 3755.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.78,
       "style": "trend_align",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T15:48:25.641477+00:00"
+      "checked_at": "2026-12-09T16:02:56.226968+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3816.03,
+      "entry_low": 3816.07,
       "entry_high": 3816.85,
-      "sl": 3821.03,
-      "tp1": 3798.07,
+      "sl": 3821.07,
+      "tp1": 3798.02,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,41 +40,19 @@
       "status": "invalid",
       "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-09T15:20:44.038251+00:00",
-      "checked_at": "2026-12-09T15:48:25.641477+00:00"
+      "checked_at": "2026-12-09T16:02:56.226968+00:00"
     }
   ],
   "research": [
-    "Gold 3796.03 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3770.29, ATR 7.61, day range 3736.65-3816.85.",
-    "DXY 104.60 (-0.18% today, down), gold-dollar corr -0.22.",
-    "WTI 82.99 (+1.02% today, up), gold-oil corr +0.05.",
-    "Headlines: dollar +0.41, oil -0.29, fresh shock.",
+    "Gold 3785.59 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3770.66, ATR 7.67, day range 3736.65-3816.85.",
+    "DXY 104.61 (-0.17% today, down), gold-dollar corr -0.24.",
+    "WTI 82.50 (+0.43% today, up), gold-oil corr +0.13.",
+    "Headlines: dollar +0.40, oil -0.63, fresh shock.",
     "Dollar: Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
-    "Oil: Crude Oil Slips as US Inventory Builds Offset Shipping-Security Risks - kalkine.ca",
+    "Oil: Crude Oil Inventories Rise More Than Expected, Impacting Prices By Investing.com - Investing.com UK",
     "Next high-impact US release: Federal Funds Rate Wed 19:00 UTC."
   ],
   "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3773.95,
-      "entry_high": 3775.08,
-      "sl": 3778.95,
-      "tp1": 3756.77,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T03:49:11.934832+00:00",
-      "entry": 3773.95,
-      "entered_at": "2026-12-09T03:49:11.934832+00:00",
-      "closed": "sl"
-    },
     {
       "side": "SELL",
       "entry_low": 3775.48,
@@ -163,5 +141,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-09T15:48:25.641477+00:00"
+  "last_check": "2026-12-09T16:02:56.226968+00:00"
 }
