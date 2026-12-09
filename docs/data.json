@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-09 04:22 UTC",
+  "updated": "2026-12-09 04:36 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3782.42,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
+  "price": 3783.45,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.21). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3739.18,
-      "sl": 3734.18,
-      "tp1": 3752.85,
+      "entry_high": 3739.72,
+      "sl": 3734.72,
+      "tp1": 3752.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "oil_shock",
+      "score": 0.21,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-09T02:24:33.308204+00:00",
+      "checked_at": "2026-12-09T04:36:36.281229+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3781.43,
+      "entry_high": 3784.5,
+      "sl": 3786.43,
+      "tp1": 3769.1,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.16,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 43.24 away from the entry (9.6 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T04:22:00.287376+00:00"
-    },
+      "status": "weak",
+      "reason": "Strategy score is only 0.16. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-09T04:22:00.287376+00:00",
+      "checked_at": "2026-12-09T04:36:36.281229+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3781.93,
@@ -40,48 +61,50 @@
       "status": "weak",
       "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-09T04:22:00.287376+00:00",
-      "checked_at": "2026-12-09T04:22:00.287376+00:00"
+      "checked_at": "2026-12-09T04:23:03.540637+00:00",
+      "entry": 3781.93,
+      "entered_at": "2026-12-09T04:23:03.540637+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3758.7508184322314,
-    "atr": 4.4864285714286325,
+    "vwap": 3759.632970266861,
+    "atr": 3.5157142857143038,
     "day_low": 3736.65,
-    "day_high": 3784.46,
-    "range_pos": 0.9573311022798585
+    "day_high": 3784.5,
+    "range_pos": 0.9780564263322845
   },
   "dxy": {
     "ok": true,
-    "last": 104.74800109863281,
-    "pct": -0.03626630755183057,
+    "last": 104.74400329589844,
+    "pct": -0.0400815143691683,
     "state": "flat",
-    "corr": 0.31778630617563747
+    "corr": 0.2916039436658726
   },
   "oil": {
     "ok": true,
-    "last": 82.33000183105469,
-    "pct": 0.2191117490351811,
+    "last": 82.33999633789062,
+    "pct": 0.23127791659488472,
     "state": "flat",
-    "corr": 0.07897662719913191
+    "corr": 0.0893373837755424
   },
   "news": {
-    "usd": 1.0,
-    "oil": 0.7138412728825168,
+    "usd": 0.6003948727962488,
+    "oil": 0.4159434969403289,
     "shock": true,
     "usd_headlines": [
+      "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com",
       "Fed Meeting Date: US Federal Reserve Expected to Announce 25 Basis Point Rate Hike on 9 December 2026 - Kotak Neo",
-      "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
-      "US Dollar gains ahead of Fed rate decision put British Pound at risk of weakness - www.tmgm.com"
+      "Trump scolds US Federal Reserve on eve of expected rate hike - The Business Times"
     ],
     "oil_headlines": [
-      "Oil Price Today (December 9): Brent crude rises to $91, up for second session as attacks outweigh fuel inv - The Economic Times",
       "Crude Oil Climbs As Investors Assess Intensifying Supply Disruption Concerns - Nasdaq",
-      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ..."
+      "Crude oil prices declined as tensions showed signs of easing again, although ongoing tensions in the Strait of Hormuz limited the downside for oil prices. - ...",
+      "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing"
     ]
   },
   "events": [
@@ -150,28 +173,28 @@
       "trust": 0.8499452022891361
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.2844012398301665,
-      "trust": 1.0673616468742042
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.26757114665888215,
-      "trust": 0.7840912722604607
-    },
-    {
       "style": "Trade with the intraday trend",
       "bias": "long",
       "score": 0.21234925233350013,
       "trust": 0.9518973118769056
     },
     {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.18912927058108353,
+      "trust": 1.0673616468742044
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.1607104768625584,
+      "trust": 0.7843945271403323
+    },
+    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06858034280367944,
-      "trust": 0.6858034280367944
+      "score": 0.06862447332340614,
+      "trust": 0.6862447332340613
     }
   ],
   "record": {
