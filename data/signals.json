@@ -1,15 +1,54 @@
 {
-  "updated_at": "2026-12-09T23:14:05.537997+00:00",
-  "atr": 9.199285714285711,
-  "price": 3831.6,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.42). Take an entry only if price reaches it.",
-  "setups": [],
+  "updated_at": "2026-12-09T23:28:47.460826+00:00",
+  "atr": 8.944999999999968,
+  "price": 3838.48,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3717.91,
+      "entry_high": 3717.99,
+      "sl": 3712.99,
+      "tp1": 3737.79,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.18,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 112.07 away from the entry (12.5 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-09T23:28:47.460826+00:00",
+      "checked_at": "2026-12-09T23:41:55.617629+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3854.11,
+      "entry_high": 3854.19,
+      "sl": 3859.11,
+      "tp1": 3834.31,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.37 (Trade the oil shock), hawkish dollar news +0.84, price above VWAP.",
+      "created_at": "2026-12-09T23:28:47.460826+00:00",
+      "checked_at": "2026-12-09T23:41:55.617629+00:00"
+    }
+  ],
   "research": [
-    "Gold 3818.98 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3776.55, ATR 9.20, day range 3717.91-3854.19.",
-    "DXY 104.57 (-0.20% today, down), gold-dollar corr -0.77.",
-    "WTI 82.25 (+0.12% today, flat), gold-oil corr +0.34.",
-    "Headlines: dollar +0.85, oil -0.51, fresh shock.",
-    "Dollar: The latest rate hike goes directly against President Donald Trump's ongoing efforts to actively pressure the Federal Reserve to cut interest rates. See link ...",
+    "Gold 3830.06 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3777.00, ATR 8.94, day range 3717.91-3854.19.",
+    "DXY 104.58 (-0.19% today, down), gold-dollar corr -0.77.",
+    "WTI 82.28 (+0.16% today, flat), gold-oil corr +0.33.",
+    "Headlines: dollar +0.84, oil -0.52, fresh shock.",
+    "Dollar: Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
     "Oil: US: Oil Inventories Rise More Than Expected - marketscreener.com",
     "Next high-impact US release: Core CPI m/m Thu 13:30 UTC."
   ],
@@ -37,5 +76,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-09T23:27:14.293922+00:00"
+  "last_check": "2026-12-09T23:41:55.617629+00:00"
 }

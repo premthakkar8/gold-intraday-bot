@@ -1,43 +1,82 @@
 {
-  "updated": "2026-12-09 23:14 UTC",
+  "updated": "2026-12-09 23:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3818.98,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.42). Take an entry only if price reaches it.",
-  "setups": [],
+  "price": 3830.06,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3717.91,
+      "entry_high": 3717.99,
+      "sl": 3712.99,
+      "tp1": 3737.79,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.18,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 112.07 away from the entry (12.5 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-09T23:28:47.460826+00:00",
+      "checked_at": "2026-12-09T23:28:47.460826+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3854.11,
+      "entry_high": 3854.19,
+      "sl": 3859.11,
+      "tp1": 3834.31,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.37 (Trade the oil shock), hawkish dollar news +0.84, price above VWAP.",
+      "created_at": "2026-12-09T23:28:47.460826+00:00",
+      "checked_at": "2026-12-09T23:28:47.460826+00:00"
+    }
+  ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3776.5465592971805,
-    "atr": 9.199285714285711,
+    "vwap": 3777.00332864645,
+    "atr": 8.944999999999968,
     "day_low": 3717.91,
     "day_high": 3854.19,
-    "range_pos": 0.7416348693865572
+    "range_pos": 0.8229380686821245
   },
   "dxy": {
     "ok": true,
-    "last": 104.5719985961914,
-    "pct": -0.2042300595922199,
+    "last": 104.58300018310547,
+    "pct": -0.19373095991550046,
     "state": "down",
-    "corr": -0.7684542584383982
+    "corr": -0.7707169418172175
   },
   "oil": {
     "ok": true,
-    "last": 82.25,
-    "pct": 0.12172668565269863,
+    "last": 82.27999877929688,
+    "pct": 0.15824376263342735,
     "state": "flat",
-    "corr": 0.33549616670562277
+    "corr": 0.33083313740029185
   },
   "news": {
-    "usd": 0.8532952980551126,
-    "oil": -0.5131977715843348,
+    "usd": 0.8434654600770181,
+    "oil": -0.5164341707969062,
     "shock": true,
     "usd_headlines": [
-      "The latest rate hike goes directly against President Donald Trump's ongoing efforts to actively pressure the Federal Reserve to cut interest rates. See link ...",
       "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-      "US Dollar Jumps After Fed Delivers Hawkish Rate Hike - GV Wire"
+      "US Dollar Jumps After Fed Delivers Hawkish Rate Hike - GV Wire",
+      "News | Federal Reserve delivers second rate hike of 2026 - CoStar"
     ],
     "oil_headlines": [
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
@@ -79,39 +118,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.6859269322237355,
-      "trust": 0.9025354371364941
+      "score": 0.3962233690513229,
+      "trust": 0.7075417304487908
     },
     {
       "style": "Trade the oil shock",
       "bias": "short",
-      "score": 0.42211385171411686,
-      "trust": 1.0230999525702338
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.4,
-      "trust": 1.0
+      "score": 0.37423683606291436,
+      "trust": 0.9046884647281686
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.33343867895315304,
-      "trust": 0.9723390307854739
+      "score": 0.17840214732255394,
+      "trust": 0.9673945428679842
     },
     {
       "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.10155698454983315,
+      "trust": 1.0155698454983315
+    },
+    {
+      "style": "Trade with the intraday trend",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
     }
   ],
   "record": {
-    "graded": 427,
+    "graded": 428,
     "wins": 107,
-    "losses": 234,
+    "losses": 235,
     "scratches": 86,
-    "avg_r": -0.20566332819920743
+    "avg_r": -0.2075192550024803
   }
 }
