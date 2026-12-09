@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-09 16:22 UTC",
+  "updated": "2026-12-09 16:36 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3783.91,
+  "price": 3787.91,
   "stance": "Strategy: the BUY plan from 15:49 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3737.89,
-      "sl": 3732.89,
-      "tp1": 3754.8,
+      "entry_high": 3738.36,
+      "sl": 3733.36,
+      "tp1": 3754.08,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T16:22:06.734092+00:00"
+      "checked_at": "2026-12-09T16:36:41.021182+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3815.61,
+      "entry_low": 3815.14,
       "entry_high": 3816.85,
-      "sl": 3820.61,
-      "tp1": 3798.7,
+      "sl": 3820.14,
+      "tp1": 3799.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.09,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.09. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-09T15:20:44.038251+00:00",
-      "checked_at": "2026-12-09T16:22:06.734092+00:00"
+      "checked_at": "2026-12-09T16:36:41.021182+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3771.3626770279066,
-    "atr": 6.844999999999994,
+    "vwap": 3771.5827543933974,
+    "atr": 5.977142857142845,
     "day_low": 3736.65,
     "day_high": 3816.85,
-    "range_pos": 0.5892768079800482
+    "range_pos": 0.6391521197007466
   },
   "dxy": {
     "ok": true,
-    "last": 104.677001953125,
-    "pct": -0.10402263320477881,
+    "last": 104.69000244140625,
+    "pct": -0.0916159301193905,
     "state": "down",
-    "corr": -0.33620137992152105
+    "corr": -0.3284730981773859
   },
   "oil": {
     "ok": true,
-    "last": 82.45999908447266,
-    "pct": 0.3773555116686084,
+    "last": 82.41000366210938,
+    "pct": 0.31649681241766364,
     "state": "flat",
-    "corr": 0.17359738133478547
+    "corr": 0.18060338588471989
   },
   "news": {
-    "usd": 0.10781368926859737,
-    "oil": -0.3161240909431193,
+    "usd": 0.018303560508207837,
+    "oil": -0.38852453389943664,
     "shock": true,
     "usd_headlines": [
-      "Trump emailed Fed officials urging rate cuts ahead of Wednesday's expected hike - NBC New York",
       "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
+      "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com",
       "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post"
     ],
     "oil_headlines": [
+      "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 - marketscreener.com",
       "Explosion injures two violating oil tankers while transporting crude oil east of Strait of Hormuz - \u0648\u0643\u0627\u0644\u0629 \u0633\u0628\u0623",
-      "Crude Oil Inventories Rise More Than Expected, Impacting Prices - Investing.com India",
-      "Crude Oil Slips as US Inventory Builds Offset Shipping-Security Risks - kalkine.ca"
+      "Crude Oil Inventories Rise More Than Expected, Impacting Prices By Investing.com - Investing.com UK"
     ]
   },
   "events": [
@@ -146,32 +146,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.43737994957441634,
-      "trust": 0.7810356242400291
+      "score": 0.7184862173600062,
+      "trust": 0.8164616106363707
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.21226240242472785,
-      "trust": 0.9711841718521048
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1005891876964463,
-      "trust": 1.005891876964463
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
+      "score": 0.20456812088669035,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08323149552784577,
-      "trust": 1.040393694098072
+      "score": 0.11986430132373332,
+      "trust": 0.9988691776977777
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.08753784133641028,
+      "trust": 0.9708987877546233
     }
   ],
   "record": {
