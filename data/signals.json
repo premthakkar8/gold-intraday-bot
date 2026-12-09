@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-09T02:24:33.308204+00:00",
-  "atr": 8.025000000000091,
-  "price": 3742.51,
-  "stance": "Strategy: the SELL plan from 00:27 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "updated_at": "2026-12-09T02:39:21.307543+00:00",
+  "atr": 7.800000000000084,
+  "price": 3746.63,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3739.06,
-      "entry_high": 3739.65,
-      "sl": 3734.65,
-      "tp1": 3755.68,
-      "tp2": 3758.18,
-      "rr": 3.5,
+      "entry_high": 3739.77,
+      "sl": 3734.77,
+      "tp1": 3754.68,
+      "tp2": 3757.99,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T02:37:43.327254+00:00"
+      "checked_at": "2026-12-09T02:52:30.900845+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3771.87,
+      "entry_low": 3771.75,
       "entry_high": 3772.46,
-      "sl": 3776.87,
-      "tp1": 3755.68,
-      "tp2": 3753.34,
-      "rr": 3.5,
+      "sl": 3776.75,
+      "tp1": 3754.68,
+      "tp2": 3753.53,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.14,
-      "style": "dollar_lead",
+      "score": 0.3,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.14. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.30 (Trade with the intraday trend), hawkish dollar news +1.00.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T02:37:43.327254+00:00"
+      "checked_at": "2026-12-09T02:52:30.900845+00:00"
     }
   ],
   "research": [
-    "Gold 3748.25 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3755.68, ATR 8.03, day range 3739.06-3772.46.",
-    "DXY 104.73 (-0.05% today, flat), gold-dollar corr +0.28.",
-    "WTI 82.41 (+0.32% today, flat), gold-oil corr +0.20.",
-    "Headlines: dollar +1.00, oil -0.21, fresh shock.",
+    "Gold 3742.54 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3754.68, ATR 7.80, day range 3739.06-3772.46.",
+    "DXY 104.74 (-0.05% today, flat), gold-dollar corr +0.30.",
+    "WTI 82.37 (+0.27% today, flat), gold-oil corr +0.19.",
+    "Headlines: dollar +1.00, oil -0.11, fresh shock.",
     "Dollar: Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
     "Oil: Crude falls below $90, petrol prices remain high - Punch Newspapers",
     "Next high-impact US release: Federal Funds Rate Wed 19:00 UTC."
@@ -186,5 +186,5 @@
       "closed": null
     }
   ],
-  "last_check": "2026-12-09T02:37:43.327254+00:00"
+  "last_check": "2026-12-09T02:52:30.900845+00:00"
 }

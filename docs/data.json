@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-09 02:24 UTC",
+  "updated": "2026-12-09 02:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3748.25,
-  "stance": "Strategy: the SELL plan from 00:27 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3742.54,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3739.06,
-      "entry_high": 3739.65,
-      "sl": 3734.65,
-      "tp1": 3755.68,
-      "tp2": 3758.18,
-      "rr": 3.5,
+      "entry_high": 3739.77,
+      "sl": 3734.77,
+      "tp1": 3754.68,
+      "tp2": 3757.99,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T02:24:33.308204+00:00"
+      "checked_at": "2026-12-09T02:39:21.307543+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3771.87,
+      "entry_low": 3771.75,
       "entry_high": 3772.46,
-      "sl": 3776.87,
-      "tp1": 3755.68,
-      "tp2": 3753.34,
-      "rr": 3.5,
+      "sl": 3776.75,
+      "tp1": 3754.68,
+      "tp2": 3753.53,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.14,
-      "style": "dollar_lead",
+      "score": 0.3,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.14. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.30 (Trade with the intraday trend), hawkish dollar news +1.00.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T02:24:33.308204+00:00"
+      "checked_at": "2026-12-09T02:39:21.307543+00:00"
     }
   ],
   "active": [
@@ -69,32 +69,32 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3755.6835450073636,
-    "atr": 8.025000000000091,
+    "vwap": 3754.6841719801087,
+    "atr": 7.800000000000084,
     "day_low": 3739.06,
     "day_high": 3772.46,
-    "range_pos": 0.2751497005988033
+    "range_pos": 0.10419161676646732
   },
   "dxy": {
     "ok": true,
-    "last": 104.73300170898438,
-    "pct": -0.05058061404588776,
+    "last": 104.73699951171875,
+    "pct": -0.046765407228550035,
     "state": "flat",
-    "corr": 0.283243715840791
+    "corr": 0.3030720420864034
   },
   "oil": {
     "ok": true,
-    "last": 82.41000366210938,
-    "pct": 0.31649681241766364,
+    "last": 82.37000274658203,
+    "pct": 0.2678042807264224,
     "state": "flat",
-    "corr": 0.19547053907708511
+    "corr": 0.1871945514783825
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.2075462605432177,
+    "oil": -0.11324233730475382,
     "shock": true,
     "usd_headlines": [
       "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
@@ -169,39 +169,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5081443127389428,
-      "trust": 0.7699156253620345
+      "score": 0.5500798592530611,
+      "trust": 0.8334543322016077
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.2997759237605072,
+      "trust": 0.8565026393157289
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.14191055178022152,
-      "trust": 0.7561001759851963
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.08912264841006079,
-      "trust": 0.8912264841006078
+      "score": 0.15552453676808134,
+      "trust": 0.8286355605358979
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08311186068139001,
-      "trust": 1.0388982585173752
+      "score": 0.09802276230951527,
+      "trust": 1.225284528868941
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0704563376563042,
-      "trust": 0.7045633765630419
+      "score": 0.08356045567168574,
+      "trust": 0.8356045567168573
     }
   ],
   "record": {
-    "graded": 409,
+    "graded": 410,
     "wins": 103,
     "losses": 225,
-    "scratches": 81,
-    "avg_r": -0.20248958714195986
+    "scratches": 82,
+    "avg_r": -0.2019957101001502
   }
 }
