@@ -1,59 +1,20 @@
 {
-  "updated": "2026-12-09 23:28 UTC",
+  "updated": "2026-12-09 23:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3830.06,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3717.91,
-      "entry_high": 3717.99,
-      "sl": 3712.99,
-      "tp1": 3737.79,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.18,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 112.07 away from the entry (12.5 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-09T23:28:47.460826+00:00",
-      "checked_at": "2026-12-09T23:28:47.460826+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3854.11,
-      "entry_high": 3854.19,
-      "sl": 3859.11,
-      "tp1": 3834.31,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Trade the oil shock), hawkish dollar news +0.84, price above VWAP.",
-      "created_at": "2026-12-09T23:28:47.460826+00:00",
-      "checked_at": "2026-12-09T23:28:47.460826+00:00"
-    }
-  ],
+  "price": 3836.07,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
+  "setups": [],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3777.00332864645,
-    "atr": 8.944999999999968,
+    "vwap": 3777.5896235916844,
+    "atr": 9.384285714285754,
     "day_low": 3717.91,
     "day_high": 3854.19,
-    "range_pos": 0.8229380686821245
+    "range_pos": 0.8670384502494873
   },
   "dxy": {
     "ok": true,
@@ -64,18 +25,18 @@
   },
   "oil": {
     "ok": true,
-    "last": 82.27999877929688,
-    "pct": 0.15824376263342735,
+    "last": 82.29000091552734,
+    "pct": 0.17041921734393986,
     "state": "flat",
-    "corr": 0.33083313740029185
+    "corr": 0.35458134883867454
   },
   "news": {
-    "usd": 0.8434654600770181,
-    "oil": -0.5164341707969062,
+    "usd": 0.8546054024494845,
+    "oil": -0.4705917949202522,
     "shock": true,
     "usd_headlines": [
+      "What the latest Fed rate hike means for consumers - WCVB",
       "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-      "US Dollar Jumps After Fed Delivers Hawkish Rate Hike - GV Wire",
       "News | Federal Reserve delivers second rate hike of 2026 - CoStar"
     ],
     "oil_headlines": [
@@ -124,20 +85,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "short",
-      "score": 0.37423683606291436,
-      "trust": 0.9046884647281686
+      "score": 0.35470208750015486,
+      "trust": 0.9048229737758396
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.17840214732255394,
-      "trust": 0.9673945428679842
+      "score": 0.17841063312213615,
+      "trust": 0.9674405575395053
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10155698454983315,
-      "trust": 1.0155698454983315
+      "score": 0.10155478724487484,
+      "trust": 1.0155478724487483
     },
     {
       "style": "Trade with the intraday trend",
