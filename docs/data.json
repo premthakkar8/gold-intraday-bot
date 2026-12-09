@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-08 23:58 UTC",
+  "updated": "2026-12-09 00:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3752.29,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
+  "price": 3757.71,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.31). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3751.16,
-      "entry_high": 3754.16,
-      "sl": 3749.16,
-      "tp1": 3766.67,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_high": 3754.05,
+      "sl": 3749.05,
+      "tp1": 3765.95,
+      "tp2": 3766.83,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-08T23:14:00.935594+00:00",
-      "checked_at": "2026-12-08T23:58:02.002611+00:00"
+      "checked_at": "2026-12-09T00:12:38.545745+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3798.4,
-      "entry_high": 3801.4,
-      "sl": 3803.4,
-      "tp1": 3785.89,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3774.93,
+      "entry_high": 3777.82,
+      "sl": 3779.93,
+      "tp1": 3765.95,
+      "tp2": 3762.15,
+      "rr": 2.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
-      "style": "dollar_lead",
-      "favored": false,
+      "score": 0.31,
+      "style": "trend_align",
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-08T14:44:30.995864+00:00",
-      "checked_at": "2026-12-08T23:58:02.002611+00:00"
+      "status": "valid",
+      "reason": "Score 0.31 (Trade with the intraday trend), dollar firmer +0.10%, hawkish dollar news +1.00.",
+      "created_at": "2026-12-09T00:12:38.545745+00:00",
+      "checked_at": "2026-12-09T00:12:38.545745+00:00"
     }
   ],
   "active": [
@@ -69,14 +69,14 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
-    "session": "late",
-    "vwap": 3775.9717090099925,
-    "atr": 3.644285714285713,
+    "session": "asia",
+    "vwap": 3765.949283060751,
+    "atr": 3.837857142857079,
     "day_low": 3751.16,
-    "day_high": 3801.4,
-    "range_pos": 0.022492038216562576
+    "day_high": 3777.82,
+    "range_pos": 0.24568642160540533
   },
   "dxy": {
     "ok": true,
@@ -87,19 +87,19 @@
   },
   "oil": {
     "ok": true,
-    "last": 82.12999725341797,
-    "pct": 1.1827018678435064,
-    "state": "up",
-    "corr": -0.20146171012359051
+    "last": 82.13999938964844,
+    "pct": 0.13409802753687836,
+    "state": "flat",
+    "corr": -0.19032448508282457
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.0564214678656372,
+    "oil": -0.21424915285314194,
     "shock": true,
     "usd_headlines": [
       "Dollar Index Hits Highest Since March 2025 on FOMC Rate Hike Expectations and AI Investment; Yen Weakens into Upper 160s - BigGo Finance",
       "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News",
-      "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Denver Post"
+      "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ"
     ],
     "oil_headlines": [
       "Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing",
@@ -141,32 +141,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4215370621813453,
-      "trust": 0.7527447538952594
+      "score": 0.41687467099404857,
+      "trust": 0.7444190553465152
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.31113055369371506,
+      "trust": 0.8938754774931627
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20382491038220255,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.11501534971988857,
-      "trust": 0.9584612476657381
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.18059750918845724,
+      "trust": 0.8860423824046314
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0999389167355723,
-      "trust": 0.9993891673557229
+      "score": 0.09635095613711785,
+      "trust": 0.9635095613711784
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07997922762689717,
+      "trust": 0.9997403453362147
     }
   ],
   "record": {
