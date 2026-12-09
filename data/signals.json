@@ -1,14 +1,53 @@
 {
-  "updated_at": "2026-12-09T02:09:51.511007+00:00",
-  "atr": 9.35714285714289,
-  "price": 3749.26,
+  "updated_at": "2026-12-09T02:24:33.308204+00:00",
+  "atr": 8.025000000000091,
+  "price": 3742.51,
   "stance": "Strategy: the SELL plan from 00:27 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
-  "setups": [],
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3739.06,
+      "entry_high": 3739.65,
+      "sl": 3734.65,
+      "tp1": 3755.68,
+      "tp2": 3758.18,
+      "rr": 3.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-09T02:24:33.308204+00:00",
+      "checked_at": "2026-12-09T02:37:43.327254+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3771.87,
+      "entry_high": 3772.46,
+      "sl": 3776.87,
+      "tp1": 3755.68,
+      "tp2": 3753.34,
+      "rr": 3.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.14,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.14. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-09T02:24:33.308204+00:00",
+      "checked_at": "2026-12-09T02:37:43.327254+00:00"
+    }
+  ],
   "research": [
-    "Gold 3745.33 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3756.59, ATR 9.36, day range 3739.06-3772.46.",
-    "DXY 104.72 (-0.06% today, flat), gold-dollar corr +0.29.",
-    "WTI 82.27 (+0.15% today, flat), gold-oil corr +0.09.",
-    "Headlines: dollar +1.00, oil -0.20, fresh shock.",
+    "Gold 3748.25 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3755.68, ATR 8.03, day range 3739.06-3772.46.",
+    "DXY 104.73 (-0.05% today, flat), gold-dollar corr +0.28.",
+    "WTI 82.41 (+0.32% today, flat), gold-oil corr +0.20.",
+    "Headlines: dollar +1.00, oil -0.21, fresh shock.",
     "Dollar: Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
     "Oil: Crude falls below $90, petrol prices remain high - Punch Newspapers",
     "Next high-impact US release: Federal Funds Rate Wed 19:00 UTC."
@@ -147,5 +186,5 @@
       "closed": null
     }
   ],
-  "last_check": "2026-12-09T02:23:09.395125+00:00"
+  "last_check": "2026-12-09T02:37:43.327254+00:00"
 }
