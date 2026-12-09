@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09 18:19 UTC",
+  "updated": "2026-12-09 18:34 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3776.52,
+  "price": 3779.99,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.00). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3736.65,
-      "entry_high": 3740.04,
-      "sl": 3735.04,
-      "tp1": 3751.57,
+      "entry_high": 3740.02,
+      "sl": 3735.02,
+      "tp1": 3751.59,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,17 +18,17 @@
       "style": "range_fade",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "paused",
+      "reason": "Federal Funds Rate at 19:00 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-09T02:24:33.308204+00:00",
-      "checked_at": "2026-12-09T18:19:54.616154+00:00"
+      "checked_at": "2026-12-09T18:34:35.245083+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3813.46,
+      "entry_low": 3813.48,
       "entry_high": 3816.85,
-      "sl": 3818.46,
-      "tp1": 3801.93,
+      "sl": 3818.48,
+      "tp1": 3801.91,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,44 +37,44 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "paused",
+      "reason": "Federal Funds Rate at 19:00 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-09T15:20:44.038251+00:00",
-      "checked_at": "2026-12-09T18:19:54.616154+00:00"
+      "checked_at": "2026-12-09T18:34:35.245083+00:00"
     }
   ],
   "active": [],
-  "blackout": null,
+  "blackout": "Federal Funds Rate at 19:00 UTC",
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "newyork",
-    "vwap": 3772.698771399087,
-    "atr": 2.9314285714286012,
+    "vwap": 3772.7595105857185,
+    "atr": 2.960000000000069,
     "day_low": 3736.65,
     "day_high": 3816.85,
-    "range_pos": 0.4971321695760596
+    "range_pos": 0.5403990024937629
   },
   "dxy": {
     "ok": true,
-    "last": 104.74099731445312,
-    "pct": -0.04295020041121231,
+    "last": 104.74700164794922,
+    "pct": -0.037220109256165,
     "state": "flat",
-    "corr": -0.2912117278728268
+    "corr": -0.3169643867823379
   },
   "oil": {
     "ok": true,
-    "last": 82.16000366210938,
-    "pct": 0.012175454710512545,
+    "last": 82.12000274658203,
+    "pct": -0.036517076980728695,
     "state": "flat",
-    "corr": 0.13928945691726555
+    "corr": 0.15240983665721716
   },
   "news": {
-    "usd": 0.2327409579836807,
-    "oil": -0.5147794852480229,
+    "usd": 0.06768598685441843,
+    "oil": -0.4875300706854954,
     "shock": true,
     "usd_headlines": [
-      "Federal Reserve rate hike talk and Treasury buyback concerns spark debate over gold and debt - The Flag - AM 1100 and FM 92.3 WZFG",
+      "Federal Reserve rate hike talk and Treasury buyback concerns spark debate over gold and debt - WDAY Radio",
       "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
       "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com"
     ],
@@ -146,32 +146,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.41027254185340417,
-      "trust": 0.7326295390239359
+      "score": 0.41027254185340406,
+      "trust": 0.7326295390239358
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12831907974525125,
-      "trust": 1.0693256645437605
+      "score": 0.12830733338916725,
+      "trust": 1.0692277782430604
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.1105057946749094,
-      "trust": 0.9208816222909116
+      "score": 0.11051920028224797,
+      "trust": 0.9209933356853998
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09943477942793315,
-      "trust": 0.9943477942793314
+      "score": 0.09943557750684437,
+      "trust": 0.9943557750684436
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09675768906749005,
-      "trust": 0.9675768906749005
+      "score": 0.09676226713861265,
+      "trust": 0.9676226713861265
     }
   ],
   "record": {
