@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-10 03:23 UTC",
+  "updated": "2026-12-10 03:38 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3783.89,
+  "price": 3786.51,
   "stance": "Strategy: the BUY plan from 03:09 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3755.63,
-      "sl": 3750.63,
-      "tp1": 3772.25,
+      "entry_high": 3755.47,
+      "sl": 3750.47,
+      "tp1": 3772.49,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.66,
+      "score": 0.42,
       "style": "trend_align",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.66 (Trade with the intraday trend), price below VWAP.",
+      "reason": "Score 0.42 (Trade with the intraday trend), price below VWAP.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T03:23:55.552043+00:00"
+      "checked_at": "2026-12-10T03:38:36.679557+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3829.28,
+      "entry_low": 3829.44,
       "entry_high": 3830.63,
-      "sl": 3834.28,
-      "tp1": 3812.66,
+      "sl": 3834.44,
+      "tp1": 3812.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.45,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T03:23:55.552043+00:00"
+      "checked_at": "2026-12-10T03:38:36.679557+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "up",
     "session": "asia",
-    "vwap": 3787.391112755525,
-    "atr": 6.632857142857152,
+    "vwap": 3787.3139053395325,
+    "atr": 6.924999999999987,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.38781925343811013
+    "range_pos": 0.42213490504256784
   },
   "dxy": {
     "ok": true,
-    "last": 104.66200256347656,
-    "pct": -0.03724304141351879,
+    "last": 104.64299774169922,
+    "pct": -0.055394560912848737,
     "state": "flat",
-    "corr": -0.19195026492032832
+    "corr": -0.12509236499267054
   },
   "oil": {
     "ok": true,
-    "last": 81.69000244140625,
-    "pct": -0.7411914796259946,
+    "last": 81.73999786376953,
+    "pct": -0.6804437025793286,
     "state": "down",
-    "corr": 0.3871511653297034
+    "corr": 0.3387704270768129
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.43570679211100166,
+    "oil": -0.43581627813497725,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
@@ -116,34 +116,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.6578043132859627,
-      "trust": 0.9788754661993491
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.47717295716124675,
-      "trust": 0.722989329032192
+      "score": 0.4771729571612467,
+      "trust": 0.7229893290321919
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.46960102486538485,
-      "trust": 0.8730478209795594
+      "score": 0.4543721871427196,
+      "trust": 0.8732271760567335
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.41906271314354354,
+      "trust": 0.9789053104479418
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.14107872399510926,
-      "trust": 1.1756560332925772
+      "score": 0.14104894446554114,
+      "trust": 1.1754078705461761
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.057348015403042366,
-      "trust": 0.5734801540304236
+      "score": 0.057408273131960834,
+      "trust": 0.5740827313196083
     }
   ],
   "record": {
