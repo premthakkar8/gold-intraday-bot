@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 17:56 UTC",
+  "updated": "2026-12-10 18:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3727.18,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "price": 3723.3,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3714.85,
-      "entry_high": 3716.02,
-      "sl": 3711.02,
-      "tp1": 3733.09,
+      "entry_high": 3715.99,
+      "sl": 3710.99,
+      "tp1": 3733.14,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.75% with hawkish news (+1.00) and gold is moving against it (corr -0.41). Buying fights the dollar.",
+      "reason": "Dollar is up +0.75% with hawkish news (+1.00) and gold is moving against it (corr -0.52). Buying fights the dollar.",
       "created_at": "2026-12-10T17:41:47.314670+00:00",
-      "checked_at": "2026-12-10T17:56:25.202329+00:00"
+      "checked_at": "2026-12-10T18:11:03.071387+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3830.32,
+      "entry_low": 3830.35,
       "entry_high": 3831.49,
-      "sl": 3835.32,
-      "tp1": 3813.25,
+      "sl": 3835.35,
+      "tp1": 3813.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
-      "style": "dollar_lead",
+      "score": 0.37,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 103.14 away from the entry (14.8 ATR). Unlikely to fill soon.",
+      "reason": "Price is 107.05 away from the entry (15.3 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-10T16:36:14.335506+00:00",
-      "checked_at": "2026-12-10T17:56:25.202329+00:00"
+      "checked_at": "2026-12-10T18:11:03.071387+00:00"
     }
   ],
   "active": [],
@@ -49,25 +49,25 @@
     "structure": "down",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3773.152580266542,
-    "atr": 6.962857142857144,
+    "vwap": 3772.4623114827937,
+    "atr": 7.014285714285701,
     "day_low": 3714.85,
     "day_high": 3831.49,
-    "range_pos": 0.10570987654320937
+    "range_pos": 0.0724451303155031
   },
   "dxy": {
     "ok": true,
-    "last": 105.48699951171875,
-    "pct": 0.750712161131862,
+    "last": 105.48200225830078,
+    "pct": 0.7459392806533148,
     "state": "up",
-    "corr": -0.41437258751701533
+    "corr": -0.5226125402985783
   },
   "oil": {
     "ok": true,
-    "last": 81.9000015258789,
-    "pct": -0.48602856749269924,
+    "last": 81.88999938964844,
+    "pct": -0.4981818309915821,
     "state": "down",
-    "corr": 0.3252517945362313
+    "corr": 0.2942803080509762
   },
   "news": {
     "usd": 1.0,
@@ -75,8 +75,8 @@
     "shock": true,
     "usd_headlines": [
       "British Pound tumbles as risk aversion and hawkish Fed lift US Dollar - FXStreet",
-      "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1 - Yahoo Finance",
-      "COMMENTARY: Fed's hawkish surprise isn't hawkish enough - Reuters"
+      "Here is how the latest rate hike will impact your money - Reuters",
+      "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1 - Yahoo Finance"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 33% in December - www.engine.online",
@@ -97,26 +97,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5281711251864317,
-      "trust": 0.9431627235471993
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.34445004232276916,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "short",
-      "score": 0.3431044451194543,
-      "trust": 0.919029912113411
+      "score": 0.49662705492224474,
+      "trust": 0.8868340266468655
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.1172782310811764,
+      "score": 0.3733100071741429,
       "trust": 1.158875801197395
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.3600771855056073,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.11029726584391614,
+      "trust": 0.9191438820326345
     },
     {
       "style": "Fade the session range",
@@ -127,9 +127,9 @@
   ],
   "record": {
     "graded": 429,
-    "wins": 112,
-    "losses": 233,
+    "wins": 111,
+    "losses": 234,
     "scratches": 84,
-    "avg_r": -0.1879233165424496
+    "avg_r": -0.19258532120445426
   }
 }
