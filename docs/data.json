@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 09:15 UTC",
+  "updated": "2026-12-10 09:30 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3766.97,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
+  "price": 3764.16,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3756.23,
-      "sl": 3751.23,
-      "tp1": 3771.35,
+      "entry_high": 3756.38,
+      "sl": 3751.38,
+      "tp1": 3771.12,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,57 +21,57 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T09:15:42.278069+00:00"
+      "checked_at": "2026-12-10T09:30:28.809928+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3828.68,
+      "entry_low": 3828.53,
       "entry_high": 3830.63,
-      "sl": 3833.68,
-      "tp1": 3813.56,
+      "sl": 3833.53,
+      "tp1": 3813.79,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
-      "style": "dollar_lead",
+      "score": 0.38,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T09:15:42.278069+00:00"
+      "checked_at": "2026-12-10T09:30:28.809928+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3782.9132197992585,
-    "atr": 5.537142857142856,
+    "vwap": 3782.4632214963967,
+    "atr": 5.264285714285734,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.16620825147347237
+    "range_pos": 0.1294040602488496
   },
   "dxy": {
     "ok": true,
-    "last": 104.9000015258789,
-    "pct": 0.19006994565255805,
+    "last": 104.81999969482422,
+    "pct": 0.11366013695325106,
     "state": "up",
-    "corr": -0.03937103151496904
+    "corr": -0.030776654154882344
   },
   "oil": {
     "ok": true,
-    "last": 81.66999816894531,
-    "pct": -0.7654980066237603,
+    "last": 81.69999694824219,
+    "pct": -0.7290474863509859,
     "state": "down",
-    "corr": -0.0017331479829996673
+    "corr": -0.023675409552088852
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.8417134520070892,
+    "oil": -0.8397302041933226,
     "shock": true,
     "usd_headlines": [
       "US Dollar: Hawkish Fed underpins bullish outlook - ING - FXStreet",
@@ -125,32 +125,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4508542882481399,
-      "trust": 0.8050969433002497
+      "score": 0.48754534516977016,
+      "trust": 0.8706166878031609
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.3814377100624285,
+      "trust": 0.9422868331581729
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20111729831394412,
-      "trust": 0.9787246783318938
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
+      "score": 0.16372384493488892,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.09849854015893453,
-      "trust": 0.8208211679911211
+      "score": 0.10874345331156354,
+      "trust": 0.9061954442630296
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07998087782404294,
-      "trust": 0.7998087782404293
+      "score": 0.09639189728531963,
+      "trust": 0.9639189728531963
     }
   ],
   "record": {
