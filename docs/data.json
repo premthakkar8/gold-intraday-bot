@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-10 07:33 UTC",
+  "updated": "2026-12-10 07:47 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3780.27,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
+  "price": 3771.98,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3756.62,
-      "sl": 3751.62,
-      "tp1": 3770.78,
+      "entry_high": 3756.56,
+      "sl": 3751.56,
+      "tp1": 3770.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T07:33:01.558391+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3828.29,
-      "entry_high": 3830.63,
-      "sl": 3833.29,
-      "tp1": 3814.13,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.29,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T07:33:01.558391+00:00"
+      "checked_at": "2026-12-10T07:47:41.057336+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3828.35,
+      "entry_high": 3830.63,
+      "sl": 3833.35,
+      "tp1": 3814.04,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-10T02:54:10.647034+00:00",
+      "checked_at": "2026-12-10T07:47:41.057336+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3786.0592889831814,
-    "atr": 4.844999999999865,
+    "vwap": 3785.789611017132,
+    "atr": 4.953571428571292,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.34040602488539373
+    "range_pos": 0.2318271119842808
   },
   "dxy": {
     "ok": true,
-    "last": 104.72799682617188,
-    "pct": 0.02578812826500548,
+    "last": 104.73699951171875,
+    "pct": 0.03438659996681573,
     "state": "flat",
-    "corr": -0.3753180394547416
+    "corr": 0.03467808485062083
   },
   "oil": {
     "ok": true,
-    "last": 81.94999694824219,
-    "pct": -0.4252807904460331,
+    "last": 81.8499984741211,
+    "pct": -0.5467856147632394,
     "state": "down",
-    "corr": 0.1339408807765348
+    "corr": 0.3161845365844276
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.872788582075969,
+    "oil": -0.8627009646984632,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve: Only one rate hike expected in 2027 - Rabobank - FXStreet",
@@ -125,32 +125,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.6359943786483538,
-      "trust": 0.9636278464368997
+      "score": 0.5462612756248382,
+      "trust": 0.827668599431573
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4459864809853964,
-      "trust": 0.9358993851239165
+      "style": "Trade the oil shock",
+      "bias": "short",
+      "score": 0.37415438817200375,
+      "trust": 1.130197332861182
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2879956757477867,
-      "trust": 0.8935319970508183
+      "score": 0.2359550188893476,
+      "trust": 0.8800187184684292
     },
     {
-      "style": "Trade the oil shock",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.135307559317965,
-      "trust": 1.1275629943163752
+      "score": 0.09158432218118868,
+      "trust": 0.9158432218118868
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08101388947319349,
-      "trust": 0.8101388947319349
+      "score": 0.05752240471543693,
+      "trust": 0.5752240471543693
     }
   ],
   "record": {
