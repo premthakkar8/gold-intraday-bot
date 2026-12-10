@@ -1,73 +1,34 @@
 {
-  "updated": "2026-12-10 13:24 UTC",
+  "updated": "2026-12-10 13:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3798.45,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 64%).",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3754.28,
-      "entry_high": 3755.19,
-      "sl": 3750.19,
-      "tp1": 3772.91,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "paused",
-      "reason": "Core CPI m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
-      "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T13:24:46.321773+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3829.72,
-      "entry_high": 3830.63,
-      "sl": 3834.72,
-      "tp1": 3812.0,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.64,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "paused",
-      "reason": "Core CPI m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
-      "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T13:24:46.321773+00:00"
-    }
-  ],
+  "price": 3788.48,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
+  "setups": [],
   "active": [],
   "blackout": "Core CPI m/m at 13:30 UTC",
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3781.284177991578,
-    "atr": 7.435714285714182,
+    "vwap": 3781.5951273641344,
+    "atr": 12.512857142857067,
     "day_low": 3754.28,
-    "day_high": 3830.63,
-    "range_pos": 0.5785199738048418
+    "day_high": 3831.49,
+    "range_pos": 0.4429478046885119
   },
   "dxy": {
     "ok": true,
-    "last": 104.9000015258789,
-    "pct": 0.19006994565255805,
+    "last": 104.82099914550781,
+    "pct": 0.1146147130489605,
     "state": "up",
-    "corr": -0.09004049092579407
+    "corr": -0.2257688399115092
   },
   "oil": {
     "ok": true,
-    "last": 82.7699966430664,
-    "pct": 0.571073601313257,
+    "last": 82.88999938964844,
+    "pct": 0.716884952628229,
     "state": "up",
-    "corr": -0.025473798677245633
+    "corr": 0.09749958651144726
   },
   "news": {
     "usd": 1.0,
@@ -75,8 +36,8 @@
     "shock": true,
     "usd_headlines": [
       "Federal reserve raises interest rates \u2013 at least 2 more rate hikes likely coming next year - WPLG Local 10",
-      "US Dollar: Only one Fed rate hike expected in 2027 - Rabobank - FXStreet",
-      "Indian Rupee corrects as US Dollar rebounds on Fed's hawkish signals - FXStreet"
+      "US Dollar: Rabobank expects just one Fed rate hike in 2027 - www.tmgm.com",
+      "US Dollar: Only one Fed rate hike expected in 2027 - Rabobank - FXStreet"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 33% in December - www.engine.online",
@@ -123,12 +84,6 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.6389852543609319,
-      "trust": 0.8681864869034399
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.4410699302105448,
@@ -137,8 +92,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.38335722251291704,
-      "trust": 0.990798707912958
+      "score": 0.3465717180995193,
+      "trust": 0.9908117076589714
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.18853469481615118,
+      "trust": 1.0246450805225606
     },
     {
       "style": "Trade the oil shock",
@@ -149,15 +110,15 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10120963370691607,
-      "trust": 1.0120963370691607
+      "score": 0.1012079247153081,
+      "trust": 1.0120792471530808
     }
   ],
   "record": {
-    "graded": 428,
-    "wins": 110,
+    "graded": 429,
+    "wins": 111,
     "losses": 234,
     "scratches": 84,
-    "avg_r": -0.20238108130072635
+    "avg_r": -0.19258532120445426
   }
 }
