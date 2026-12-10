@@ -1,13 +1,52 @@
 {
-  "updated_at": "2026-12-09T23:43:27.639718+00:00",
-  "atr": 9.384285714285754,
-  "price": 3825.96,
+  "updated_at": "2026-12-09T23:58:08.943484+00:00",
+  "atr": 7.862142857142869,
+  "price": 3821.93,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
-  "setups": [],
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3717.91,
+      "entry_high": 3718.59,
+      "sl": 3713.59,
+      "tp1": 3736.9,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.18,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 106.61 away from the entry (13.6 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-09T23:58:08.943484+00:00",
+      "checked_at": "2026-12-10T00:11:19.319312+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3853.51,
+      "entry_high": 3854.19,
+      "sl": 3858.51,
+      "tp1": 3835.2,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.35,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.35 (Trade the oil shock), hawkish dollar news +0.85, price above VWAP.",
+      "created_at": "2026-12-09T23:58:08.943484+00:00",
+      "checked_at": "2026-12-10T00:11:19.319312+00:00"
+    }
+  ],
   "research": [
-    "Gold 3836.07 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3777.59, ATR 9.38, day range 3717.91-3854.19.",
+    "Gold 3825.20 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3778.12, ATR 7.86, day range 3717.91-3854.19.",
     "DXY 104.58 (-0.19% today, down), gold-dollar corr -0.77.",
-    "WTI 82.29 (+0.17% today, flat), gold-oil corr +0.35.",
+    "WTI 82.32 (+0.21% today, flat), gold-oil corr +0.34.",
     "Headlines: dollar +0.85, oil -0.47, fresh shock.",
     "Dollar: What the latest Fed rate hike means for consumers - WCVB",
     "Oil: US: Oil Inventories Rise More Than Expected - marketscreener.com",
@@ -37,5 +76,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-09T23:56:34.554717+00:00"
+  "last_check": "2026-12-10T00:11:19.319312+00:00"
 }
