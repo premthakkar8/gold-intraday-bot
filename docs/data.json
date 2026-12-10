@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-10 05:20 UTC",
+  "updated": "2026-12-10 05:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3797.88,
+  "price": 3787.24,
   "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3756.84,
-      "sl": 3751.84,
-      "tp1": 3770.44,
+      "entry_high": 3756.52,
+      "sl": 3751.52,
+      "tp1": 3770.92,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T05:20:57.821285+00:00"
+      "checked_at": "2026-12-10T05:35:35.377932+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3828.07,
+      "entry_low": 3828.39,
       "entry_high": 3830.63,
-      "sl": 3833.07,
-      "tp1": 3814.47,
+      "sl": 3833.39,
+      "tp1": 3813.99,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.59,
+      "score": 0.53,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T05:20:57.821285+00:00"
+      "checked_at": "2026-12-10T05:35:35.377932+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3787.962975010435,
-    "atr": 4.431428571428602,
+    "vwap": 3788.322459612988,
+    "atr": 5.012857142857229,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.5710543549443348
+    "range_pos": 0.4316961362147953
   },
   "dxy": {
     "ok": true,
-    "last": 104.62300109863281,
-    "pct": -0.07449336966746285,
+    "last": 104.6259994506836,
+    "pct": -0.07162964138033452,
     "state": "flat",
-    "corr": -0.7066330148754283
+    "corr": -0.6276134656174218
   },
   "oil": {
     "ok": true,
-    "last": 81.9800033569336,
-    "pct": -0.38882099994938457,
+    "last": 82.11000061035156,
+    "pct": -0.2308656553594038,
     "state": "flat",
-    "corr": 0.6274371541361609
+    "corr": 0.7259246672014761
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.6799687954674658,
+    "oil": -0.6779749841788009,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve rate hike could make borrowing more expensive at home - wvtm",
@@ -116,34 +116,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "short",
-      "score": 0.5850192222165347,
-      "trust": 1.0673616468742044
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5800371604077306,
-      "trust": 0.8788441824359553
+      "score": 0.6029473521412669,
+      "trust": 0.9135565941534347
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "short",
+      "score": 0.5334509899679637,
+      "trust": 0.94958131927157
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.547212059179369,
-      "trust": 0.8131043711950066
+      "score": 0.5143482263549554,
+      "trust": 0.7885770514948732
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.31079514286513077,
-      "trust": 0.9692237716020983
+      "bias": "flat",
+      "score": 0.09591191089235854,
+      "trust": 0.9591191089235853
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.072802412158032,
-      "trust": 0.72802412158032
+      "score": 0.07176757346861164,
+      "trust": 0.7176757346861163
     }
   ],
   "record": {
