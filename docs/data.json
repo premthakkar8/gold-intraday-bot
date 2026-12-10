@@ -1,43 +1,82 @@
 {
-  "updated": "2026-12-10 02:39 UTC",
+  "updated": "2026-12-10 02:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3772.08,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
-  "setups": [],
+  "price": 3782.96,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3754.28,
+      "entry_high": 3755.11,
+      "sl": 3750.11,
+      "tp1": 3773.03,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-10T02:54:10.647034+00:00",
+      "checked_at": "2026-12-10T02:54:10.647034+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3829.8,
+      "entry_high": 3830.63,
+      "sl": 3834.8,
+      "tp1": 3811.88,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.43,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 46.84 away from the entry (6.2 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-10T02:54:10.647034+00:00",
+      "checked_at": "2026-12-10T02:54:10.647034+00:00"
+    }
+  ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3789.016521101577,
-    "atr": 9.099285714285704,
+    "vwap": 3787.9629418068116,
+    "atr": 7.577142857142852,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.23313686967910607
+    "range_pos": 0.3756385068762262
   },
   "dxy": {
     "ok": true,
-    "last": 104.68699645996094,
-    "pct": -0.013371352180357461,
+    "last": 104.69100189208984,
+    "pct": -0.009545760957094428,
     "state": "flat",
-    "corr": -0.5259057596272323
+    "corr": -0.4787362222277906
   },
   "oil": {
     "ok": true,
-    "last": 81.75,
-    "pct": -0.6682904390804457,
+    "last": 81.68000030517578,
+    "pct": -0.7533447431248775,
     "state": "down",
-    "corr": 0.44725768546206224
+    "corr": 0.4072124643065007
   },
   "news": {
-    "usd": 1.0,
-    "oil": -0.43739014405295684,
+    "usd": 0.8210965527913432,
+    "oil": -0.4383188535186345,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
-      "Trump accuses Federal Reserve of trying to \"kill\" the economy after interest rate hike - CBS News",
-      "News | Federal Reserve delivers second rate hike of 2026 - CoStar"
+      "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
+      "Trump accuses Federal Reserve of trying to \"kill\" the economy after interest rate hike - CBS News"
     ],
     "oil_headlines": [
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
@@ -80,13 +119,13 @@
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.5297638684475701,
-      "trust": 0.8026725279508637
+      "trust": 0.8026725279508636
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.28006985902471976,
-      "trust": 0.8140319915318726
+      "score": 0.42828085446244785,
+      "trust": 0.814295183537929
     },
     {
       "style": "Trade the oil shock",
@@ -97,14 +136,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09857818077600689,
-      "trust": 0.9857818077600689
+      "score": 0.09858019301164297,
+      "trust": 0.9858019301164297
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06494892831232771,
-      "trust": 0.649489283123277
+      "score": 0.06494892831232772,
+      "trust": 0.6494892831232771
     }
   ],
   "record": {
