@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 03:53 UTC",
+  "updated": "2026-12-10 04:07 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3781.52,
+  "price": 3784.99,
   "stance": "Strategy: the BUY plan from 03:09 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3755.79,
-      "sl": 3750.79,
-      "tp1": 3772.02,
+      "entry_high": 3756.32,
+      "sl": 3751.32,
+      "tp1": 3771.22,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T03:53:14.990473+00:00"
+      "checked_at": "2026-12-10T04:07:51.039934+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3829.12,
+      "entry_low": 3828.59,
       "entry_high": 3830.63,
-      "sl": 3834.12,
-      "tp1": 3812.89,
+      "sl": 3833.59,
+      "tp1": 3813.69,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
+      "score": 0.41,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 47.60 away from the entry (7.5 ATR). Unlikely to fill soon.",
+      "reason": "Price is 43.60 away from the entry (8.1 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T03:53:14.990473+00:00"
+      "checked_at": "2026-12-10T04:07:51.039934+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3787.173890676169,
-    "atr": 6.349999999999942,
+    "vwap": 3786.8057139295142,
+    "atr": 5.384999999999991,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.35677799607072447
+    "range_pos": 0.4022265880812
   },
   "dxy": {
     "ok": true,
-    "last": 104.6510009765625,
-    "pct": -0.04775066530674792,
+    "last": 104.66000366210938,
+    "pct": -0.03915219360493768,
     "state": "flat",
-    "corr": -0.016747958193156675
+    "corr": -0.03594914591849744
   },
   "oil": {
     "ok": true,
-    "last": 81.91000366210938,
-    "pct": -0.4738753039938164,
+    "last": 81.93000030517578,
+    "pct": -0.4495780472199247,
     "state": "down",
-    "corr": 0.3452427362903553
+    "corr": 0.3725424794172879
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.437474270877502,
+    "oil": -0.43535710224251906,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
@@ -81,7 +81,7 @@
     "oil_headlines": [
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
       "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 - marketscreener.com",
-      "Explosion injures two violating oil tankers while transporting crude oil east of Strait of Hormuz - \u0648\u0643\u0627\u0644\u0629 \u0633\u0628\u0623"
+      "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner"
     ]
   },
   "events": [
@@ -119,13 +119,13 @@
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.5297638684475701,
-      "trust": 0.8026725279508636
+      "trust": 0.8026725279508637
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.40106683182885333,
-      "trust": 0.815348275661584
+      "score": 0.40530533144105574,
+      "trust": 0.8156076449294469
     },
     {
       "style": "Trade the oil shock",
@@ -136,8 +136,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09858824443209095,
-      "trust": 0.9858824443209094
+      "score": 0.09859022744096542,
+      "trust": 0.9859022744096542
     },
     {
       "style": "Fade the session range",
