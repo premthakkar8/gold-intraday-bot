@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 22:01 UTC",
+  "updated": "2026-12-10 22:16 UTC",
   "symbol": "VANTAGE:XAUUSD",
   "price": 3683.1,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
@@ -21,7 +21,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-10T22:01:26.371426+00:00",
-      "checked_at": "2026-12-10T22:01:26.371426+00:00"
+      "checked_at": "2026-12-10T22:16:02.780827+00:00"
     },
     {
       "side": "SELL",
@@ -40,10 +40,33 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-10T16:36:14.335506+00:00",
-      "checked_at": "2026-12-10T22:01:26.371426+00:00"
+      "checked_at": "2026-12-10T22:16:02.780827+00:00"
     }
   ],
-  "active": [],
+  "active": [
+    {
+      "side": "BUY",
+      "entry_low": 3681.61,
+      "entry_high": 3684.68,
+      "sl": 3679.68,
+      "tp1": 3697.01,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-10T22:01:26.371426+00:00",
+      "checked_at": "2026-12-10T22:02:30.562787+00:00",
+      "entry": 3684.68,
+      "entered_at": "2026-12-10T22:02:30.562787+00:00",
+      "closed": null
+    }
+  ],
   "blackout": null,
   "chart": {
     "structure": "down",
@@ -57,26 +80,26 @@
   },
   "dxy": {
     "ok": true,
-    "last": 105.69100189208984,
-    "pct": 0.9455549872629673,
+    "last": 105.66799926757812,
+    "pct": 0.9235851633807995,
     "state": "up",
-    "corr": 0.03673370771117721
+    "corr": 0.02952295738056242
   },
   "oil": {
     "ok": true,
-    "last": 81.43000030517578,
-    "pct": -1.0571114390298304,
+    "last": 81.37000274658203,
+    "pct": -1.1300124795753792,
     "state": "down",
-    "corr": -0.07897997693235323
+    "corr": -0.13315566471592824
   },
   "news": {
-    "usd": 0.9116715409468754,
+    "usd": 0.9183837104642206,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "Trump says \u2018almost as though\u2019 Federal Reserve wants to see \u2018our country do badly\u2019 after interest rate hike - Washington Examiner",
       "Gold plunges as hawkish Fed propels US Dollar higher - FXStreet",
-      "Why is the British Pound tumbling as risk aversion and a hawkish Fed strengthen the US Dollar? - www.tmgm.com"
+      "US Dollar Sharply Higher Against Canada's Loonie as Federal Reserve Signals More Rate Hikes - Moomoo"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 33% in December - https://www.engine.online/",
@@ -109,14 +132,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27733790212811726,
+      "score": 0.27789165611329825,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10955348233410567,
-      "trust": 0.9129456861175472
+      "score": 0.10956816195929149,
+      "trust": 0.9130680163274292
     },
     {
       "style": "Fade the session range",
