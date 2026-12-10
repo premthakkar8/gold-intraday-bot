@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 04:07 UTC",
+  "updated": "2026-12-10 04:22 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3784.99,
+  "price": 3789.05,
   "stance": "Strategy: the BUY plan from 03:09 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3756.32,
-      "sl": 3751.32,
-      "tp1": 3771.22,
+      "entry_high": 3756.4,
+      "sl": 3751.4,
+      "tp1": 3771.11,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,17 +18,17 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "far",
+      "reason": "Price is 32.65 away from the entry (6.2 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T04:07:51.039934+00:00"
+      "checked_at": "2026-12-10T04:22:30.290649+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3828.59,
+      "entry_low": 3828.51,
       "entry_high": 3830.63,
-      "sl": 3833.59,
-      "tp1": 3813.69,
+      "sl": 3833.51,
+      "tp1": 3813.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -38,9 +38,9 @@
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 43.60 away from the entry (8.1 ATR). Unlikely to fill soon.",
+      "reason": "Price is 39.46 away from the entry (7.5 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T04:07:51.039934+00:00"
+      "checked_at": "2026-12-10T04:22:30.290649+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3786.8057139295142,
-    "atr": 5.384999999999991,
+    "vwap": 3786.781776116938,
+    "atr": 5.244285714285687,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.4022265880812
+    "range_pos": 0.4554027504911594
   },
   "dxy": {
     "ok": true,
-    "last": 104.66000366210938,
-    "pct": -0.03915219360493768,
+    "last": 104.64099884033203,
+    "pct": -0.057303713104267615,
     "state": "flat",
-    "corr": -0.03594914591849744
+    "corr": -0.05478574725117358
   },
   "oil": {
     "ok": true,
-    "last": 81.93000030517578,
-    "pct": -0.4495780472199247,
+    "last": 81.87000274658203,
+    "pct": -0.5224790877654737,
     "state": "down",
-    "corr": 0.3725424794172879
+    "corr": 0.3623522572703527
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.43535710224251906,
+    "oil": -0.4317238981910616,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
@@ -80,8 +80,8 @@
     ],
     "oil_headlines": [
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
-      "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 - marketscreener.com",
-      "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner"
+      "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner",
+      "Crude Oil Inventories Rise More Than Expected, Impacting Prices By Investing.com - Investing.com Nigeria"
     ]
   },
   "events": [
@@ -124,8 +124,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.40530533144105574,
-      "trust": 0.8156076449294469
+      "score": 0.4094686558061132,
+      "trust": 0.8158675956634315
     },
     {
       "style": "Trade the oil shock",
@@ -136,14 +136,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09859022744096542,
-      "trust": 0.9859022744096542
+      "score": 0.09859221489544168,
+      "trust": 0.9859221489544168
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06494892831232772,
-      "trust": 0.6494892831232773
+      "score": 0.06494892831232771,
+      "trust": 0.649489283123277
     }
   ],
   "record": {
