@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-10 01:11 UTC",
+  "updated": "2026-12-10 01:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3803.7,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.33). Take an entry only if price reaches it.",
+  "price": 3786.74,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3801.77,
-      "entry_high": 3803.28,
-      "sl": 3798.28,
-      "tp1": 3815.93,
-      "tp2": 3819.5,
-      "rr": 3.2,
+      "entry_low": 3778.08,
+      "entry_high": 3778.9,
+      "sl": 3773.9,
+      "tp1": 3796.85,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-10T01:11:35.770432+00:00",
-      "checked_at": "2026-12-10T01:11:35.770432+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3829.12,
-      "entry_high": 3830.63,
-      "sl": 3834.12,
-      "tp1": 3815.93,
-      "tp2": 3812.9,
-      "rr": 3.3,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.33,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.33 (Trade with the dollar), hawkish dollar news +1.00.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-10T01:26:10.990261+00:00",
+      "checked_at": "2026-12-10T01:26:10.990261+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3829.81,
+      "entry_high": 3830.63,
+      "sl": 3834.81,
+      "tp1": 3811.86,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.22,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.22. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-10T00:56:52.728029+00:00",
-      "checked_at": "2026-12-10T01:11:35.770432+00:00"
+      "checked_at": "2026-12-10T01:26:10.990261+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3815.930851773418,
-    "atr": 6.344285714285694,
-    "day_low": 3801.77,
+    "vwap": 3809.712258428889,
+    "atr": 7.598571428571404,
+    "day_low": 3778.08,
     "day_high": 3830.63,
-    "range_pos": 0.0668745668745609
+    "range_pos": 0.16479543292102425
   },
   "dxy": {
     "ok": true,
-    "last": 104.6520004272461,
-    "pct": -0.046796089211038484,
-    "state": "flat",
-    "corr": -0.7707251492742079
+    "last": 104.60700225830078,
+    "pct": -0.0897738740392392,
+    "state": "down",
+    "corr": -0.7408355336828479
   },
   "oil": {
     "ok": true,
-    "last": 82.06999969482422,
-    "pct": -0.27946943913106115,
-    "state": "flat",
-    "corr": 0.5799440113795127
+    "last": 81.75,
+    "pct": -0.6682904390804457,
+    "state": "down",
+    "corr": 0.54462036929324
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.4511644881197616,
+    "oil": -0.4450939649439557,
     "shock": true,
     "usd_headlines": [
       "What the latest Fed rate hike means for consumers - WCVB",
-      "Trump accuses Federal Reserve of trying to \"kill\" the economy after interest rate hike - CBS News",
-      "News | Federal Reserve delivers second rate hike of 2026 - CoStar"
+      "News | Federal Reserve delivers second rate hike of 2026 - CoStar",
+      "Here's how the Federal Reserve's latest rate hike could affect you - PBS"
     ],
     "oil_headlines": [
       "US: Oil Inventories Rise More Than Expected - marketscreener.com",
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5391572674682168,
-      "trust": 0.8169049507094193
+      "score": 0.6045430050544441,
+      "trust": 0.795451322440058
     },
     {
       "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.33367671960475326,
-      "trust": 0.8794888998257777
+      "bias": "long",
+      "score": 0.24202525857132082,
+      "trust": 0.9726546396320941
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.2868047318452673,
-      "trust": 0.8356781230922705
+      "score": 0.2176418349188761,
+      "trust": 0.989281067813073
     },
     {
       "style": "Trade the oil shock",
-      "bias": "short",
-      "score": 0.2538935224378198,
-      "trust": 1.1119945179336144
+      "bias": "flat",
+      "score": 0.11586186872738644,
+      "trust": 0.9655155727282203
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07214158687468189,
-      "trust": 0.7214158687468188
+      "score": 0.08033139311486479,
+      "trust": 0.8033139311486478
     }
   ],
   "record": {
