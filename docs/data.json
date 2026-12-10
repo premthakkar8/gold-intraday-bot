@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 04:36 UTC",
+  "updated": "2026-12-10 04:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3787.63,
+  "price": 3800.8,
   "stance": "Strategy: the BUY plan from 03:09 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3754.28,
-      "entry_high": 3756.65,
-      "sl": 3751.65,
-      "tp1": 3770.73,
+      "entry_high": 3756.6,
+      "sl": 3751.6,
+      "tp1": 3770.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": false,
       "ready": false,
       "status": "far",
-      "reason": "Price is 30.98 away from the entry (6.5 ATR). Unlikely to fill soon.",
+      "reason": "Price is 44.20 away from the entry (9.1 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T04:36:58.450944+00:00"
+      "checked_at": "2026-12-10T04:51:39.723623+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3828.26,
+      "entry_low": 3828.31,
       "entry_high": 3830.63,
-      "sl": 3833.26,
-      "tp1": 3814.18,
+      "sl": 3833.31,
+      "tp1": 3814.11,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.46,
+      "score": 0.44,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 40.63 away from the entry (8.5 ATR). Unlikely to fill soon.",
+      "status": "valid",
+      "reason": "Score 0.44 (Trade the oil shock), hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-10T02:54:10.647034+00:00",
-      "checked_at": "2026-12-10T04:36:58.450944+00:00"
+      "checked_at": "2026-12-10T04:51:39.723623+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3786.777246392485,
-    "atr": 4.787857142857157,
+    "vwap": 3787.0705126331713,
+    "atr": 4.874285714285731,
     "day_low": 3754.28,
     "day_high": 3830.63,
-    "range_pos": 0.4368041912246228
+    "range_pos": 0.6092992796332684
   },
   "dxy": {
     "ok": true,
-    "last": 104.6969985961914,
-    "pct": -0.0038183043828377713,
+    "last": 104.7040023803711,
+    "pct": 0.002871015127553591,
     "state": "flat",
-    "corr": -0.045370926263982654
+    "corr": -0.030084187653890936
   },
   "oil": {
     "ok": true,
-    "last": 81.94999694824219,
-    "pct": -0.4252807904460331,
-    "state": "down",
-    "corr": 0.3530461970335469
+    "last": 82.11000061035156,
+    "pct": -0.2308656553594038,
+    "state": "flat",
+    "corr": 0.35401204139677406
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.5927987465778353,
+    "oil": -0.5911584893503241,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve rate hike could make borrowing more expensive at home - wvtm",
@@ -79,9 +79,9 @@
       "What the latest Fed rate hike means for consumers - WCVB"
     ],
     "oil_headlines": [
-      "Brent crude oil futures trade flat after US inventory build-up - BusinessLine",
-      "US: Oil Inventories Rise More Than Expected - marketscreener.com",
-      "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner"
+      "Crude oil price today: Brent futures edge up despite US inventory build-up - BusinessLine",
+      "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner",
+      "Crude Oil Inventories Rise More Than Expected, Impacting Prices By Investing.com - Investing.com Nigeria"
     ]
   },
   "events": [
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5297638684475701,
-      "trust": 0.8026725279508637
+      "score": 0.6029440344251566,
+      "trust": 0.9135515673108433
     },
     {
       "style": "Trade the oil shock",
       "bias": "short",
-      "score": 0.4616773834631533,
-      "trust": 1.0058413186332467
+      "score": 0.4351351707565892,
+      "trust": 0.94958131927157
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4075803332553453,
-      "trust": 0.8161239079432494
+      "score": 0.39021491530751895,
+      "trust": 0.7876810661408299
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09859417453210065,
-      "trust": 0.9859417453210064
+      "score": 0.09589458605608903,
+      "trust": 0.9589458605608902
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06494892831232771,
-      "trust": 0.649489283123277
+      "score": 0.07176757346861164,
+      "trust": 0.7176757346861163
     }
   ],
   "record": {
