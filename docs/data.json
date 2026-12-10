@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-10 01:26 UTC",
+  "updated": "2026-12-10 01:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3786.74,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
+  "price": 3771.38,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3770.23,
+      "entry_high": 3770.3,
+      "sl": 3765.3,
+      "tp1": 3790.13,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-10T01:40:54.460121+00:00",
+      "checked_at": "2026-12-10T01:40:54.460121+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3830.56,
+      "entry_high": 3830.63,
+      "sl": 3835.56,
+      "tp1": 3810.73,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.39,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 59.18 away from the entry (6.6 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-10T00:56:52.728029+00:00",
+      "checked_at": "2026-12-10T01:40:54.460121+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3778.08,
@@ -21,68 +61,43 @@
       "status": "weak",
       "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-10T01:26:10.990261+00:00",
-      "checked_at": "2026-12-10T01:26:10.990261+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3829.81,
-      "entry_high": 3830.63,
-      "sl": 3834.81,
-      "tp1": 3811.86,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.22,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.22. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-10T00:56:52.728029+00:00",
-      "checked_at": "2026-12-10T01:26:10.990261+00:00"
+      "checked_at": "2026-12-10T01:27:14.335482+00:00",
+      "entry": 3778.9,
+      "entered_at": "2026-12-10T01:27:14.335482+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3809.712258428889,
-    "atr": 7.598571428571404,
-    "day_low": 3778.08,
+    "vwap": 3805.428707743571,
+    "atr": 8.970714285714264,
+    "day_low": 3770.23,
     "day_high": 3830.63,
-    "range_pos": 0.16479543292102425
+    "range_pos": 0.019039735099339226
   },
   "dxy": {
     "ok": true,
-    "last": 104.60700225830078,
-    "pct": -0.0897738740392392,
-    "state": "down",
-    "corr": -0.7408355336828479
+    "last": 104.64800262451172,
+    "pct": -0.05061439359387626,
+    "state": "flat",
+    "corr": -0.7306777521218467
   },
   "oil": {
     "ok": true,
-    "last": 81.75,
-    "pct": -0.6682904390804457,
+    "last": 81.54000091552734,
+    "pct": -0.9234533512137412,
     "state": "down",
-    "corr": 0.54462036929324
+    "corr": 0.5572052552882772
   },
   "news": {
-    "usd": 1.0,
-    "oil": -0.4450939649439557,
-    "shock": true,
-    "usd_headlines": [
-      "What the latest Fed rate hike means for consumers - WCVB",
-      "News | Federal Reserve delivers second rate hike of 2026 - CoStar",
-      "Here's how the Federal Reserve's latest rate hike could affect you - PBS"
-    ],
-    "oil_headlines": [
-      "US: Oil Inventories Rise More Than Expected - marketscreener.com",
-      "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 - marketscreener.com",
-      "Explosion injures two violating oil tankers while transporting crude oil east of Strait of Hormuz - \u0648\u0643\u0627\u0644\u0629 \u0633\u0628\u0623"
-    ]
+    "usd": 0.0,
+    "oil": 0.0,
+    "shock": false,
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [
     {
@@ -116,41 +131,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.6045430050544441,
-      "trust": 0.795451322440058
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.24202525857132082,
-      "trust": 0.9726546396320941
-    },
-    {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.2176418349188761,
-      "trust": 0.989281067813073
+      "score": 0.38510952644926566,
+      "trust": 0.897691203844442
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.19622063031518355,
+      "trust": 0.891911955978107
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11586186872738644,
-      "trust": 0.9655155727282203
+      "score": 0.13731680036074084,
+      "trust": 1.1443066696728403
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "flat",
+      "score": 0.1166202201366738,
+      "trust": 0.971835167805615
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08033139311486479,
-      "trust": 0.8033139311486478
+      "score": 0.07011364004863455,
+      "trust": 0.7011364004863454
     }
   ],
   "record": {
     "graded": 428,
-    "wins": 107,
-    "losses": 235,
+    "wins": 108,
+    "losses": 234,
     "scratches": 86,
-    "avg_r": -0.2075192550024803
+    "avg_r": -0.20284635780621862
   }
 }
