@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 18:11 UTC",
+  "updated": "2026-12-10 18:25 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3723.3,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "price": 3724.2,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3714.85,
-      "entry_high": 3715.99,
-      "sl": 3710.99,
-      "tp1": 3733.14,
+      "entry_high": 3716.06,
+      "sl": 3711.06,
+      "tp1": 3733.04,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,55 +19,55 @@
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.75% with hawkish news (+1.00) and gold is moving against it (corr -0.52). Buying fights the dollar.",
+      "reason": "Dollar is up +0.71% with hawkish news (+1.00) and gold is moving against it (corr -0.55). Buying fights the dollar.",
       "created_at": "2026-12-10T17:41:47.314670+00:00",
-      "checked_at": "2026-12-10T18:11:03.071387+00:00"
+      "checked_at": "2026-12-10T18:25:49.277400+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3830.35,
+      "entry_low": 3830.28,
       "entry_high": 3831.49,
-      "sl": 3835.35,
-      "tp1": 3813.2,
+      "sl": 3835.28,
+      "tp1": 3813.3,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
-      "style": "trend_align",
+      "score": 0.36,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 107.05 away from the entry (15.3 ATR). Unlikely to fill soon.",
+      "reason": "Price is 106.08 away from the entry (15.4 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-10T16:36:14.335506+00:00",
-      "checked_at": "2026-12-10T18:11:03.071387+00:00"
+      "checked_at": "2026-12-10T18:25:49.277400+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3772.4623114827937,
-    "atr": 7.014285714285701,
+    "vwap": 3771.8169693630607,
+    "atr": 6.896428571428585,
     "day_low": 3714.85,
     "day_high": 3831.49,
-    "range_pos": 0.0724451303155031
+    "range_pos": 0.08016117969821604
   },
   "dxy": {
     "ok": true,
-    "last": 105.48200225830078,
-    "pct": 0.7459392806533148,
+    "last": 105.44499969482422,
+    "pct": 0.7105981045907896,
     "state": "up",
-    "corr": -0.5226125402985783
+    "corr": -0.5516111181383304
   },
   "oil": {
     "ok": true,
-    "last": 81.88999938964844,
-    "pct": -0.4981818309915821,
+    "last": 81.9000015258789,
+    "pct": -0.48602856749269924,
     "state": "down",
-    "corr": 0.2942803080509762
+    "corr": 0.28746331509509426
   },
   "news": {
     "usd": 1.0,
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.49662705492224474,
-      "trust": 0.8868340266468655
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.3733100071741429,
-      "trust": 1.158875801197395
+      "score": 0.4700695572322134,
+      "trust": 0.8394099236289524
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3600771855056073,
-      "trust": 1.0
+      "score": 0.3555588293536514,
+      "trust": 0.9761024166857308
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11029726584391614,
-      "trust": 0.9191438820326345
+      "score": 0.10053649905784208,
+      "trust": 0.8378041588153506
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.08355134149851942,
+      "trust": 0.8355134149851942
     }
   ],
   "record": {
