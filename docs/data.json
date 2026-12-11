@@ -1,82 +1,43 @@
 {
-  "updated": "2026-12-11 15:21 UTC",
+  "updated": "2026-12-11 15:37 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3691.9,
+  "price": 3703.25,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.25). Take an entry only if price reaches it.",
-  "setups": [
-    {
-      "side": "BUY",
-      "entry_low": 3641.54,
-      "entry_high": 3641.55,
-      "sl": 3636.55,
-      "tp1": 3661.53,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.25,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-11T03:08:57.115303+00:00",
-      "checked_at": "2026-12-11T15:21:43.289027+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3740.13,
-      "entry_high": 3740.14,
-      "sl": 3745.13,
-      "tp1": 3720.15,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-11T11:56:53.492217+00:00",
-      "checked_at": "2026-12-11T15:21:43.289027+00:00"
-    }
-  ],
+  "setups": [],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3688.62957129382,
-    "atr": 9.07428571428568,
+    "vwap": 3688.839511848873,
+    "atr": 9.142857142857176,
     "day_low": 3641.54,
     "day_high": 3740.14,
-    "range_pos": 0.5107505070993933
+    "range_pos": 0.6258620689655182
   },
   "dxy": {
     "ok": true,
-    "last": 105.41400146484375,
-    "pct": -0.2073232449262141,
+    "last": 105.41100311279297,
+    "pct": -0.21016170635300394,
     "state": "down",
-    "corr": -0.3832175648495374
+    "corr": -0.3931012219520578
   },
   "oil": {
     "ok": true,
-    "last": 75.86000061035156,
-    "pct": -6.403457428733174,
+    "last": 76.16999816894531,
+    "pct": -6.020980504709139,
     "state": "down",
-    "corr": -0.041154501492274224
+    "corr": -0.013612818428462401
   },
   "news": {
-    "usd": 0.6276378824895981,
+    "usd": 0.657405930945252,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
+      "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions - Fox Business",
       "Has the Federal Reserve Overdone Rate Hikes? AI Bonds and High-Yield Bond Market Sound Alarm - Moomoo",
-      "Fed rate hike will hit those with credit card debt hardest - ABC7 Chicago",
-      "Bill Ackman is worried the Fed\u2019s rate hike is a recession-sized mistake\u2014and some on Wall Street are inclined to agree - Fortune"
+      "Fed rate hike will hit those with credit card debt hardest - ABC11 News"
     ],
     "oil_headlines": [
       "Crude Oil Prices Fall on US Inventory Build, 11 Dec 2026 - CMB News",
@@ -102,14 +63,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.25016284064013905,
-      "trust": 0.9461144377819103
+      "score": 0.25421958729746513,
+      "trust": 0.9461938761479834
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10211650443007507,
-      "trust": 0.8509708702506256
+      "score": 0.10214286836893503,
+      "trust": 0.8511905697411253
     },
     {
       "style": "Trade with the intraday trend",
@@ -120,8 +81,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08525499914017404,
-      "trust": 0.8525499914017403
+      "score": 0.08527673629439192,
+      "trust": 0.8527673629439192
     }
   ],
   "record": {
