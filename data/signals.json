@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-11T03:38:16.341891+00:00",
-  "atr": 4.853571428571415,
-  "price": 3647.38,
-  "stance": "Strategy: SELL is the trade (Trade the oil shock, confidence 58%).",
+  "updated_at": "2026-12-11T03:52:59.902735+00:00",
+  "atr": 5.080000000000057,
+  "price": 3643.37,
+  "stance": "Strategy: the SELL plan from 03:38 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3642.52,
-      "entry_high": 3644.85,
-      "sl": 3639.85,
-      "tp1": 3658.55,
-      "tp2": null,
-      "rr": 3.9,
+      "entry_high": 3644.73,
+      "sl": 3639.73,
+      "tp1": 3658.0,
+      "tp2": 3659.21,
+      "rr": 3.7,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,33 +21,33 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-11T03:08:57.115303+00:00",
-      "checked_at": "2026-12-11T03:51:24.534949+00:00"
+      "checked_at": "2026-12-11T04:06:07.589927+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3680.79,
+      "entry_low": 3680.91,
       "entry_high": 3683.12,
-      "sl": 3685.79,
-      "tp1": 3666.62,
+      "sl": 3685.91,
+      "tp1": 3666.43,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.88,
+      "score": 0.39,
       "style": "oil_shock",
       "favored": false,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-11T01:12:03.644973+00:00",
-      "checked_at": "2026-12-11T03:51:24.534949+00:00"
+      "checked_at": "2026-12-11T04:06:07.589927+00:00"
     }
   ],
   "research": [
-    "Gold 3657.89 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3658.55, ATR 4.85, day range 3642.52-3683.12.",
-    "DXY 105.64 (+0.01% today, flat), gold-dollar corr +0.23.",
-    "WTI 80.21 (-1.04% today, down), gold-oil corr +0.49.",
-    "Headlines: dollar +0.92, oil -1.00, fresh shock.",
+    "Gold 3644.81 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3658.00, ATR 5.08, day range 3642.52-3683.12.",
+    "DXY 105.65 (+0.02% today, flat), gold-dollar corr +0.26.",
+    "WTI 80.07 (-1.21% today, down), gold-oil corr +0.48.",
+    "Headlines: dollar +0.91, oil -1.00, fresh shock.",
     "Dollar: Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions - Fox Business",
     "Oil: Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel - The Times of India",
     "No high-impact US release in the next 24 hours."
@@ -247,8 +247,30 @@
       "checked_at": "2026-12-11T03:02:32.170843+00:00",
       "entry": 3647.28,
       "entered_at": "2026-12-11T03:02:32.170843+00:00",
+      "closed": "sl"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3642.52,
+      "entry_high": 3644.73,
+      "sl": 3639.73,
+      "tp1": 3658.0,
+      "tp2": 3659.21,
+      "rr": 3.7,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-11T03:08:57.115303+00:00",
+      "checked_at": "2026-12-11T04:06:07.589927+00:00",
+      "entry": 3644.73,
+      "entered_at": "2026-12-11T04:06:07.589927+00:00",
       "closed": null
     }
   ],
-  "last_check": "2026-12-11T03:51:24.534949+00:00"
+  "last_check": "2026-12-11T04:06:07.589927+00:00"
 }
