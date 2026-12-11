@@ -1,76 +1,76 @@
 {
-  "updated": "2026-12-11 14:08 UTC",
+  "updated": "2026-12-11 14:23 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3717.22,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
+  "price": 3731.45,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3641.54,
-      "entry_high": 3643.35,
-      "sl": 3638.35,
-      "tp1": 3658.83,
+      "entry_high": 3643.32,
+      "sl": 3638.32,
+      "tp1": 3658.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.16,
+      "score": 0.15,
       "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "created_at": "2026-12-11T03:08:57.115303+00:00",
+      "checked_at": "2026-12-11T14:23:10.953925+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3738.36,
+      "entry_high": 3740.14,
+      "sl": 3743.36,
+      "tp1": 3722.81,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.52,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-11T03:08:57.115303+00:00",
-      "checked_at": "2026-12-11T14:08:34.335376+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3738.33,
-      "entry_high": 3740.14,
-      "sl": 3743.33,
-      "tp1": 3722.85,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-11T11:56:53.492217+00:00",
-      "checked_at": "2026-12-11T14:08:34.335376+00:00"
+      "checked_at": "2026-12-11T14:23:10.953925+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3686.6037464939172,
-    "atr": 5.806428571428634,
+    "vwap": 3687.2669943283763,
+    "atr": 5.856428571428653,
     "day_low": 3641.54,
     "day_high": 3740.14,
-    "range_pos": 0.7675456389452323
+    "range_pos": 0.9118661257606484
   },
   "dxy": {
     "ok": true,
-    "last": 105.2750015258789,
-    "pct": -0.338910849849074,
+    "last": 105.29199981689453,
+    "pct": -0.3228190125491052,
     "state": "down",
-    "corr": -0.10639012253409924
+    "corr": -0.03735709151157417
   },
   "oil": {
     "ok": true,
-    "last": 77.87000274658203,
-    "pct": -3.923504238667408,
+    "last": 77.2699966430664,
+    "pct": -4.663795516796622,
     "state": "down",
-    "corr": -0.4500848549484906
+    "corr": -0.39503413053888314
   },
   "news": {
-    "usd": 0.5872960342852235,
+    "usd": 0.5878018360795036,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39922169939905483,
-      "trust": 0.7128958917840265
+      "score": 0.5662657231395984,
+      "trust": 0.745086477815261
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.5154400566435134,
+      "trust": 1.150535840722128
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.16009671239183357,
-      "trust": 0.9457336305398587
+      "score": 0.15168591369916093,
+      "trust": 0.9818987237251253
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1019901224393173,
-      "trust": 0.8499176869943108
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.1223029655898757,
+      "trust": 1.019191379915631
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08515079677352243,
-      "trust": 0.8515079677352242
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {

@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-11T14:08:34.335376+00:00",
-  "atr": 5.806428571428634,
-  "price": 3729.15,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-11T14:23:10.953925+00:00",
+  "atr": 5.856428571428653,
+  "price": 3716.11,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3641.54,
-      "entry_high": 3643.35,
-      "sl": 3638.35,
-      "tp1": 3658.83,
+      "entry_high": 3643.32,
+      "sl": 3638.32,
+      "tp1": 3658.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.16,
+      "score": 0.15,
       "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "created_at": "2026-12-11T03:08:57.115303+00:00",
+      "checked_at": "2026-12-11T14:36:18.986335+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3738.36,
+      "entry_high": 3740.14,
+      "sl": 3743.36,
+      "tp1": 3722.81,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.52,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-11T03:08:57.115303+00:00",
-      "checked_at": "2026-12-11T14:21:41.400104+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3738.33,
-      "entry_high": 3740.14,
-      "sl": 3743.33,
-      "tp1": 3722.85,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-11T11:56:53.492217+00:00",
-      "checked_at": "2026-12-11T14:21:41.400104+00:00"
+      "checked_at": "2026-12-11T14:36:18.986335+00:00"
     }
   ],
   "research": [
-    "Gold 3717.22 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3686.60, ATR 5.81, day range 3641.54-3740.14.",
-    "DXY 105.28 (-0.34% today, down), gold-dollar corr -0.11.",
-    "WTI 77.87 (-3.92% today, down), gold-oil corr -0.45.",
+    "Gold 3731.45 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3687.27, ATR 5.86, day range 3641.54-3740.14.",
+    "DXY 105.29 (-0.32% today, down), gold-dollar corr -0.04.",
+    "WTI 77.27 (-4.66% today, down), gold-oil corr -0.40.",
     "Headlines: dollar +0.59, oil -1.00, fresh shock.",
     "Dollar: Bill Ackman is worried the Fed\u2019s rate hike is a recession-sized mistake\u2014and some on Wall Street are inclined to agree - Fortune",
     "Oil: Crude Oil Prices Fall on US Inventory Build, 11 Dec 2026 - CMB News",
@@ -250,5 +250,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-11T14:21:41.400104+00:00"
+  "last_check": "2026-12-11T14:36:18.986335+00:00"
 }
