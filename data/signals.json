@@ -1,16 +1,55 @@
 {
-  "updated_at": "2026-12-11T15:37:02.756746+00:00",
-  "atr": 9.142857142857176,
-  "price": 3694.17,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.25). Take an entry only if price reaches it.",
-  "setups": [],
+  "updated_at": "2026-12-11T15:51:40.536511+00:00",
+  "atr": 8.862857142857235,
+  "price": 3692.87,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3641.54,
+      "entry_high": 3641.67,
+      "sl": 3636.67,
+      "tp1": 3661.35,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.34,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Price 3694.53 is back within reach of the entry.",
+      "created_at": "2026-12-11T15:51:40.536511+00:00",
+      "checked_at": "2026-12-11T16:04:48.359346+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3740.01,
+      "entry_high": 3740.14,
+      "sl": 3745.01,
+      "tp1": 3720.33,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-11T15:51:40.536511+00:00",
+      "checked_at": "2026-12-11T16:04:48.359346+00:00"
+    }
+  ],
   "research": [
-    "Gold 3703.25 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3688.84, ATR 9.14, day range 3641.54-3740.14.",
-    "DXY 105.41 (-0.21% today, down), gold-dollar corr -0.39.",
-    "WTI 76.17 (-6.02% today, down), gold-oil corr -0.01.",
-    "Headlines: dollar +0.66, oil -1.00, fresh shock.",
-    "Dollar: Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions - Fox Business",
-    "Oil: Crude Oil Prices Fall on US Inventory Build, 11 Dec 2026 - CMB News",
+    "Gold 3694.73 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3688.98, ATR 8.86, day range 3641.54-3740.14.",
+    "DXY 105.43 (-0.20% today, down), gold-dollar corr -0.43.",
+    "WTI 76.50 (-5.61% today, down), gold-oil corr +0.02.",
+    "Headlines: dollar +0.70, oil -1.00.",
+    "Dollar: Make This 1 Trade Now as the Federal Reserve Remains Hawkish - Barchart.com",
+    "Oil: Why Is Oil Down Today? WTI Crude Falls 6.90% to $76.26 as Middle East Supply Hopes and a House Iran Vote Weigh - Around Prague",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -189,5 +228,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-11T15:50:11.671388+00:00"
+  "last_check": "2026-12-11T16:04:48.359346+00:00"
 }
