@@ -2,33 +2,6 @@
   "half_life_days": 5.0,
   "observations": [
     {
-      "id": "9d8e569f",
-      "opened_at": "2026-11-06T19:11:39.792279+00:00",
-      "resolved_at": "2026-11-08T23:14:20.104098+00:00",
-      "horizon_minutes": 120,
-      "regime": {
-        "dxy": "up",
-        "oil": "down",
-        "structure": "up",
-        "news": "usd",
-        "session": "newyork"
-      },
-      "style": "dollar_lead",
-      "bias": "short",
-      "entry_low": 4103.709,
-      "entry_high": 4106.96,
-      "invalidation": 4108.709,
-      "target": 4091.8365000000003,
-      "price_at_plan": 4073.05,
-      "atr": 3.1799999999999335,
-      "outcome": "scratch",
-      "r_multiple": 0.0,
-      "tier": "normal",
-      "units": 1.0,
-      "risk_usd": 5.0,
-      "confidence": 0.58
-    },
-    {
       "id": "cb697e4a",
       "opened_at": "2026-11-08T23:14:20.104098+00:00",
       "resolved_at": "2026-11-09T01:26:00.245190+00:00",
@@ -13477,7 +13450,7 @@
     {
       "id": "64083096",
       "opened_at": "2026-12-11T12:11:32.089886+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-11T12:26:05.582295+00:00",
       "horizon_minutes": 120,
       "regime": {
         "dxy": "down",
@@ -13494,12 +13467,39 @@
       "target": null,
       "price_at_plan": 3731.77,
       "atr": 3.693571428571431,
+      "outcome": "loss",
+      "r_multiple": -1.0,
+      "tier": null,
+      "units": null,
+      "risk_usd": null,
+      "confidence": 0.3689313358994316
+    },
+    {
+      "id": "ec4e2ee7",
+      "opened_at": "2026-12-11T12:26:05.582295+00:00",
+      "resolved_at": null,
+      "horizon_minutes": 120,
+      "regime": {
+        "dxy": "down",
+        "oil": "down",
+        "structure": "up",
+        "news": "mixed",
+        "session": "overlap"
+      },
+      "style": "stand_aside",
+      "bias": "flat",
+      "entry_low": null,
+      "entry_high": null,
+      "invalidation": null,
+      "target": null,
+      "price_at_plan": 3729.15,
+      "atr": 3.8328571428571,
       "outcome": null,
       "r_multiple": null,
       "tier": null,
       "units": null,
       "risk_usd": null,
-      "confidence": 0.3689313358994316
+      "confidence": 0.357098391029713
     }
   ]
 }
