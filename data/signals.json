@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-11T17:34:10.981307+00:00",
-  "atr": 5.1535714285714675,
-  "price": 3715.98,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-11T17:48:49.346263+00:00",
+  "atr": 4.7057142857142935,
+  "price": 3723.71,
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3641.54,
-      "entry_high": 3643.71,
-      "sl": 3638.71,
-      "tp1": 3658.29,
+      "entry_high": 3643.95,
+      "sl": 3638.95,
+      "tp1": 3657.92,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.29,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 70.27 away from the entry (13.6 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-11T15:51:40.536511+00:00",
-      "checked_at": "2026-12-11T17:47:20.227157+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3737.97,
-      "entry_high": 3740.14,
-      "sl": 3742.97,
-      "tp1": 3723.39,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.25,
+      "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.25. Take it only with a clear reaction at the entry.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-11T15:51:40.536511+00:00",
-      "checked_at": "2026-12-11T17:47:20.227157+00:00"
+      "checked_at": "2026-12-11T18:01:56.474506+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3737.73,
+      "entry_high": 3740.14,
+      "sl": 3742.73,
+      "tp1": 3723.76,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.59,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-11T15:51:40.536511+00:00",
+      "checked_at": "2026-12-11T18:01:56.474506+00:00"
     }
   ],
   "research": [
-    "Gold 3713.98 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3691.20, ATR 5.15, day range 3641.54-3740.14.",
-    "DXY 105.54 (-0.09% today, down), gold-dollar corr -0.64.",
-    "WTI 77.14 (-4.82% today, down), gold-oil corr +0.06.",
-    "Headlines: dollar +0.70, oil -1.00.",
+    "Gold 3715.27 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3691.48, ATR 4.71, day range 3641.54-3740.14.",
+    "DXY 105.57 (-0.06% today, flat), gold-dollar corr -0.63.",
+    "WTI 77.07 (-4.91% today, down), gold-oil corr +0.11.",
+    "Headlines: dollar +0.61, oil -1.00.",
     "Dollar: Fed Raises Interest Rates As Inflation Persists - Wall Street Tumbles And The U.S. Dollar Strengthens - Seeking Alpha",
     "Oil: Crude Oil Falls Sharply; RH Posts Weak Q3 Results - Benzinga",
     "No high-impact US release in the next 24 hours."
@@ -206,5 +206,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-11T17:47:20.227157+00:00"
+  "last_check": "2026-12-11T18:01:56.474506+00:00"
 }
