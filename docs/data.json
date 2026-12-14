@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-14 04:05 UTC",
+  "updated": "2026-12-14 04:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3706.46,
+  "price": 3700.64,
   "stance": "Strategy: the SELL plan from 02:23 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3701.81,
-      "entry_high": 3704.85,
-      "sl": 3699.85,
-      "tp1": 3717.25,
+      "entry_low": 3700.64,
+      "entry_high": 3703.81,
+      "sl": 3698.81,
+      "tp1": 3715.89,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T04:05:51.636358+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3744.62,
-      "entry_high": 3747.66,
-      "sl": 3749.62,
-      "tp1": 3732.22,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.05,
-      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-14T02:08:32.426859+00:00",
+      "checked_at": "2026-12-14T04:20:27.041320+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3744.49,
+      "entry_high": 3747.66,
+      "sl": 3749.49,
+      "tp1": 3732.41,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.2,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T04:05:51.636358+00:00"
+      "checked_at": "2026-12-14T04:20:27.041320+00:00"
     }
   ],
   "active": [
@@ -72,34 +72,34 @@
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3721.7775615589576,
-    "atr": 3.567857142857065,
-    "day_low": 3701.81,
+    "vwap": 3721.112750886405,
+    "atr": 3.3299999999999597,
+    "day_low": 3700.64,
     "day_high": 3747.66,
-    "range_pos": 0.10141766630316468
+    "range_pos": 0.0
   },
   "dxy": {
     "ok": true,
-    "last": 105.50700378417969,
-    "pct": 0.015173304010814848,
+    "last": 105.48799896240234,
+    "pct": -0.0028422824005005887,
     "state": "flat",
-    "corr": -0.18108279031670857
+    "corr": -0.21806449565997396
   },
   "oil": {
     "ok": true,
-    "last": 77.94999694824219,
-    "pct": 0.8278352216521256,
+    "last": 77.9000015258789,
+    "pct": 0.7631664544265292,
     "state": "up",
-    "corr": 0.3551037814924962
+    "corr": 0.32905079121978625
   },
   "news": {
-    "usd": 0.32155541060779574,
-    "oil": -0.18426022441396367,
+    "usd": 0.20141257189458528,
+    "oil": -0.008839159275958528,
     "shock": true,
     "usd_headlines": [
       "Oil prices drop eases inflation fears, U.S. yields fall - Ticker News",
       "Dollar firms as traders await slew of key central bank decisions - Hilton Head Island Packet",
-      "Dollar firms as traders await slew of key central bank decisions - NST Online"
+      "Dollar firms as traders await slew of key central bank decisions - KLSE Screener"
     ],
     "oil_headlines": [
       "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
@@ -131,6 +131,12 @@
       "trust": 0.6859215223964336
     },
     {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.1964900349185904,
+      "trust": 0.8808052488730069
+    },
+    {
       "style": "Trade the oil shock",
       "bias": "flat",
       "score": 0.1336750089956148,
@@ -139,20 +145,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.1113943206931996,
-      "trust": 0.9282860057766633
+      "score": 0.11140639969116696,
+      "trust": 0.928386664093058
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08842328030683295,
-      "trust": 0.8842328030683295
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.04911316514481039,
-      "trust": 0.880637711041965
+      "score": 0.08843952948004256,
+      "trust": 0.8843952948004256
     }
   ],
   "record": {
