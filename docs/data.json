@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-14 13:36 UTC",
+  "updated": "2026-12-14 13:50 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3707.95,
+  "price": 3707.63,
   "stance": "Strategy: the SELL plan from 13:21 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3675.56,
-      "entry_high": 3677.27,
-      "sl": 3672.27,
-      "tp1": 3692.99,
+      "entry_high": 3677.25,
+      "sl": 3672.25,
+      "tp1": 3693.02,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Dollar is up +0.28% with hawkish news (+0.91) and gold is moving against it (corr -0.37). Buying fights the dollar.",
-      "created_at": "2026-12-14T10:40:47.516586+00:00",
-      "checked_at": "2026-12-14T13:36:21.665731+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3745.95,
-      "entry_high": 3747.66,
-      "sl": 3750.95,
-      "tp1": 3730.23,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.51,
-      "style": "dollar_lead",
-      "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-14T10:40:47.516586+00:00",
+      "checked_at": "2026-12-14T13:50:57.627671+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3745.97,
+      "entry_high": 3747.66,
+      "sl": 3750.97,
+      "tp1": 3730.2,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.52,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T13:36:21.665731+00:00"
+      "checked_at": "2026-12-14T13:50:57.627671+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3706.599868933066,
-    "atr": 5.976428571428577,
+    "vwap": 3706.6090262670373,
+    "atr": 6.011428571428561,
     "day_low": 3675.56,
     "day_high": 3747.66,
-    "range_pos": 0.4492371705963927
+    "range_pos": 0.44479889042996124
   },
   "dxy": {
     "ok": true,
-    "last": 105.78800201416016,
-    "pct": 0.28154506760582043,
+    "last": 105.81199645996094,
+    "pct": 0.3042905590805643,
     "state": "up",
-    "corr": -0.36910852443617953
+    "corr": -0.2706010850429716
   },
   "oil": {
     "ok": true,
-    "last": 77.83000183105469,
-    "pct": 0.6726222854512741,
+    "last": 77.88999938964844,
+    "pct": 0.7502287535516998,
     "state": "up",
-    "corr": -0.0665852953542813
+    "corr": 0.032273459747310766
   },
   "news": {
-    "usd": 0.90715699537263,
-    "oil": -0.38815500331553393,
+    "usd": 0.900690329726733,
+    "oil": -0.3897701349928946,
     "shock": true,
     "usd_headlines": [
       "US Dollar: Limited upside despite hawkish Fed - OCBC - FXStreet",
@@ -102,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.6070928636292466,
-      "trust": 0.6898782541241439
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5115904099792214,
-      "trust": 0.95721990014139
+      "score": 0.518373917827089,
+      "trust": 0.9788778064726389
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.2045098478211846,
-      "trust": 1.0510180952336194
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.4439427239909279,
+      "trust": 0.792754864269514
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12055611867971733,
-      "trust": 1.0046343223309777
+      "score": 0.11017163997369828,
+      "trust": 0.918096999780819
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1072033733193901,
+      "trust": 1.072033733193901
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10069397743270117,
-      "trust": 1.0069397743270116
+      "score": 0.09742982837241476,
+      "trust": 0.9742982837241475
     }
   ],
   "record": {

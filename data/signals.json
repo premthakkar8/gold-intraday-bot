@@ -1,64 +1,15 @@
 {
-  "updated_at": "2026-12-14T13:36:21.665731+00:00",
-  "atr": 5.976428571428577,
-  "price": 3705.06,
+  "updated_at": "2026-12-14T13:50:57.627671+00:00",
+  "atr": 6.011428571428561,
+  "price": 3704.01,
   "stance": "Strategy: the SELL plan from 13:21 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3675.56,
-      "entry_high": 3677.27,
-      "sl": 3672.27,
-      "tp1": 3692.99,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.2,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Dollar is up +0.28% with hawkish news (+0.91) and gold is moving against it (corr -0.37). Buying fights the dollar.",
-      "created_at": "2026-12-14T10:40:47.516586+00:00",
-      "checked_at": "2026-12-14T13:49:30.439885+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3745.95,
-      "entry_high": 3747.66,
-      "sl": 3750.95,
-      "tp1": 3730.23,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.51,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T13:49:30.439885+00:00"
-    }
-  ],
-  "research": [
-    "Gold 3707.95 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3706.60, ATR 5.98, day range 3675.56-3747.66.",
-    "DXY 105.79 (+0.28% today, up), gold-dollar corr -0.37.",
-    "WTI 77.83 (+0.67% today, up), gold-oil corr -0.07.",
-    "Headlines: dollar +0.91, oil -0.39, fresh shock.",
-    "Dollar: US Dollar: Limited upside despite hawkish Fed - OCBC - FXStreet",
-    "Oil: COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
-    "Next high-impact US release: Core PPI m/m Tue 13:30 UTC."
-  ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3710.22,
-      "entry_high": 3711.14,
-      "sl": 3706.14,
-      "tp1": 3728.84,
+      "entry_high": 3677.25,
+      "sl": 3672.25,
+      "tp1": 3693.02,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -67,14 +18,41 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T01:54:50.309468+00:00",
-      "entry": 3711.14,
-      "entered_at": "2026-12-14T01:54:50.309468+00:00",
-      "closed": "tp"
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-14T10:40:47.516586+00:00",
+      "checked_at": "2026-12-14T14:04:04.633677+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3745.97,
+      "entry_high": 3747.66,
+      "sl": 3750.97,
+      "tp1": 3730.2,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.52,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-14T01:53:46.273238+00:00",
+      "checked_at": "2026-12-14T14:04:04.633677+00:00"
+    }
+  ],
+  "research": [
+    "Gold 3707.63 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3706.61, ATR 6.01, day range 3675.56-3747.66.",
+    "DXY 105.81 (+0.30% today, up), gold-dollar corr -0.27.",
+    "WTI 77.89 (+0.75% today, up), gold-oil corr +0.03.",
+    "Headlines: dollar +0.90, oil -0.39, fresh shock.",
+    "Dollar: US Dollar: Limited upside despite hawkish Fed - OCBC - FXStreet",
+    "Oil: COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
+    "Next high-impact US release: Core PPI m/m Tue 13:30 UTC."
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3703.7,
@@ -186,5 +164,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-14T13:49:30.439885+00:00"
+  "last_check": "2026-12-14T14:04:04.633677+00:00"
 }
