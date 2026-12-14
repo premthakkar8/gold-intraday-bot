@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 04:20 UTC",
+  "updated": "2026-12-14 04:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3700.64,
-  "stance": "Strategy: the SELL plan from 02:23 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3703.79,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.14). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3700.64,
-      "entry_high": 3703.81,
-      "sl": 3698.81,
-      "tp1": 3715.89,
+      "entry_low": 3700.38,
+      "entry_high": 3703.69,
+      "sl": 3698.69,
+      "tp1": 3715.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T04:20:27.041320+00:00"
+      "checked_at": "2026-12-14T04:35:02.767222+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.49,
+      "entry_low": 3744.35,
       "entry_high": 3747.66,
-      "sl": 3749.49,
-      "tp1": 3732.41,
+      "sl": 3749.35,
+      "tp1": 3732.62,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
+      "score": 0.14,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T04:20:27.041320+00:00"
+      "checked_at": "2026-12-14T04:35:02.767222+00:00"
     }
   ],
   "active": [
@@ -72,34 +72,34 @@
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3721.112750886405,
-    "atr": 3.3299999999999597,
-    "day_low": 3700.64,
+    "vwap": 3720.389977849103,
+    "atr": 3.075000000000013,
+    "day_low": 3700.38,
     "day_high": 3747.66,
-    "range_pos": 0.0
+    "range_pos": 0.07212351945854215
   },
   "dxy": {
     "ok": true,
-    "last": 105.48799896240234,
-    "pct": -0.0028422824005005887,
+    "last": 105.4739990234375,
+    "pct": -0.01611349920690919,
     "state": "flat",
-    "corr": -0.21806449565997396
+    "corr": -0.3230121206548608
   },
   "oil": {
     "ok": true,
-    "last": 77.9000015258789,
-    "pct": 0.7631664544265292,
+    "last": 77.87999725341797,
+    "pct": 0.7372910526768705,
     "state": "up",
-    "corr": 0.32905079121978625
+    "corr": 0.3262431211054833
   },
   "news": {
-    "usd": 0.20141257189458528,
-    "oil": -0.008839159275958528,
+    "usd": 0.32116454779281617,
+    "oil": -0.0007255379397752338,
     "shock": true,
     "usd_headlines": [
       "Oil prices drop eases inflation fears, U.S. yields fall - Ticker News",
       "Dollar firms as traders await slew of key central bank decisions - Hilton Head Island Packet",
-      "Dollar firms as traders await slew of key central bank decisions - KLSE Screener"
+      "Dollar firms as traders await slew of key central bank decisions - NST Online"
     ],
     "oil_headlines": [
       "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
@@ -133,33 +133,33 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.1964900349185904,
-      "trust": 0.8808052488730069
+      "score": 0.13711887488978763,
+      "trust": 0.880972612839894
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1336750089956148,
-      "trust": 1.11395840829679
+      "score": 0.13367500899561482,
+      "trust": 1.1139584082967902
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.11140639969116696,
-      "trust": 0.928386664093058
+      "score": 0.11141846615402652,
+      "trust": 0.928487217950221
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08843952948004256,
-      "trust": 0.8843952948004256
+      "score": 0.08845576179050094,
+      "trust": 0.8845576179050093
     }
   ],
   "record": {
     "graded": 429,
-    "wins": 107,
+    "wins": 106,
     "losses": 241,
-    "scratches": 81,
-    "avg_r": -0.2182263468454799
+    "scratches": 82,
+    "avg_r": -0.22055734917648223
   }
 }
