@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 18:28 UTC",
+  "updated": "2026-12-14 18:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3668.46,
+  "price": 3670.46,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3654.32,
-      "entry_high": 3657.14,
-      "sl": 3652.14,
-      "tp1": 3670.09,
+      "entry_high": 3657.33,
+      "sl": 3652.33,
+      "tp1": 3669.81,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,89 +21,67 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T17:30:08.208986+00:00",
-      "checked_at": "2026-12-14T18:28:22.304407+00:00"
+      "checked_at": "2026-12-14T18:43:04.504621+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.84,
+      "entry_low": 3744.65,
       "entry_high": 3747.66,
-      "sl": 3749.84,
-      "tp1": 3731.89,
+      "sl": 3749.65,
+      "tp1": 3732.17,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.32,
-      "style": "trend_align",
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T18:28:22.304407+00:00"
+      "checked_at": "2026-12-14T18:43:04.504621+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3654.32,
-      "entry_high": 3657.11,
-      "sl": 3652.11,
-      "tp1": 3670.14,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-14T17:30:08.208986+00:00",
-      "checked_at": "2026-12-14T17:31:11.435599+00:00",
-      "entry": 3657.11,
-      "entered_at": "2026-12-14T17:31:11.435599+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3697.6334129777388,
-    "atr": 3.9621428571428754,
+    "vwap": 3697.258419759213,
+    "atr": 3.618571428571418,
     "day_low": 3654.32,
     "day_high": 3747.66,
-    "range_pos": 0.15148917934433168
+    "range_pos": 0.17291622026997994
   },
   "dxy": {
     "ok": true,
-    "last": 105.93699645996094,
-    "pct": 0.4227840828714082,
+    "last": 105.91999816894531,
+    "pct": 0.406670583664499,
     "state": "up",
-    "corr": -0.28640253998377935
+    "corr": -0.2876961836723607
   },
   "oil": {
     "ok": true,
-    "last": 77.9000015258789,
-    "pct": 0.7631664544265292,
+    "last": 77.97000122070312,
+    "pct": 0.8537106234017844,
     "state": "up",
-    "corr": -0.00986214787027795
+    "corr": 0.029767536611737637
   },
   "news": {
-    "usd": 0.8980207951333737,
+    "usd": 0.90688536313875,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "January and March: Deutsche Bank expects Federal Reserve rate hikes - www.tmgm.com",
       "Federal Reserve: Rate hikes seen in January and March - Deutsche Bank - FXStreet",
-      "Dollar Breakout Above 106? These ETFs Could Benefit From a Hawkish Fed and a Stronger Greenback in 2027 - TradingView"
+      "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV"
     ],
     "oil_headlines": [
       "OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas",
-      "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters"
+      "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
+      "Crude Oil Trading Alert: Expectations of Supply-Demand Surplus Weigh on Prices as U.S. Crude Drops Sharply; What Lies Ahead? - \u5bcc\u9014\u725b\u725b"
     ]
   },
   "events": [
@@ -126,32 +104,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4145966229998657,
-      "trust": 0.7403511124997602
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.32401970034222605,
-      "trust": 1.0230558629387514
+      "score": 0.404942216713157,
+      "trust": 0.7231111012734945
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3175610823086615,
-      "trust": 1.0
+      "score": 0.31619225986981997,
+      "trust": 0.9928192508088833
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.11227169450112216,
+      "trust": 1.1227169450112215
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11446870704351701,
-      "trust": 0.9539058920293084
+      "score": 0.11191692923478334,
+      "trust": 0.9326410769565279
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999164033520269,
-      "trust": 0.9999164033520268
+      "score": 0.09807392478682793,
+      "trust": 0.9807392478682793
     }
   ],
   "record": {
