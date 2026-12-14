@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-14 03:51 UTC",
+  "updated": "2026-12-14 04:05 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3702.76,
+  "price": 3706.46,
   "stance": "Strategy: the SELL plan from 02:23 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3701.81,
-      "entry_high": 3704.7,
-      "sl": 3699.7,
-      "tp1": 3717.47,
+      "entry_high": 3704.85,
+      "sl": 3699.85,
+      "tp1": 3717.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T03:51:11.855692+00:00"
+      "checked_at": "2026-12-14T04:05:51.636358+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.77,
+      "entry_low": 3744.62,
       "entry_high": 3747.66,
-      "sl": 3749.77,
-      "tp1": 3732.0,
+      "sl": 3749.62,
+      "tp1": 3732.22,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
+      "score": 0.05,
       "style": "trend_align",
-      "favored": true,
+      "favored": false,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 42.01 away from the entry (11.0 ATR). Unlikely to fill soon.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T03:51:11.855692+00:00"
+      "checked_at": "2026-12-14T04:05:51.636358+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3722.528143565924,
-    "atr": 3.8328571428571,
+    "vwap": 3721.7775615589576,
+    "atr": 3.567857142857065,
     "day_low": 3701.81,
     "day_high": 3747.66,
-    "range_pos": 0.020719738276996177
+    "range_pos": 0.10141766630316468
   },
   "dxy": {
     "ok": true,
-    "last": 105.53399658203125,
-    "pct": 0.04076107788605934,
+    "last": 105.50700378417969,
+    "pct": 0.015173304010814848,
     "state": "flat",
-    "corr": -0.1491149730094839
+    "corr": -0.18108279031670857
   },
   "oil": {
     "ok": true,
-    "last": 77.79000091552734,
-    "pct": 0.6208813505262318,
+    "last": 77.94999694824219,
+    "pct": 0.8278352216521256,
     "state": "up",
-    "corr": 0.3564172810462722
+    "corr": 0.3551037814924962
   },
   "news": {
-    "usd": 0.3217424569430728,
-    "oil": -0.0239647843370812,
+    "usd": 0.32155541060779574,
+    "oil": -0.18426022441396367,
     "shock": true,
     "usd_headlines": [
       "Oil prices drop eases inflation fears, U.S. yields fall - Ticker News",
@@ -127,14 +127,8 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46642663522957495,
-      "trust": 0.6859215223964337
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.19641504649728353,
-      "trust": 0.8804690985174982
+      "score": 0.46642663522957484,
+      "trust": 0.6859215223964336
     },
     {
       "style": "Trade the oil shock",
@@ -145,14 +139,20 @@
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.11138216421291308,
-      "trust": 0.9281847017742757
+      "score": 0.1113943206931996,
+      "trust": 0.9282860057766633
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08840692690116733,
-      "trust": 0.8840692690116733
+      "score": 0.08842328030683295,
+      "trust": 0.8842328030683295
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.04911316514481039,
+      "trust": 0.880637711041965
     }
   ],
   "record": {
