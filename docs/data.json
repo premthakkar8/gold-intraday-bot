@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-14 09:56 UTC",
+  "updated": "2026-12-14 10:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3689.66,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
+  "price": 3689.89,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3688.15,
-      "entry_high": 3691.29,
-      "sl": 3686.29,
-      "tp1": 3703.43,
+      "entry_high": 3691.45,
+      "sl": 3686.45,
+      "tp1": 3703.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-14T08:28:59.468368+00:00",
-      "checked_at": "2026-12-14T09:56:50.266600+00:00"
+      "checked_at": "2026-12-14T10:11:29.429028+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.52,
+      "entry_low": 3744.36,
       "entry_high": 3747.66,
-      "sl": 3749.52,
-      "tp1": 3732.38,
+      "sl": 3749.36,
+      "tp1": 3732.61,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
-      "style": "dollar_lead",
-      "favored": false,
+      "score": 0.44,
+      "style": "trend_align",
+      "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T09:56:50.266600+00:00"
+      "checked_at": "2026-12-14T10:11:29.429028+00:00"
     }
   ],
   "active": [
@@ -69,32 +69,32 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
-    "htf": "sideways",
+    "structure": "down",
+    "htf": "down",
     "session": "london",
-    "vwap": 3711.065698997341,
-    "atr": 3.3742857142856986,
+    "vwap": 3710.649330613339,
+    "atr": 3.094285714285726,
     "day_low": 3688.15,
     "day_high": 3747.66,
-    "range_pos": 0.025373886741720208
+    "range_pos": 0.029238783397744727
   },
   "dxy": {
     "ok": true,
-    "last": 105.71600341796875,
-    "pct": 0.21329412864011035,
+    "last": 105.70700073242188,
+    "pct": 0.20476004916786938,
     "state": "up",
-    "corr": -0.407575070152219
+    "corr": -0.3757318936153873
   },
   "oil": {
     "ok": true,
-    "last": 78.12999725341797,
-    "pct": 1.0606644945276782,
+    "last": 78.30999755859375,
+    "pct": 1.2934937674032307,
     "state": "up",
-    "corr": -0.33412188550261607
+    "corr": -0.3674163793398006
   },
   "news": {
-    "usd": 0.8104439946280283,
-    "oil": -0.4745236656508992,
+    "usd": 0.8114938657563575,
+    "oil": -0.39106693072367127,
     "shock": true,
     "usd_headlines": [
       "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns - Rediff MoneyWiz",
@@ -103,7 +103,7 @@
     ],
     "oil_headlines": [
       "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
-      "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
+      "Brent Crude Oil Rises After Reaching Our Price Target \u2013 Analysis \u201314-12-2026 - Economies.com",
       "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga"
     ]
   },
@@ -127,32 +127,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4659770790672574,
-      "trust": 0.8321019269058166
+      "score": 0.5391383321118327,
+      "trust": 0.9627470216282725
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.43715047086206577,
+      "trust": 1.0137997932793732
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24475974656716334,
-      "trust": 0.9586115682276559
+      "score": 0.23741352005431274,
+      "trust": 0.9639573146590098
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11109165344663434,
-      "trust": 0.9257637787219528
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10872170554946224,
-      "trust": 1.0872170554946223
+      "score": 0.11380078843149088,
+      "trust": 0.9483399035957574
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09644302776608908,
-      "trust": 0.9644302776608907
+      "score": 0.09930318229750439,
+      "trust": 0.9930318229750438
     }
   ],
   "record": {
