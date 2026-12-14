@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 09:27 UTC",
+  "updated": "2026-12-14 09:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3692.88,
+  "price": 3694.66,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3688.15,
-      "entry_high": 3691.29,
-      "sl": 3686.29,
-      "tp1": 3703.44,
+      "entry_high": 3691.34,
+      "sl": 3686.34,
+      "tp1": 3703.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T08:28:59.468368+00:00",
-      "checked_at": "2026-12-14T09:27:42.312562+00:00"
+      "checked_at": "2026-12-14T09:42:16.280903+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.52,
+      "entry_low": 3744.47,
       "entry_high": 3747.66,
-      "sl": 3749.52,
-      "tp1": 3732.37,
+      "sl": 3749.47,
+      "tp1": 3732.45,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T09:27:42.312562+00:00"
+      "checked_at": "2026-12-14T09:42:16.280903+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3711.8325270659807,
-    "atr": 3.3807142857142156,
+    "vwap": 3711.45477891352,
+    "atr": 3.2849999999999193,
     "day_low": 3688.15,
     "day_high": 3747.66,
-    "range_pos": 0.07948243992606346
+    "range_pos": 0.10939337926398571
   },
   "dxy": {
     "ok": true,
     "last": 105.71600341796875,
     "pct": 0.21329412864011035,
     "state": "up",
-    "corr": -0.36567647972391565
+    "corr": -0.3906971855534129
   },
   "oil": {
     "ok": true,
     "last": 77.88999938964844,
     "pct": 0.7502287535516998,
     "state": "up",
-    "corr": -0.2662217429382525
+    "corr": -0.2867188948159023
   },
   "news": {
-    "usd": 0.8185400868850491,
-    "oil": -0.37616565972051946,
+    "usd": 0.7971068721057132,
+    "oil": -0.4680471219220696,
     "shock": true,
     "usd_headlines": [
       "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns - Rediff MoneyWiz",
@@ -103,7 +103,7 @@
     ],
     "oil_headlines": [
       "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
-      "Brent Crude Oil Rises After Reaching Our Price Target \u2013 Analysis \u201314-12-2026 - Economies.com",
+      "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
       "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga"
     ]
   },
@@ -127,14 +127,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4546697666396575,
-      "trust": 0.8119102975708169
+      "score": 0.4867947343324506,
+      "trust": 0.8692763113079474
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23957222981755724,
-      "trust": 0.9584953270908196
+      "score": 0.24135445854142232,
+      "trust": 0.9585534878334444
     },
     {
       "style": "Trade the oil shock",
@@ -145,21 +145,21 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10874620082325755,
-      "trust": 1.0874620082325754
+      "score": 0.1087339447205257,
+      "trust": 1.0873394472052569
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0964330378612181,
-      "trust": 0.9643303786121808
+      "score": 0.09643803626627383,
+      "trust": 0.9643803626627382
     }
   ],
   "record": {
     "graded": 429,
-    "wins": 105,
-    "losses": 242,
+    "wins": 106,
+    "losses": 241,
     "scratches": 82,
-    "avg_r": -0.2252193538384869
+    "avg_r": -0.22055734917648223
   }
 }
