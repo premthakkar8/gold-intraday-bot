@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 05:33 UTC",
+  "updated": "2026-12-14 05:48 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3709.08,
+  "price": 3705.44,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.14). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3700.01,
-      "entry_high": 3702.82,
-      "sl": 3697.82,
-      "tp1": 3715.8,
+      "entry_high": 3702.73,
+      "sl": 3697.73,
+      "tp1": 3715.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T05:33:37.977491+00:00"
+      "checked_at": "2026-12-14T05:48:16.244530+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.85,
+      "entry_low": 3744.94,
       "entry_high": 3747.66,
-      "sl": 3749.85,
-      "tp1": 3731.87,
+      "sl": 3749.94,
+      "tp1": 3731.74,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,61 +40,38 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T05:33:37.977491+00:00"
+      "checked_at": "2026-12-14T05:48:16.244530+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3702.08,
-      "entry_high": 3704.63,
-      "sl": 3699.63,
-      "tp1": 3718.25,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T03:37:36.752250+00:00",
-      "entry": 3704.63,
-      "entered_at": "2026-12-14T03:37:36.752250+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3718.415416367585,
-    "atr": 3.988571428571374,
+    "vwap": 3717.8756368572153,
+    "atr": 4.1457142857141855,
     "day_low": 3700.01,
     "day_high": 3747.66,
-    "range_pos": 0.1903462749212965
+    "range_pos": 0.11395592864637728
   },
   "dxy": {
     "ok": true,
-    "last": 105.49700164794922,
-    "pct": 0.0056917970717403656,
+    "last": 105.48500061035156,
+    "pct": -0.005684564801001177,
     "state": "flat",
-    "corr": -0.08494341240356508
+    "corr": -0.09830935993463764
   },
   "oil": {
     "ok": true,
-    "last": 77.98999786376953,
-    "pct": 0.8795761565771678,
+    "last": 77.94000244140625,
+    "pct": 0.8149073893515715,
     "state": "up",
-    "corr": 0.06818080171861544
+    "corr": 0.1415996485368815
   },
   "news": {
-    "usd": 0.5422515544398778,
-    "oil": -0.024215839087236454,
+    "usd": 0.5438669175656333,
+    "oil": -0.024613698469078658,
     "shock": true,
     "usd_headlines": [
       "Indonesian Rupiah under pressure from US Dollar strength on hawkish Fed rate expectations - www.tmgm.com",
@@ -127,14 +104,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3931652917513579,
-      "trust": 0.7020808781274247
+      "score": 0.39316529175135795,
+      "trust": 0.7020808781274248
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.14261746401477216,
-      "trust": 0.9046180050225744
+      "score": 0.14477641367788463,
+      "trust": 0.9047523213273437
     },
     {
       "style": "Trade the oil shock",
@@ -145,14 +122,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09520827663099164,
-      "trust": 0.9520827663099164
+      "score": 0.09521502430466479,
+      "trust": 0.9521502430466479
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0770238596389066,
-      "trust": 0.7702385963890659
+      "score": 0.07705621449027969,
+      "trust": 0.7705621449027968
     }
   ],
   "record": {
