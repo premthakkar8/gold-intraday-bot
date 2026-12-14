@@ -1,85 +1,87 @@
 {
-  "updated": "2026-12-14 14:34 UTC",
+  "updated": "2026-12-14 14:49 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3694.18,
+  "price": 3694.45,
   "stance": "Strategy: the SELL plan from 13:21 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3675.56,
-      "entry_high": 3677.83,
-      "sl": 3672.83,
-      "tp1": 3692.16,
+      "entry_high": 3677.44,
+      "sl": 3672.44,
+      "tp1": 3692.73,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.42,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "invalid",
+      "reason": "Dollar is up +0.32% with hawkish news (+0.91) and gold is moving against it (corr -0.42). Buying fights the dollar.",
+      "created_at": "2026-12-14T10:40:47.516586+00:00",
+      "checked_at": "2026-12-14T14:49:24.897146+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3745.78,
+      "entry_high": 3747.66,
+      "sl": 3750.78,
+      "tp1": 3730.49,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.31,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-14T10:40:47.516586+00:00",
-      "checked_at": "2026-12-14T14:34:48.109514+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3745.39,
-      "entry_high": 3747.66,
-      "sl": 3750.39,
-      "tp1": 3731.06,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T14:34:48.109514+00:00"
+      "checked_at": "2026-12-14T14:49:24.897146+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3706.394866207593,
-    "atr": 4.9714285714285325,
+    "vwap": 3706.0830567057437,
+    "atr": 5.666428571428502,
     "day_low": 3675.56,
     "day_high": 3747.66,
-    "range_pos": 0.25825242718446484
+    "range_pos": 0.26199722607489456
   },
   "dxy": {
     "ok": true,
-    "last": 105.73200225830078,
-    "pct": 0.228460200380186,
+    "last": 105.8239974975586,
+    "pct": 0.31566692095330584,
     "state": "up",
-    "corr": -0.31162243547049895
+    "corr": -0.41625533312735186
   },
   "oil": {
     "ok": true,
-    "last": 77.69000244140625,
-    "pct": 0.49153394750076385,
+    "last": 78.25,
+    "pct": 1.215887299302805,
     "state": "up",
-    "corr": 0.17452258747997432
+    "corr": 0.02770209994865186
   },
   "news": {
-    "usd": 0.7535310706349704,
-    "oil": -1.0,
+    "usd": 0.9127814796946133,
+    "oil": -0.5561623038363712,
     "shock": true,
     "usd_headlines": [
-      "US Dollar: Hawkish Fed Leaves Limited Scope for Gains - OCBC - www.tmgm.com",
+      "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - FXStreet",
       "US Dollar: Limited upside despite hawkish Fed - OCBC - FXStreet",
-      "Gold Rebounds Above 3700 as Dollar and Treasury Yields Fall - Peradaban.id"
+      "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - www.tmgm.com"
     ],
     "oil_headlines": [
-      "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters"
+      "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
+      "Crude Oil Trading Alert: Expectations of Supply-Demand Surplus Weigh on Prices as U.S. Crude Drops Sharply; What Lies Ahead? - \u5bcc\u9014\u725b\u725b",
+      "Brent Crude Oil Rises After Reaching Our Price Target \u2013 Analysis \u201314-12-2026 - Economies.com"
     ]
   },
   "events": [
@@ -102,32 +104,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5243074731343494,
-      "trust": 0.6898782541241439
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4204072380934478,
-      "trust": 1.0510180952336194
+      "score": 0.4439427239909279,
+      "trust": 0.792754864269514
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2344075388605186,
-      "trust": 0.9574599101022665
+      "score": 0.3126107038890619,
+      "trust": 0.9789963365197839
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12055299867712259,
-      "trust": 1.004608322309355
+      "score": 0.11017163997369826,
+      "trust": 0.9180969997808189
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.10716295061527821,
+      "trust": 1.071629506152782
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10069008399867407,
-      "trust": 1.0069008399867407
+      "score": 0.09744425123828776,
+      "trust": 0.9744425123828775
     }
   ],
   "record": {
