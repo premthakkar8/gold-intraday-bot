@@ -1,109 +1,84 @@
 {
-  "updated": "2026-12-14 10:11 UTC",
+  "updated": "2026-12-14 10:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3689.89,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
+  "price": 3686.52,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3688.15,
-      "entry_high": 3691.45,
-      "sl": 3686.45,
-      "tp1": 3703.2,
+      "entry_low": 3682.74,
+      "entry_high": 3685.83,
+      "sl": 3680.83,
+      "tp1": 3698.11,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
+      "score": 0.34,
       "style": "range_fade",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-14T08:28:59.468368+00:00",
-      "checked_at": "2026-12-14T10:11:29.429028+00:00"
+      "status": "valid",
+      "reason": "Score 0.34 (Fade the session range), price below VWAP.",
+      "created_at": "2026-12-14T10:26:06.654549+00:00",
+      "checked_at": "2026-12-14T10:26:06.654549+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.36,
+      "entry_low": 3744.57,
       "entry_high": 3747.66,
-      "sl": 3749.36,
-      "tp1": 3732.61,
+      "sl": 3749.57,
+      "tp1": 3732.29,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
-      "style": "trend_align",
-      "favored": true,
+      "score": 0.21,
+      "style": "dollar_lead",
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T10:11:29.429028+00:00"
+      "checked_at": "2026-12-14T10:26:06.654549+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3688.28,
-      "entry_high": 3690.68,
-      "sl": 3685.68,
-      "tp1": 3704.68,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-14T08:28:59.468368+00:00",
-      "checked_at": "2026-12-14T08:30:03.181076+00:00",
-      "entry": 3690.68,
-      "entered_at": "2026-12-14T08:30:03.181076+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
-    "htf": "down",
+    "structure": "sideways",
+    "htf": "sideways",
     "session": "london",
-    "vwap": 3710.649330613339,
-    "atr": 3.094285714285726,
-    "day_low": 3688.15,
+    "vwap": 3710.1280180951876,
+    "atr": 3.4771428571428777,
+    "day_low": 3682.74,
     "day_high": 3747.66,
-    "range_pos": 0.029238783397744727
+    "range_pos": 0.05822550831793278
   },
   "dxy": {
     "ok": true,
-    "last": 105.70700073242188,
-    "pct": 0.20476004916786938,
+    "last": 105.75499725341797,
+    "pct": 0.2502582643880964,
     "state": "up",
-    "corr": -0.3757318936153873
+    "corr": -0.3759788655728516
   },
   "oil": {
     "ok": true,
-    "last": 78.30999755859375,
-    "pct": 1.2934937674032307,
+    "last": 78.37999725341797,
+    "pct": 1.3840379363784858,
     "state": "up",
-    "corr": -0.3674163793398006
+    "corr": -0.35753707178281235
   },
   "news": {
-    "usd": 0.8114938657563575,
-    "oil": -0.39106693072367127,
-    "shock": true,
+    "usd": -1.0,
+    "oil": -0.48809666044867317,
+    "shock": false,
     "usd_headlines": [
-      "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns - Rediff MoneyWiz",
-      "Gold prices steady as US Fed projects further rate hikes - Mining.com.au",
-      "Indonesian Rupiah weakens as hawkish Fed rate bets bolster US Dollar | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
+      "Oil prices drop eases inflation fears, U.S. yields fall - Ticker News"
     ],
     "oil_headlines": [
       "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
-      "Brent Crude Oil Rises After Reaching Our Price Target \u2013 Analysis \u201314-12-2026 - Economies.com",
+      "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
       "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga"
     ]
   },
@@ -125,41 +100,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5391383321118327,
-      "trust": 0.9627470216282725
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.43715047086206577,
-      "trust": 1.0137997932793732
+      "style": "Fade the session range",
+      "bias": "long",
+      "score": 0.3441437213158459,
+      "trust": 0.9645303769125887
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23741352005431274,
-      "trust": 0.9639573146590098
+      "score": 0.2081162930085983,
+      "trust": 0.958728042317891
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.17147266030285574,
+      "trust": 0.7794211831947988
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11380078843149088,
-      "trust": 0.9483399035957574
+      "score": 0.11109165344663434,
+      "trust": 0.9257637787219528
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09930318229750439,
-      "trust": 0.9930318229750438
+      "score": 0.10869716118584005,
+      "trust": 1.0869716118584005
     }
   ],
   "record": {
     "graded": 429,
     "wins": 105,
-    "losses": 242,
-    "scratches": 82,
-    "avg_r": -0.2252193538384869
+    "losses": 243,
+    "scratches": 81,
+    "avg_r": -0.2275503561694892
   }
 }
