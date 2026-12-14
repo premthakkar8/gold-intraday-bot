@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 02:52 UTC",
+  "updated": "2026-12-14 03:07 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3713.88,
+  "price": 3709.94,
   "stance": "Strategy: the SELL plan from 02:23 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3703.7,
-      "entry_high": 3705.55,
-      "sl": 3700.55,
-      "tp1": 3720.93,
+      "entry_high": 3705.87,
+      "sl": 3700.87,
+      "tp1": 3720.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T02:52:31.720925+00:00"
+      "checked_at": "2026-12-14T03:07:14.479812+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3745.81,
+      "entry_low": 3745.49,
       "entry_high": 3747.66,
-      "sl": 3750.81,
-      "tp1": 3730.43,
+      "sl": 3750.49,
+      "tp1": 3730.92,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.19,
-      "style": "dollar_lead",
+      "score": 0.22,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.19. Take it only with a clear reaction at the entry.",
+      "status": "far",
+      "reason": "Price is 35.55 away from the entry (6.9 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T02:52:31.720925+00:00"
+      "checked_at": "2026-12-14T03:07:14.479812+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3726.4078618120943,
-    "atr": 5.72857142857148,
+    "vwap": 3725.406148465245,
+    "atr": 5.143571428571444,
     "day_low": 3703.7,
     "day_high": 3747.66,
-    "range_pos": 0.23157415832575712
+    "range_pos": 0.14194722474977778
   },
   "dxy": {
     "ok": true,
-    "last": 105.50499725341797,
-    "pct": 0.013271216806408604,
+    "last": 105.5270004272461,
+    "pct": 0.03412908561822463,
     "state": "flat",
-    "corr": -0.13160195880913256
+    "corr": -0.1466060559423874
   },
   "oil": {
     "ok": true,
-    "last": 77.73999786376953,
-    "pct": 0.5562027147263602,
+    "last": 77.69000244140625,
+    "pct": 0.49153394750076385,
     "state": "up",
-    "corr": 0.34820568558786025
+    "corr": 0.34654506159650655
   },
   "news": {
-    "usd": 0.6808561062261222,
-    "oil": -0.19771901766513297,
+    "usd": 0.4150139955073764,
+    "oil": -0.4422780073240695,
     "shock": true,
     "usd_headlines": [
-      "Dollar firms as traders await slew of key central bank decisions - Hilton Head Island Packet",
+      "Dollar firms as traders await slew of key central bank decisions - Columbus Ledger-Enquirer",
       "Dollar firms as traders await slew of key central bank decisions - KLSE Screener",
       "Dollar firms as traders await slew of key central bank decisions - NST Online"
     ],
     "oil_headlines": [
+      "HPCL, Indian Oil, Asian Paints shares in focus: Oil-sensitive stocks likely to gain as crude oil drops to 3-month-low - Upstox",
       "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
-      "Crude Oil Slips to Four-Month Lows as 2027 Supply Surplus Looms Over Geopolitical Risks - FXLeaders",
-      "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga"
+      "Crude Oil Slips to Four-Month Lows as 2027 Supply Surplus Looms Over Geopolitical Risks - FXLeaders"
     ]
   },
   "events": [
@@ -104,32 +104,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5350187874692183,
-      "trust": 0.6859215223964337
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.18699788866145636,
-      "trust": 0.9277779354267219
+      "score": 0.5349979793040222,
+      "trust": 0.7867617342706208
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.12053484818925637,
-      "trust": 0.8797920680042638
+      "score": 0.22400576602425692,
+      "trust": 1.0041499283855877
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.12662293453858917,
+      "trust": 0.95606418097557
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0891166726637432,
-      "trust": 1.11395840829679
+      "score": 0.11645578867563333,
+      "trust": 0.9704649056302778
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08834126300896272,
-      "trust": 0.8834126300896271
+      "score": 0.08672261939671959,
+      "trust": 0.8672261939671958
     }
   ],
   "record": {
