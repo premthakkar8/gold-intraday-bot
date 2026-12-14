@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 02:23 UTC",
+  "updated": "2026-12-14 02:37 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3720.28,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
+  "price": 3719.5,
+  "stance": "Strategy: the SELL plan from 02:23 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3703.7,
-      "entry_high": 3705.14,
-      "sl": 3700.14,
-      "tp1": 3721.54,
+      "entry_high": 3705.3,
+      "sl": 3700.3,
+      "tp1": 3721.29,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T02:23:07.877357+00:00"
+      "checked_at": "2026-12-14T02:37:46.036009+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3746.22,
+      "entry_low": 3746.06,
       "entry_high": 3747.66,
-      "sl": 3751.22,
-      "tp1": 3729.82,
+      "sl": 3751.06,
+      "tp1": 3730.07,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.62,
+      "score": 0.47,
       "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.62 (Trade with the dollar), hawkish dollar news +1.00.",
+      "reason": "Score 0.47 (Trade with the dollar), hawkish dollar news +1.00.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T02:23:07.877357+00:00"
+      "checked_at": "2026-12-14T02:37:46.036009+00:00"
     }
   ],
   "active": [
@@ -72,30 +72,30 @@
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3728.2192717805588,
-    "atr": 6.473571428571502,
+    "vwap": 3727.1984761865738,
+    "atr": 6.175714285714288,
     "day_low": 3703.7,
     "day_high": 3747.66,
-    "range_pos": 0.37716105550501294
+    "range_pos": 0.3594176524112868
   },
   "dxy": {
     "ok": true,
-    "last": 105.55000305175781,
-    "pct": 0.05593438189687418,
+    "last": 105.53099822998047,
+    "pct": 0.037918795485558744,
     "state": "flat",
-    "corr": -0.07360568744706386
+    "corr": -0.10009422569161652
   },
   "oil": {
     "ok": true,
     "last": 77.58000183105469,
     "pct": 0.34924884360046643,
     "state": "flat",
-    "corr": 0.3195715857640176
+    "corr": 0.3194001899203656
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.2024558444412265,
-    "shock": false,
+    "oil": -0.20013963100801357,
+    "shock": true,
     "usd_headlines": [
       "Dollar firms as traders await slew of key central bank decisions - KLSE Screener",
       "Fed rate hike puts the US dollar and energy prices in focus - Fox News",
@@ -125,34 +125,34 @@
   ],
   "scorecard": [
     {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.5995132443123299,
+      "trust": 0.768606723477346
+    },
+    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6177603265453078,
-      "trust": 0.9141685018284172
+      "score": 0.46973877001735864,
+      "trust": 0.914289354279977
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.47057436277121095,
-      "trust": 0.9281545616789171
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.3381869583300322,
-      "trust": 0.768606723477346
+      "score": 0.37650052063263206,
+      "trust": 0.9282557214808482
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09176737954068494,
-      "trust": 0.9176737954068493
+      "score": 0.09177897123355369,
+      "trust": 0.9177897123355369
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08902546681097105,
-      "trust": 1.1128183351371381
+      "score": 0.08901275877471615,
+      "trust": 1.112659484683952
     }
   ],
   "record": {
