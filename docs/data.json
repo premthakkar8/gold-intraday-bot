@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-14 23:14 UTC",
+  "updated": "2026-12-14 23:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3662.64,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
+  "price": 3659.21,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3654.32,
-      "entry_high": 3657.88,
-      "sl": 3652.88,
-      "tp1": 3668.98,
+      "entry_high": 3657.96,
+      "sl": 3652.96,
+      "tp1": 3668.85,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.4,
       "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-14T17:30:08.208986+00:00",
-      "checked_at": "2026-12-14T23:14:04.766838+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3744.1,
-      "entry_high": 3747.66,
-      "sl": 3749.1,
-      "tp1": 3733.0,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.26,
-      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-14T17:30:08.208986+00:00",
+      "checked_at": "2026-12-14T23:28:46.449943+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3744.02,
+      "entry_high": 3747.66,
+      "sl": 3749.02,
+      "tp1": 3733.13,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.27,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T23:14:04.766838+00:00"
+      "checked_at": "2026-12-14T23:28:46.449943+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "up",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3693.1599251126163,
-    "atr": 2.6164285714286115,
+    "vwap": 3692.9363427694557,
+    "atr": 2.4650000000000483,
     "day_low": 3654.32,
     "day_high": 3747.66,
-    "range_pos": 0.08913649025069356
+    "range_pos": 0.05238911506320858
   },
   "dxy": {
     "ok": true,
-    "last": 105.9229965209961,
-    "pct": 0.40951286606499954,
+    "last": 105.92900085449219,
+    "pct": 0.41520466313674,
     "state": "up",
-    "corr": -0.1787363581843819
+    "corr": -0.20655105464121465
   },
   "oil": {
     "ok": true,
-    "last": 77.44999694824219,
-    "pct": 0.18108833795051027,
+    "last": 77.30999755859375,
+    "pct": 0.0,
     "state": "flat",
-    "corr": 0.1636579027009826
+    "corr": 0.18072986893731363
   },
   "news": {
-    "usd": 0.4213629975973876,
+    "usd": 0.4931232703986532,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
       "Gold and silver prices slide as U.S. dollar rallies ahead of PPI \u2013 Kitco PM Report - Kitco",
-      "Treasury yields fall as investors seek safety in bonds amid another equity sell-off - PrimeXBT"
+      "US Dollar Climbs Against Canada's Loonie as Bond Yields Fall - Moomoo"
     ],
     "oil_headlines": [
       "OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas",
@@ -103,26 +103,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.6824660499280641,
-      "trust": 0.8979816446421897
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.2621724701517965,
-      "trust": 0.9980203513803693
+      "score": 0.6377701069992598,
+      "trust": 0.8391711934200787
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.1792867247412624,
+      "score": 0.4,
       "trust": 1.0
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.2720895326990834,
+      "trust": 0.9980231499440243
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11102129575099946,
-      "trust": 0.9251774645916622
+      "score": 0.11103398864767404,
+      "trust": 0.925283238730617
     },
     {
       "style": "Fade the session range",
