@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 02:37 UTC",
+  "updated": "2026-12-14 02:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3719.5,
+  "price": 3713.88,
   "stance": "Strategy: the SELL plan from 02:23 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3703.7,
-      "entry_high": 3705.3,
-      "sl": 3700.3,
-      "tp1": 3721.29,
+      "entry_high": 3705.55,
+      "sl": 3700.55,
+      "tp1": 3720.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,85 +21,62 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T02:37:46.036009+00:00"
+      "checked_at": "2026-12-14T02:52:31.720925+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3746.06,
+      "entry_low": 3745.81,
       "entry_high": 3747.66,
-      "sl": 3751.06,
-      "tp1": 3730.07,
+      "sl": 3750.81,
+      "tp1": 3730.43,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.19,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.47 (Trade with the dollar), hawkish dollar news +1.00.",
-      "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T02:37:46.036009+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3703.7,
-      "entry_high": 3704.59,
-      "sl": 3699.59,
-      "tp1": 3722.36,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T02:09:37.764155+00:00",
-      "entry": 3704.59,
-      "entered_at": "2026-12-14T02:09:37.764155+00:00",
-      "closed": null
+      "reason": "Strategy score is only 0.19. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-14T01:53:46.273238+00:00",
+      "checked_at": "2026-12-14T02:52:31.720925+00:00"
     }
   ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3727.1984761865738,
-    "atr": 6.175714285714288,
+    "vwap": 3726.4078618120943,
+    "atr": 5.72857142857148,
     "day_low": 3703.7,
     "day_high": 3747.66,
-    "range_pos": 0.3594176524112868
+    "range_pos": 0.23157415832575712
   },
   "dxy": {
     "ok": true,
-    "last": 105.53099822998047,
-    "pct": 0.037918795485558744,
+    "last": 105.50499725341797,
+    "pct": 0.013271216806408604,
     "state": "flat",
-    "corr": -0.10009422569161652
+    "corr": -0.13160195880913256
   },
   "oil": {
     "ok": true,
-    "last": 77.58000183105469,
-    "pct": 0.34924884360046643,
-    "state": "flat",
-    "corr": 0.3194001899203656
+    "last": 77.73999786376953,
+    "pct": 0.5562027147263602,
+    "state": "up",
+    "corr": 0.34820568558786025
   },
   "news": {
-    "usd": 1.0,
-    "oil": -0.20013963100801357,
+    "usd": 0.6808561062261222,
+    "oil": -0.19771901766513297,
     "shock": true,
     "usd_headlines": [
+      "Dollar firms as traders await slew of key central bank decisions - Hilton Head Island Packet",
       "Dollar firms as traders await slew of key central bank decisions - KLSE Screener",
-      "Fed rate hike puts the US dollar and energy prices in focus - Fox News",
-      "Federal Reserve Signals More Interest Rate Increases in 2027, Delivering a Hawkish Message to Markets - Tekedia"
+      "Dollar firms as traders await slew of key central bank decisions - NST Online"
     ],
     "oil_headlines": [
       "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com",
@@ -127,32 +104,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5995132443123299,
-      "trust": 0.768606723477346
+      "score": 0.5350187874692183,
+      "trust": 0.6859215223964337
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.46973877001735864,
-      "trust": 0.914289354279977
+      "score": 0.18699788866145636,
+      "trust": 0.9277779354267219
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.37650052063263206,
-      "trust": 0.9282557214808482
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09177897123355369,
-      "trust": 0.9177897123355369
+      "score": 0.12053484818925637,
+      "trust": 0.8797920680042638
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08901275877471615,
-      "trust": 1.112659484683952
+      "score": 0.0891166726637432,
+      "trust": 1.11395840829679
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08834126300896272,
+      "trust": 0.8834126300896271
     }
   ],
   "record": {
