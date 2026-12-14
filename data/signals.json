@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-14T10:26:06.654549+00:00",
-  "atr": 3.4771428571428777,
-  "price": 3678.18,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-14T10:40:47.516586+00:00",
+  "atr": 4.000000000000098,
+  "price": 3683.87,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3682.74,
-      "entry_high": 3685.83,
-      "sl": 3680.83,
-      "tp1": 3698.11,
+      "entry_low": 3675.56,
+      "entry_high": 3678.36,
+      "sl": 3673.36,
+      "tp1": 3691.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
+      "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.34 (Fade the session range), price below VWAP.",
-      "created_at": "2026-12-14T10:26:06.654549+00:00",
-      "checked_at": "2026-12-14T10:39:14.853222+00:00"
+      "status": "invalid",
+      "reason": "Dollar is up +0.26% with hawkish news (+0.84) and gold is moving against it (corr -0.35). Buying fights the dollar.",
+      "created_at": "2026-12-14T10:40:47.516586+00:00",
+      "checked_at": "2026-12-14T10:53:54.639359+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.57,
+      "entry_low": 3744.86,
       "entry_high": 3747.66,
-      "sl": 3749.57,
-      "tp1": 3732.29,
+      "sl": 3749.86,
+      "tp1": 3731.86,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.26,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T10:39:14.853222+00:00"
+      "checked_at": "2026-12-14T10:53:54.639359+00:00"
     }
   ],
   "research": [
-    "Gold 3686.52 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3710.13, ATR 3.48, day range 3682.74-3747.66.",
-    "DXY 105.75 (+0.25% today, up), gold-dollar corr -0.38.",
-    "WTI 78.38 (+1.38% today, up), gold-oil corr -0.36.",
-    "Headlines: dollar -1.00, oil -0.49.",
-    "Dollar: Oil prices drop eases inflation fears, U.S. yields fall - Ticker News",
+    "Gold 3680.78 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3709.39, ATR 4.00, day range 3675.56-3747.66.",
+    "DXY 105.76 (+0.26% today, up), gold-dollar corr -0.35.",
+    "WTI 78.32 (+1.31% today, up), gold-oil corr -0.32.",
+    "Headlines: dollar +0.84, oil -1.00, fresh shock.",
+    "Dollar: Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand - Yahoo Finance",
     "Oil: COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
     "No high-impact US release in the next 24 hours."
   ],
@@ -186,5 +186,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-14T10:39:14.853222+00:00"
+  "last_check": "2026-12-14T10:53:54.639359+00:00"
 }
