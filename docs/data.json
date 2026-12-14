@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 14:49 UTC",
+  "updated": "2026-12-14 15:03 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3694.45,
+  "price": 3680.87,
   "stance": "Strategy: the SELL plan from 13:21 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3675.56,
-      "entry_high": 3677.44,
-      "sl": 3672.44,
-      "tp1": 3692.73,
+      "entry_high": 3677.09,
+      "sl": 3672.09,
+      "tp1": 3693.26,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,69 +19,67 @@
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.32% with hawkish news (+0.91) and gold is moving against it (corr -0.42). Buying fights the dollar.",
+      "reason": "Dollar is up +0.38% with hawkish news (+0.92) and gold is moving against it (corr -0.35). Buying fights the dollar.",
       "created_at": "2026-12-14T10:40:47.516586+00:00",
-      "checked_at": "2026-12-14T14:49:24.897146+00:00"
+      "checked_at": "2026-12-14T15:03:58.980151+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3745.78,
+      "entry_low": 3746.12,
       "entry_high": 3747.66,
-      "sl": 3750.78,
-      "tp1": 3730.49,
+      "sl": 3751.12,
+      "tp1": 3729.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
-      "style": "dollar_lead",
+      "score": 0.41,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T14:49:24.897146+00:00"
+      "checked_at": "2026-12-14T15:03:58.980151+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3706.0830567057437,
-    "atr": 5.666428571428502,
+    "vwap": 3705.6122767365523,
+    "atr": 6.2999999999999545,
     "day_low": 3675.56,
     "day_high": 3747.66,
-    "range_pos": 0.26199722607489456
+    "range_pos": 0.07364771151178852
   },
   "dxy": {
     "ok": true,
-    "last": 105.8239974975586,
-    "pct": 0.31566692095330584,
+    "last": 105.89299774169922,
+    "pct": 0.38107557751851534,
     "state": "up",
-    "corr": -0.41625533312735186
+    "corr": -0.3525755276923436
   },
   "oil": {
     "ok": true,
-    "last": 78.25,
-    "pct": 1.215887299302805,
+    "last": 78.08999633789062,
+    "pct": 1.0089235596026358,
     "state": "up",
-    "corr": 0.02770209994865186
+    "corr": 0.09341140392877773
   },
   "news": {
-    "usd": 0.9127814796946133,
-    "oil": -0.5561623038363712,
+    "usd": 0.9247414528185182,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - FXStreet",
-      "US Dollar: Limited upside despite hawkish Fed - OCBC - FXStreet",
-      "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - www.tmgm.com"
+      "US Dollar: Hawkish Fed Leaves Limited Scope for Gains - OCBC - www.tmgm.com",
+      "US Dollar: Limited upside despite hawkish Fed - OCBC - FXStreet"
     ],
     "oil_headlines": [
-      "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
-      "Crude Oil Trading Alert: Expectations of Supply-Demand Surplus Weigh on Prices as U.S. Crude Drops Sharply; What Lies Ahead? - \u5bcc\u9014\u725b\u725b",
-      "Brent Crude Oil Rises After Reaching Our Price Target \u2013 Analysis \u201314-12-2026 - Economies.com"
+      "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters"
     ]
   },
   "events": [
@@ -104,32 +102,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4439427239909279,
-      "trust": 0.792754864269514
+      "score": 0.42694617687828706,
+      "trust": 0.7624038872826554
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.41480000228011316,
+      "trust": 1.0247035629449432
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3126107038890619,
-      "trust": 0.9789963365197839
+      "score": 0.32759543350957043,
+      "trust": 0.9947654803129106
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11017163997369826,
-      "trust": 0.9180969997808189
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10716295061527821,
-      "trust": 1.071629506152782
+      "score": 0.112443000687436,
+      "trust": 0.9370250057286333
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09744425123828776,
-      "trust": 0.9744425123828775
+      "score": 0.10068814807671807,
+      "trust": 1.0068814807671806
     }
   ],
   "record": {
