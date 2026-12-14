@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-14 07:45 UTC",
+  "updated": "2026-12-14 07:59 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3705.47,
+  "price": 3701.76,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.15). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3700.01,
-      "entry_high": 3702.62,
-      "sl": 3697.62,
-      "tp1": 3715.65,
-      "tp2": null,
-      "rr": 3.9,
+      "entry_high": 3702.43,
+      "sl": 3697.43,
+      "tp1": 3715.32,
+      "tp2": 3716.39,
+      "rr": 3.7,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T02:08:32.426859+00:00",
-      "checked_at": "2026-12-14T07:45:12.614652+00:00"
+      "checked_at": "2026-12-14T07:59:49.445498+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3745.05,
+      "entry_low": 3745.24,
       "entry_high": 3747.66,
-      "sl": 3750.05,
-      "tp1": 3731.58,
+      "sl": 3750.24,
+      "tp1": 3731.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T07:45:12.614652+00:00"
+      "checked_at": "2026-12-14T07:59:49.445498+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "up",
     "session": "london",
-    "vwap": 3715.6493749959554,
-    "atr": 4.342142857142919,
+    "vwap": 3715.322047504333,
+    "atr": 4.699285714285712,
     "day_low": 3700.01,
     "day_high": 3747.66,
-    "range_pos": 0.11458551941237405
+    "range_pos": 0.036726128016789365
   },
   "dxy": {
     "ok": true,
-    "last": 105.59500122070312,
-    "pct": 0.09859031471660057,
+    "last": 105.62300109863281,
+    "pct": 0.1251327483294178,
     "state": "up",
-    "corr": -0.295984431506327
+    "corr": -0.1585617713294916
   },
   "oil": {
     "ok": true,
-    "last": 77.8499984741211,
-    "pct": 0.6984878186266575,
+    "last": 77.7300033569336,
+    "pct": 0.543274882425806,
     "state": "up",
-    "corr": -0.15826985989440526
+    "corr": -0.2894282093911129
   },
   "news": {
-    "usd": 0.5912216261298284,
-    "oil": -0.5865465193856411,
+    "usd": 0.6421444857725425,
+    "oil": -0.5270830914679486,
     "shock": true,
     "usd_headlines": [
       "Gold prices steady as US Fed projects further rate hikes - Mining.com.au",
@@ -81,7 +81,7 @@
     "oil_headlines": [
       "HPCL, Indian Oil, Asian Paints, IndiGo: Oil-sensitive stocks in focus as crude oil drops to 3-month-low - Upstox",
       "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns? - Reuters",
-      "WTI Crude Oil Rises 1.6% to $78.34 a Barrel as Brent Gains - www.tokenpost.com"
+      "Brent Crude Oil Rises After Reaching Our Price Target \u2013 Analysis \u201314-12-2026 - Economies.com"
     ]
   },
   "events": [
@@ -110,8 +110,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.15357758330262444,
-      "trust": 0.9580837635478482
+      "score": 0.15209013145928715,
+      "trust": 0.9581426932641887
     },
     {
       "style": "Trade the oil shock",
@@ -122,14 +122,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10883292882630038,
-      "trust": 1.0883292882630038
+      "score": 0.1088205106791992,
+      "trust": 1.088205106791992
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09639766758908766,
-      "trust": 0.9639766758908765
+      "score": 0.09640273208068106,
+      "trust": 0.9640273208068106
     }
   ],
   "record": {
