@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-14 23:57 UTC",
+  "updated": "2026-12-15 00:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3663.23,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
+  "price": 3666.69,
+  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 82%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.75,
-      "entry_high": 3655.84,
-      "sl": 3650.84,
-      "tp1": 3668.12,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_high": 3655.51,
+      "sl": 3650.51,
+      "tp1": 3663.63,
+      "tp2": 3668.62,
+      "rr": 2.6,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-14T23:43:22.872220+00:00",
-      "checked_at": "2026-12-14T23:57:56.804521+00:00"
+      "checked_at": "2026-12-15T00:12:43.901905+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3744.57,
-      "entry_high": 3747.66,
-      "sl": 3749.57,
-      "tp1": 3732.29,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3669.4,
+      "entry_high": 3672.16,
+      "sl": 3674.4,
+      "tp1": 3663.63,
+      "tp2": 3656.29,
+      "rr": 2.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-14T01:53:46.273238+00:00",
-      "checked_at": "2026-12-14T23:57:56.804521+00:00"
+      "score": 0.82,
+      "style": "trend_align",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.82 (Trade with the intraday trend), dollar firmer +0.42%, hawkish dollar news +0.39, price above VWAP.",
+      "created_at": "2026-12-15T00:12:43.901905+00:00",
+      "checked_at": "2026-12-15T00:12:43.901905+00:00"
     }
   ],
   "active": [
@@ -69,14 +69,14 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
-    "session": "late",
-    "vwap": 3692.408940630111,
-    "atr": 3.4764285714285768,
+    "session": "asia",
+    "vwap": 3663.6251806253003,
+    "atr": 4.079999999999992,
     "day_low": 3652.75,
-    "day_high": 3747.66,
-    "range_pos": 0.11042039827204757
+    "day_high": 3672.16,
+    "range_pos": 0.7181865018032024
   },
   "dxy": {
     "ok": true,
@@ -87,19 +87,19 @@
   },
   "oil": {
     "ok": true,
-    "last": 77.2699966430664,
-    "pct": -0.05174093492504225,
-    "state": "flat",
-    "corr": 0.09450585505090814
+    "last": 77.2300033569336,
+    "pct": -0.6432522557654045,
+    "state": "down",
+    "corr": 0.18849301450594252
   },
   "news": {
-    "usd": 0.5564282724922957,
+    "usd": 0.39468243538360825,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
+      "Why Is Gold Falling Right Now While Treasury Yields Fall? - TalkMarkets - Howl.Link",
       "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
-      "Gold and silver prices slide as U.S. dollar rallies ahead of PPI \u2013 Kitco PM Report - Kitco",
-      "US Dollar Climbs Against Canada's Loonie as Bond Yields Fall - Moomoo"
+      "Gold and silver prices slide as U.S. dollar rallies ahead of PPI \u2013 Kitco PM Report - Kitco"
     ],
     "oil_headlines": [
       "OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas",
@@ -124,41 +124,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.4102362920340946,
-      "trust": 0.7325648072037403
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.8161898575068434,
+      "trust": 1.1089536107429936
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27442654321490106,
-      "trust": 0.9876747031979715
+      "score": 0.47996437088905686,
+      "trust": 0.9980087285928879
     },
     {
-      "style": "Trade the oil shock",
+      "style": "Stand aside",
       "bias": "flat",
-      "score": 0.10796948688380165,
-      "trust": 0.8997457240316804
+      "score": 0.4446346798085331,
+      "trust": 0.7939904996580948
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10076821164920031,
-      "trust": 1.0076821164920031
+      "score": 0.09199138982059002,
+      "trust": 0.9199138982059001
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.08909685317901457,
+      "trust": 0.7424737764917881
     }
   ],
   "record": {
-    "graded": 431,
+    "graded": 430,
     "wins": 102,
-    "losses": 248,
+    "losses": 247,
     "scratches": 81,
-    "avg_r": -0.25172381551194273
+    "avg_r": -0.24998363833871468
   }
 }
