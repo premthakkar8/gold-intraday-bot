@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15 10:42 UTC",
+  "updated": "2026-12-15 10:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3702.47,
+  "price": 3700.36,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3659.65,
-      "sl": 3654.65,
-      "tp1": 3672.02,
+      "entry_high": 3659.74,
+      "sl": 3654.74,
+      "tp1": 3671.89,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T10:42:52.202865+00:00"
+      "checked_at": "2026-12-15T10:57:35.698039+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3708.71,
+      "entry_low": 3708.62,
       "entry_high": 3711.76,
-      "sl": 3713.71,
-      "tp1": 3696.34,
+      "sl": 3713.62,
+      "tp1": 3696.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T10:42:52.202865+00:00"
+      "checked_at": "2026-12-15T10:57:35.698039+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3692.5394225287578,
-    "atr": 3.537857142857157,
+    "vwap": 3692.7265538017577,
+    "atr": 3.379999999999979,
     "day_low": 3656.6,
     "day_high": 3711.76,
-    "range_pos": 0.8315808556925242
+    "range_pos": 0.7933284989122548
   },
   "dxy": {
     "ok": true,
-    "last": 105.96299743652344,
-    "pct": -0.0009431983626076425,
+    "last": 105.93099975585938,
+    "pct": -0.031139945941053845,
     "state": "flat",
-    "corr": -0.06771567801757278
+    "corr": -0.05472886873835009
   },
   "oil": {
     "ok": true,
-    "last": 76.76000213623047,
-    "pct": -0.634301441772856,
+    "last": 76.62999725341797,
+    "pct": -0.8025925522097491,
     "state": "down",
-    "corr": -0.15279602884197457
+    "corr": -0.14617932287178734
   },
   "news": {
-    "usd": 0.8383904265168847,
-    "oil": -0.000976435987478326,
+    "usd": 0.8536870936913957,
+    "oil": 0.15955475369576702,
     "shock": true,
     "usd_headlines": [
       "Premarket: European shares retreat as AI doubts linger, U.S. dollar firms - The Globe and Mail",
-      "Dollar rallies into slew of central bank meetings - Reuters",
-      "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23"
+      "Singapore dollar hits lowest level against US dollar in over a year amid contained inflation and US rate hike pressure - \u8054\u5408\u65e9\u62a5",
+      "Dollar rallies into slew of central bank meetings - Reuters"
     ],
     "oil_headlines": [
       "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns - FXEmpire",
-      "Ibex 35 opens at 19,000 points awaiting CPI and crude oil rises - El Constitucional",
-      "Crude Oil Rises as Houthi Attack Fears Overshadow Middle East Peace Hopes - APAC Media"
+      "Crude Oil Rises as Houthi Attack Fears Overshadow Middle East Peace Hopes - APAC Media",
+      "Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
     ]
   },
   "events": [
@@ -118,20 +118,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.45915108237313307,
-      "trust": 0.6956834581411107
+      "score": 0.45915108237313296,
+      "trust": 0.6956834581411105
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3982018485306372,
-      "trust": 0.9336706521815212
+      "score": 0.40202188281950074,
+      "trust": 0.93376461236083
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1018846853251911,
-      "trust": 0.8490390443765925
+      "score": 0.10191034694061565,
+      "trust": 0.8492528911717971
     },
     {
       "style": "Trade with the intraday trend",
@@ -142,8 +142,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0827355707708702,
-      "trust": 0.8273557077087019
+      "score": 0.08273557077087018,
+      "trust": 0.8273557077087018
     }
   ],
   "record": {
