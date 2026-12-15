@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15 11:26 UTC",
+  "updated": "2026-12-15 13:08 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3695.82,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3707.46,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.31). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3659.62,
-      "sl": 3654.62,
-      "tp1": 3672.08,
+      "entry_high": 3659.69,
+      "sl": 3654.69,
+      "tp1": 3671.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,65 +18,65 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "paused",
+      "reason": "Core PPI m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T11:26:48.620958+00:00"
+      "checked_at": "2026-12-15T13:08:27.110032+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3708.74,
+      "entry_low": 3708.67,
       "entry_high": 3711.76,
-      "sl": 3713.74,
-      "tp1": 3696.28,
+      "sl": 3713.67,
+      "tp1": 3696.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
+      "score": 0.31,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "paused",
+      "reason": "Core PPI m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T11:26:48.620958+00:00"
+      "checked_at": "2026-12-15T13:08:27.110032+00:00"
     }
   ],
   "active": [],
-  "blackout": null,
+  "blackout": "Core PPI m/m at 13:30 UTC",
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
-    "session": "london",
-    "vwap": 3693.0062895244328,
-    "atr": 3.6071428571428896,
+    "session": "overlap",
+    "vwap": 3694.005070476974,
+    "atr": 3.468571428571327,
     "day_low": 3656.6,
     "day_high": 3711.76,
-    "range_pos": 0.7110224800580137
+    "range_pos": 0.9220449601160232
   },
   "dxy": {
     "ok": true,
-    "last": 105.98300170898438,
-    "pct": 0.017935168864546852,
+    "last": 106.02799987792969,
+    "pct": 0.060400695144393224,
     "state": "flat",
-    "corr": -0.03376709801997379
+    "corr": -0.09297362881939122
   },
   "oil": {
     "ok": true,
-    "last": 76.94999694824219,
-    "pct": -0.388353465058657,
+    "last": 77.26000213623047,
+    "pct": 0.012947749165655342,
     "state": "flat",
-    "corr": -0.2976574356466302
+    "corr": -0.22586588073581695
   },
   "news": {
-    "usd": 0.8378613895695105,
-    "oil": 0.1532930763063731,
+    "usd": 0.6422264570565642,
+    "oil": 0.12748869605568836,
     "shock": true,
     "usd_headlines": [
-      "Premarket: European shares retreat as AI doubts linger, U.S. dollar firms - The Globe and Mail",
-      "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23",
-      "United States Dollar Index Climbs to 21-Month Highs as Hawkish Fed Policy Provides Support - www.tmgm.com"
+      "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
+      "Global Bond Yields Fall as Investors Await Europe\u2019s Central-Bank Meetings - WSJ",
+      "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23"
     ],
     "oil_headlines": [
       "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns - FXEmpire",
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5418575513934477,
-      "trust": 0.8209962899900722
+      "score": 0.5073117126668522,
+      "trust": 0.768654110101291
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.39951417858997734,
-      "trust": 0.9573299698468204
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.39798248681710474,
-      "trust": 0.6377924468222831
+      "score": 0.30927283469814626,
+      "trust": 0.9163884585351274
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09877532866598038,
-      "trust": 0.9877532866598037
+      "score": 0.09477167199793682,
+      "trust": 0.9477167199793681
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.07899836038005022,
+      "trust": 0.7899836038005021
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08545368978867082,
-      "trust": 1.0681711223583852
+      "score": 0.06265307582205515,
+      "trust": 0.7831634477756894
     }
   ],
   "record": {
@@ -151,6 +151,6 @@
     "wins": 101,
     "losses": 246,
     "scratches": 81,
-    "avg_r": -0.2524518272688232
+    "avg_r": -0.25946117306321576
   }
 }
