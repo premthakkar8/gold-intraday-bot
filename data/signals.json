@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15T02:10:07.630155+00:00",
-  "atr": 5.4171428571429,
-  "price": 3672.77,
+  "updated_at": "2026-12-15T02:24:43.665373+00:00",
+  "atr": 5.555714285714365,
+  "price": 3688.43,
   "stance": "Strategy: the SELL plan from 01:11 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3658.62,
-      "sl": 3653.62,
-      "tp1": 3673.57,
+      "entry_high": 3658.54,
+      "sl": 3653.54,
+      "tp1": 3673.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,18 +18,18 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Price 3691.87 is back within reach of the entry.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T02:23:14.252709+00:00"
+      "checked_at": "2026-12-15T02:37:49.446262+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3682.69,
+      "entry_low": 3682.77,
       "entry_high": 3684.71,
-      "sl": 3687.69,
-      "tp1": 3674.16,
-      "tp2": 3667.74,
+      "sl": 3687.77,
+      "tp1": 3674.2,
+      "tp2": 3667.63,
       "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -37,16 +37,16 @@
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.19. Take it only with a clear reaction at the entry.",
+      "status": "invalid",
+      "reason": "Price 3692.36 broke above the SL 3687.77 before the entry triggered.",
       "created_at": "2026-12-15T00:42:15.988876+00:00",
-      "checked_at": "2026-12-15T02:23:14.252709+00:00"
+      "checked_at": "2026-12-15T02:37:49.446262+00:00"
     }
   ],
   "research": [
-    "Gold 3675.77 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3674.16, ATR 5.42, day range 3656.60-3684.71.",
-    "DXY 105.93 (-0.03% today, flat), gold-dollar corr +0.19.",
-    "WTI 77.45 (+0.26% today, flat), gold-oil corr +0.22.",
+    "Gold 3678.09 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3674.20, ATR 5.56, day range 3656.60-3684.71.",
+    "DXY 105.95 (-0.02% today, flat), gold-dollar corr +0.21.",
+    "WTI 77.42 (+0.22% today, flat), gold-oil corr +0.15.",
     "Headlines: dollar +0.44, oil -1.00, fresh shock.",
     "Dollar: British Pound declines as US Dollar gains on hawkish Fed outlook - FXStreet",
     "Oil: OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas",
@@ -205,8 +205,8 @@
       "checked_at": "2026-12-15T00:53:22.557705+00:00",
       "entry": 3682.57,
       "entered_at": "2026-12-15T00:53:22.557705+00:00",
-      "closed": null
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-15T02:23:14.252709+00:00"
+  "last_check": "2026-12-15T02:37:49.446262+00:00"
 }
