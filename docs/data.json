@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-15 19:58 UTC",
+  "updated": "2026-12-15 20:13 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3714.81,
+  "price": 3717.15,
   "stance": "Strategy: the SELL plan from 19:29 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3659.72,
-      "sl": 3654.72,
-      "tp1": 3671.92,
+      "entry_high": 3659.61,
+      "sl": 3654.61,
+      "tp1": 3672.09,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
+      "score": 0.21,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T19:58:22.674962+00:00"
+      "checked_at": "2026-12-15T20:13:03.196866+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3723.51,
+      "entry_low": 3723.62,
       "entry_high": 3726.63,
-      "sl": 3728.51,
-      "tp1": 3711.31,
+      "sl": 3728.62,
+      "tp1": 3711.14,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.29,
+      "score": 0.31,
       "style": "range_fade",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.31 (Fade the session range), hawkish dollar news +0.68, price above VWAP.",
       "created_at": "2026-12-15T18:15:32.069568+00:00",
-      "checked_at": "2026-12-15T19:58:22.674962+00:00"
+      "checked_at": "2026-12-15T20:13:03.196866+00:00"
     }
   ],
   "active": [
@@ -72,39 +72,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3696.911431388367,
-    "atr": 3.4185714285715676,
+    "vwap": 3697.1678993524574,
+    "atr": 3.6242857142857963,
     "day_low": 3656.6,
     "day_high": 3726.63,
-    "range_pos": 0.831215193488503
+    "range_pos": 0.8646294445237757
   },
   "dxy": {
     "ok": true,
-    "last": 105.71800231933594,
-    "pct": -0.23214919698899403,
+    "last": 105.72599792480469,
+    "pct": -0.22460361008813287,
     "state": "down",
-    "corr": -0.4533622285449643
+    "corr": -0.4277573789799546
   },
   "oil": {
     "ok": true,
-    "last": 76.05000305175781,
-    "pct": -1.553394107756877,
+    "last": 76.16999816894531,
+    "pct": -1.3980606227245147,
     "state": "down",
-    "corr": -0.2611578144179502
+    "corr": -0.24092976671888025
   },
   "news": {
-    "usd": 0.47995826674913084,
-    "oil": 0.02154772475563153,
+    "usd": 0.6828598738915289,
+    "oil": -0.2418969817788059,
     "shock": false,
     "usd_headlines": [
-      "Bitcoin and Ethereum Prices Fall as U.S. Dollar Surges to 21-Month High - Yahoo Finance",
       "Bitcoin and Ethereum Prices Fall as U.S. Dollar Surges to 21-Month High - Gadget Review",
-      "US Dollar Weakens Slightly Against Canada's Loonie as Bond Yields, Oil Prices, Edge Down - marketscreener.com"
+      "Kevin Warsh\u2019s Interest Rate Hikes Just Pushed Wall Street\u2019s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St.",
+      "Shafaq News..US dollar falls against Iraqi dinar in Baghdad, Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632"
     ],
     "oil_headlines": [
       "Crude Oil Slumps As Excess Inventory Concerns Overshadow Supply Disruption Worries - Nasdaq",
       "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October - Anadolu Ajans\u0131",
-      "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News"
+      "Oil prices fall to four-month low as demand worries outweigh threats - Reuters"
     ]
   },
   "events": [
@@ -127,14 +127,14 @@
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.2939389988387591,
-      "trust": 0.9518002785921884
+      "score": 0.31321409162153296,
+      "trust": 0.951868327264466
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.21597626469188166,
-      "trust": 0.987329543948144
+      "score": 0.20787228483735123,
+      "trust": 0.9873474321783308
     },
     {
       "style": "Stand aside",
@@ -145,8 +145,8 @@
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11918168499881501,
-      "trust": 0.9931807083234585
+      "score": 0.11918284030112195,
+      "trust": 0.9931903358426829
     },
     {
       "style": "Trade with the intraday trend",
