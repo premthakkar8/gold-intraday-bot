@@ -1,86 +1,87 @@
 {
-  "updated": "2026-12-15 14:06 UTC",
+  "updated": "2026-12-15 14:21 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3677.0,
-  "stance": "Strategy: BUY is the trade (Trade with the intraday trend, confidence 58%).",
+  "price": 3682.48,
+  "stance": "Strategy: the BUY plan from 14:06 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3658.09,
-      "sl": 3653.09,
-      "tp1": 3674.36,
+      "entry_high": 3657.79,
+      "sl": 3652.79,
+      "tp1": 3674.81,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.78,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T14:06:40.562300+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3711.44,
-      "entry_high": 3712.93,
-      "sl": 3716.44,
-      "tp1": 3695.17,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.39,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-15T00:56:54.482064+00:00",
+      "checked_at": "2026-12-15T14:21:25.650863+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3711.74,
+      "entry_high": 3712.93,
+      "sl": 3716.74,
+      "tp1": 3694.72,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.33,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T14:06:40.562300+00:00"
+      "checked_at": "2026-12-15T14:21:25.650863+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3694.093007559695,
-    "atr": 6.377857142857075,
+    "vwap": 3693.808006105554,
+    "atr": 6.91857142857134,
     "day_low": 3656.6,
     "day_high": 3712.93,
-    "range_pos": 0.36215160660394313
+    "range_pos": 0.45943546955441406
   },
   "dxy": {
     "ok": true,
-    "last": 106.02899932861328,
-    "pct": 0.061343893507000875,
+    "last": 106.00199890136719,
+    "pct": 0.03586313774159288,
     "state": "flat",
-    "corr": 0.008528776580956646
+    "corr": -0.16087659400361334
   },
   "oil": {
     "ok": true,
-    "last": 76.79000091552734,
-    "pct": -0.5954680705147654,
+    "last": 76.81999969482422,
+    "pct": -0.5566346992566747,
     "state": "down",
-    "corr": -0.017683645398321703
+    "corr": 0.21301701345822002
   },
   "news": {
-    "usd": 0.6199882830404625,
-    "oil": -0.12591291256807316,
-    "shock": false,
+    "usd": 0.46849166412575305,
+    "oil": -0.4248972888362236,
+    "shock": true,
     "usd_headlines": [
+      "Shafaq News..US dollar falls against Iraqi dinar in Baghdad, Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
       "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
-      "Global Bond Yields Fall as Investors Await Europe\u2019s Central-Bank Meetings - WSJ",
-      "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23"
+      "Global Bond Yields Fall as Investors Await Europe\u2019s Central-Bank Meetings - WSJ"
     ],
     "oil_headlines": [
+      "WTI Oil Slips as U.S. Crude Inventories Build for Five Weeks - FXEmpire",
       "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns - FXEmpire",
-      "Crude Oil Rises as Houthi Attack Fears Overshadow Middle East Peace Hopes - APAC Media"
+      "The Ibex 35 opens at 19,000 points pending the CPI and crude oil rises - El Constitucional"
     ]
   },
   "events": [
@@ -101,34 +102,34 @@
   ],
   "scorecard": [
     {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.44017141569050744,
+      "trust": 0.7860203851616203
+    },
+    {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.7761147395669212,
-      "trust": 0.9950188968806682
+      "bias": "short",
+      "score": 0.3313523038138923,
+      "trust": 0.8921057056071288
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3915529409918896,
-      "trust": 0.9716137489459756
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.25379092936747766,
-      "trust": 0.7930966542733677
+      "score": 0.2656295899812368,
+      "trust": 0.9815600988912024
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1276345913056957,
-      "trust": 1.063621594214131
+      "score": 0.10921199967329885,
+      "trust": 0.9100999972774905
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09527386118044003,
-      "trust": 0.9527386118044002
+      "score": 0.09148192068257031,
+      "trust": 0.9148192068257031
     }
   ],
   "record": {
