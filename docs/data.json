@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15 01:26 UTC",
+  "updated": "2026-12-15 01:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3671.29,
+  "price": 3670.42,
   "stance": "Strategy: the SELL plan from 01:11 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3658.44,
-      "sl": 3653.44,
-      "tp1": 3673.85,
+      "entry_high": 3658.68,
+      "sl": 3653.68,
+      "tp1": 3673.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T01:26:16.877623+00:00"
+      "checked_at": "2026-12-15T01:40:57.320116+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3682.87,
+      "entry_low": 3682.63,
       "entry_high": 3684.71,
-      "sl": 3687.87,
-      "tp1": 3674.68,
-      "tp2": 3667.46,
-      "rr": 2.2,
+      "sl": 3687.63,
+      "tp1": 3674.37,
+      "tp2": 3667.83,
+      "rr": 2.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.59,
-      "style": "oil_shock",
+      "score": 0.13,
+      "style": "dollar_lead",
       "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.59 (Trade the oil shock), hawkish dollar news +0.46.",
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.13. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-15T00:42:15.988876+00:00",
-      "checked_at": "2026-12-15T01:26:16.877623+00:00"
+      "checked_at": "2026-12-15T01:40:57.320116+00:00"
     }
   ],
   "active": [
@@ -72,28 +72,28 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3674.680861536354,
-    "atr": 5.7535714285714095,
+    "vwap": 3674.366424382716,
+    "atr": 5.307142857142837,
     "day_low": 3656.6,
     "day_high": 3684.71,
-    "range_pos": 0.5225898256848093
+    "range_pos": 0.49163998577019213
   },
   "dxy": {
     "ok": true,
-    "last": 105.9469985961914,
-    "pct": -0.016041572151830743,
+    "last": 105.91600036621094,
+    "pct": -0.045295121367669305,
     "state": "flat",
-    "corr": 0.36108845808656315
+    "corr": 0.2854225629951393
   },
   "oil": {
     "ok": true,
-    "last": 77.16999816894531,
-    "pct": -0.10356224084749192,
+    "last": 77.4800033569336,
+    "pct": 0.29773897337682037,
     "state": "flat",
-    "corr": 0.3639334147931561
+    "corr": 0.26458762720130485
   },
   "news": {
-    "usd": 0.45874807422254926,
+    "usd": 0.4143085093184853,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
@@ -120,15 +120,23 @@
       "impact": "High",
       "forecast": "-0.1%",
       "previous": "0.3%"
+    },
+    {
+      "title": "Core Retail Sales m/m",
+      "when": "Wed 13:30 UTC",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "title": "Retail Sales m/m",
+      "when": "Wed 13:30 UTC",
+      "impact": "High",
+      "forecast": "0.0%",
+      "previous": "0.2%"
     }
   ],
   "scorecard": [
-    {
-      "style": "Trade the oil shock",
-      "bias": "short",
-      "score": 0.5861045592179125,
-      "trust": 0.8561395123457347
-    },
     {
       "style": "Stand aside",
       "bias": "flat",
@@ -138,20 +146,26 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.13959408400610898,
-      "trust": 0.8917027358243838
+      "score": 0.1260930253972858,
+      "trust": 0.8918556168092955
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.10273674148148816,
+      "trust": 0.8561395123457347
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09808132408915932,
-      "trust": 0.9808132408915932
+      "score": 0.09808403264385096,
+      "trust": 0.9808403264385096
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07888881135428058,
-      "trust": 0.7888881135428057
+      "score": 0.07891861357816299,
+      "trust": 0.7891861357816299
     }
   ],
   "record": {
