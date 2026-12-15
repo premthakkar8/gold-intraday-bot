@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15 13:37 UTC",
+  "updated": "2026-12-15 13:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3695.23,
+  "price": 3687.93,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3658.83,
-      "sl": 3653.83,
-      "tp1": 3673.26,
+      "entry_high": 3658.61,
+      "sl": 3653.61,
+      "tp1": 3673.58,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,60 +18,60 @@
       "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "paused",
-      "reason": "Core PPI m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T13:37:35.391007+00:00"
+      "checked_at": "2026-12-15T13:52:13.277133+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3710.7,
+      "entry_low": 3710.92,
       "entry_high": 3712.93,
-      "sl": 3715.7,
-      "tp1": 3696.27,
+      "sl": 3715.92,
+      "tp1": 3695.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.33,
+      "score": 0.36,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "paused",
-      "reason": "Core PPI m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T13:37:35.391007+00:00"
+      "checked_at": "2026-12-15T13:52:13.277133+00:00"
     }
   ],
   "active": [],
-  "blackout": "Core PPI m/m at 13:30 UTC",
+  "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3694.558211021258,
-    "atr": 5.038571428571329,
+    "vwap": 3694.473794885153,
+    "atr": 5.429999999999869,
     "day_low": 3656.6,
     "day_high": 3712.93,
-    "range_pos": 0.6857802236818775
+    "range_pos": 0.5561867566128168
   },
   "dxy": {
     "ok": true,
-    "last": 106.03399658203125,
-    "pct": 0.06605988532003909,
+    "last": 106.01899719238281,
+    "pct": 0.05190470989342363,
     "state": "flat",
-    "corr": -0.1167336593161966
+    "corr": -0.06865116119215174
   },
   "oil": {
     "ok": true,
-    "last": 77.06999969482422,
-    "pct": -0.2330101037874191,
+    "last": 77.12000274658203,
+    "pct": -0.1682812341980178,
     "state": "flat",
-    "corr": -0.21578496733462907
+    "corr": -0.15978514895866772
   },
   "news": {
-    "usd": 0.649921002675796,
-    "oil": 0.25895845387524663,
+    "usd": 0.731644799257382,
+    "oil": -0.04497006533649312,
     "shock": true,
     "usd_headlines": [
       "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
@@ -80,8 +80,7 @@
     ],
     "oil_headlines": [
       "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns - FXEmpire",
-      "The Ibex 35 opens at 19,000 points pending the CPI and crude oil rises - El Constitucional",
-      "Crude Oil Rises as Houthi Attack Fears Overshadow Middle East Peace Hopes - APAC Media"
+      "The Ibex 35 opens at 19,000 points pending the CPI and crude oil rises - El Constitucional"
     ]
   },
   "events": [
@@ -118,32 +117,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5115912768588978,
-      "trust": 0.7751382982710573
+      "score": 0.5115912768588979,
+      "trust": 0.7751382982710574
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.49331686654763957,
-      "trust": 0.790571901518653
+      "score": 0.49350081392776934,
+      "trust": 0.7908666889868097
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.33160889689358863,
-      "trust": 0.9543276742350287
+      "score": 0.35760853928048836,
+      "trust": 0.9543919618324176
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09887750191251937,
-      "trust": 0.9887750191251936
+      "score": 0.09887908192194321,
+      "trust": 0.988790819219432
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08382799959509143,
-      "trust": 1.0478499949386428
+      "score": 0.08382261136726085,
+      "trust": 1.0477826420907606
     }
   ],
   "record": {
