@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-15 16:18 UTC",
+  "updated": "2026-12-15 16:33 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3700.15,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
+  "price": 3696.21,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3658.34,
-      "sl": 3653.34,
-      "tp1": 3673.99,
+      "entry_high": 3658.42,
+      "sl": 3653.42,
+      "tp1": 3673.86,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T16:18:34.480803+00:00"
+      "checked_at": "2026-12-15T16:33:10.245424+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3711.19,
+      "entry_low": 3711.11,
       "entry_high": 3712.93,
-      "sl": 3716.19,
-      "tp1": 3695.54,
+      "sl": 3716.11,
+      "tp1": 3695.67,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
+      "score": 0.49,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T16:18:34.480803+00:00"
+      "checked_at": "2026-12-15T16:33:10.245424+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3693.5974502641143,
-    "atr": 5.927857142857192,
+    "vwap": 3693.71135446892,
+    "atr": 5.772857142857122,
     "day_low": 3656.6,
     "day_high": 3712.93,
-    "range_pos": 0.7731226699804764
+    "range_pos": 0.7031777028226553
   },
   "dxy": {
     "ok": true,
-    "last": 105.91500091552734,
-    "pct": -0.04623831973027695,
+    "last": 105.88600158691406,
+    "pct": -0.07360547222090022,
     "state": "flat",
-    "corr": -0.43798225795064355
+    "corr": -0.44801810806746367
   },
   "oil": {
     "ok": true,
-    "last": 76.30000305175781,
-    "pct": -1.2297695122876213,
+    "last": 75.80000305175781,
+    "pct": -1.8770187032261325,
     "state": "down",
-    "corr": 0.4705450195747305
+    "corr": 0.27473329913660094
   },
   "news": {
-    "usd": 0.49518436099312707,
-    "oil": -0.006075824406381295,
-    "shock": true,
+    "usd": 0.5760456184950296,
+    "oil": -0.006182900614910341,
+    "shock": false,
     "usd_headlines": [
+      "Kevin Warsh\u2019s Interest Rate Hikes Just Pushed Wall Street\u2019s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St.",
       "Shafaq News..US dollar falls against Iraqi dinar in Baghdad, Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
-      "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23"
+      "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool"
     ],
     "oil_headlines": [
       "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News",
@@ -102,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.44413412639308597,
-      "trust": 0.7930966542733677
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.34638427457965126,
-      "trust": 0.9719719170617626
+      "score": 0.49194412528546,
+      "trust": 0.9260368926221327
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.3417684875861954,
-      "trust": 0.9958289265332031
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.42747730163007536,
+      "trust": 0.8391393661210999
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.23861815056316998,
+      "trust": 0.7456817205099062
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12753826061456075,
-      "trust": 1.062818838454673
+      "score": 0.1070610427456301,
+      "trust": 0.8921753562135841
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09533349400172127,
-      "trust": 0.9533349400172126
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
