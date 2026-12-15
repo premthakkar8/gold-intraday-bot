@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-15T00:56:54.482064+00:00",
-  "atr": 5.228571428571448,
-  "price": 3676.37,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.11). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-15T01:11:40.964044+00:00",
+  "atr": 6.026428571428563,
+  "price": 3669.36,
+  "stance": "Strategy: SELL is the trade (Trade the oil shock, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3658.72,
-      "sl": 3653.72,
-      "tp1": 3673.41,
+      "entry_high": 3658.29,
+      "sl": 3653.29,
+      "tp1": 3674.07,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.08,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.08. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T01:10:01.605630+00:00"
+      "checked_at": "2026-12-15T01:24:49.675385+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3682.59,
+      "entry_low": 3683.02,
       "entry_high": 3684.71,
-      "sl": 3687.59,
-      "tp1": 3674.56,
-      "tp2": 3667.9,
-      "rr": 2.3,
+      "sl": 3688.02,
+      "tp1": 3675.01,
+      "tp2": 3667.24,
+      "rr": 2.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.11,
-      "style": "dollar_lead",
+      "score": 0.58,
+      "style": "oil_shock",
       "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.11. Take it only with a clear reaction at the entry.",
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.58 (Trade the oil shock), price above VWAP.",
       "created_at": "2026-12-15T00:42:15.988876+00:00",
-      "checked_at": "2026-12-15T01:10:01.605630+00:00"
+      "checked_at": "2026-12-15T01:24:49.675385+00:00"
     }
   ],
   "research": [
-    "Gold 3680.26 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3674.56, ATR 5.23, day range 3656.60-3684.71.",
-    "DXY 105.97 (+0.06% today, flat), gold-dollar corr +0.42.",
-    "WTI 77.34 (+0.12% today, flat), gold-oil corr +0.28.",
-    "Headlines: dollar +0.37, oil -1.00, fresh shock.",
+    "Gold 3677.08 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3675.01, ATR 6.03, day range 3656.60-3684.71.",
+    "DXY 105.95 (-0.01% today, flat), gold-dollar corr +0.34.",
+    "WTI 77.13 (-0.16% today, flat), gold-oil corr +0.32.",
+    "Headlines: dollar +0.32, oil -1.00, fresh shock.",
     "Dollar: Why Is Gold Falling Right Now While Treasury Yields Fall? - TalkMarkets - Howl.Link",
     "Oil: OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas",
     "Next high-impact US release: Core PPI m/m Tue 13:30 UTC."
@@ -208,5 +208,5 @@
       "closed": null
     }
   ],
-  "last_check": "2026-12-15T01:10:01.605630+00:00"
+  "last_check": "2026-12-15T01:24:49.675385+00:00"
 }
