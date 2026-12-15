@@ -1,100 +1,77 @@
 {
-  "updated": "2026-12-15 09:44 UTC",
+  "updated": "2026-12-15 09:58 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3698.44,
+  "price": 3704.49,
   "stance": "Strategy: the SELL plan from 08:31 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3660.1,
-      "sl": 3655.1,
-      "tp1": 3671.35,
+      "entry_high": 3659.93,
+      "sl": 3654.93,
+      "tp1": 3671.61,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.16,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T09:44:09.974032+00:00"
+      "checked_at": "2026-12-15T09:58:56.630289+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3708.26,
+      "entry_low": 3708.43,
       "entry_high": 3711.76,
-      "sl": 3713.26,
-      "tp1": 3697.01,
+      "sl": 3713.43,
+      "tp1": 3696.75,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.45 (Trade with the intraday trend), hawkish dollar news +0.84, price above VWAP.",
-      "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T09:44:09.974032+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3708.39,
-      "entry_high": 3711.29,
-      "sl": 3713.39,
-      "tp1": 3695.64,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.4,
+      "score": 0.42,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.40 (Trade with the dollar), hawkish dollar news +0.77, price above VWAP.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T07:46:57.890270+00:00",
-      "checked_at": "2026-12-15T07:48:01.225059+00:00",
-      "entry": 3708.39,
-      "entered_at": "2026-12-15T07:48:01.225059+00:00",
-      "closed": null
+      "checked_at": "2026-12-15T09:58:56.630289+00:00"
     }
   ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3691.482732941298,
-    "atr": 2.7328571428572235,
+    "vwap": 3691.7511970402156,
+    "atr": 3.0371428571428885,
     "day_low": 3656.6,
     "day_high": 3711.76,
-    "range_pos": 0.7585206671501071
+    "range_pos": 0.8682015953589486
   },
   "dxy": {
     "ok": true,
-    "last": 106.00399780273438,
-    "pct": 0.03774953446680816,
+    "last": 105.99299621582031,
+    "pct": 0.027367152490623277,
     "state": "flat",
-    "corr": -0.1331381839426019
+    "corr": -0.21613276938818352
   },
   "oil": {
     "ok": true,
-    "last": 77.31999969482422,
-    "pct": 0.09061449168183656,
+    "last": 76.95999908447266,
+    "pct": -0.3754057158930016,
     "state": "flat",
-    "corr": -0.0687062540868089
+    "corr": -0.04737296624073133
   },
   "news": {
-    "usd": 0.8447979117777419,
-    "oil": 0.7514984570505451,
+    "usd": 0.8440166396915051,
+    "oil": 0.6135718060137675,
     "shock": true,
     "usd_headlines": [
       "Singapore dollar hits lowest level against US dollar in over a year amid contained inflation and US rate hike pressure - \u8054\u5408\u65e9\u62a5",
@@ -102,9 +79,9 @@
       "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23"
     ],
     "oil_headlines": [
-      "Ibex 35 opens at 19,000 points awaiting CPI and crude oil rises - El Constitucional",
       "Crude Oil Rises as Houthi Attack Fears Overshadow Middle East Peace Hopes - APAC Media",
-      "Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+      "Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+      "OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas"
     ]
   },
   "events": [
@@ -141,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5703962718946709,
-      "trust": 0.8642367755979862
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.45175400513388997,
-      "trust": 0.7239647518171313
+      "score": 0.5324057775315136,
+      "trust": 0.8066754205022933
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4339121721600497,
-      "trust": 0.9711818800661581
+      "score": 0.42300873247211335,
+      "trust": 0.9034922887909027
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.2705122344231722,
-      "trust": 0.996992393034668
+      "score": 0.16068311701470614,
+      "trust": 0.6998226831944585
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09635513122833428,
+      "trust": 0.9635513122833427
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10073371203145168,
-      "trust": 1.0073371203145167
+      "score": 0.08609606903226269,
+      "trust": 0.8609606903226268
     }
   ],
   "record": {
