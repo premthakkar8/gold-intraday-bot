@@ -1,100 +1,77 @@
 {
-  "updated": "2026-12-16 11:28 UTC",
+  "updated": "2026-12-16 11:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3656.43,
-  "stance": "Strategy: the BUY plan from 11:14 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3661.16,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 73%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3648.14,
-      "entry_high": 3651.29,
-      "sl": 3646.29,
-      "tp1": 3663.41,
+      "entry_high": 3651.23,
+      "sl": 3646.23,
+      "tp1": 3663.51,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.57,
+      "score": 0.73,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
-      "status": "valid",
-      "reason": "Score 0.57 (Trade the oil shock), price below VWAP.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T11:28:40.589157+00:00"
+      "checked_at": "2026-12-16T11:43:17.152945+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3700.95,
+      "entry_low": 3701.01,
       "entry_high": 3704.1,
-      "sl": 3705.95,
-      "tp1": 3688.83,
+      "sl": 3706.01,
+      "tp1": 3688.73,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
+      "score": 0.37,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T11:28:40.589157+00:00"
+      "checked_at": "2026-12-16T11:43:17.152945+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3648.14,
-      "entry_high": 3650.53,
-      "sl": 3645.53,
-      "tp1": 3664.55,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.46,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.46 (Trade the oil shock), price below VWAP.",
-      "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T10:52:47.598408+00:00",
-      "entry": 3650.53,
-      "entered_at": "2026-12-16T10:52:47.598408+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3678.8004596512164,
-    "atr": 3.3578571428570934,
+    "vwap": 3678.45506644338,
+    "atr": 3.4735714285713715,
     "day_low": 3648.14,
     "day_high": 3704.1,
-    "range_pos": 0.148141529664045
+    "range_pos": 0.23266619013581083
   },
   "dxy": {
     "ok": true,
-    "last": 106.34400177001953,
-    "pct": 0.4999284755545019,
+    "last": 106.33599853515625,
+    "pct": 0.49236505384810164,
     "state": "up",
-    "corr": 0.05645555752786034
+    "corr": 0.05046165340061595
   },
   "oil": {
     "ok": true,
-    "last": 76.91999816894531,
-    "pct": 1.317176006478152,
+    "last": 76.98999786376953,
+    "pct": 1.4093779249614058,
     "state": "up",
-    "corr": -0.07275048557231255
+    "corr": -0.1536139760255239
   },
   "news": {
-    "usd": 0.5244939784982813,
-    "oil": 0.3065094320231997,
+    "usd": 0.5226818991486418,
+    "oil": 0.5199734072641847,
     "shock": true,
     "usd_headlines": [
       "[MARKET ANALYSIS] DXY makes fresh YTD high, GBP and SEK fresh YTD lows after soft UK CPI and dovish Riksbank - Newsquawk",
@@ -134,39 +111,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5703606537276433,
-      "trust": 1.0370193704138968
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.3966416152553558,
-      "trust": 0.9798458874885269
+      "score": 0.728677027256497,
+      "trust": 1.1566302019944397
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.36512356447284305,
-      "trust": 0.6520063651300768
+      "score": 0.42674564383493035,
+      "trust": 0.7620457925623756
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.37425359208699716,
+      "trust": 0.9245395061437675
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24539575322610824,
-      "trust": 1.0
+      "score": 0.23860623359405606,
+      "trust": 0.9729250787530783
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09844725141413138,
-      "trust": 0.9844725141413138
+      "score": 0.09947655719211705,
+      "trust": 0.9947655719211704
     }
   ],
   "record": {
     "graded": 428,
-    "wins": 101,
-    "losses": 245,
+    "wins": 102,
+    "losses": 244,
     "scratches": 82,
-    "avg_r": -0.2572723257076764
+    "avg_r": -0.2455900827170222
   }
 }
