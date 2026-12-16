@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-16 01:56 UTC",
+  "updated": "2026-12-16 02:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3682.86,
+  "price": 3671.54,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3671.54,
+      "entry_high": 3673.34,
+      "sl": 3668.34,
+      "tp1": 3688.84,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-16T02:11:06.245684+00:00",
+      "checked_at": "2026-12-16T02:11:06.245684+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3702.3,
+      "entry_high": 3704.1,
+      "sl": 3707.3,
+      "tp1": 3690.47,
+      "tp2": 3686.8,
+      "rr": 3.1,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.24,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-16T00:57:30.124761+00:00",
+      "checked_at": "2026-12-16T02:11:06.245684+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3677.27,
@@ -21,57 +61,40 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-16T01:56:16.902577+00:00",
-      "checked_at": "2026-12-16T01:56:16.902577+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3702.26,
-      "entry_high": 3704.1,
-      "sl": 3707.26,
-      "tp1": 3691.65,
-      "tp2": 3686.86,
-      "rr": 2.8,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.24,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T01:56:16.902577+00:00"
+      "checked_at": "2026-12-16T02:07:23.946626+00:00",
+      "entry": 3679.11,
+      "entered_at": "2026-12-16T02:07:23.946626+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3691.652121560661,
-    "atr": 5.747857142857129,
-    "day_low": 3677.27,
+    "vwap": 3690.468770615936,
+    "atr": 5.81285714285715,
+    "day_low": 3671.54,
     "day_high": 3704.1,
-    "range_pos": 0.20834886321282745
+    "range_pos": 0.0
   },
   "dxy": {
     "ok": true,
-    "last": 105.83200073242188,
-    "pct": 0.01606415973485196,
+    "last": 105.86199951171875,
+    "pct": 0.04441437341413288,
     "state": "flat",
-    "corr": -0.3389194135850989
+    "corr": -0.313613464984584
   },
   "oil": {
     "ok": true,
-    "last": 76.36000061035156,
-    "pct": 0.5795606586121215,
+    "last": 76.45999908447266,
+    "pct": 0.7112762494088525,
     "state": "up",
-    "corr": 0.15334167492591572
+    "corr": 0.12683163118850663
   },
   "news": {
-    "usd": 0.7854459840006042,
-    "oil": -0.21066875610590827,
+    "usd": 0.7827037377189497,
+    "oil": -0.2135290962766577,
     "shock": true,
     "usd_headlines": [
       "Fed Officials Take Hawkish Tone, but Safe-Haven Flows Push Most Treasury Yields Lower - BigGo Finance",
@@ -111,32 +134,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5222620014415226,
-      "trust": 0.7913060627901857
+      "score": 0.4617341672879028,
+      "trust": 0.699597223163489
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24037539878072386,
-      "trust": 0.926197913761476
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.08484671275868794,
-      "trust": 0.8484671275868794
+      "score": 0.2415663522253475,
+      "trust": 0.9467977931923234
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.07678656414264122,
-      "trust": 0.7678656414264121
+      "bias": "short",
+      "score": 0.22268081633437092,
+      "trust": 0.6488368774311506
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.06961519389645857,
-      "trust": 0.870189923705732
+      "score": 0.13012823091019793,
+      "trust": 1.0844019242516494
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.09112902291546622,
+      "trust": 0.9112902291546622
     }
   ],
   "record": {
