@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-16 10:44 UTC",
+  "updated": "2026-12-16 10:59 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3653.89,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.46). Take an entry only if price reaches it.",
+  "price": 3650.91,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.41). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3648.14,
+      "entry_high": 3650.71,
+      "sl": 3645.71,
+      "tp1": 3664.28,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.41,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.41 (Trade the oil shock), price below VWAP.",
+      "created_at": "2026-12-16T09:31:10.020211+00:00",
+      "checked_at": "2026-12-16T10:59:31.092749+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3701.53,
+      "entry_high": 3704.1,
+      "sl": 3706.53,
+      "tp1": 3687.96,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.35,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-16T00:57:30.124761+00:00",
+      "checked_at": "2026-12-16T10:59:31.092749+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3648.14,
@@ -21,57 +61,40 @@
       "status": "valid",
       "reason": "Score 0.46 (Trade the oil shock), price below VWAP.",
       "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T10:44:42.734630+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3701.71,
-      "entry_high": 3704.1,
-      "sl": 3706.71,
-      "tp1": 3687.69,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.35,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T10:44:42.734630+00:00"
+      "checked_at": "2026-12-16T10:52:47.598408+00:00",
+      "entry": 3650.53,
+      "entered_at": "2026-12-16T10:52:47.598408+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3680.380833222599,
-    "atr": 4.738571428571374,
+    "vwap": 3679.822592796261,
+    "atr": 4.409999999999952,
     "day_low": 3648.14,
     "day_high": 3704.1,
-    "range_pos": 0.10275196568977835
+    "range_pos": 0.049499642601858115
   },
   "dxy": {
     "ok": true,
-    "last": 106.27100372314453,
-    "pct": 0.43094199425151114,
+    "last": 106.2979965209961,
+    "pct": 0.45645141846242054,
     "state": "up",
-    "corr": 0.042729713291846445
+    "corr": 0.05352584006000058
   },
   "oil": {
     "ok": true,
-    "last": 76.7699966430664,
-    "pct": 1.1195975956553452,
+    "last": 76.68000030517578,
+    "pct": 1.0010565787149133,
     "state": "up",
-    "corr": -0.05085660498728286
+    "corr": -0.07229925711689031
   },
   "news": {
-    "usd": 0.7693197320087701,
-    "oil": 0.08794799978927025,
+    "usd": 0.7526832771748704,
+    "oil": 0.08950510804984985,
     "shock": false,
     "usd_headlines": [
       "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data - WSJ",
@@ -111,20 +134,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4617088175643242,
-      "trust": 0.9747357040078278
+      "score": 0.4128391437602975,
+      "trust": 0.9747716895053082
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3541251705209648,
+      "score": 0.35229516048923576,
       "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "long",
-      "score": 0.3106908687318443,
-      "trust": 0.9945847267369435
+      "score": 0.33749324336118874,
+      "trust": 0.9945924400451799
     },
     {
       "style": "Stand aside",
