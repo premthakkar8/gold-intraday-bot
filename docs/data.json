@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16 08:02 UTC",
+  "updated": "2026-12-16 08:17 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3674.03,
-  "stance": "Strategy: the SELL plan from 06:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3673.78,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.25). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3670.58,
-      "entry_high": 3673.41,
-      "sl": 3668.41,
-      "tp1": 3685.96,
+      "entry_low": 3669.27,
+      "entry_high": 3672.04,
+      "sl": 3667.04,
+      "tp1": 3685.12,
       "tp2": null,
-      "rr": 3.9,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T08:02:59.748127+00:00"
+      "checked_at": "2026-12-16T08:17:44.930940+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.27,
+      "entry_low": 3701.33,
       "entry_high": 3704.1,
-      "sl": 3706.27,
-      "tp1": 3688.35,
+      "sl": 3706.33,
+      "tp1": 3688.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.13,
+      "score": 0.25,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T08:02:59.748127+00:00"
+      "checked_at": "2026-12-16T08:17:44.930940+00:00"
     }
   ],
   "active": [],
@@ -49,37 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3685.9633522828462,
-    "atr": 3.942857142857162,
-    "day_low": 3670.58,
+    "vwap": 3685.603667603874,
+    "atr": 4.06285714285715,
+    "day_low": 3669.27,
     "day_high": 3704.1,
-    "range_pos": 0.1029236276849724
+    "range_pos": 0.12948607522251587
   },
   "dxy": {
     "ok": true,
-    "last": 106.08000183105469,
-    "pct": 0.2504365010010538,
+    "last": 106.10199737548828,
+    "pct": 0.2712232929739345,
     "state": "up",
-    "corr": -0.12738072067898204
+    "corr": -0.13615670964626134
   },
   "oil": {
     "ok": true,
-    "last": 76.58000183105469,
-    "pct": 0.8693409879181822,
+    "last": 76.51000213623047,
+    "pct": 0.7771390694349284,
     "state": "up",
-    "corr": 0.23656880108377
+    "corr": 0.23495670901998414
   },
   "news": {
-    "usd": -1.0,
-    "oil": -0.1678417670595045,
+    "usd": 0.8782776782648264,
+    "oil": -0.2647580035859476,
     "shock": true,
     "usd_headlines": [
-      "Dollar Erases Early Gains as Crude Prices and Bond Yields Fall - TradingView"
+      "Dollar advances against yen and Aussie as rate hikes loom - Reuters",
+      "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
+      "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets - FXStreet"
     ],
     "oil_headlines": [
+      "Oil Prices Fall 2% as Demand Concerns Offset Middle East Tensions | - Business Post Nigeria",
       "Crude Oil Falls As Global Supply Surplus Concerns Outweigh Saudi Production Cuts By Kedia Advisory - Investing.com India",
-      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet",
-      "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha"
+      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet"
     ]
   },
   "events": [
@@ -115,14 +117,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.13416910294886955,
+      "score": 0.2524607441499889,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1169207158519973,
-      "trust": 0.9743392987666442
+      "score": 0.11692508620059505,
+      "trust": 0.9743757183382922
     },
     {
       "style": "Trade with the intraday trend",
@@ -133,15 +135,15 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09944997592910039,
-      "trust": 0.9944997592910039
+      "score": 0.0994507565640829,
+      "trust": 0.994507565640829
     }
   ],
   "record": {
     "graded": 427,
     "wins": 101,
-    "losses": 246,
-    "scratches": 80,
-    "avg_r": -0.2602167573838068
+    "losses": 245,
+    "scratches": 81,
+    "avg_r": -0.2578748370090995
   }
 }
