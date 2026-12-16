@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16 02:40 UTC",
+  "updated": "2026-12-16 02:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3684.19,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 61%).",
+  "price": 3684.67,
+  "stance": "Strategy: the SELL plan from 02:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.58,
-      "entry_high": 3672.53,
-      "sl": 3667.53,
-      "tp1": 3687.64,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_high": 3672.3,
+      "sl": 3667.3,
+      "tp1": 3687.29,
+      "tp2": 3688.0,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,16 +21,16 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T02:40:22.876459+00:00"
+      "checked_at": "2026-12-16T02:54:58.505123+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.15,
+      "entry_low": 3702.38,
       "entry_high": 3704.1,
-      "sl": 3707.15,
-      "tp1": 3687.64,
-      "tp2": 3687.03,
-      "rr": 3.8,
+      "sl": 3707.38,
+      "tp1": 3687.29,
+      "tp2": 3686.68,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.61,
@@ -38,9 +38,9 @@
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.61 (Trade with the intraday trend), dollar firmer +0.14%, hawkish dollar news +0.88.",
+      "reason": "Score 0.61 (Trade with the intraday trend), dollar firmer +0.15%, hawkish dollar news +0.88.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T02:40:22.876459+00:00"
+      "checked_at": "2026-12-16T02:54:58.505123+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3687.6386958533813,
-    "atr": 5.537857142857092,
+    "vwap": 3687.2892475747626,
+    "atr": 5.967142857142757,
     "day_low": 3670.58,
     "day_high": 3704.1,
-    "range_pos": 0.4060262529832976
+    "range_pos": 0.4203460620525105
   },
   "dxy": {
     "ok": true,
-    "last": 105.96499633789062,
-    "pct": 0.14175106839640464,
+    "last": 105.97200012207031,
+    "pct": 0.1483699636551991,
     "state": "up",
-    "corr": -0.3720510799785504
+    "corr": -0.3799311598617577
   },
   "oil": {
     "ok": true,
-    "last": 76.41000366210938,
-    "pct": 0.6454234786381973,
+    "last": 76.44000244140625,
+    "pct": 0.6849371509516745,
     "state": "up",
-    "corr": 0.2048601760553513
+    "corr": 0.20239651225576058
   },
   "news": {
-    "usd": 0.8828696142705932,
-    "oil": -0.3613062325251118,
+    "usd": 0.8812587108354828,
+    "oil": -0.367487350446169,
     "shock": true,
     "usd_headlines": [
       "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets - FXStreet",
@@ -140,13 +140,13 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4199926472349177,
-      "trust": 0.749986870062353
+      "score": 0.41999264723491775,
+      "trust": 0.7499868700623531
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3967823808743487,
+      "score": 0.40499177247083296,
       "trust": 1.0
     },
     {
@@ -158,8 +158,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09771065210319102,
-      "trust": 0.9771065210319101
+      "score": 0.09771386627015333,
+      "trust": 0.9771386627015333
     }
   ],
   "record": {
