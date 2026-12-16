@@ -1,100 +1,77 @@
 {
-  "updated": "2026-12-16 02:54 UTC",
+  "updated": "2026-12-16 03:09 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3684.67,
+  "price": 3688.65,
   "stance": "Strategy: the SELL plan from 02:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.58,
-      "entry_high": 3672.3,
-      "sl": 3667.3,
-      "tp1": 3687.29,
-      "tp2": 3688.0,
-      "rr": 3.8,
+      "entry_high": 3672.32,
+      "sl": 3667.32,
+      "tp1": 3687.48,
+      "tp2": null,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T02:54:58.505123+00:00"
+      "checked_at": "2026-12-16T03:09:36.185087+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.38,
+      "entry_low": 3702.36,
       "entry_high": 3704.1,
-      "sl": 3707.38,
-      "tp1": 3687.29,
-      "tp2": 3686.68,
-      "rr": 3.9,
+      "sl": 3707.36,
+      "tp1": 3687.48,
+      "tp2": 3686.71,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.61,
       "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.61 (Trade with the intraday trend), dollar firmer +0.15%, hawkish dollar news +0.88.",
-      "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T02:54:58.505123+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3671.54,
-      "entry_high": 3673.34,
-      "sl": 3668.34,
-      "tp1": 3688.84,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
       "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T02:13:12.448392+00:00",
-      "entry": 3673.34,
-      "entered_at": "2026-12-16T02:13:12.448392+00:00",
-      "closed": null
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-16T00:57:30.124761+00:00",
+      "checked_at": "2026-12-16T03:09:36.185087+00:00"
     }
   ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3687.2892475747626,
-    "atr": 5.967142857142757,
+    "vwap": 3687.4817487593386,
+    "atr": 5.922142857142782,
     "day_low": 3670.58,
     "day_high": 3704.1,
-    "range_pos": 0.4203460620525105
+    "range_pos": 0.5390811455847307
   },
   "dxy": {
     "ok": true,
-    "last": 105.97200012207031,
-    "pct": 0.1483699636551991,
+    "last": 105.95500183105469,
+    "pct": 0.13230580392034713,
     "state": "up",
-    "corr": -0.3799311598617577
+    "corr": -0.40809192659237686
   },
   "oil": {
     "ok": true,
-    "last": 76.44000244140625,
-    "pct": 0.6849371509516745,
+    "last": 76.6500015258789,
+    "pct": 0.961542906401436,
     "state": "up",
-    "corr": 0.20239651225576058
+    "corr": 0.18821795405547626
   },
   "news": {
-    "usd": 0.8812587108354828,
-    "oil": -0.367487350446169,
+    "usd": 0.7728711682592235,
+    "oil": -0.36795987340472613,
     "shock": true,
     "usd_headlines": [
       "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets - FXStreet",
@@ -146,7 +123,7 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.40499177247083296,
+      "score": 0.38063540260686013,
       "trust": 1.0
     },
     {
@@ -158,8 +135,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09771386627015333,
-      "trust": 0.9771386627015333
+      "score": 0.09771708343836893,
+      "trust": 0.9771708343836892
     }
   ],
   "record": {
