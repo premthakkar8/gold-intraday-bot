@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-16 18:04 UTC",
+  "updated": "2026-12-16 18:19 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3617.46,
+  "price": 3618.93,
   "stance": "Strategy: the BUY plan from 17:35 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.59,
-      "entry_high": 3616.67,
-      "sl": 3611.67,
-      "tp1": 3628.97,
+      "entry_high": 3616.61,
+      "sl": 3611.61,
+      "tp1": 3629.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
-      "style": "trend_align",
+      "score": 0.48,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.77% with hawkish news (+0.37) and gold is moving against it (corr -0.66). Buying fights the dollar.",
+      "reason": "Dollar is up +0.77% with hawkish news (+0.39) and gold is moving against it (corr -0.67). Buying fights the dollar.",
       "created_at": "2026-12-16T16:36:22.855714+00:00",
-      "checked_at": "2026-12-16T18:04:22.542789+00:00"
+      "checked_at": "2026-12-16T18:19:12.641542+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.02,
+      "entry_low": 3701.08,
       "entry_high": 3704.1,
-      "sl": 3706.02,
-      "tp1": 3688.72,
+      "sl": 3706.08,
+      "tp1": 3688.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.32,
+      "score": 0.33,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T18:04:22.542789+00:00"
+      "checked_at": "2026-12-16T18:19:12.641542+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3661.6406065486926,
-    "atr": 3.4949999999999557,
+    "vwap": 3661.0752971160355,
+    "atr": 3.5928571428570257,
     "day_low": 3613.59,
     "day_high": 3704.1,
-    "range_pos": 0.04275770633079108
+    "range_pos": 0.05899900563473323
   },
   "dxy": {
     "ok": true,
-    "last": 106.62699890136719,
-    "pct": 0.7673736627380134,
+    "last": 106.63200378417969,
+    "pct": 0.7721035051015964,
     "state": "up",
-    "corr": -0.6616942490785968
+    "corr": -0.6676605642678857
   },
   "oil": {
     "ok": true,
-    "last": 78.4800033569336,
-    "pct": 3.3719774100777555,
+    "last": 78.45999908447266,
+    "pct": 3.3456282623651563,
     "state": "up",
-    "corr": -0.01745357333969967
+    "corr": -0.049821024121340575
   },
   "news": {
-    "usd": 0.37161204165046535,
-    "oil": 0.7541268470313437,
+    "usd": 0.39369546159711644,
+    "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength - Nasdaq",
@@ -79,9 +79,9 @@
       "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun"
     ],
     "oil_headlines": [
+      "WTI jumps over 3% on Middle East tanker attacks, US crude inventories fall - FXStreet",
       "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA? - investingLive",
-      "Oil Prices Rebound From Four-Month Lows as Unexpected U.S. Crude Inventory Draw Offsets Oversupply Concerns - EnergyNow.com",
-      "Brent and WTI Edge Higher Following US Inventory Draw as Oversupply Expectations Limit Gains - Yahoo Finance UK"
+      "Oil Prices Rebound From Four-Month Lows as Unexpected U.S. Crude Inventory Draw Offsets Oversupply Concerns - EnergyNow.com"
     ]
   },
   "events": [
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5003677788783619,
-      "trust": 0.6583786564188973
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.43733967536654356,
-      "trust": 1.0933491884163589
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3694252873313466,
-      "trust": 0.5863893449703914
+      "score": 0.4778480627419366,
+      "trust": 0.7584889884792644
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.3937479425378041,
+      "trust": 0.7031213259603644
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3197462060526402,
-      "trust": 0.9739003945375581
+      "score": 0.32970973942726634,
+      "trust": 0.9961068384643955
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.10932159650611528,
+      "trust": 1.0932159650611528
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999364990631608,
-      "trust": 0.9999364990631607
+      "score": 0.09853695054289542,
+      "trust": 0.9853695054289542
     }
   ],
   "record": {
