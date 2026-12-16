@@ -2,33 +2,6 @@
   "half_life_days": 5.0,
   "observations": [
     {
-      "id": "d93d461c",
-      "opened_at": "2026-11-12T10:45:31.992714+00:00",
-      "resolved_at": "2026-11-12T12:57:05.230599+00:00",
-      "horizon_minutes": 120,
-      "regime": {
-        "dxy": "flat",
-        "oil": "down",
-        "structure": "sideways",
-        "news": "mixed",
-        "session": "london"
-      },
-      "style": "dollar_lead",
-      "bias": "short",
-      "entry_low": 3997.258,
-      "entry_high": 4000.52,
-      "invalidation": 4002.258,
-      "target": 3985.4130000000014,
-      "price_at_plan": 3952.68,
-      "atr": 3.1600000000000494,
-      "outcome": "scratch",
-      "r_multiple": 0.0,
-      "tier": "normal",
-      "units": 1.0,
-      "risk_usd": 5.0,
-      "confidence": 0.8718264105236264
-    },
-    {
       "id": "987d7953",
       "opened_at": "2026-11-12T12:57:05.230599+00:00",
       "resolved_at": "2026-11-12T13:26:20.095310+00:00",
@@ -13477,7 +13450,7 @@
     {
       "id": "60bc406e",
       "opened_at": "2026-12-16T13:11:02.425596+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-16T13:40:28.030220+00:00",
       "horizon_minutes": 120,
       "regime": {
         "dxy": "up",
@@ -13494,12 +13467,39 @@
       "target": 3653.0521964285726,
       "price_at_plan": 3638.34,
       "atr": 4.693571428571464,
-      "outcome": null,
-      "r_multiple": null,
+      "outcome": "loss",
+      "r_multiple": -1.0,
       "tier": "normal",
       "units": 1.0,
       "risk_usd": 5.0,
       "confidence": 0.6035700882982619
+    },
+    {
+      "id": "94e5c21b",
+      "opened_at": "2026-12-16T13:40:28.030220+00:00",
+      "resolved_at": null,
+      "horizon_minutes": 120,
+      "regime": {
+        "dxy": "up",
+        "oil": "up",
+        "structure": "down",
+        "news": "mixed",
+        "session": "overlap"
+      },
+      "style": "stand_aside",
+      "bias": "flat",
+      "entry_low": null,
+      "entry_high": null,
+      "invalidation": null,
+      "target": null,
+      "price_at_plan": 3628.12,
+      "atr": 6.540714285714265,
+      "outcome": null,
+      "r_multiple": null,
+      "tier": null,
+      "units": null,
+      "risk_usd": null,
+      "confidence": 0.4021850554031473
     }
   ]
 }
