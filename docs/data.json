@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-16 12:56 UTC",
+  "updated": "2026-12-16 13:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3660.45,
-  "stance": "Strategy: the BUY plan from 11:43 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3638.34,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 60%).",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3648.14,
-      "entry_high": 3651.27,
-      "sl": 3646.27,
-      "tp1": 3663.44,
+      "entry_low": 3636.68,
+      "entry_high": 3639.1,
+      "sl": 3634.1,
+      "tp1": 3653.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.63,
+      "score": 0.6,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T12:56:22.480074+00:00"
+      "status": "paused",
+      "reason": "Core Retail Sales m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "created_at": "2026-12-16T13:11:02.425596+00:00",
+      "checked_at": "2026-12-16T13:11:02.425596+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3700.97,
+      "entry_low": 3701.68,
       "entry_high": 3704.1,
-      "sl": 3705.97,
-      "tp1": 3688.8,
+      "sl": 3706.68,
+      "tp1": 3687.73,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.26,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "paused",
+      "reason": "Core Retail Sales m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T12:56:22.480074+00:00"
+      "checked_at": "2026-12-16T13:11:02.425596+00:00"
     }
   ],
   "active": [],
-  "blackout": null,
+  "blackout": "Core Retail Sales m/m at 13:30 UTC",
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3676.66868055954,
-    "atr": 3.3971428571428532,
-    "day_low": 3648.14,
+    "vwap": 3676.123437752844,
+    "atr": 4.693571428571464,
+    "day_low": 3636.68,
     "day_high": 3704.1,
-    "range_pos": 0.2199785561115071
+    "range_pos": 0.024621773954320785
   },
   "dxy": {
     "ok": true,
-    "last": 106.28099822998047,
-    "pct": 0.4403872587275686,
+    "last": 106.30799865722656,
+    "pct": 0.46590389306403224,
     "state": "up",
-    "corr": -0.2643618112683478
+    "corr": -0.18237110478090515
   },
   "oil": {
     "ok": true,
-    "last": 77.48999786376953,
-    "pct": 2.067965928200482,
+    "last": 77.6500015258789,
+    "pct": 2.278718912879588,
     "state": "up",
-    "corr": -0.18062185028186928
+    "corr": -0.29974379327763534
   },
   "news": {
-    "usd": 0.5150121533395595,
-    "oil": 0.4404453543017937,
+    "usd": 0.440773372725693,
+    "oil": 0.43941989594505426,
     "shock": true,
     "usd_headlines": [
-      "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - The Business Times",
       "US Dollar Gains Extended, Soft European PMI and UK CPI, While EMU and Japan's Trade Deficits Swell - Forex Factory",
-      "[MARKET ANALYSIS] DXY makes fresh YTD high, GBP and SEK fresh YTD lows after soft UK CPI and dovish Riksbank - Newsquawk"
+      "[MARKET ANALYSIS] DXY makes fresh YTD high, GBP and SEK fresh YTD lows after soft UK CPI and dovish Riksbank - Newsquawk",
+      "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters"
     ],
     "oil_headlines": [
       "Brent and WTI Edge Higher Following US Inventory Draw as Oversupply Expectations Limit Gains - Yahoo Finance UK",
@@ -111,39 +111,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.6344745035429867,
-      "trust": 1.0071023865761695
+      "score": 0.6035700882982619,
+      "trust": 0.9580477592035902
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4970895984860598,
-      "trust": 0.6540652611658682
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.415061620473663,
-      "trust": 1.0376540511841574
+      "score": 0.4077978047186975,
+      "trust": 0.7282103655691026
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27404249133726477,
-      "trust": 0.9690988578595946
+      "score": 0.2609891142392321,
+      "trust": 0.9855390942787838
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.10492518643808393,
+      "trust": 1.0492518643808393
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1005279650461719,
-      "trust": 1.005279650461719
+      "score": 0.09804467401266109,
+      "trust": 0.9804467401266109
     }
   ],
   "record": {
-    "graded": 428,
+    "graded": 429,
     "wins": 102,
-    "losses": 244,
+    "losses": 245,
     "scratches": 82,
-    "avg_r": -0.2455900827170222
+    "avg_r": -0.2473486139927401
   }
 }
