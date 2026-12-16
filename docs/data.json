@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16 23:28 UTC",
+  "updated": "2026-12-16 23:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3671.46,
+  "price": 3663.89,
   "stance": "Strategy: the SELL plan from 22:00 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.59,
-      "entry_high": 3616.72,
-      "sl": 3611.72,
-      "tp1": 3628.9,
+      "entry_high": 3616.42,
+      "sl": 3611.42,
+      "tp1": 3629.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,16 +19,16 @@
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.73% with hawkish news (+0.74) and gold is moving against it (corr -0.39). Buying fights the dollar.",
+      "reason": "Dollar is up +0.73% with hawkish news (+0.75) and gold is moving against it (corr -0.39). Buying fights the dollar.",
       "created_at": "2026-12-16T16:36:22.855714+00:00",
-      "checked_at": "2026-12-16T23:28:35.604698+00:00"
+      "checked_at": "2026-12-16T23:43:11.840895+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3700.97,
+      "entry_low": 3701.27,
       "entry_high": 3704.1,
-      "sl": 3705.97,
-      "tp1": 3688.79,
+      "sl": 3706.27,
+      "tp1": 3688.35,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T23:28:35.604698+00:00"
+      "checked_at": "2026-12-16T23:43:11.840895+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "up",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3658.549903276622,
-    "atr": 3.4078571428570803,
+    "vwap": 3658.6232709449823,
+    "atr": 3.943571428571334,
     "day_low": 3613.59,
     "day_high": 3704.1,
-    "range_pos": 0.6393768644348695
+    "range_pos": 0.5557396972710182
   },
   "dxy": {
     "ok": true,
@@ -64,13 +64,13 @@
   },
   "oil": {
     "ok": true,
-    "last": 78.87999725341797,
-    "pct": 3.89883977326468,
+    "last": 78.7699966430664,
+    "pct": 3.7539496086116495,
     "state": "up",
-    "corr": 0.24016569155735404
+    "corr": 0.17140268624874375
   },
   "news": {
-    "usd": 0.7410529464862213,
+    "usd": 0.7534669495122231,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -80,8 +80,8 @@
     ],
     "oil_headlines": [
       "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
-      "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga",
-      "Why Is Oil Up Today? WTI Crude Jumps 3.15% to $78.48 After a Surprise Drop in U.S. Stockpiles - Around Prague"
+      "US Oil Inventories Fall to 422.5Mln Barrels - EIA - www.nampa.org",
+      "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga"
     ]
   },
   "events": [
@@ -97,8 +97,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5660062610242507,
-      "trust": 0.9747154454438108
+      "score": 0.5678419732083922,
+      "trust": 0.9747509687151766
     },
     {
       "style": "Stand aside",
@@ -109,20 +109,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.44415520141490056,
+      "score": 0.4372767539437145,
       "trust": 0.6668748154442806
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.43619220857875984,
-      "trust": 1.0904805214468996
+      "score": 0.1528229101441382,
+      "trust": 1.0903534017814318
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999384504785198,
-      "trust": 0.9999384504785198
+      "score": 0.09999385369518786,
+      "trust": 0.9999385369518785
     }
   ],
   "record": {
