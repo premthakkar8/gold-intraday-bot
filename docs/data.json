@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-16 04:08 UTC",
+  "updated": "2026-12-16 04:22 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3690.04,
+  "price": 3690.47,
   "stance": "Strategy: the SELL plan from 02:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.58,
-      "entry_high": 3673.11,
-      "sl": 3668.11,
-      "tp1": 3686.79,
+      "entry_high": 3673.52,
+      "sl": 3668.52,
+      "tp1": 3686.17,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Trade with the intraday trend).",
-      "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T04:08:20.846312+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3701.57,
-      "entry_high": 3704.1,
-      "sl": 3706.57,
-      "tp1": 3687.89,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-16T02:11:06.245684+00:00",
+      "checked_at": "2026-12-16T04:22:50.694266+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3701.16,
+      "entry_high": 3704.1,
+      "sl": 3706.16,
+      "tp1": 3688.51,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.38,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T04:08:20.846312+00:00"
+      "checked_at": "2026-12-16T04:22:50.694266+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3687.344176046638,
-    "atr": 4.496428571428494,
+    "vwap": 3687.4843540588718,
+    "atr": 3.7421428571428157,
     "day_low": 3670.58,
     "day_high": 3704.1,
-    "range_pos": 0.5805489260143212
+    "range_pos": 0.5933770883054857
   },
   "dxy": {
     "ok": true,
-    "last": 105.98100280761719,
-    "pct": 0.15687791180920507,
+    "last": 105.98999786376953,
+    "pct": 0.1653786498376568,
     "state": "up",
-    "corr": -0.29686729202724704
+    "corr": -0.2885154294720673
   },
   "oil": {
     "ok": true,
     "last": 76.6500015258789,
     "pct": 0.961542906401436,
     "state": "up",
-    "corr": 0.22063069812720554
+    "corr": 0.19292216086313396
   },
   "news": {
-    "usd": 0.7601731588672845,
-    "oil": -0.03574363623049673,
+    "usd": 0.902785163461618,
+    "oil": -0.0036712537324256143,
     "shock": true,
     "usd_headlines": [
+      "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl - The Mighty 790 KFGO",
       "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets - FXStreet",
-      "Euro drops as hawkish Fed outlook supports US Dollar - FXStreet",
-      "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 po..."
+      "Fed Officials Take Hawkish Tone, but Safe-Haven Flows Push Most Treasury Yields Lower - BigGo Finance"
     ],
     "oil_headlines": [
-      "Oil Price Today (December 16): Brent crude rises to $83, but near 4-month lows as supplies ease amid fresh - The Economic Times",
+      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - www.tmgm.com",
       "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha",
       "Crude Oil Slumps As Excess Inventory Concerns Overshadow Supply Disruption Worries - Nasdaq"
     ]
@@ -111,32 +111,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5683295249183813,
-      "trust": 0.7478020064715544
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.38901584233335673,
-      "trust": 0.9725396058333917
+      "score": 0.3821868273865826,
+      "trust": 0.6824764774760403
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3715538312530028,
-      "trust": 0.9955123073945893
+      "score": 0.38137518269675436,
+      "trust": 0.951949716057926
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1247727122586726,
-      "trust": 1.039772602155605
+      "score": 0.11875127174198169,
+      "trust": 0.9895939311831808
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09725779049533725,
+      "trust": 0.9725779049533725
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10159739056474888,
-      "trust": 1.0159739056474888
+      "score": 0.0917708992935046,
+      "trust": 0.9177089929350459
     }
   ],
   "record": {
