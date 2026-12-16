@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-16 05:21 UTC",
+  "updated": "2026-12-16 05:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3692.81,
+  "price": 3687.86,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.58,
-      "entry_high": 3673.84,
-      "sl": 3668.84,
-      "tp1": 3685.69,
+      "entry_high": 3673.66,
+      "sl": 3668.66,
+      "tp1": 3685.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T05:21:10.544370+00:00"
+      "checked_at": "2026-12-16T05:35:50.349759+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3700.84,
+      "entry_low": 3701.02,
       "entry_high": 3704.1,
-      "sl": 3705.84,
-      "tp1": 3688.99,
+      "sl": 3706.02,
+      "tp1": 3688.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,38 +40,38 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T05:21:10.544370+00:00"
+      "checked_at": "2026-12-16T05:35:50.349759+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3687.677226036777,
-    "atr": 3.1578571428570803,
+    "vwap": 3687.7416622249148,
+    "atr": 3.4899999999999767,
     "day_low": 3670.58,
     "day_high": 3704.1,
-    "range_pos": 0.6631861575179007
+    "range_pos": 0.515513126491653
   },
   "dxy": {
     "ok": true,
-    "last": 106.00800323486328,
-    "pct": 0.18239454614566875,
+    "last": 106.02200317382812,
+    "pct": 0.19562512653770345,
     "state": "up",
-    "corr": -0.5579366312299702
+    "corr": -0.5670909584479257
   },
   "oil": {
     "ok": true,
-    "last": 76.4800033569336,
-    "pct": 0.737625397121451,
+    "last": 76.62000274658203,
+    "pct": 0.9220292340879587,
     "state": "up",
-    "corr": -0.20582423797626706
+    "corr": -0.23508312082599933
   },
   "news": {
-    "usd": 0.8904530905459722,
-    "oil": -0.3188247742254096,
+    "usd": 0.8887991501754389,
+    "oil": -0.13710302793442034,
     "shock": true,
     "usd_headlines": [
       "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
@@ -109,41 +109,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5253086365433363,
-      "trust": 0.6911955743991267
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4837414193894319,
-      "trust": 0.9955436615183478
+      "score": 0.4769237453753319,
+      "trust": 0.9522861908870922
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.38909258525430634,
-      "trust": 0.9727314631357658
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.3570433216418588,
+      "trust": 0.6375773600747479
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1247393667905267,
-      "trust": 1.0394947232543892
+      "score": 0.11875127174198169,
+      "trust": 0.9895939311831808
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09727699297238675,
+      "trust": 0.9727699297238674
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10158623008967592,
-      "trust": 1.015862300896759
+      "score": 0.09182852403632086,
+      "trust": 0.9182852403632086
     }
   ],
   "record": {
     "graded": 428,
     "wins": 101,
-    "losses": 245,
-    "scratches": 82,
-    "avg_r": -0.2572723257076764
+    "losses": 246,
+    "scratches": 81,
+    "avg_r": -0.2596087743058072
   }
 }
