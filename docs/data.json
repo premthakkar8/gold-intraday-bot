@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-16 14:09 UTC",
+  "updated": "2026-12-16 14:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3640.25,
+  "price": 3644.31,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.41). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3625.41,
-      "entry_high": 3625.99,
-      "sl": 3620.99,
-      "tp1": 3644.55,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.4,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.40 (Trade the oil shock), oil supply news +0.71, price below VWAP.",
-      "created_at": "2026-12-16T13:40:28.030220+00:00",
-      "checked_at": "2026-12-16T14:09:41.045110+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3703.52,
-      "entry_high": 3704.1,
-      "sl": 3708.52,
-      "tp1": 3684.96,
+      "entry_high": 3626.44,
+      "sl": 3621.44,
+      "tp1": 3643.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.41,
-      "style": "trend_align",
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "invalid",
+      "reason": "Dollar is up +0.49% with hawkish news (+0.43) and gold is moving against it (corr -0.35). Buying fights the dollar.",
+      "created_at": "2026-12-16T13:40:28.030220+00:00",
+      "checked_at": "2026-12-16T14:24:18.307958+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3703.07,
+      "entry_high": 3704.1,
+      "sl": 3708.07,
+      "tp1": 3685.64,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.29,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T14:09:41.045110+00:00"
+      "checked_at": "2026-12-16T14:24:18.307958+00:00"
     }
   ],
   "active": [],
@@ -49,35 +49,39 @@
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3672.7809026992095,
-    "atr": 8.04428571428564,
+    "vwap": 3672.100955398229,
+    "atr": 7.224999999999942,
     "day_low": 3625.41,
     "day_high": 3704.1,
-    "range_pos": 0.1885881306392189
+    "range_pos": 0.2401829965688153
   },
   "dxy": {
     "ok": true,
-    "last": 106.29299926757812,
-    "pct": 0.4517287862243918,
+    "last": 106.33200073242188,
+    "pct": 0.48858694805767866,
     "state": "up",
-    "corr": -0.3588830561092981
+    "corr": -0.3455815501631129
   },
   "oil": {
     "ok": true,
-    "last": 77.97000122070312,
-    "pct": 2.70021483298238,
+    "last": 78.13999938964844,
+    "pct": 2.924132342262365,
     "state": "up",
-    "corr": -0.1787362739500538
+    "corr": -0.1140663716664677
   },
   "news": {
-    "usd": 0.0,
-    "oil": 0.7113068884762237,
+    "usd": 0.4299583277947085,
+    "oil": 0.7881516824823772,
     "shock": true,
-    "usd_headlines": [],
+    "usd_headlines": [
+      "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
+      "US Dollar Gains Extended, Soft European PMI and UK CPI, While EMU and Japan's Trade Deficits Swell - Forex Factory",
+      "[MARKET ANALYSIS] DXY makes fresh YTD high, GBP and SEK fresh YTD lows after soft UK CPI and dovish Riksbank - Newsquawk"
+    ],
     "oil_headlines": [
       "Oil Prices Rebound From Four-Month Lows as Unexpected U.S. Crude Inventory Draw Offsets Oversupply Concerns - EnergyNow.com",
       "Brent and WTI Edge Higher Following US Inventory Draw as Oversupply Expectations Limit Gains - Yahoo Finance UK",
-      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet"
+      "Oil prices recover after US crude inventory draw surprises analysts - Crypto Briefing"
     ]
   },
   "events": [
@@ -91,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.4129535829612571,
-      "trust": 1.0201422503983621
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.39983861914014723,
-      "trust": 0.6346644748256305
+      "score": 0.4100456212369151,
+      "trust": 0.6508660654554208
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3927330522483297,
-      "trust": 0.7013090218720173
+      "score": 0.38434248440625973,
+      "trust": 0.686325865011178
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2539387412257799,
-      "trust": 1.0
+      "score": 0.2863450542506574,
+      "trust": 0.9960177936554132
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.10052351462998235,
+      "trust": 1.0052351462998235
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.095227679137992,
+      "trust": 0.9409849717192883
     }
   ],
   "record": {
