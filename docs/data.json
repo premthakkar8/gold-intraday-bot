@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-16 22:30 UTC",
+  "updated": "2026-12-16 23:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3657.89,
+  "price": 3665.38,
   "stance": "Strategy: the SELL plan from 22:00 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.59,
-      "entry_high": 3616.94,
-      "sl": 3611.94,
-      "tp1": 3628.57,
+      "entry_high": 3617.11,
+      "sl": 3612.11,
+      "tp1": 3628.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.43,
+      "score": 0.44,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.71% with hawkish news (+0.62) and gold is moving against it (corr -0.43). Buying fights the dollar.",
+      "reason": "Dollar is up +0.73% with hawkish news (+0.73) and gold is moving against it (corr -0.39). Buying fights the dollar.",
       "created_at": "2026-12-16T16:36:22.855714+00:00",
-      "checked_at": "2026-12-16T22:30:04.180464+00:00"
+      "checked_at": "2026-12-16T23:14:02.078715+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3700.75,
+      "entry_low": 3700.58,
       "entry_high": 3704.1,
-      "sl": 3705.75,
-      "tp1": 3689.12,
+      "sl": 3705.58,
+      "tp1": 3689.38,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.56,
+      "score": 0.57,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T22:30:04.180464+00:00"
+      "checked_at": "2026-12-16T23:14:02.078715+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "up",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3658.412507521799,
-    "atr": 3.0078571428571195,
+    "vwap": 3658.4399570747323,
+    "atr": 2.6857142857141816,
     "day_low": 3613.59,
     "day_high": 3704.1,
-    "range_pos": 0.4894486797038984
+    "range_pos": 0.5722019666335223
   },
   "dxy": {
     "ok": true,
-    "last": 106.56400299072266,
-    "pct": 0.7078396560366343,
+    "last": 106.58499908447266,
+    "pct": 0.7276819215619094,
     "state": "up",
-    "corr": -0.4262527215926436
+    "corr": -0.3904048189794434
   },
   "oil": {
     "ok": true,
-    "last": 78.72000122070312,
-    "pct": 3.6880968378409937,
+    "last": 78.76000213623047,
+    "pct": 3.7407850840107706,
     "state": "up",
-    "corr": 0.14049369866680197
+    "corr": 0.23799711787013336
   },
   "news": {
-    "usd": 0.6167709647506061,
+    "usd": 0.732057066463356,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
       "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations - Investing.com Nigeria",
-      "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed - WSJ",
-      "Dollar scales new highs on hawkish Fed projections, fresh US data - Reuters"
+      "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed - WSJ"
     ],
     "oil_headlines": [
+      "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
       "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga",
-      "Why Is Oil Up Today? WTI Crude Jumps 3.15% to $78.48 After a Surprise Drop in U.S. Stockpiles - Around Prague",
-      "WTI jumps over 3% on Middle East tanker attacks, US crude inventories fall - FXStreet"
+      "Why Is Oil Up Today? WTI Crude Jumps 3.15% to $78.48 After a Surprise Drop in U.S. Stockpiles - Around Prague"
     ]
   },
   "events": [
@@ -97,32 +97,32 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5573648693460777,
-      "trust": 0.974572587521925
+      "score": 0.5651095363215479,
+      "trust": 0.9746799822999916
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46731210300737613,
-      "trust": 0.614884346062337
+      "score": 0.467312103007376,
+      "trust": 0.6148843460623369
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.434184890135323,
+      "score": 0.44393827633828414,
       "trust": 0.6668748154442806
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.10909917370681327,
-      "trust": 1.0909917370681326
+      "score": 0.43624297037862103,
+      "trust": 1.0906074259465526
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999381027232644,
-      "trust": 0.9999381027232643
+      "score": 0.09999383641515282,
+      "trust": 0.9999383641515281
     }
   ],
   "record": {
