@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-16 11:14 UTC",
+  "updated": "2026-12-16 11:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3649.95,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 54%).",
+  "price": 3656.43,
+  "stance": "Strategy: the BUY plan from 11:14 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3648.14,
-      "entry_high": 3650.87,
-      "sl": 3645.87,
-      "tp1": 3664.04,
+      "entry_high": 3651.29,
+      "sl": 3646.29,
+      "tp1": 3663.41,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.54,
+      "score": 0.57,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.54 (Trade the oil shock), price below VWAP.",
+      "reason": "Score 0.57 (Trade the oil shock), price below VWAP.",
       "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T11:14:12.487888+00:00"
+      "checked_at": "2026-12-16T11:28:40.589157+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.37,
+      "entry_low": 3700.95,
       "entry_high": 3704.1,
-      "sl": 3706.37,
-      "tp1": 3688.2,
+      "sl": 3705.95,
+      "tp1": 3688.83,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
-      "style": "dollar_lead",
+      "score": 0.4,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T11:14:12.487888+00:00"
+      "checked_at": "2026-12-16T11:28:40.589157+00:00"
     }
   ],
   "active": [
@@ -69,42 +69,42 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3679.272665559058,
-    "atr": 4.124285714285634,
+    "vwap": 3678.8004596512164,
+    "atr": 3.3578571428570934,
     "day_low": 3648.14,
     "day_high": 3704.1,
-    "range_pos": 0.0323445318084336
+    "range_pos": 0.148141529664045
   },
   "dxy": {
     "ok": true,
-    "last": 106.302001953125,
-    "pct": 0.46023673437839774,
+    "last": 106.34400177001953,
+    "pct": 0.4999284755545019,
     "state": "up",
-    "corr": 0.059023648216340915
+    "corr": 0.05645555752786034
   },
   "oil": {
     "ok": true,
-    "last": 76.97000122070312,
-    "pct": 1.383038826504228,
+    "last": 76.91999816894531,
+    "pct": 1.317176006478152,
     "state": "up",
-    "corr": -0.07221322100328702
+    "corr": -0.07275048557231255
   },
   "news": {
-    "usd": 0.6598211262892762,
-    "oil": 0.09110547619978844,
-    "shock": false,
+    "usd": 0.5244939784982813,
+    "oil": 0.3065094320231997,
+    "shock": true,
     "usd_headlines": [
-      "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data - WSJ",
-      "Euro: Hawkish ECB could trigger recovery against US Dollar - ABN AMRO - FXStreet",
-      "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - Reuters"
+      "[MARKET ANALYSIS] DXY makes fresh YTD high, GBP and SEK fresh YTD lows after soft UK CPI and dovish Riksbank - Newsquawk",
+      "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
+      "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data - WSJ"
     ],
     "oil_headlines": [
+      "Brent and WTI Edge Higher Following US Inventory Draw as Oversupply Expectations Limit Gains - Yahoo Finance UK",
       "Oil prices recover after US crude inventory draw surprises analysts - Crypto Briefing",
-      "Crude Oil Falls As Global Supply Surplus Concerns Outweigh Saudi Production Cuts By Kedia Advisory - Investing.com India",
-      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet"
+      "Crude Oil Falls As Global Supply Surplus Concerns Outweigh Saudi Production Cuts By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -134,32 +134,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5361440382604766,
-      "trust": 0.9748073422917756
+      "score": 0.5703606537276433,
+      "trust": 1.0370193704138968
     },
     {
-      "style": "Fade the session range",
-      "bias": "long",
-      "score": 0.3461294486537564,
-      "trust": 0.994600082038504
-    },
-    {
-      "style": "Trade with the dollar",
+      "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.34208032389182047,
-      "trust": 1.0
+      "score": 0.3966416152553558,
+      "trust": 0.9798458874885269
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.14471607194851127,
-      "trust": 0.6578003270386876
+      "score": 0.36512356447284305,
+      "trust": 0.6520063651300768
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.24539575322610824,
       "trust": 1.0
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.09844725141413138,
+      "trust": 0.9844725141413138
     }
   ],
   "record": {
