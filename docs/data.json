@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-16 11:57 UTC",
+  "updated": "2026-12-16 12:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3657.75,
+  "price": 3658.54,
   "stance": "Strategy: the BUY plan from 11:43 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3648.14,
-      "entry_high": 3651.36,
-      "sl": 3646.36,
-      "tp1": 3663.3,
+      "entry_high": 3651.3,
+      "sl": 3646.3,
+      "tp1": 3663.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.72,
+      "score": 0.6,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T11:57:58.720293+00:00"
+      "checked_at": "2026-12-16T12:12:31.940519+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3700.88,
+      "entry_low": 3700.94,
       "entry_high": 3704.1,
-      "sl": 3705.88,
-      "tp1": 3688.94,
+      "sl": 3705.94,
+      "tp1": 3688.84,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
-      "style": "dollar_lead",
+      "score": 0.38,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T11:57:58.720293+00:00"
+      "checked_at": "2026-12-16T12:12:31.940519+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
-    "session": "london",
-    "vwap": 3678.100566053798,
-    "atr": 3.2292857142856195,
+    "session": "overlap",
+    "vwap": 3677.6775308472797,
+    "atr": 3.345714285714231,
     "day_low": 3648.14,
     "day_high": 3704.1,
-    "range_pos": 0.17172980700500573
+    "range_pos": 0.1858470335954268
   },
   "dxy": {
     "ok": true,
-    "last": 106.3270034790039,
-    "pct": 0.48386431581964995,
+    "last": 106.33100128173828,
+    "pct": 0.48764242161007293,
     "state": "up",
-    "corr": 0.055194788971759785
+    "corr": 0.05949050605388871
   },
   "oil": {
     "ok": true,
-    "last": 76.95999908447266,
-    "pct": 1.3698642526479285,
+    "last": 77.01000213623047,
+    "pct": 1.4357270726740043,
     "state": "up",
-    "corr": -0.17518961268277408
+    "corr": -0.19708832481291141
   },
   "news": {
-    "usd": 0.5820755304491418,
-    "oil": 0.4442059321013629,
+    "usd": 0.4818088651591583,
+    "oil": 0.4433138488901514,
     "shock": true,
     "usd_headlines": [
       "[MARKET ANALYSIS] DXY makes fresh YTD high, GBP and SEK fresh YTD lows after soft UK CPI and dovish Riksbank - Newsquawk",
@@ -111,32 +111,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.7224955998803614,
-      "trust": 1.1468184125085101
+      "score": 0.6029612500399816,
+      "trust": 0.957081349269812
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.388684896709718,
-      "trust": 0.6940801726959249
+      "score": 0.40218505540314725,
+      "trust": 0.7181875989341915
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.380910716551968,
+      "trust": 0.9409849717192883
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24237284915735188,
-      "trust": 0.9689246483327628
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1065331789660414,
-      "trust": 1.065331789660414
+      "score": 0.24089874154580934,
+      "trust": 0.9959669542957376
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09733557432665071,
-      "trust": 0.9733557432665071
+      "score": 0.10053019814817957,
+      "trust": 1.0053019814817956
     }
   ],
   "record": {
