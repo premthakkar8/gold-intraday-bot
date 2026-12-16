@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16 01:41 UTC",
+  "updated": "2026-12-16 01:56 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3685.35,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
+  "price": 3682.86,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3683.7,
-      "entry_high": 3685.42,
-      "sl": 3680.42,
-      "tp1": 3692.79,
-      "tp2": 3701.12,
-      "rr": 2.0,
+      "entry_low": 3677.27,
+      "entry_high": 3679.11,
+      "sl": 3674.11,
+      "tp1": 3691.65,
+      "tp2": 3694.51,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -20,86 +20,63 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-16T00:13:23.834074+00:00",
-      "checked_at": "2026-12-16T01:41:39.988921+00:00"
+      "created_at": "2026-12-16T01:56:16.902577+00:00",
+      "checked_at": "2026-12-16T01:56:16.902577+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.38,
+      "entry_low": 3702.26,
       "entry_high": 3704.1,
-      "sl": 3707.38,
-      "tp1": 3692.79,
-      "tp2": 3686.68,
-      "rr": 2.5,
+      "sl": 3707.26,
+      "tp1": 3691.65,
+      "tp2": 3686.86,
+      "rr": 2.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T01:41:39.988921+00:00"
+      "checked_at": "2026-12-16T01:56:16.902577+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3686.45,
-      "entry_high": 3688.38,
-      "sl": 3683.38,
-      "tp1": 3694.85,
-      "tp2": 3703.55,
-      "rr": 1.8,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-16T00:13:23.834074+00:00",
-      "checked_at": "2026-12-16T01:24:13.179774+00:00",
-      "entry": 3688.38,
-      "entered_at": "2026-12-16T01:24:13.179774+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3692.7884158045335,
-    "atr": 5.967857142857123,
-    "day_low": 3683.7,
+    "vwap": 3691.652121560661,
+    "atr": 5.747857142857129,
+    "day_low": 3677.27,
     "day_high": 3704.1,
-    "range_pos": 0.08088235294118057
+    "range_pos": 0.20834886321282745
   },
   "dxy": {
     "ok": true,
-    "last": 105.8290023803711,
-    "pct": 0.013230580392034714,
+    "last": 105.83200073242188,
+    "pct": 0.01606415973485196,
     "state": "flat",
-    "corr": -0.427529174953738
+    "corr": -0.3389194135850989
   },
   "oil": {
     "ok": true,
-    "last": 76.33000183105469,
-    "pct": 0.5400469862986441,
+    "last": 76.36000061035156,
+    "pct": 0.5795606586121215,
     "state": "up",
-    "corr": 0.18759206346685278
+    "corr": 0.15334167492591572
   },
   "news": {
-    "usd": 0.7153368835562743,
-    "oil": -0.3402742933918946,
+    "usd": 0.7854459840006042,
+    "oil": -0.21066875610590827,
     "shock": true,
     "usd_headlines": [
+      "Fed Officials Take Hawkish Tone, but Safe-Haven Flows Push Most Treasury Yields Lower - BigGo Finance",
       "Euro drops as hawkish Fed outlook supports US Dollar - FXStreet",
-      "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 po...",
-      "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill"
+      "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 po..."
     ],
     "oil_headlines": [
       "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha",
@@ -134,14 +111,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5222620014415227,
-      "trust": 0.7913060627901858
+      "score": 0.5222620014415226,
+      "trust": 0.7913060627901857
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23478726507006653,
-      "trust": 0.9260940000752311
+      "score": 0.24037539878072386,
+      "trust": 0.926197913761476
     },
     {
       "style": "Fade the session range",
@@ -152,14 +129,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0767538795152372,
-      "trust": 0.7675387951523719
+      "score": 0.07678656414264122,
+      "trust": 0.7678656414264121
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
       "score": 0.06961519389645857,
-      "trust": 0.8701899237057321
+      "trust": 0.870189923705732
     }
   ],
   "record": {
