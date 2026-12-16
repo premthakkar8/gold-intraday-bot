@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-15 23:43 UTC",
+  "updated": "2026-12-15 23:58 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3698.19,
+  "price": 3695.94,
   "stance": "Strategy: the SELL plan from 22:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3656.6,
-      "entry_high": 3659.58,
-      "sl": 3654.58,
-      "tp1": 3672.13,
+      "entry_high": 3659.43,
+      "sl": 3654.43,
+      "tp1": 3672.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.3,
       "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-15T00:56:54.482064+00:00",
-      "checked_at": "2026-12-15T23:43:56.302150+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3723.65,
-      "entry_high": 3726.63,
-      "sl": 3728.65,
-      "tp1": 3711.1,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.46,
-      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-15T00:56:54.482064+00:00",
+      "checked_at": "2026-12-15T23:58:38.527476+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3723.8,
+      "entry_high": 3726.63,
+      "sl": 3728.8,
+      "tp1": 3710.87,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.12,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-15T18:15:32.069568+00:00",
-      "checked_at": "2026-12-15T23:43:56.302150+00:00"
+      "checked_at": "2026-12-15T23:58:38.527476+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "down",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3697.8579549798924,
-    "atr": 3.669285714285739,
+    "vwap": 3697.85038913441,
+    "atr": 3.947857142857174,
     "day_low": 3656.6,
     "day_high": 3726.63,
-    "range_pos": 0.593888333571327
+    "range_pos": 0.561759246037413
   },
   "dxy": {
     "ok": true,
@@ -64,14 +64,14 @@
   },
   "oil": {
     "ok": true,
-    "last": 75.9000015258789,
-    "pct": -1.7475708402862056,
+    "last": 75.87000274658203,
+    "pct": -1.7864042115442962,
     "state": "down",
-    "corr": 0.014491308326705912
+    "corr": -0.005054398705448839
   },
   "news": {
-    "usd": 0.6128424466881348,
-    "oil": 0.05112492807237474,
+    "usd": 0.6159558498297516,
+    "oil": 0.05203040275408853,
     "shock": false,
     "usd_headlines": [
       "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 po...",
@@ -102,21 +102,21 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.4558727237333194,
-      "trust": 1.0
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3080618645174868,
-      "trust": 0.7334806298035399
+      "score": 0.30806186451748685,
+      "trust": 0.73348062980354
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
       "score": 0.29798889847362914,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.125,
       "trust": 1.0
     },
     {
