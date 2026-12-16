@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-16T10:30:08.161032+00:00",
-  "atr": 4.862142857142804,
-  "price": 3654.78,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-16T10:44:42.734630+00:00",
+  "atr": 4.738571428571374,
+  "price": 3652.48,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.46). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3648.14,
-      "entry_high": 3650.47,
-      "sl": 3645.47,
-      "tp1": 3664.65,
+      "entry_high": 3650.53,
+      "sl": 3645.53,
+      "tp1": 3664.55,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.32,
-      "style": "range_fade",
+      "score": 0.46,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.32 (Fade the session range), price below VWAP.",
+      "reason": "Score 0.46 (Trade the oil shock), price below VWAP.",
       "created_at": "2026-12-16T09:31:10.020211+00:00",
-      "checked_at": "2026-12-16T10:43:15.993070+00:00"
+      "checked_at": "2026-12-16T10:57:48.908169+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.77,
+      "entry_low": 3701.71,
       "entry_high": 3704.1,
-      "sl": 3706.77,
-      "tp1": 3687.59,
+      "sl": 3706.71,
+      "tp1": 3687.69,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,15 +40,15 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T10:43:15.993070+00:00"
+      "checked_at": "2026-12-16T10:57:48.908169+00:00"
     }
   ],
   "research": [
-    "Gold 3653.20 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3680.99, ATR 4.86, day range 3648.14-3704.10.",
-    "DXY 106.23 (+0.39% today, up), gold-dollar corr +0.04.",
-    "WTI 76.48 (+0.74% today, up), gold-oil corr -0.05.",
-    "Headlines: dollar +0.71, oil +0.24.",
-    "Dollar: U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data -- Update - www.marketscreener.com",
+    "Gold 3653.89 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3680.38, ATR 4.74, day range 3648.14-3704.10.",
+    "DXY 106.27 (+0.43% today, up), gold-dollar corr +0.04.",
+    "WTI 76.77 (+1.12% today, up), gold-oil corr -0.05.",
+    "Headlines: dollar +0.77, oil +0.09.",
+    "Dollar: U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data - WSJ",
     "Oil: Oil prices recover after US crude inventory draw surprises analysts - Crypto Briefing",
     "Next high-impact US release: Core Retail Sales m/m Wed 13:30 UTC."
   ],
@@ -206,7 +206,29 @@
       "entry": 3662.42,
       "entered_at": "2026-12-16T09:17:36.444462+00:00",
       "closed": "sl"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3648.14,
+      "entry_high": 3650.53,
+      "sl": 3645.53,
+      "tp1": 3664.55,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.46,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.46 (Trade the oil shock), price below VWAP.",
+      "created_at": "2026-12-16T09:31:10.020211+00:00",
+      "checked_at": "2026-12-16T10:52:47.598408+00:00",
+      "entry": 3650.53,
+      "entered_at": "2026-12-16T10:52:47.598408+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-16T10:43:15.993070+00:00"
+  "last_check": "2026-12-16T10:57:48.908169+00:00"
 }
