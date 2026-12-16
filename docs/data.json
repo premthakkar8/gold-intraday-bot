@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16 07:33 UTC",
+  "updated": "2026-12-16 07:48 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3684.82,
+  "price": 3676.99,
   "stance": "Strategy: the SELL plan from 06:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.58,
-      "entry_high": 3673.41,
-      "sl": 3668.41,
-      "tp1": 3686.34,
+      "entry_high": 3673.26,
+      "sl": 3668.26,
+      "tp1": 3686.24,
       "tp2": null,
-      "rr": 4.0,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T02:11:06.245684+00:00",
-      "checked_at": "2026-12-16T07:33:37.438201+00:00"
+      "checked_at": "2026-12-16T07:48:17.960620+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.27,
+      "entry_low": 3701.42,
       "entry_high": 3704.1,
-      "sl": 3706.27,
-      "tp1": 3688.34,
+      "sl": 3706.42,
+      "tp1": 3688.11,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
+      "score": 0.22,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T07:33:37.438201+00:00"
+      "checked_at": "2026-12-16T07:48:17.960620+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3686.3881878779043,
-    "atr": 3.951428571428648,
+    "vwap": 3686.242837297493,
+    "atr": 4.226428571428609,
     "day_low": 3670.58,
     "day_high": 3704.1,
-    "range_pos": 0.4248210023866421
+    "range_pos": 0.19122911694510317
   },
   "dxy": {
     "ok": true,
-    "last": 105.9990005493164,
-    "pct": 0.17388659799166278,
+    "last": 106.05000305175781,
+    "pct": 0.2220862873217729,
     "state": "up",
-    "corr": -0.2258938390480167
+    "corr": -0.14784920834234677
   },
   "oil": {
     "ok": true,
-    "last": 76.5199966430664,
-    "pct": 0.7903035940358072,
+    "last": 76.51000213623047,
+    "pct": 0.7771390694349284,
     "state": "up",
-    "corr": 0.2730508986294846
+    "corr": 0.22354546679847
   },
   "news": {
-    "usd": 0.7628456080663756,
-    "oil": -0.33018064328267527,
+    "usd": 0.7625491755738402,
+    "oil": -0.16971086973195448,
     "shock": true,
     "usd_headlines": [
       "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
@@ -79,9 +79,9 @@
       "Dollar advances against yen and Aussie as rate hikes loom - San Luis Obispo Tribune"
     ],
     "oil_headlines": [
-      "Oil Prices Fall 2% as Demand Concerns Offset Middle East Tensions | - Business Post Nigeria",
       "Crude Oil Falls As Global Supply Surplus Concerns Outweigh Saudi Production Cuts By Kedia Advisory - Investing.com India",
-      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet"
+      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet",
+      "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha"
     ]
   },
   "events": [
@@ -117,14 +117,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.37140033630916414,
+      "score": 0.21854108525099417,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11691199642538833,
-      "trust": 0.9742666368782361
+      "score": 0.11691635609096147,
+      "trust": 0.974302967424679
     },
     {
       "style": "Trade with the intraday trend",
@@ -135,8 +135,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0994484184585037,
-      "trust": 0.994484184585037
+      "score": 0.09944919718527624,
+      "trust": 0.9944919718527624
     }
   ],
   "record": {
