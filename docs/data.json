@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16 20:31 UTC",
+  "updated": "2026-12-16 20:46 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3651.01,
+  "price": 3649.53,
   "stance": "Strategy: the BUY plan from 18:48 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.59,
-      "entry_high": 3616.39,
-      "sl": 3611.39,
-      "tp1": 3629.4,
+      "entry_high": 3616.28,
+      "sl": 3611.28,
+      "tp1": 3629.55,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.72% with hawkish news (+1.00) and gold is moving against it (corr -0.47). Buying fights the dollar.",
+      "reason": "Dollar is up +0.71% with hawkish news (+0.45) and gold is moving against it (corr -0.43). Buying fights the dollar.",
       "created_at": "2026-12-16T16:36:22.855714+00:00",
-      "checked_at": "2026-12-16T20:31:32.081165+00:00"
+      "checked_at": "2026-12-16T20:46:07.299040+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3701.3,
+      "entry_low": 3701.41,
       "entry_high": 3704.1,
-      "sl": 3706.3,
-      "tp1": 3688.29,
+      "sl": 3706.41,
+      "tp1": 3688.14,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.62,
+      "score": 0.53,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T20:31:32.081165+00:00"
+      "checked_at": "2026-12-16T20:46:07.299040+00:00"
     }
   ],
   "active": [],
@@ -49,32 +49,34 @@
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3658.569654888964,
-    "atr": 4.008571428571421,
+    "vwap": 3658.4778683734357,
+    "atr": 4.193571428571398,
     "day_low": 3613.59,
     "day_high": 3704.1,
-    "range_pos": 0.4134349795602715
+    "range_pos": 0.3970831952270484
   },
   "dxy": {
     "ok": true,
-    "last": 106.58200073242188,
-    "pct": 0.724848342219092,
+    "last": 106.56999969482422,
+    "pct": 0.7135068147222688,
     "state": "up",
-    "corr": -0.4706375744364253
+    "corr": -0.43239176556988446
   },
   "oil": {
     "ok": true,
-    "last": 78.87000274658203,
-    "pct": 3.885675248663801,
+    "last": 78.8499984741211,
+    "pct": 3.859326100951202,
     "state": "up",
-    "corr": 0.15781904499470717
+    "corr": 0.17818618065841016
   },
   "news": {
-    "usd": 1.0,
+    "usd": 0.4507317121333776,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength - Nasdaq"
+      "US Dollar Climbs Against Canada Loonie as Advance US Retail Sales Raise Rate Hike Expectations - marketscreener.com",
+      "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength - Nasdaq",
+      "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters"
     ],
     "oil_headlines": [
       "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga",
@@ -95,13 +97,13 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6245467678266109,
-      "trust": 0.9742675423535159
+      "score": 0.5345152556192431,
+      "trust": 0.9743036529163002
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5085844158504792,
+      "score": 0.5109613864605759,
       "trust": 0.7780412030258237
     },
     {
@@ -113,14 +115,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.3992268045030094,
-      "trust": 1.0920360286945456
+      "score": 0.43676274952095034,
+      "trust": 1.0919068738023758
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999373923421916,
-      "trust": 0.9999373923421915
+      "score": 0.09999374802000165,
+      "trust": 0.9999374802000164
     }
   ],
   "record": {
