@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16 01:26 UTC",
+  "updated": "2026-12-16 01:41 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3687.01,
+  "price": 3685.35,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3685.41,
-      "entry_high": 3687.19,
-      "sl": 3682.19,
-      "tp1": 3694.07,
-      "tp2": 3702.74,
-      "rr": 1.9,
+      "entry_low": 3683.7,
+      "entry_high": 3685.42,
+      "sl": 3680.42,
+      "tp1": 3692.79,
+      "tp2": 3701.12,
+      "rr": 2.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,16 +21,16 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-16T00:13:23.834074+00:00",
-      "checked_at": "2026-12-16T01:26:44.489991+00:00"
+      "checked_at": "2026-12-16T01:41:39.988921+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.32,
+      "entry_low": 3702.38,
       "entry_high": 3704.1,
-      "sl": 3707.32,
-      "tp1": 3694.07,
-      "tp2": 3686.77,
-      "rr": 2.2,
+      "sl": 3707.38,
+      "tp1": 3692.79,
+      "tp2": 3686.68,
+      "rr": 2.5,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.23,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T01:26:44.489991+00:00"
+      "checked_at": "2026-12-16T01:41:39.988921+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3694.069985165776,
-    "atr": 5.854999999999985,
-    "day_low": 3685.41,
+    "vwap": 3692.7884158045335,
+    "atr": 5.967857142857123,
+    "day_low": 3683.7,
     "day_high": 3704.1,
-    "range_pos": 0.08560727661853179
+    "range_pos": 0.08088235294118057
   },
   "dxy": {
     "ok": true,
-    "last": 105.80899810791016,
-    "pct": -0.005674368811188731,
+    "last": 105.8290023803711,
+    "pct": 0.013230580392034714,
     "state": "flat",
-    "corr": -0.4032860169840595
+    "corr": -0.427529174953738
   },
   "oil": {
     "ok": true,
-    "last": 75.98999786376953,
-    "pct": 0.09220191848325382,
-    "state": "flat",
-    "corr": 0.1854370486047947
+    "last": 76.33000183105469,
+    "pct": 0.5400469862986441,
+    "state": "up",
+    "corr": 0.18759206346685278
   },
   "news": {
-    "usd": 0.7137502148628248,
-    "oil": -0.21027258855755215,
+    "usd": 0.7153368835562743,
+    "oil": -0.3402742933918946,
     "shock": true,
     "usd_headlines": [
       "Euro drops as hawkish Fed outlook supports US Dollar - FXStreet",
@@ -121,38 +121,45 @@
       "impact": "High",
       "forecast": "0.0%",
       "previous": "0.2%"
+    },
+    {
+      "title": "Philly Fed Manufacturing Index",
+      "when": "Thu 13:30 UTC",
+      "impact": "Medium",
+      "forecast": "12.3",
+      "previous": "6.3"
     }
   ],
   "scorecard": [
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5250027862192757,
-      "trust": 0.7954587669989024
+      "score": 0.5222620014415227,
+      "trust": 0.7913060627901858
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22580181730001175,
-      "trust": 0.9046594464116506
+      "score": 0.23478726507006653,
+      "trust": 0.9260940000752311
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0810666548917976,
-      "trust": 0.8106665489179758
+      "score": 0.08484671275868794,
+      "trust": 0.8484671275868794
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.06992621629151151,
-      "trust": 0.699262162915115
+      "score": 0.0767538795152372,
+      "trust": 0.7675387951523719
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.062138897919953244,
-      "trust": 0.7767362239994156
+      "score": 0.06961519389645857,
+      "trust": 0.8701899237057321
     }
   ],
   "record": {
