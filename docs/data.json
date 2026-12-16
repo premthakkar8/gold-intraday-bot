@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16 14:39 UTC",
+  "updated": "2026-12-16 14:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3639.15,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 51%).",
+  "price": 3644.29,
+  "stance": "Strategy: the BUY plan from 14:39 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3625.41,
-      "entry_high": 3626.4,
-      "sl": 3621.4,
-      "tp1": 3643.92,
+      "entry_high": 3626.81,
+      "sl": 3621.81,
+      "tp1": 3643.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": true,
       "ready": true,
       "status": "invalid",
-      "reason": "Dollar is up +0.41% with hawkish news (+0.41) and gold is moving against it (corr -0.35). Buying fights the dollar.",
+      "reason": "Dollar is up +0.50% with hawkish news (+0.41) and gold is moving against it (corr -0.40). Buying fights the dollar.",
       "created_at": "2026-12-16T13:40:28.030220+00:00",
-      "checked_at": "2026-12-16T14:39:14.933681+00:00"
+      "checked_at": "2026-12-16T14:53:55.705874+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3703.11,
+      "entry_low": 3702.7,
       "entry_high": 3704.1,
-      "sl": 3708.11,
-      "tp1": 3685.59,
+      "sl": 3707.7,
+      "tp1": 3686.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
+      "score": 0.29,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T14:39:14.933681+00:00"
+      "checked_at": "2026-12-16T14:53:55.705874+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3671.4379946690556,
-    "atr": 7.287857142857125,
+    "vwap": 3670.7753061287985,
+    "atr": 6.550000000000019,
     "day_low": 3625.41,
     "day_high": 3704.1,
-    "range_pos": 0.17460922607701393
+    "range_pos": 0.23992883466768453
   },
   "dxy": {
     "ok": true,
-    "last": 106.25,
-    "pct": 0.4110925186006819,
+    "last": 106.3479995727539,
+    "pct": 0.503706581344925,
     "state": "up",
-    "corr": -0.34937302951215665
+    "corr": -0.40467634306877015
   },
   "oil": {
     "ok": true,
-    "last": 78.01000213623047,
-    "pct": 2.7529030791521563,
+    "last": 78.12000274658203,
+    "pct": 2.8977932438051868,
     "state": "up",
-    "corr": -0.1842975228957604
+    "corr": -0.09143661228456966
   },
   "news": {
-    "usd": 0.4058541985213692,
-    "oil": 0.7546347649364574,
+    "usd": 0.40695614316066536,
+    "oil": 0.6958927059245353,
     "shock": true,
     "usd_headlines": [
       "Gold breaks hourly support as the US dollar and yields rise. What next for the precious metal? - investingLive",
@@ -81,7 +81,7 @@
     "oil_headlines": [
       "Oil Prices Rebound From Four-Month Lows as Unexpected U.S. Crude Inventory Draw Offsets Oversupply Concerns - EnergyNow.com",
       "Brent and WTI Edge Higher Following US Inventory Draw as Oversupply Expectations Limit Gains - Yahoo Finance UK",
-      "Oil prices recover after US crude inventory draw surprises analysts - Crypto Briefing"
+      "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - FXStreet"
     ]
   },
   "events": [
@@ -103,14 +103,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3943065983411575,
-      "trust": 0.7041189256092097
+      "score": 0.39436183966628424,
+      "trust": 0.7042175708326504
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.28194715728103925,
-      "trust": 0.9856613744556556
+      "score": 0.28991265027873114,
+      "trust": 0.985681623568234
     },
     {
       "style": "Trade with the intraday trend",
@@ -121,8 +121,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09806120808128606,
-      "trust": 0.9806120808128606
+      "score": 0.09806394605751026,
+      "trust": 0.9806394605751025
     }
   ],
   "record": {
