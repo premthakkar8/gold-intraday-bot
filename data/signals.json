@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-16T13:40:28.030220+00:00",
-  "atr": 6.540714285714265,
-  "price": 3643.8,
+  "updated_at": "2026-12-16T13:55:07.860407+00:00",
+  "atr": 7.41428571428563,
+  "price": 3641.98,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.41). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3625.41,
-      "entry_high": 3626.81,
-      "sl": 3621.81,
-      "tp1": 3643.31,
+      "entry_high": 3626.33,
+      "sl": 3621.33,
+      "tp1": 3644.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,63 +18,41 @@
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "paused",
-      "reason": "Core Retail Sales m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "status": "valid",
+      "reason": "Score 0.41 (Trade the oil shock), oil supply news +0.76, price below VWAP.",
       "created_at": "2026-12-16T13:40:28.030220+00:00",
-      "checked_at": "2026-12-16T13:53:35.287606+00:00"
+      "checked_at": "2026-12-16T14:08:15.836080+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.7,
+      "entry_low": 3703.18,
       "entry_high": 3704.1,
-      "sl": 3707.7,
-      "tp1": 3686.2,
+      "sl": 3708.18,
+      "tp1": 3685.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
-      "style": "trend_align",
+      "score": 0.28,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "paused",
-      "reason": "Core Retail Sales m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T13:53:35.287606+00:00"
+      "checked_at": "2026-12-16T14:08:15.836080+00:00"
     }
   ],
   "research": [
-    "Gold 3628.12 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3674.23, ATR 6.54, day range 3625.41-3704.10.",
-    "DXY 106.32 (+0.47% today, up), gold-dollar corr -0.27.",
-    "WTI 77.99 (+2.73% today, up), gold-oil corr -0.39.",
-    "Headlines: dollar +0.42, oil +0.80, fresh shock.",
+    "Gold 3644.02 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3673.45, ATR 7.41, day range 3625.41-3704.10.",
+    "DXY 106.29 (+0.45% today, up), gold-dollar corr -0.29.",
+    "WTI 78.02 (+2.77% today, up), gold-oil corr -0.21.",
+    "Headlines: dollar +0.39, oil +0.76, fresh shock.",
     "Dollar: US Dollar Gains Extended, Soft European PMI and UK CPI, While EMU and Japan's Trade Deficits Swell - Forex Factory",
     "Oil: Oil Prices Rebound From Four-Month Lows as Unexpected U.S. Crude Inventory Draw Offsets Oversupply Concerns - EnergyNow.com",
-    "US event blackout: Core Retail Sales m/m at 13:30 UTC. Do not enter until it passes."
+    "Next high-impact US release: Core Retail Sales m/m Wed 13:30 UTC."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3677.27,
-      "entry_high": 3679.11,
-      "sl": 3674.11,
-      "tp1": 3691.65,
-      "tp2": 3694.51,
-      "rr": 3.3,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-16T01:56:16.902577+00:00",
-      "checked_at": "2026-12-16T02:07:23.946626+00:00",
-      "entry": 3679.11,
-      "entered_at": "2026-12-16T02:07:23.946626+00:00",
-      "closed": "sl"
-    },
     {
       "side": "BUY",
       "entry_low": 3671.54,
@@ -164,5 +142,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-16T13:53:35.287606+00:00"
+  "last_check": "2026-12-16T14:08:15.836080+00:00"
 }
