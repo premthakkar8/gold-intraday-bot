@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16 16:21 UTC",
+  "updated": "2026-12-16 16:36 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3621.52,
+  "price": 3615.23,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3617.03,
-      "entry_high": 3618.97,
-      "sl": 3613.97,
-      "tp1": 3634.12,
+      "entry_low": 3613.59,
+      "entry_high": 3615.6,
+      "sl": 3610.6,
+      "tp1": 3630.57,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,28 +19,28 @@
       "favored": true,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.59% with hawkish news (+0.50) and gold is moving against it (corr -0.55). Buying fights the dollar.",
-      "created_at": "2026-12-16T16:07:15.464952+00:00",
-      "checked_at": "2026-12-16T16:21:47.921884+00:00"
+      "reason": "Dollar is up +0.72% with hawkish news (+0.45) and gold is moving against it (corr -0.59). Buying fights the dollar.",
+      "created_at": "2026-12-16T16:36:22.855714+00:00",
+      "checked_at": "2026-12-16T16:36:22.855714+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3702.16,
+      "entry_low": 3702.09,
       "entry_high": 3704.1,
-      "sl": 3707.16,
-      "tp1": 3687.01,
+      "sl": 3707.09,
+      "tp1": 3687.12,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.38,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-16T00:57:30.124761+00:00",
-      "checked_at": "2026-12-16T16:21:47.921884+00:00"
+      "checked_at": "2026-12-16T16:36:22.855714+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3666.014108729271,
-    "atr": 5.565714285714291,
-    "day_low": 3617.03,
+    "vwap": 3665.1785966572565,
+    "atr": 5.432142857142837,
+    "day_low": 3613.59,
     "day_high": 3704.1,
-    "range_pos": 0.051567704146087016
+    "range_pos": 0.018119544801678013
   },
   "dxy": {
     "ok": true,
-    "last": 106.43499755859375,
-    "pct": 0.5859236430399505,
+    "last": 106.5739974975586,
+    "pct": 0.7172849205126919,
     "state": "up",
-    "corr": -0.5473042567569145
+    "corr": -0.5887974261704689
   },
   "oil": {
     "ok": true,
-    "last": 77.7300033569336,
-    "pct": 2.384095405219141,
+    "last": 77.83000183105469,
+    "pct": 2.515810996015872,
     "state": "up",
-    "corr": -0.07497974055862595
+    "corr": -0.10612925296845716
   },
   "news": {
-    "usd": 0.4992916063711747,
-    "oil": 0.6638883517572155,
+    "usd": 0.44949095837396325,
+    "oil": 0.6594729797422265,
     "shock": true,
     "usd_headlines": [
       "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun",
@@ -97,8 +97,8 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3842281991253562,
-      "trust": 0.6861217841524218
+      "score": 0.38422819912535616,
+      "trust": 0.6861217841524216
     },
     {
       "style": "Trade the oil shock",
@@ -109,20 +109,20 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.35525950486704877,
+      "score": 0.380910716551968,
       "trust": 0.9409849717192883
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.32106444783490196,
-      "trust": 0.9960625832298575
+      "score": 0.3229408512435545,
+      "trust": 0.9960681068462053
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10051762643749224,
-      "trust": 1.0051762643749222
+      "score": 0.10051690028376783,
+      "trust": 1.0051690028376783
     }
   ],
   "record": {
