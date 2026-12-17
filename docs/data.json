@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17 17:05 UTC",
+  "updated": "2026-12-17 17:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3688.21,
+  "price": 3694.53,
   "stance": "Strategy: the BUY plan from 15:35 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.74,
-      "sl": 3650.74,
-      "tp1": 3668.86,
+      "entry_high": 3655.69,
+      "sl": 3650.69,
+      "tp1": 3668.94,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T17:05:24.950044+00:00"
+      "checked_at": "2026-12-17T17:20:07.774517+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3696.07,
+      "entry_low": 3696.12,
       "entry_high": 3698.82,
-      "sl": 3701.07,
-      "tp1": 3682.95,
+      "sl": 3701.12,
+      "tp1": 3682.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T13:09:10.883199+00:00",
-      "checked_at": "2026-12-17T17:05:24.950044+00:00"
+      "checked_at": "2026-12-17T17:20:07.774517+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3676.51317109243,
-    "atr": 4.087142857142875,
+    "vwap": 3676.707616188305,
+    "atr": 4.18714285714285,
     "day_low": 3652.99,
     "day_high": 3698.82,
-    "range_pos": 0.768492253982107
+    "range_pos": 0.9063931922321639
   },
   "dxy": {
     "ok": true,
-    "last": 106.19599914550781,
-    "pct": -0.3331769280401276,
+    "last": 106.125,
+    "pct": -0.39981088158381733,
     "state": "down",
-    "corr": -0.1869561611612579
+    "corr": -0.26462094757708227
   },
   "oil": {
     "ok": true,
-    "last": 81.08999633789062,
-    "pct": 2.8669217992401768,
+    "last": 81.06999969482422,
+    "pct": 2.84155500664608,
     "state": "up",
-    "corr": 0.0046716903022155564
+    "corr": -0.020503428641486902
   },
   "news": {
-    "usd": 0.5915312452440175,
-    "oil": 0.5604233646747074,
+    "usd": 0.6265142843595543,
+    "oil": 0.6141460357214921,
     "shock": true,
     "usd_headlines": [
+      "Gold struggles below $3,700 as hawkish Fed outlook caps upside - FXStreet",
       "Fed\u2019s Hammack Says \u2018a Few More\u2019 Rate Hikes Needed in 2027 - Bloomberg",
-      "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ",
-      "Euro shows little reaction to ECB rate hike, softer US Dollar lends support - FXStreet"
+      "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ"
     ],
     "oil_headlines": [
       "Crude oil jumps 3% as at least five tankers come under attack in Persian Gulf - MLQ.ai",
-      "Fujairah fuel oil inventories rise 50% in December - www.engine.online",
-      "Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz - investingLive"
+      "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com",
+      "Fujairah fuel oil inventories rise 50% in December - https://www.engine.online/"
     ]
   },
   "events": [
@@ -110,20 +110,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3926532754636398,
-      "trust": 0.7011665633279281
+      "score": 0.39265327546363976,
+      "trust": 0.701166563327928
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.348351914498644,
+      "score": 0.3479648706625045,
       "trust": 1.0042276209596088
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.17213042761716843,
-      "trust": 0.9771496403842083
+      "score": 0.18787664300471607,
+      "trust": 0.977181984967848
     },
     {
       "style": "Fade the session range",
