@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-17 14:36 UTC",
+  "updated": "2026-12-17 14:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3669.41,
+  "price": 3673.14,
   "stance": "Strategy: the BUY plan from 13:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3654.48,
-      "sl": 3649.48,
-      "tp1": 3670.75,
+      "entry_high": 3654.7,
+      "sl": 3649.7,
+      "tp1": 3670.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.48,
+      "score": 0.53,
       "style": "oil_shock",
       "favored": false,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T14:36:58.926928+00:00"
+      "checked_at": "2026-12-17T14:51:45.700226+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3697.33,
+      "entry_low": 3697.11,
       "entry_high": 3698.82,
-      "sl": 3702.33,
-      "tp1": 3681.06,
+      "sl": 3702.11,
+      "tp1": 3681.39,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.07,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.07. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-17T13:09:10.883199+00:00",
-      "checked_at": "2026-12-17T14:36:58.926928+00:00"
+      "checked_at": "2026-12-17T14:51:45.700226+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3677.071468850985,
-    "atr": 6.377857142857075,
+    "vwap": 3676.997906544088,
+    "atr": 5.9728571428570705,
     "day_low": 3652.99,
     "day_high": 3698.82,
-    "range_pos": 0.35828060222561503
+    "range_pos": 0.43966833951559947
   },
   "dxy": {
     "ok": true,
-    "last": 106.33000183105469,
-    "pct": -0.207413038072218,
+    "last": 106.31400299072266,
+    "pct": -0.22242823263283668,
     "state": "down",
-    "corr": -0.27287852589309186
+    "corr": -0.21462499344877653
   },
   "oil": {
     "ok": true,
-    "last": 80.47000122070312,
-    "pct": 2.0804254110804394,
+    "last": 80.5199966430664,
+    "pct": 2.143847231709633,
     "state": "up",
-    "corr": -0.24894142214571127
+    "corr": -0.2091270696634165
   },
   "news": {
-    "usd": 0.6923690772259465,
-    "oil": 0.46048793835946805,
+    "usd": 0.7208855174752578,
+    "oil": 0.45976028000689106,
     "shock": true,
     "usd_headlines": [
+      "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ",
       "Fed\u2019s Hammack Says \u2018a Few More\u2019 Rate Hikes Needed in 2027 - Bloomberg.com",
-      "Euro shows little reaction to ECB rate hike, softer US Dollar lends support - FXStreet",
-      "US Dollar Falls Early Thursday Ahead of Busy Release Schedule - marketscreener.com"
+      "Euro shows little reaction to ECB rate hike, softer US Dollar lends support - FXStreet"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 50% in December - www.engine.online",
@@ -102,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.6050121350014276,
-      "trust": 0.6875137897743495
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.47660517727294205,
-      "trust": 0.7565161544014953
+      "score": 0.534386798264271,
+      "trust": 0.8482330131178906
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.41409465423117015,
+      "trust": 0.739454739698518
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.2404733061844835,
-      "trust": 0.9965375162831631
+      "score": 0.23535072713124308,
+      "trust": 0.9779438087888793
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1082786150162378,
+      "trust": 1.082786150162378
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10046082965412811,
-      "trust": 1.004608296541281
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.06609736072010083,
-      "trust": 1.0168824726169359
+      "score": 0.09831609272065621,
+      "trust": 0.983160927206562
     }
   ],
   "record": {
