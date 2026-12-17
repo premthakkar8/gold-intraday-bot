@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17 04:06 UTC",
+  "updated": "2026-12-17 04:21 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3682.48,
+  "price": 3681.87,
   "stance": "Strategy: the BUY plan from 02:53 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.95,
-      "sl": 3650.95,
-      "tp1": 3668.54,
+      "entry_high": 3656.15,
+      "sl": 3651.15,
+      "tp1": 3668.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T04:06:57.514264+00:00"
+      "checked_at": "2026-12-17T04:21:59.745777+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3681.91,
+      "entry_low": 3681.71,
       "entry_high": 3684.87,
-      "sl": 3686.91,
-      "tp1": 3671.45,
-      "tp2": 3669.32,
-      "rr": 3.4,
+      "sl": 3686.71,
+      "tp1": 3671.85,
+      "tp2": 3669.61,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
+      "score": 0.31,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.34 (Trade with the dollar), hawkish dollar news +0.90, price above VWAP.",
+      "reason": "Score 0.31 (Trade with the dollar), hawkish dollar news +0.80, price above VWAP.",
       "created_at": "2026-12-17T02:24:32.600878+00:00",
-      "checked_at": "2026-12-17T04:06:57.514264+00:00"
+      "checked_at": "2026-12-17T04:21:59.745777+00:00"
     }
   ],
   "active": [
@@ -72,28 +72,28 @@
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3671.4468687904346,
-    "atr": 3.701428571428583,
+    "vwap": 3671.85494209468,
+    "atr": 3.340714285714317,
     "day_low": 3652.99,
     "day_high": 3684.87,
-    "range_pos": 0.9250313676286115
+    "range_pos": 0.9058971141781684
   },
   "dxy": {
     "ok": true,
-    "last": 106.48799896240234,
-    "pct": -0.05912993642421985,
+    "last": 106.48300170898438,
+    "pct": -0.06381994712388853,
     "state": "flat",
-    "corr": -0.19671147731308755
+    "corr": -0.21631896829103206
   },
   "oil": {
     "ok": true,
-    "last": 79.87999725341797,
-    "pct": 1.3319743726678954,
+    "last": 79.95999908447266,
+    "pct": 1.4334608996200884,
     "state": "up",
-    "corr": 0.44182882679412955
+    "corr": 0.46022797867240994
   },
   "news": {
-    "usd": 0.9038806638517104,
+    "usd": 0.7951617502478188,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -102,8 +102,8 @@
       "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy"
     ],
     "oil_headlines": [
-      "Oil Price Today (December 17): Brent crude rises to $87 as fresh strikes raise supply worries. What are ex - The Economic Times",
       "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
+      "US Oil Inventories Fall to 422.5Mln Barrels - EIA - www.nampa.org",
       "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga"
     ]
   },
@@ -134,32 +134,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.509540894300055,
-      "trust": 0.7720316580303863
+      "score": 0.5095408943000551,
+      "trust": 0.7720316580303864
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3408900322458351,
-      "trust": 0.6924738179721229
+      "score": 0.3079504424510103,
+      "trust": 0.6929186822053728
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.29608103393520707,
+      "score": 0.29725463169482425,
       "trust": 0.7731566913196772
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09435168046266917,
-      "trust": 0.9435168046266917
+      "score": 0.09435985126400893,
+      "trust": 0.9435985126400893
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08264198035967339,
-      "trust": 0.8264198035967338
+      "score": 0.08266709029355646,
+      "trust": 0.8266709029355646
     }
   ],
   "record": {
