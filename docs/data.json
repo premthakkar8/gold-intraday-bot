@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-17 01:25 UTC",
+  "updated": "2026-12-17 01:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3664.43,
+  "price": 3672.69,
   "stance": "Strategy: the SELL plan from 00:27 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.09,
-      "sl": 3650.09,
-      "tp1": 3662.92,
-      "tp2": 3669.84,
-      "rr": 2.2,
+      "entry_high": 3654.93,
+      "sl": 3649.93,
+      "tp1": 3664.02,
+      "tp2": 3670.08,
+      "rr": 2.5,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.51,
+      "score": 0.3,
       "style": "oil_shock",
+      "favored": false,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.30 (Trade the oil shock), oil supply news +1.00.",
+      "created_at": "2026-12-17T01:10:49.670563+00:00",
+      "checked_at": "2026-12-17T01:40:13.016306+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3672.97,
+      "entry_high": 3674.91,
+      "sl": 3677.97,
+      "tp1": 3664.02,
+      "tp2": 3657.82,
+      "rr": 2.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.4,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.51 (Trade the oil shock), oil supply news +1.00.",
+      "reason": "Score 0.40 (Trade with the dollar), hawkish dollar news +0.79, price above VWAP.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T01:25:34.127295+00:00"
-    },
+      "checked_at": "2026-12-17T01:40:13.016306+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3670.57,
@@ -40,37 +61,39 @@
       "status": "valid",
       "reason": "Score 0.43 (Trade with the dollar), hawkish dollar news +0.82, price above VWAP.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T01:25:34.127295+00:00"
+      "checked_at": "2026-12-17T01:34:40.122398+00:00",
+      "entry": 3670.57,
+      "entered_at": "2026-12-17T01:34:40.122398+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3662.92467830296,
-    "atr": 5.270714285714283,
+    "vwap": 3664.019815809098,
+    "atr": 5.567857142857163,
     "day_low": 3652.99,
-    "day_high": 3672.67,
-    "range_pos": 0.5813008130081243
+    "day_high": 3674.91,
+    "range_pos": 0.8987226277372358
   },
   "dxy": {
     "ok": true,
-    "last": 106.50800323486328,
-    "pct": -0.04035557298218734,
+    "last": 106.50900268554688,
+    "pct": -0.039417570842253606,
     "state": "flat",
-    "corr": -0.24636331357053917
+    "corr": -0.15014989230696268
   },
   "oil": {
     "ok": true,
-    "last": 79.02999877929688,
-    "pct": 0.25370663909257923,
+    "last": 78.93000030517578,
+    "pct": 0.12685331954628962,
     "state": "flat",
-    "corr": 0.30736159522167356
+    "corr": 0.3393165423347664
   },
   "news": {
-    "usd": 0.8188508837851755,
+    "usd": 0.7946284950889974,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -97,32 +120,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5721559421134348,
-      "trust": 0.8669029425961132
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.5075261104915431,
-      "trust": 0.7506625177052278
+      "score": 0.6157752536728197,
+      "trust": 0.7894554534266919
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.42528029295693176,
-      "trust": 0.9168286377550748
+      "score": 0.3958911265100209,
+      "trust": 0.9275892216848188
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.29610919601320357,
+      "trust": 0.7906922424210445
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08399961333513978,
-      "trust": 0.8399961333513978
+      "score": 0.08947268169936111,
+      "trust": 0.894726816993611
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.08151527074979759,
-      "trust": 0.8151527074979759
+      "bias": "long",
+      "score": 0.07768517862067899,
+      "trust": 0.8140611151461599
     }
   ],
   "record": {
