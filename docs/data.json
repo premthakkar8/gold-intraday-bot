@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17 18:04 UTC",
+  "updated": "2026-12-17 18:18 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3711.63,
+  "price": 3713.97,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.18,
-      "sl": 3650.18,
-      "tp1": 3669.71,
+      "entry_high": 3655.38,
+      "sl": 3650.38,
+      "tp1": 3669.41,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T18:04:11.222367+00:00"
+      "checked_at": "2026-12-17T18:18:50.484223+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.81,
-      "entry_high": 3712.0,
-      "sl": 3714.81,
-      "tp1": 3695.28,
+      "entry_low": 3715.2,
+      "entry_high": 3717.59,
+      "sl": 3720.2,
+      "tp1": 3701.17,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,8 +39,8 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-17T18:04:11.222367+00:00",
-      "checked_at": "2026-12-17T18:04:11.222367+00:00"
+      "created_at": "2026-12-17T18:18:50.484223+00:00",
+      "checked_at": "2026-12-17T18:18:50.484223+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3677.8369574368467,
-    "atr": 5.116428571428547,
+    "vwap": 3678.309995228562,
+    "atr": 4.750714285714301,
     "day_low": 3652.99,
-    "day_high": 3712.0,
-    "range_pos": 0.9937298762921557
+    "day_high": 3717.59,
+    "range_pos": 0.9439628482972086
   },
   "dxy": {
     "ok": true,
-    "last": 106.15699768066406,
-    "pct": -0.36978049246258,
+    "last": 106.18599700927734,
+    "pct": -0.3425641097611439,
     "state": "down",
-    "corr": -0.3272177190262178
+    "corr": -0.19929387758824926
   },
   "oil": {
     "ok": true,
-    "last": 80.62000274658203,
-    "pct": 2.2707102295438255,
+    "last": 80.76000213623047,
+    "pct": 2.4483068125662117,
     "state": "up",
-    "corr": -0.11042250020870625
+    "corr": 0.07473434486164968
   },
   "news": {
-    "usd": 0.6069380495835769,
-    "oil": 0.6107423925739311,
+    "usd": 0.6130154871516248,
+    "oil": 0.6931817353743169,
     "shock": true,
     "usd_headlines": [
       "Gold struggles below $3,700 as hawkish Fed outlook caps upside - FXStreet",
@@ -79,9 +79,9 @@
       "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ"
     ],
     "oil_headlines": [
+      "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results - Benzinga",
       "Crude oil jumps 3% as at least five tankers come under attack in Persian Gulf - MLQ.ai",
-      "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com",
-      "Fujairah fuel oil inventories rise 50% in December - https://www.engine.online/"
+      "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com"
     ]
   },
   "events": [
@@ -110,20 +110,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39265327546363976,
-      "trust": 0.701166563327928
+      "score": 0.3772858560871574,
+      "trust": 0.6737247430127811
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3479648706625045,
+      "score": 0.3541565198634166,
       "trust": 1.0042276209596088
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.19496086383882041,
-      "trust": 0.9772785610612021
+      "score": 0.1774439327763226,
+      "trust": 0.9773105934603494
     },
     {
       "style": "Fade the session range",
@@ -135,8 +135,8 @@
   "record": {
     "graded": 427,
     "wins": 100,
-    "losses": 240,
-    "scratches": 87,
-    "avg_r": -0.23445563326202695
+    "losses": 241,
+    "scratches": 86,
+    "avg_r": -0.23679755363673421
   }
 }
