@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-17 11:55 UTC",
+  "updated": "2026-12-17 12:10 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3678.82,
+  "price": 3679.78,
   "stance": "Strategy: the BUY plan from 10:57 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3656.42,
-      "sl": 3651.42,
-      "tp1": 3667.85,
+      "entry_high": 3656.13,
+      "sl": 3651.13,
+      "tp1": 3668.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
+      "score": 0.27,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T11:55:56.565941+00:00"
+      "checked_at": "2026-12-17T12:10:38.317246+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3683.71,
+      "entry_low": 3684.0,
       "entry_high": 3687.14,
-      "sl": 3688.71,
-      "tp1": 3676.27,
-      "tp2": 3672.28,
-      "rr": 2.8,
+      "sl": 3689.0,
+      "tp1": 3676.34,
+      "tp2": 3671.85,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -40,38 +40,38 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T02:24:32.600878+00:00",
-      "checked_at": "2026-12-17T11:55:56.565941+00:00"
+      "checked_at": "2026-12-17T12:10:38.317246+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
-    "htf": "up",
-    "session": "london",
-    "vwap": 3676.2707268216473,
-    "atr": 2.8635714285714067,
+    "structure": "up",
+    "htf": "sideways",
+    "session": "overlap",
+    "vwap": 3676.338097444091,
+    "atr": 3.378571428571409,
     "day_low": 3652.99,
     "day_high": 3687.14,
-    "range_pos": 0.7563689604685304
+    "range_pos": 0.7844802342606251
   },
   "dxy": {
     "ok": true,
-    "last": 106.26899719238281,
-    "pct": -0.2646669702165704,
+    "last": 106.33499908447266,
+    "pct": -0.20272302737254932,
     "state": "down",
-    "corr": -0.3911786317014273
+    "corr": -0.333197073864933
   },
   "oil": {
     "ok": true,
-    "last": 79.97000122070312,
-    "pct": 1.4461491350610884,
+    "last": 80.08999633789062,
+    "pct": 1.5983692472014748,
     "state": "up",
-    "corr": -0.1897124920723638
+    "corr": -0.12504510111283312
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.6360440455694606,
+    "oil": 0.6104880552699433,
     "shock": true,
     "usd_headlines": [
       "Ringgit Ends Mostly Higher Against Major Currencies but Slips vs US Dollar on Hawkish Fed Outlook - Vocal",
@@ -111,32 +111,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4284647836563855,
-      "trust": 0.7651156851006884
+      "score": 0.4178172640865171,
+      "trust": 0.7461022572973519
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3099713326403006,
-      "trust": 0.8945781605780679
+      "score": 0.2748111324634914,
+      "trust": 0.7931057213953576
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.2491486951644426,
+      "trust": 1.0840802891875931
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.16439291655030588,
-      "trust": 0.9631896305744545
+      "score": 0.13397621982540092,
+      "trust": 0.9729802862345729
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09768193728925048,
-      "trust": 0.9768193728925048
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.09726864464818492,
-      "trust": 0.9726864464818492
+      "score": 0.10046736802703744,
+      "trust": 1.0046736802703744
     }
   ],
   "record": {
