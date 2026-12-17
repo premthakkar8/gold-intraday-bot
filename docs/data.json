@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17 18:49 UTC",
+  "updated": "2026-12-17 19:03 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3707.3,
+  "price": 3705.88,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.69,
-      "sl": 3650.69,
-      "tp1": 3668.94,
+      "entry_high": 3655.74,
+      "sl": 3650.74,
+      "tp1": 3668.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T18:49:01.687539+00:00"
+      "checked_at": "2026-12-17T19:03:42.139334+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3716.48,
+      "entry_low": 3716.43,
       "entry_high": 3719.18,
-      "sl": 3721.48,
-      "tp1": 3703.23,
+      "sl": 3721.43,
+      "tp1": 3703.3,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-17T18:18:50.484223+00:00",
-      "checked_at": "2026-12-17T18:49:01.687539+00:00"
+      "checked_at": "2026-12-17T19:03:42.139334+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3679.1100224399906,
-    "atr": 4.185714285714247,
+    "vwap": 3679.450280345493,
+    "atr": 4.095714285714166,
     "day_low": 3652.99,
     "day_high": 3719.18,
-    "range_pos": 0.8205166943647131
+    "range_pos": 0.7990633026136922
   },
   "dxy": {
     "ok": true,
-    "last": 106.15599822998047,
-    "pct": -0.3707184946025137,
+    "last": 106.16000366210938,
+    "pct": -0.36695932572109985,
     "state": "down",
-    "corr": -0.20882890506568136
+    "corr": -0.2166889141352586
   },
   "oil": {
     "ok": true,
-    "last": 80.7300033569336,
-    "pct": 2.4102517845311153,
+    "last": 80.6500015258789,
+    "pct": 2.3087652575789224,
     "state": "up",
-    "corr": 0.022836978370077112
+    "corr": 0.013945133255468886
   },
   "news": {
-    "usd": 0.6575043810493009,
-    "oil": 0.6959391991506281,
+    "usd": 0.6585106671249638,
+    "oil": 0.7479574197959509,
     "shock": true,
     "usd_headlines": [
       "Australian Dollar gains despite mixed jobs data, softer US Dollar lends support - FXStreet",
@@ -103,8 +103,8 @@
     ],
     "oil_headlines": [
       "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results - Benzinga",
-      "Crude oil jumps 3% as at least five tankers come under attack in Persian Gulf - MLQ.ai",
-      "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com"
+      "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - Moomoo",
+      "Crude oil jumps 3% as at least five tankers come under attack in Persian Gulf - MLQ.ai"
     ]
   },
   "events": [
@@ -133,20 +133,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3772858560871574,
-      "trust": 0.6737247430127811
+      "score": 0.3772858560871575,
+      "trust": 0.6737247430127812
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.34985688643032975,
+      "score": 0.34912020792193554,
       "trust": 1.0042276209596088
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.18161583363533115,
-      "trust": 0.9773764351790792
+      "score": 0.18250908992957682,
+      "trust": 0.9774083727299893
     },
     {
       "style": "Fade the session range",
