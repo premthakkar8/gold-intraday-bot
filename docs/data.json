@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-17 15:06 UTC",
+  "updated": "2026-12-17 15:21 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3661.54,
+  "price": 3671.0,
   "stance": "Strategy: the BUY plan from 13:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3654.53,
-      "sl": 3649.53,
-      "tp1": 3670.68,
+      "entry_high": 3654.68,
+      "sl": 3649.68,
+      "tp1": 3670.46,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.53,
+      "score": 0.48,
       "style": "oil_shock",
-      "favored": false,
-      "ready": true,
+      "favored": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T15:06:27.133030+00:00"
+      "checked_at": "2026-12-17T15:21:05.767657+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3697.28,
+      "entry_low": 3697.13,
       "entry_high": 3698.82,
-      "sl": 3702.28,
-      "tp1": 3681.13,
+      "sl": 3702.13,
+      "tp1": 3681.35,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
+      "score": 0.19,
+      "style": "trend_align",
+      "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T13:09:10.883199+00:00",
-      "checked_at": "2026-12-17T15:06:27.133030+00:00"
+      "checked_at": "2026-12-17T15:21:05.767657+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3676.808649585474,
-    "atr": 6.292142857142835,
+    "vwap": 3676.706332321423,
+    "atr": 6.023571428571456,
     "day_low": 3652.99,
     "day_high": 3698.82,
-    "range_pos": 0.18655902247436418
+    "range_pos": 0.39297403447523604
   },
   "dxy": {
     "ok": true,
-    "last": 106.36299896240234,
-    "pct": -0.17644464681104693,
+    "last": 106.33899688720703,
+    "pct": -0.19897101881281437,
     "state": "down",
-    "corr": -0.15830968000451026
+    "corr": -0.14817613036044688
   },
   "oil": {
     "ok": true,
-    "last": 80.44000244140625,
-    "pct": 2.042370383045343,
+    "last": 80.41000366210938,
+    "pct": 2.0043153550102466,
     "state": "up",
-    "corr": -0.1974239796758715
+    "corr": -0.1065120937387846
   },
   "news": {
-    "usd": 0.7026352474148791,
-    "oil": 0.4590099490084992,
+    "usd": 0.7028010404706498,
+    "oil": 0.4582336235241225,
     "shock": true,
     "usd_headlines": [
       "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ",
@@ -102,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.534386798264271,
-      "trust": 0.8482330131178905
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.41409465423117015,
-      "trust": 0.739454739698518
+      "score": 0.6050121350014276,
+      "trust": 0.6875137897743495
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.47660517727294205,
+      "trust": 0.7565161544014953
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.18910072834045258,
-      "trust": 0.9779749800500689
+      "score": 0.20788967223345137,
+      "trust": 0.9965521898397727
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10826691513258656,
-      "trust": 1.0826691513258655
+      "bias": "short",
+      "score": 0.18594447412779766,
+      "trust": 1.0168824726169359
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09831847252926057,
-      "trust": 0.9831847252926056
+      "score": 0.10045887671786323,
+      "trust": 1.0045887671786322
     }
   ],
   "record": {
