@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-17 12:54 UTC",
+  "updated": "2026-12-17 13:09 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3683.78,
-  "stance": "Strategy: the BUY plan from 10:57 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3695.66,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.63,
-      "sl": 3650.63,
-      "tp1": 3669.03,
+      "entry_high": 3655.07,
+      "sl": 3650.07,
+      "tp1": 3669.86,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "oil_shock",
+      "score": 0.27,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T12:54:34.134583+00:00"
+      "checked_at": "2026-12-17T13:09:10.883199+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.41,
-      "entry_high": 3689.05,
-      "sl": 3691.41,
-      "tp1": 3676.75,
-      "tp2": 3673.01,
-      "rr": 3.0,
+      "entry_low": 3696.74,
+      "entry_high": 3698.82,
+      "sl": 3701.74,
+      "tp1": 3681.95,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
+      "score": 0.21,
       "style": "range_fade",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-17T12:25:28.620758+00:00",
-      "checked_at": "2026-12-17T12:54:34.134583+00:00"
+      "reason": "Strategy score is only 0.21. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-17T13:09:10.883199+00:00",
+      "checked_at": "2026-12-17T13:09:10.883199+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,37 @@
     "structure": "sideways",
     "htf": "up",
     "session": "overlap",
-    "vwap": 3676.747762533993,
-    "atr": 4.2914285714285985,
+    "vwap": 3677.1079618648737,
+    "atr": 5.300000000000019,
     "day_low": 3652.99,
-    "day_high": 3689.05,
-    "range_pos": 0.8538546866333909
+    "day_high": 3698.82,
+    "range_pos": 0.9310495308749666
   },
   "dxy": {
     "ok": true,
-    "last": 106.25399780273438,
-    "pct": -0.2787441626372553,
+    "last": 106.11199951171875,
+    "pct": -0.4120120697246348,
     "state": "down",
-    "corr": -0.30583803090400197
+    "corr": -0.37807932761173224
   },
   "oil": {
     "ok": true,
-    "last": 79.9000015258789,
-    "pct": 1.3573508435498953,
+    "last": 80.08000183105469,
+    "pct": 1.5856906900483778,
     "state": "up",
-    "corr": -0.1960338876241198
+    "corr": -0.15156591121417995
   },
   "news": {
-    "usd": 0.6405761877948456,
-    "oil": 0.5426054010723064,
-    "shock": true,
+    "usd": 0.613487222355784,
+    "oil": 1.0,
+    "shock": false,
     "usd_headlines": [
       "US Dollar Falls Early Thursday Ahead of Busy Release Schedule - marketscreener.com",
       "US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns | Hindustan Times - Hindustan Times",
       "Ringgit Ends Mostly Higher Against Major Currencies but Slips vs US Dollar on Hawkish Fed Outlook - Vocal"
     ],
     "oil_headlines": [
-      "Fujairah fuel oil inventories rise 50% in December - www.engine.online",
-      "Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz - investingLive",
-      "Brent crude rises 4.8% as supply concerns push prices higher on December 17 - UkrMedia News"
+      "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy"
     ]
   },
   "events": [
@@ -109,41 +107,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.42696327858922545,
-      "trust": 0.7624344260521883
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.26772475873750884,
+      "trust": 0.9777249149336555
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.2838324074358103,
-      "trust": 0.8191411470008954
+      "score": 0.25659048646816196,
+      "trust": 0.8482330131178906
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.16307093461948305,
-      "trust": 0.9776935574155232
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.2136918940046116,
+      "trust": 0.9829938099773512
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.16773557373148143,
+      "trust": 0.7624344260521884
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10837254486829018,
-      "trust": 1.0837254486829018
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09829698696911342,
-      "trust": 0.9829698696911341
+      "score": 0.10836077507458475,
+      "trust": 1.0836077507458475
     }
   ],
   "record": {
     "graded": 426,
     "wins": 100,
-    "losses": 242,
-    "scratches": 84,
-    "avg_r": -0.23970083427907396
+    "losses": 241,
+    "scratches": 85,
+    "avg_r": -0.23735341643869837
   }
 }
