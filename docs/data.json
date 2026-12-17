@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-17 20:02 UTC",
+  "updated": "2026-12-17 20:16 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3715.09,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3708.57,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3656.07,
-      "sl": 3651.07,
-      "tp1": 3668.36,
+      "entry_high": 3655.97,
+      "sl": 3650.97,
+      "tp1": 3668.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
-      "style": "trend_align",
+      "score": 0.35,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T20:02:19.587225+00:00"
+      "checked_at": "2026-12-17T20:16:57.324191+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3716.1,
+      "entry_low": 3716.2,
       "entry_high": 3719.18,
-      "sl": 3721.1,
-      "tp1": 3703.81,
+      "sl": 3721.2,
+      "tp1": 3703.65,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-17T18:18:50.484223+00:00",
-      "checked_at": "2026-12-17T20:02:19.587225+00:00"
+      "checked_at": "2026-12-17T20:16:57.324191+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3680.71848456073,
-    "atr": 3.4842857142856962,
+    "vwap": 3681.025544447016,
+    "atr": 3.6685714285714375,
     "day_low": 3652.99,
     "day_high": 3719.18,
-    "range_pos": 0.9382081885481238
+    "range_pos": 0.8397038827617516
   },
   "dxy": {
     "ok": true,
-    "last": 106.06300354003906,
-    "pct": -0.4579956555464245,
+    "last": 106.03900146484375,
+    "pct": -0.480522027548192,
     "state": "down",
-    "corr": -0.19965452401756056
+    "corr": -0.18905815912758456
   },
   "oil": {
     "ok": true,
-    "last": 80.63999938964844,
-    "pct": 2.296077022137922,
+    "last": 80.55999755859375,
+    "pct": 2.194590495185729,
     "state": "up",
-    "corr": -0.08262841962365353
+    "corr": -0.04700873849909908
   },
   "news": {
-    "usd": 0.6711388754350043,
-    "oil": 0.7531793355991178,
+    "usd": 0.6466589339095694,
+    "oil": 0.7545886995399939,
     "shock": true,
     "usd_headlines": [
       "Australian Dollar gains despite mixed jobs data, softer US Dollar lends support - FXStreet",
@@ -125,16 +125,10 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4048000000000001,
-      "trust": 1.0
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.37728585608715753,
-      "trust": 0.6737247430127813
+      "score": 0.3772858560871575,
+      "trust": 0.6737247430127812
     },
     {
       "style": "Trade the oil shock",
@@ -143,10 +137,16 @@
       "trust": 1.0042276209596088
     },
     {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.32300311526477665,
+      "trust": 1.0
+    },
+    {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.18060955719206212,
-      "trust": 0.9775355155816241
+      "score": 0.1794189734292236,
+      "trust": 0.9775671308431452
     },
     {
       "style": "Fade the session range",
