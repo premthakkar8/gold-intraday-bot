@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17 13:53 UTC",
+  "updated": "2026-12-17 14:07 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3673.77,
+  "price": 3666.99,
   "stance": "Strategy: the BUY plan from 13:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3654.37,
-      "sl": 3649.37,
-      "tp1": 3670.91,
+      "entry_high": 3654.12,
+      "sl": 3649.12,
+      "tp1": 3671.3,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,57 +21,57 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T13:53:01.086373+00:00"
+      "checked_at": "2026-12-17T14:07:32.783512+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3697.44,
+      "entry_low": 3697.69,
       "entry_high": 3698.82,
-      "sl": 3702.44,
-      "tp1": 3680.9,
+      "sl": 3702.69,
+      "tp1": 3680.51,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
+      "score": 0.15,
       "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.41 (Trade with the intraday trend), hawkish dollar news +0.67.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.15. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-17T13:09:10.883199+00:00",
-      "checked_at": "2026-12-17T13:53:01.086373+00:00"
+      "checked_at": "2026-12-17T14:07:32.783512+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
-    "htf": "sideways",
+    "htf": "up",
     "session": "overlap",
-    "vwap": 3677.5559932464457,
-    "atr": 6.573571428571443,
+    "vwap": 3677.4428315339405,
+    "atr": 7.039999999999964,
     "day_low": 3652.99,
     "day_high": 3698.82,
-    "range_pos": 0.4534147938031863
+    "range_pos": 0.30547676194632084
   },
   "dxy": {
     "ok": true,
-    "last": 106.20099639892578,
-    "pct": -0.32848691734045893,
+    "last": 106.23200225830078,
+    "pct": -0.2993873700374764,
     "state": "down",
-    "corr": -0.14527831202825964
+    "corr": -0.12718414754446059
   },
   "oil": {
     "ok": true,
-    "last": 80.33000183105469,
-    "pct": 1.9028288280580536,
+    "last": 80.36000061035156,
+    "pct": 1.94088385609315,
     "state": "up",
-    "corr": 0.04471992621648358
+    "corr": 0.020760569684704158
   },
   "news": {
-    "usd": 0.6717165375748658,
-    "oil": 0.46250483556783584,
+    "usd": 0.6941772514214707,
+    "oil": 0.46186150422011074,
     "shock": true,
     "usd_headlines": [
       "Fed\u2019s Hammack Says \u2018a Few More\u2019 Rate Hikes Needed in 2027 - Bloomberg.com",
@@ -85,13 +85,6 @@
     ]
   },
   "events": [
-    {
-      "title": "Philly Fed Manufacturing Index",
-      "when": "Thu 13:30 UTC",
-      "impact": "Medium",
-      "forecast": "12.3",
-      "previous": "6.3"
-    },
     {
       "title": "Revised UoM Consumer Sentiment",
       "when": "Fri 15:00 UTC",
@@ -111,32 +104,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5225104802285058,
-      "trust": 0.6875137897743496
+      "score": 0.6050121350014276,
+      "trust": 0.6875137897743495
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4816798792639039,
+      "score": 0.4789610332241005,
       "trust": 0.7565161544014952
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.40675298904677437,
-      "trust": 1.0168824726169359
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.3068419744634015,
-      "trust": 0.9965228304909033
+      "score": 0.2806866153194994,
+      "trust": 0.9965276904153884
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.14541419358422183,
+      "trust": 1.0168824726169359
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1004627842188629,
-      "trust": 1.004627842188629
+      "score": 0.10046213740071075,
+      "trust": 1.0046213740071075
     }
   ],
   "record": {
