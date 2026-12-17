@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-17 03:52 UTC",
+  "updated": "2026-12-17 04:06 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3676.43,
+  "price": 3682.48,
   "stance": "Strategy: the BUY plan from 02:53 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.66,
-      "sl": 3650.66,
-      "tp1": 3668.99,
+      "entry_high": 3655.95,
+      "sl": 3650.95,
+      "tp1": 3668.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.54,
+      "score": 0.3,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T03:52:22.235173+00:00"
+      "checked_at": "2026-12-17T04:06:57.514264+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3682.2,
+      "entry_low": 3681.91,
       "entry_high": 3684.87,
-      "sl": 3687.2,
-      "tp1": 3671.05,
-      "tp2": 3668.87,
+      "sl": 3686.91,
+      "tp1": 3671.45,
+      "tp2": 3669.32,
       "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
+      "score": 0.34,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.30 (Trade with the dollar), hawkish dollar news +0.77, price above VWAP.",
+      "reason": "Score 0.34 (Trade with the dollar), hawkish dollar news +0.90, price above VWAP.",
       "created_at": "2026-12-17T02:24:32.600878+00:00",
-      "checked_at": "2026-12-17T03:52:22.235173+00:00"
+      "checked_at": "2026-12-17T04:06:57.514264+00:00"
     }
   ],
   "active": [
@@ -70,40 +70,40 @@
   "blackout": null,
   "chart": {
     "structure": "sideways",
-    "htf": "sideways",
+    "htf": "up",
     "session": "asia",
-    "vwap": 3671.05387739255,
-    "atr": 4.2364285714286,
+    "vwap": 3671.4468687904346,
+    "atr": 3.701428571428583,
     "day_low": 3652.99,
     "day_high": 3684.87,
-    "range_pos": 0.7352572145545788
+    "range_pos": 0.9250313676286115
   },
   "dxy": {
     "ok": true,
-    "last": 106.49500274658203,
-    "pct": -0.0525567611230048,
+    "last": 106.48799896240234,
+    "pct": -0.05912993642421985,
     "state": "flat",
-    "corr": -0.19539475612383542
+    "corr": -0.19671147731308755
   },
   "oil": {
     "ok": true,
-    "last": 79.88999938964844,
-    "pct": 1.3446626081088955,
+    "last": 79.87999725341797,
+    "pct": 1.3319743726678954,
     "state": "up",
-    "corr": 0.4602217030237006
+    "corr": 0.44182882679412955
   },
   "news": {
-    "usd": 0.7726646927654748,
+    "usd": 0.9038806638517104,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Indonesian Rupiah remains near record lows as hawkish Fed outlook supports US Dollar - FXStreet",
       "US dollar scales new highs on hawkish Fed projections, fresh US data - Forex Factory",
-      "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
-      "Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate hikes have weighed on U.S. stocks. - ..."
+      "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy"
     ],
     "oil_headlines": [
+      "Oil Price Today (December 17): Brent crude rises to $87 as fresh strikes raise supply worries. What are ex - The Economic Times",
       "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
-      "US Oil Inventories Fall to 422.5Mln Barrels - EIA - www.nampa.org",
       "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga"
     ]
   },
@@ -132,34 +132,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.5404622389088933,
-      "trust": 0.7731566913196772
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5095408943000551,
-      "trust": 0.7720316580303864
+      "score": 0.509540894300055,
+      "trust": 0.7720316580303863
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2961697066009169,
-      "trust": 0.6920416273290543
+      "score": 0.3408900322458351,
+      "trust": 0.6924738179721229
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.29608103393520707,
+      "trust": 0.7731566913196772
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09434374243658958,
-      "trust": 0.9434374243658957
+      "score": 0.09435168046266917,
+      "trust": 0.9435168046266917
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08261758577440173,
-      "trust": 0.8261758577440173
+      "score": 0.08264198035967339,
+      "trust": 0.8264198035967338
     }
   ],
   "record": {
