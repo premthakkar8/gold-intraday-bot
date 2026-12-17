@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-17 09:59 UTC",
+  "updated": "2026-12-17 10:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3678.65,
-  "stance": "Strategy: the BUY plan from 08:02 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3682.24,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.33). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.94,
-      "sl": 3650.94,
-      "tp1": 3668.56,
+      "entry_high": 3656.15,
+      "sl": 3651.15,
+      "tp1": 3668.25,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.42,
-      "style": "trend_align",
+      "score": 0.33,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T09:59:30.927257+00:00"
+      "checked_at": "2026-12-17T10:14:05.544320+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3683.91,
+      "entry_low": 3683.7,
       "entry_high": 3686.86,
-      "sl": 3688.91,
-      "tp1": 3675.89,
-      "tp2": 3671.29,
+      "sl": 3688.7,
+      "tp1": 3676.0,
+      "tp2": 3671.6,
       "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -37,46 +37,46 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T02:24:32.600878+00:00",
-      "checked_at": "2026-12-17T09:59:30.927257+00:00"
+      "checked_at": "2026-12-17T10:14:05.544320+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "up",
     "session": "london",
-    "vwap": 3675.89441010046,
-    "atr": 3.7221428571428663,
+    "vwap": 3676.0032244043273,
+    "atr": 3.344285714285726,
     "day_low": 3652.99,
     "day_high": 3686.86,
-    "range_pos": 0.757602598169473
+    "range_pos": 0.8635961027457839
   },
   "dxy": {
     "ok": true,
-    "last": 106.2699966430664,
-    "pct": -0.2637289680766366,
+    "last": 106.29100036621094,
+    "pct": -0.24401660249467041,
     "state": "down",
-    "corr": -0.42051984847018675
+    "corr": -0.40103081079065195
   },
   "oil": {
     "ok": true,
-    "last": 79.19000244140625,
-    "pct": 0.45667969299696504,
-    "state": "up",
-    "corr": -0.2007034304265863
+    "last": 79.06999969482422,
+    "pct": 0.3044499025686757,
+    "state": "flat",
+    "corr": -0.2590846661819607
   },
   "news": {
     "usd": 1.0,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings - WSJ",
-      "Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels - Livemint",
-      "Indonesian Rupiah remains near record lows as hawkish Fed outlook supports US Dollar - FXStreet"
+      "Treasury yields rise as stocks recover and oil climbs - CNBC",
+      "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions - WSJ",
+      "U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings - marketscreener.com"
     ],
     "oil_headlines": [
       "Brent crude rises 4.8% as supply concerns push prices higher on December 17 - UkrMedia News",
@@ -109,41 +109,41 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.4192896437569981,
-      "trust": 0.9723785801414613
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3789798866886691,
-      "trust": 0.6767497976583376
+      "score": 0.4236296366203983,
+      "trust": 0.756481493964997
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.28231546132493657,
-      "trust": 0.814763236147003
+      "score": 0.3349527479957285,
+      "trust": 0.9666745973902697
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.16815390067689087,
-      "trust": 0.9682576882795644
+      "score": 0.12667305752875255,
+      "trust": 0.7768883521559196
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09863660109402411,
-      "trust": 0.9863660109402411
+      "score": 0.09919296311359362,
+      "trust": 0.9919296311359361
     }
   ],
   "record": {
-    "graded": 426,
+    "graded": 427,
     "wins": 100,
     "losses": 242,
-    "scratches": 84,
-    "avg_r": -0.23970083427907396
+    "scratches": 85,
+    "avg_r": -0.23913947401144145
   }
 }
