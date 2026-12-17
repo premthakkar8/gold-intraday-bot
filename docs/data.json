@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-17 03:37 UTC",
+  "updated": "2026-12-17 03:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3675.77,
+  "price": 3676.43,
   "stance": "Strategy: the BUY plan from 02:53 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3655.4,
-      "sl": 3650.4,
-      "tp1": 3669.37,
+      "entry_high": 3655.66,
+      "sl": 3650.66,
+      "tp1": 3668.99,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.59,
+      "score": 0.54,
       "style": "oil_shock",
       "favored": false,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T03:37:44.384847+00:00"
+      "checked_at": "2026-12-17T03:52:22.235173+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3682.46,
+      "entry_low": 3682.2,
       "entry_high": 3684.87,
-      "sl": 3687.46,
-      "tp1": 3670.86,
-      "tp2": 3668.49,
+      "sl": 3687.2,
+      "tp1": 3671.05,
+      "tp2": 3668.87,
       "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
+      "score": 0.3,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.41 (Trade with the dollar), hawkish dollar news +0.78, price above VWAP.",
+      "reason": "Score 0.30 (Trade with the dollar), hawkish dollar news +0.77, price above VWAP.",
       "created_at": "2026-12-17T02:24:32.600878+00:00",
-      "checked_at": "2026-12-17T03:37:44.384847+00:00"
+      "checked_at": "2026-12-17T03:52:22.235173+00:00"
     }
   ],
   "active": [
@@ -69,31 +69,31 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3670.85578661854,
-    "atr": 4.704285714285691,
+    "vwap": 3671.05387739255,
+    "atr": 4.2364285714286,
     "day_low": 3652.99,
     "day_high": 3684.87,
-    "range_pos": 0.7145545796737804
+    "range_pos": 0.7352572145545788
   },
   "dxy": {
     "ok": true,
-    "last": 106.49800109863281,
-    "pct": -0.04974275470320359,
+    "last": 106.49500274658203,
+    "pct": -0.0525567611230048,
     "state": "flat",
-    "corr": -0.16063219662953268
+    "corr": -0.19539475612383542
   },
   "oil": {
     "ok": true,
-    "last": 79.87999725341797,
-    "pct": 1.3319743726678954,
+    "last": 79.88999938964844,
+    "pct": 1.3446626081088955,
     "state": "up",
-    "corr": 0.4752528731477797
+    "corr": 0.4602217030237006
   },
   "news": {
-    "usd": 0.7765962514895952,
+    "usd": 0.7726646927654748,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -134,32 +134,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.59369387286734,
-      "trust": 0.8465764868423249
+      "score": 0.5404622389088933,
+      "trust": 0.7731566913196772
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.49827295890435913,
-      "trust": 0.7549590286429684
+      "score": 0.5095408943000551,
+      "trust": 0.7720316580303864
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4088124572655579,
-      "trust": 0.9716126466859184
+      "score": 0.2961697066009169,
+      "trust": 0.6920416273290543
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.1341767395761779,
-      "trust": 0.8601073049754993
+      "bias": "flat",
+      "score": 0.09434374243658958,
+      "trust": 0.9434374243658957
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09126587753655002,
-      "trust": 0.9126587753655001
+      "score": 0.08261758577440173,
+      "trust": 0.8261758577440173
     }
   ],
   "record": {
