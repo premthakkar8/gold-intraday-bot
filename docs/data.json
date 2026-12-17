@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-17 00:12 UTC",
+  "updated": "2026-12-17 00:27 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3663.15,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
+  "price": 3660.9,
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 57%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3614.9,
-      "entry_high": 3617.67,
-      "sl": 3612.67,
-      "tp1": 3630.75,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.28,
-      "style": "oil_shock",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-16T16:36:22.855714+00:00",
-      "checked_at": "2026-12-17T00:12:18.698512+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3674.66,
-      "entry_high": 3677.43,
-      "sl": 3679.66,
-      "tp1": 3661.58,
+      "entry_high": 3617.74,
+      "sl": 3612.74,
+      "tp1": 3630.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.43,
+      "style": "oil_shock",
+      "favored": false,
+      "ready": false,
+      "status": "invalid",
+      "reason": "Dollar is up +0.73% with hawkish news (+0.82) and gold is moving against it (corr -0.39). Buying fights the dollar.",
+      "created_at": "2026-12-16T16:36:22.855714+00:00",
+      "checked_at": "2026-12-17T00:27:03.912012+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3674.59,
+      "entry_high": 3677.43,
+      "sl": 3679.59,
+      "tp1": 3661.69,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.57,
       "style": "dollar_lead",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.43 (Trade with the dollar), hawkish dollar news +0.78, price above VWAP.",
+      "reason": "Score 0.57 (Trade with the dollar), dollar firmer +0.73%, hawkish dollar news +0.82, price above VWAP.",
       "created_at": "2026-12-17T00:12:18.698512+00:00",
-      "checked_at": "2026-12-17T00:12:18.698512+00:00"
+      "checked_at": "2026-12-17T00:27:03.912012+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3640.795503739721,
-    "atr": 4.055714285714267,
+    "vwap": 3642.3945401120022,
+    "atr": 3.924285714285783,
     "day_low": 3614.9,
     "day_high": 3677.43,
-    "range_pos": 0.7716296177834671
+    "range_pos": 0.7356468894930464
   },
   "dxy": {
     "ok": true,
-    "last": 105.9739990234375,
-    "pct": 0.009439183613577248,
-    "state": "flat",
-    "corr": -0.2918753167848477
+    "last": 106.58599853515625,
+    "pct": 0.728626448009515,
+    "state": "up",
+    "corr": -0.38868866508684746
   },
   "oil": {
     "ok": true,
-    "last": 78.83000183105469,
-    "pct": 0.06347176000585715,
+    "last": 78.76000213623047,
+    "pct": -0.08879829151119303,
     "state": "flat",
-    "corr": 0.14458593949331447
+    "corr": 0.08962003315738258
   },
   "news": {
-    "usd": 0.7833536763813881,
+    "usd": 0.8198911908284039,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "US dollar scales new highs on hawkish Fed projections, fresh US data - Forex Factory",
       "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
-      "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed - WSJ"
+      "Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate hikes have weighed on U.S. stocks. - ..."
     ],
     "oil_headlines": [
       "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
-      "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga",
-      "Why Is Oil Up Today? WTI Crude Jumps 3.15% to $78.48 After a Surprise Drop in U.S. Stockpiles - Around Prague"
+      "US Oil Inventories Fall to 422.5Mln Barrels - EIA - www.nampa.org",
+      "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga"
     ]
   },
   "events": [
@@ -95,41 +95,41 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5210405992616166,
-      "trust": 0.7894554534266919
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4250195301196522,
-      "trust": 0.9269738320633978
+      "score": 0.565296279078608,
+      "trust": 0.954063273927727
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.283406507908335,
-      "trust": 0.7906922424210444
+      "score": 0.43230942511215276,
+      "trust": 0.6718690261150405
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.42933468487519566,
+      "trust": 0.7666690801342779
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08938321432206804,
-      "trust": 0.8938321432206804
+      "score": 0.08987033738287978,
+      "trust": 0.8987033738287977
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.06971086092221077,
-      "trust": 0.8124808965292629
+      "bias": "flat",
+      "score": 0.08332656424043672,
+      "trust": 0.8332656424043672
     }
   ],
   "record": {
-    "graded": 428,
-    "wins": 100,
+    "graded": 427,
+    "wins": 99,
     "losses": 245,
     "scratches": 83,
-    "avg_r": -0.2455900827170222
+    "avg_r": -0.2485071555102705
   }
 }
