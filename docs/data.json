@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-17 13:38 UTC",
+  "updated": "2026-12-17 13:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3682.6,
+  "price": 3673.77,
   "stance": "Strategy: the BUY plan from 13:23 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3654.42,
-      "sl": 3649.42,
-      "tp1": 3670.85,
+      "entry_high": 3654.37,
+      "sl": 3649.37,
+      "tp1": 3670.91,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.54,
+      "score": 0.48,
       "style": "oil_shock",
       "favored": false,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T13:38:27.537411+00:00"
+      "checked_at": "2026-12-17T13:53:01.086373+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3697.39,
+      "entry_low": 3697.44,
       "entry_high": 3698.82,
-      "sl": 3702.39,
-      "tp1": 3680.96,
+      "sl": 3702.44,
+      "tp1": 3680.9,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.41,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.41 (Trade with the intraday trend), hawkish dollar news +0.67.",
       "created_at": "2026-12-17T13:09:10.883199+00:00",
-      "checked_at": "2026-12-17T13:38:27.537411+00:00"
+      "checked_at": "2026-12-17T13:53:01.086373+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3677.550366282725,
-    "atr": 6.49857142857143,
+    "vwap": 3677.5559932464457,
+    "atr": 6.573571428571443,
     "day_low": 3652.99,
     "day_high": 3698.82,
-    "range_pos": 0.6460833515164713
+    "range_pos": 0.4534147938031863
   },
   "dxy": {
     "ok": true,
-    "last": 106.13700103759766,
-    "pct": -0.3885476955829336,
+    "last": 106.20099639892578,
+    "pct": -0.32848691734045893,
     "state": "down",
-    "corr": -0.2503751940672663
+    "corr": -0.14527831202825964
   },
   "oil": {
     "ok": true,
-    "last": 80.51000213623047,
-    "pct": 2.131168674556536,
+    "last": 80.33000183105469,
+    "pct": 1.9028288280580536,
     "state": "up",
-    "corr": 0.004938314433044832
+    "corr": 0.04471992621648358
   },
   "news": {
-    "usd": 0.6716429150867256,
-    "oil": 0.5395217707636477,
+    "usd": 0.6717165375748658,
+    "oil": 0.46250483556783584,
     "shock": true,
     "usd_headlines": [
       "Fed\u2019s Hammack Says \u2018a Few More\u2019 Rate Hikes Needed in 2027 - Bloomberg.com",
@@ -109,34 +109,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.5350151244639608,
-      "trust": 0.8482330131178906
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.41409465423117015,
-      "trust": 0.739454739698518
+      "score": 0.5225104802285058,
+      "trust": 0.6875137897743496
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.4816798792639039,
+      "trust": 0.7565161544014952
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.40675298904677437,
+      "trust": 1.0168824726169359
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.3388804475932735,
-      "trust": 0.9777876103032688
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10833724286889426,
-      "trust": 1.0833724286889426
+      "score": 0.3068419744634015,
+      "trust": 0.9965228304909033
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09830416755350363,
-      "trust": 0.9830416755350362
+      "score": 0.1004627842188629,
+      "trust": 1.004627842188629
     }
   ],
   "record": {
