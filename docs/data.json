@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17 22:30 UTC",
+  "updated": "2026-12-17 23:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3694.53,
+  "price": 3691.23,
   "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3652.99,
-      "entry_high": 3656.69,
-      "sl": 3651.69,
-      "tp1": 3667.44,
+      "entry_high": 3656.66,
+      "sl": 3651.66,
+      "tp1": 3667.49,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T01:10:49.670563+00:00",
-      "checked_at": "2026-12-17T22:30:27.048974+00:00"
+      "checked_at": "2026-12-17T23:14:25.981598+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3715.48,
+      "entry_low": 3715.51,
       "entry_high": 3719.18,
-      "sl": 3720.48,
-      "tp1": 3704.73,
+      "sl": 3720.51,
+      "tp1": 3704.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-17T18:18:50.484223+00:00",
-      "checked_at": "2026-12-17T22:30:27.048974+00:00"
+      "checked_at": "2026-12-17T23:14:25.981598+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3682.2695374891164,
-    "atr": 2.3607142857142986,
+    "vwap": 3682.358950342256,
+    "atr": 2.420714285714309,
     "day_low": 3652.99,
     "day_high": 3719.18,
-    "range_pos": 0.6275872488291341
+    "range_pos": 0.5777307750415501
   },
   "dxy": {
     "ok": true,
-    "last": 106.09500122070312,
-    "pct": -0.42796526642518723,
+    "last": 106.03700256347656,
+    "pct": -0.4823980318280595,
     "state": "down",
-    "corr": -0.18785466096319214
+    "corr": -0.2806522636415831
   },
   "oil": {
     "ok": true,
-    "last": 80.63999938964844,
-    "pct": 2.296077022137922,
+    "last": 80.56999969482422,
+    "pct": 2.2072787306267294,
     "state": "up",
-    "corr": -0.1663327242064326
+    "corr": -0.1897379920481578
   },
   "news": {
-    "usd": 0.43679786228806394,
-    "oil": 0.7295773200018736,
+    "usd": 0.534827002114372,
+    "oil": 0.740416145841768,
     "shock": true,
     "usd_headlines": [
+      "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ",
       "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
-      "Australian Dollar gains despite mixed jobs data, softer US Dollar lends support - FXStreet",
-      "Gold struggles below $3,700 as hawkish Fed outlook caps upside - FXStreet"
+      "Australian Dollar gains despite mixed jobs data, softer US Dollar lends support - FXStreet"
     ],
     "oil_headlines": [
       "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results - Benzinga",
@@ -102,16 +102,16 @@
   ],
   "scorecard": [
     {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.593087067467015,
+      "trust": 0.7803777203513355
+    },
+    {
       "style": "Trade the oil shock",
       "bias": "long",
       "score": 0.5689342964063306,
       "trust": 0.9030703117560803
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5507970338457542,
-      "trust": 0.7247329392707291
     },
     {
       "style": "Trade with the intraday trend",
@@ -122,7 +122,7 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.3334494788022704,
+      "score": 0.35293697536473245,
       "trust": 1.0
     },
     {
@@ -133,10 +133,10 @@
     }
   ],
   "record": {
-    "graded": 427,
-    "wins": 101,
+    "graded": 428,
+    "wins": 102,
     "losses": 240,
     "scratches": 86,
-    "avg_r": -0.2321137128873197
+    "avg_r": -0.22923494253010632
   }
 }
