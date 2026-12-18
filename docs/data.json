@@ -1,87 +1,85 @@
 {
-  "updated": "2026-12-18 08:04 UTC",
+  "updated": "2026-12-18 08:19 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3673.94,
+  "price": 3671.66,
   "stance": "Strategy: the BUY plan from 07:20 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3667.05,
-      "entry_high": 3670.14,
-      "sl": 3665.14,
-      "tp1": 3682.42,
+      "entry_high": 3670.2,
+      "sl": 3665.2,
+      "tp1": 3682.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.55,
-      "style": "oil_shock",
+      "score": 0.77,
+      "style": "trend_align",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T04:38:39.459238+00:00",
-      "checked_at": "2026-12-18T08:04:26.635217+00:00"
+      "checked_at": "2026-12-18T08:19:07.363021+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.39,
+      "entry_low": 3709.33,
       "entry_high": 3712.48,
-      "sl": 3714.39,
-      "tp1": 3697.11,
+      "sl": 3714.33,
+      "tp1": 3697.21,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T08:04:26.635217+00:00"
+      "checked_at": "2026-12-18T08:19:07.363021+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3683.009790964953,
-    "atr": 3.4735714285713066,
+    "vwap": 3682.688723532289,
+    "atr": 3.3628571428570404,
     "day_low": 3667.05,
     "day_high": 3712.48,
-    "range_pos": 0.15166189742460703
+    "range_pos": 0.10147479639004378
   },
   "dxy": {
     "ok": true,
-    "last": 106.06300354003906,
-    "pct": 0.014151157527994939,
+    "last": 106.0780029296875,
+    "pct": 0.028295120771532335,
     "state": "flat",
-    "corr": -0.34524484158996627
+    "corr": -0.02379565523717843
   },
   "oil": {
     "ok": true,
-    "last": 80.5999984741211,
-    "pct": 0.19890107888968223,
+    "last": 80.41999816894531,
+    "pct": -0.02486856272227108,
     "state": "flat",
-    "corr": -0.28332795064910404
+    "corr": -0.12467485254294704
   },
   "news": {
-    "usd": 0.16831093199532265,
+    "usd": 0.1843382017499224,
     "oil": 1.0,
-    "shock": true,
+    "shock": false,
     "usd_headlines": [
+      "Japanese Yen: Rate hike offers limited lift against US Dollar - Commerzbank - FXStreet",
       "NZD/USD Pricer Forecast: Recovery extends to near 0.5365 as US Dollar falls back - FXStreet",
-      "US Dollar Slides as Risk Appetite Returns. Forecast as of 18.12.2026 - LiteFinance",
-      "Ringgit Slides to 4.11 Against US Dollar as Hawkish Fed Outlook Overshadows Strong GDP Data - Vocal"
+      "US Dollar Slides as Risk Appetite Returns. Forecast as of 18.12.2026 - LiteFinance"
     ],
     "oil_headlines": [
-      "South Africa\u2019s Rand Slips As Oil Rises And Liquidity Thins - Finimize",
-      "Crude Oil Rises As Middle East Tanker Attacks Renew Fears Of Supply Disruption By Kedia Advisory - Investing.com India",
-      "Oil Prices Today: Brent Near $89 As Iranian Attacks On Tankers Raise Strait Of Hormuz Supply Fears - NDTV Profit"
+      "South Africa\u2019s Rand Slips As Oil Rises And Liquidity Thins - Finimize"
     ]
   },
   "events": [
@@ -102,28 +100,28 @@
   ],
   "scorecard": [
     {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.7731615988026541,
+      "trust": 0.9912328189777616
+    },
+    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5493291625857752,
-      "trust": 0.8719510517234528
+      "score": 0.47967253085621814,
+      "trust": 0.8721318742840329
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5329311380037158,
-      "trust": 0.9516627464352068
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.18442649702807737,
-      "trust": 0.8213059112156672
+      "score": 0.21416847162004357,
+      "trust": 0.9734930528183798
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.12,
-      "trust": 1.0
+      "score": 0.11749014130547362,
+      "trust": 0.9790845108789469
     },
     {
       "style": "Fade the session range",
