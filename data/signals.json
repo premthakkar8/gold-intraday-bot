@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-18T01:42:38.704102+00:00",
-  "atr": 5.069285714285733,
-  "price": 3705.23,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-18T01:57:29.056551+00:00",
+  "atr": 5.480714285714255,
+  "price": 3701.03,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3685.32,
-      "entry_high": 3687.53,
-      "sl": 3682.53,
-      "tp1": 3696.44,
-      "tp2": 3702.0,
-      "rr": 2.6,
+      "entry_high": 3687.31,
+      "sl": 3682.31,
+      "tp1": 3698.02,
+      "tp2": 3702.34,
+      "rr": 2.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
-      "style": "trend_align",
+      "score": 0.47,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.40 (Trade with the intraday trend), dollar softer -0.10%, oil supply news +0.83.",
+      "reason": "Score 0.47 (Trade the oil shock), dollar softer -0.09%, oil supply news +0.83.",
       "created_at": "2026-12-18T00:43:13.260511+00:00",
-      "checked_at": "2026-12-18T01:55:47.288396+00:00"
+      "checked_at": "2026-12-18T02:10:36.622521+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3705.33,
-      "entry_high": 3707.54,
-      "sl": 3710.33,
-      "tp1": 3696.44,
-      "tp2": 3690.86,
-      "rr": 2.6,
+      "entry_low": 3710.49,
+      "entry_high": 3712.48,
+      "sl": 3715.49,
+      "tp1": 3698.02,
+      "tp2": 3695.46,
+      "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Price 3712.18 broke above the SL 3710.33 before the entry triggered.",
-      "created_at": "2026-12-18T01:27:46.050199+00:00",
-      "checked_at": "2026-12-18T01:55:47.288396+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-18T01:57:29.056551+00:00",
+      "checked_at": "2026-12-18T02:10:36.622521+00:00"
     }
   ],
   "research": [
-    "Gold 3705.83 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3696.44, ATR 5.07, day range 3685.32-3707.54.",
-    "DXY 105.94 (-0.10% today, down), gold-dollar corr -0.33.",
-    "WTI 80.49 (+0.06% today, flat), gold-oil corr -0.01.",
-    "Headlines: dollar +0.15, oil +0.83, fresh shock.",
+    "Gold 3702.93 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3698.02, ATR 5.48, day range 3685.32-3712.48.",
+    "DXY 105.96 (-0.09% today, down), gold-dollar corr -0.25.",
+    "WTI 80.70 (+0.32% today, flat), gold-oil corr +0.02.",
+    "Headlines: dollar +0.28, oil +0.83, fresh shock.",
     "Dollar: Yen Weakens Ahead of BOJ Rate Hike as Dollar Index Eyes Winning Streak - Global Banking & Finance Review",
     "Oil: $80.00 surpassed as WTI climbs, Iran intensifies shipping attacks and crude oil inventories fall - www.tmgm.com",
     "No high-impact US release in the next 24 hours."
@@ -208,5 +208,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-18T01:55:47.288396+00:00"
+  "last_check": "2026-12-18T02:10:36.622521+00:00"
 }
