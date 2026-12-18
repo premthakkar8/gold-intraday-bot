@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-18 08:19 UTC",
+  "updated": "2026-12-18 08:34 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3671.66,
+  "price": 3667.59,
   "stance": "Strategy: the BUY plan from 07:20 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3667.05,
-      "entry_high": 3670.2,
-      "sl": 3665.2,
-      "tp1": 3682.32,
+      "entry_high": 3670.1,
+      "sl": 3665.1,
+      "tp1": 3682.3,
       "tp2": null,
-      "rr": 4.0,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.77,
-      "style": "trend_align",
+      "score": 0.65,
+      "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T04:38:39.459238+00:00",
-      "checked_at": "2026-12-18T08:19:07.363021+00:00"
+      "checked_at": "2026-12-18T08:34:46.397320+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.33,
+      "entry_low": 3709.43,
       "entry_high": 3712.48,
-      "sl": 3714.33,
-      "tp1": 3697.21,
+      "sl": 3714.43,
+      "tp1": 3697.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.11,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T08:19:07.363021+00:00"
+      "checked_at": "2026-12-18T08:34:46.397320+00:00"
     }
   ],
   "active": [],
@@ -49,37 +49,39 @@
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3682.688723532289,
-    "atr": 3.3628571428570404,
+    "vwap": 3682.297430260544,
+    "atr": 3.548571428571352,
     "day_low": 3667.05,
     "day_high": 3712.48,
-    "range_pos": 0.10147479639004378
+    "range_pos": 0.011886418666078926
   },
   "dxy": {
     "ok": true,
-    "last": 106.0780029296875,
-    "pct": 0.028295120771532335,
+    "last": 106.0790023803711,
+    "pct": 0.02923757203547099,
     "state": "flat",
-    "corr": -0.02379565523717843
+    "corr": -0.11598187744957843
   },
   "oil": {
     "ok": true,
-    "last": 80.41999816894531,
-    "pct": -0.02486856272227108,
+    "last": 80.25,
+    "pct": -0.23620392297308881,
     "state": "flat",
-    "corr": -0.12467485254294704
+    "corr": -0.33015758638514764
   },
   "news": {
-    "usd": 0.1843382017499224,
+    "usd": 0.36354292669977384,
     "oil": 1.0,
-    "shock": false,
+    "shock": true,
     "usd_headlines": [
       "Japanese Yen: Rate hike offers limited lift against US Dollar - Commerzbank - FXStreet",
       "NZD/USD Pricer Forecast: Recovery extends to near 0.5365 as US Dollar falls back - FXStreet",
       "US Dollar Slides as Risk Appetite Returns. Forecast as of 18.12.2026 - LiteFinance"
     ],
     "oil_headlines": [
-      "South Africa\u2019s Rand Slips As Oil Rises And Liquidity Thins - Finimize"
+      "Oil prices mixed as Brent and WTI slip as Murban crude jumps 4.2%: Outlook for 2027 - Gulf News",
+      "South Africa\u2019s Rand Slips As Oil Rises And Liquidity Thins - Finimize",
+      "Crude Oil Rises As Middle East Tanker Attacks Renew Fears Of Supply Disruption By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -100,34 +102,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.7731615988026541,
-      "trust": 0.9912328189777616
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.47967253085621814,
-      "trust": 0.8721318742840329
+      "score": 0.6504769431408322,
+      "trust": 1.0325030843505272
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.21416847162004357,
-      "trust": 0.9734930528183798
+      "score": 0.5267841551301403,
+      "trust": 0.9406859913038219
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.2658051652220223,
+      "trust": 0.9723641816247653
     },
     {
       "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.11749014130547362,
-      "trust": 0.9790845108789469
+      "bias": "short",
+      "score": 0.1110393415557846,
+      "trust": 0.9721546670074099
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.1004873140613488,
+      "trust": 1.0048731406134879
     }
   ],
   "record": {
