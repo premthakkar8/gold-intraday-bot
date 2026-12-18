@@ -1,76 +1,76 @@
 {
-  "updated": "2026-12-18 18:10 UTC",
+  "updated": "2026-12-18 18:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3660.54,
+  "price": 3658.98,
   "stance": "Strategy: the BUY plan from 17:55 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3627.9,
-      "entry_high": 3630.98,
-      "sl": 3625.98,
-      "tp1": 3643.28,
+      "entry_high": 3630.91,
+      "sl": 3625.91,
+      "tp1": 3643.39,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.56,
+      "score": 0.52,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T14:42:59.623503+00:00",
-      "checked_at": "2026-12-18T18:10:11.723839+00:00"
+      "checked_at": "2026-12-18T18:24:52.308391+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.4,
+      "entry_low": 3709.47,
       "entry_high": 3712.48,
-      "sl": 3714.4,
-      "tp1": 3697.1,
+      "sl": 3714.47,
+      "tp1": 3696.99,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
+      "score": 0.47,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T18:10:11.723839+00:00"
+      "checked_at": "2026-12-18T18:24:52.308391+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3662.7399988771986,
-    "atr": 3.4957142857142895,
+    "vwap": 3662.690000394889,
+    "atr": 3.624285714285731,
     "day_low": 3627.9,
     "day_high": 3712.48,
-    "range_pos": 0.38590683376684676
+    "range_pos": 0.3674627571529907
   },
   "dxy": {
     "ok": true,
-    "last": 106.26799774169922,
-    "pct": 0.20745438661782514,
+    "last": 106.2760009765625,
+    "pct": 0.21500119101379192,
     "state": "up",
-    "corr": -0.49143946221646245
+    "corr": -0.5247567277236258
   },
   "oil": {
     "ok": true,
-    "last": 81.08000183105469,
-    "pct": 0.7956232847141235,
+    "last": 81.06999969482422,
+    "pct": 0.7831890033529879,
     "state": "up",
-    "corr": 0.14722656786831426
+    "corr": 0.19869337020608263
   },
   "news": {
-    "usd": 0.7103193077113427,
+    "usd": 0.7139760450423195,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -87,34 +87,34 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.5617900675273017,
-      "trust": 0.8615302327537047
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.44552648560291963,
-      "trust": 0.7955830100052136
+      "score": 0.6537732993584143,
+      "trust": 0.7429242038163799
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.5230243930901175,
+      "trust": 0.7926966018784094
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3829238331046725,
-      "trust": 0.8224378790708073
+      "score": 0.47264924449620516,
+      "trust": 0.9802591882026328
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10707058306765034,
-      "trust": 1.0707058306765034
+      "bias": "long",
+      "score": 0.2757599114543418,
+      "trust": 1.0650803898686219
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09889025311149735,
-      "trust": 0.9889025311149734
+      "score": 0.09999519701535373,
+      "trust": 0.9999519701535372
     }
   ],
   "record": {
