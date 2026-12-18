@@ -1,80 +1,58 @@
 {
-  "updated_at": "2026-12-18T05:22:37.753446+00:00",
-  "atr": 2.769285714285648,
-  "price": 3675.04,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-18T05:37:33.874279+00:00",
+  "atr": 2.8521428571427805,
+  "price": 3674.41,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.08,
-      "entry_high": 3673.56,
-      "sl": 3668.56,
-      "tp1": 3684.86,
+      "entry_high": 3673.51,
+      "sl": 3668.51,
+      "tp1": 3684.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.48,
+      "score": 0.43,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "status": "valid",
+      "reason": "Score 0.43 (Trade the oil shock), dollar softer -0.10%, oil supply news +0.77, price below VWAP.",
       "created_at": "2026-12-18T04:38:39.459238+00:00",
-      "checked_at": "2026-12-18T05:35:45.445573+00:00"
+      "checked_at": "2026-12-18T05:50:43.229451+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.0,
+      "entry_low": 3709.05,
       "entry_high": 3712.48,
-      "sl": 3714.0,
-      "tp1": 3697.7,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.21,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T05:35:45.445573+00:00"
-    }
-  ],
-  "research": [
-    "Gold 3680.04 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3688.07, ATR 2.77, day range 3670.08-3712.48.",
-    "DXY 105.96 (-0.09% today, down), gold-dollar corr -0.10.",
-    "WTI 80.50 (+0.07% today, flat), gold-oil corr +0.24.",
-    "Headlines: dollar +0.32, oil +0.78, fresh shock.",
-    "Dollar: Will the Federal Reserve intervene to support the market again? Goldman Sachs states that such action would not occur before spring 2027 at the earliest, and...",
-    "Oil: Crude Oil Rises As Middle East Tanker Attacks Renew Fears Of Supply Disruption By Kedia Advisory - Investing.com India",
-    "No high-impact US release in the next 24 hours."
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3706.59,
-      "entry_high": 3708.81,
-      "sl": 3711.59,
-      "tp1": 3692.14,
+      "sl": 3714.05,
+      "tp1": 3697.63,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
+      "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-17T17:49:32.929279+00:00",
-      "checked_at": "2026-12-17T17:50:37.978621+00:00",
-      "entry": 3706.59,
-      "entered_at": "2026-12-17T17:50:37.978621+00:00",
-      "closed": "sl"
-    },
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-18T01:57:29.056551+00:00",
+      "checked_at": "2026-12-18T05:50:43.229451+00:00"
+    }
+  ],
+  "research": [
+    "Gold 3674.59 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3687.47, ATR 2.85, day range 3670.08-3712.48.",
+    "DXY 105.95 (-0.10% today, down), gold-dollar corr -0.09.",
+    "WTI 80.45 (+0.01% today, flat), gold-oil corr +0.25.",
+    "Headlines: dollar +0.29, oil +0.77, fresh shock.",
+    "Dollar: Indonesian Rupiah gains as US Dollar declines despite hawkish Fed outlook - FXStreet",
+    "Oil: Crude Oil Rises As Middle East Tanker Attacks Renew Fears Of Supply Disruption By Kedia Advisory - Investing.com India",
+    "No high-impact US release in the next 24 hours."
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3709.81,
@@ -274,5 +252,5 @@
       "closed": null
     }
   ],
-  "last_check": "2026-12-18T05:35:45.445573+00:00"
+  "last_check": "2026-12-18T05:50:43.229451+00:00"
 }
