@@ -1,120 +1,112 @@
 {
-  "updated": "2026-12-18 19:54 UTC",
+  "updated": "2026-12-18 20:55 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3654.51,
-  "stance": "Strategy: the BUY plan from 17:55 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3650.21,
+  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 51%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3627.9,
-      "entry_high": 3631.45,
-      "sl": 3626.45,
-      "tp1": 3642.58,
+      "entry_high": 3631.6,
+      "sl": 3626.6,
+      "tp1": 3642.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.62,
+      "score": 0.31,
       "style": "oil_shock",
-      "favored": true,
-      "ready": true,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-18T14:42:59.623503+00:00",
-      "checked_at": "2026-12-18T19:54:23.053250+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3708.93,
-      "entry_high": 3712.48,
-      "sl": 3713.93,
-      "tp1": 3697.8,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.32,
-      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-18T14:42:59.623503+00:00",
+      "checked_at": "2026-12-18T20:55:38.103787+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3708.78,
+      "entry_high": 3712.48,
+      "sl": 3713.78,
+      "tp1": 3698.04,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.51,
+      "style": "trend_align",
+      "favored": true,
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T19:54:23.053250+00:00"
+      "checked_at": "2026-12-18T20:55:38.103787+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
-    "htf": "down",
+    "htf": "sideways",
     "session": "newyork",
-    "vwap": 3662.1886584317235,
-    "atr": 2.641428571428573,
+    "vwap": 3661.8322922882962,
+    "atr": 2.3549999999999858,
     "day_low": 3627.9,
     "day_high": 3712.48,
-    "range_pos": 0.3146133837786729
+    "range_pos": 0.2637739418302195
   },
   "dxy": {
     "ok": true,
-    "last": 106.28600311279297,
-    "pct": 0.22443289793763607,
+    "last": 106.35900115966797,
+    "pct": 0.29326781162744575,
     "state": "up",
-    "corr": -0.4376197018412847
+    "corr": -0.41224891944177805
   },
   "oil": {
     "ok": true,
-    "last": 80.75,
-    "pct": 0.3853773609959262,
-    "state": "flat",
-    "corr": 0.1459819585962876
+    "last": 80.95999908447266,
+    "pct": 0.6464403621135888,
+    "state": "up",
+    "corr": 0.22022359475227565
   },
   "news": {
-    "usd": 0.5393322830731087,
-    "oil": 1.0,
-    "shock": true,
-    "usd_headlines": [
-      "US Dollar Weakens Against Canada's Loonie as Bond Yields And Oil Prices Edge up - marketscreener.com",
-      "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - Forex Factory",
-      "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire"
-    ],
-    "oil_headlines": [
-      "Crude Oil Forecast: Is a New Rally Ahead as Strait of Hormuz Risks Escalate? - Investing.com",
-      "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
-      "Oil prices mixed as Brent and WTI slip as Murban crude jumps 4.2%: Outlook for 2027 - Gulf News"
-    ]
+    "usd": 0.0,
+    "oil": 0.0,
+    "shock": false,
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.6211495867668496,
-      "trust": 0.9528335102545697
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.42602559177021626,
-      "trust": 0.7607599853039575
-    },
-    {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.32480918562275835,
-      "trust": 0.9402781201212854
+      "score": 0.5054075105730963,
+      "trust": 0.9988290722788462
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.31395230579591016,
+      "trust": 1.0242221865676133
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2011637127574007,
-      "trust": 0.8271335337813738
+      "score": 0.3087401552148076,
+      "trust": 1.0
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.15018599848925093,
+      "trust": 0.6826636294965952
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10045645145854204,
-      "trust": 1.0045645145854203
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
