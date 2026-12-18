@@ -1,103 +1,88 @@
 {
-  "updated": "2026-12-18 14:28 UTC",
+  "updated": "2026-12-18 14:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3636.82,
-  "stance": "Strategy: the BUY plan from 14:13 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3633.56,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.50). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3634.48,
-      "entry_high": 3636.06,
-      "sl": 3631.06,
-      "tp1": 3652.12,
+      "entry_low": 3629.23,
+      "entry_high": 3631.0,
+      "sl": 3626.0,
+      "tp1": 3646.57,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
-      "style": "range_fade",
+      "score": 0.5,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.30 (Fade the session range), price below VWAP.",
-      "created_at": "2026-12-18T13:43:53.506296+00:00",
-      "checked_at": "2026-12-18T14:28:14.059106+00:00"
+      "reason": "Score 0.50 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "created_at": "2026-12-18T14:42:59.623503+00:00",
+      "checked_at": "2026-12-18T14:42:59.623503+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3710.9,
+      "entry_low": 3710.71,
       "entry_high": 3712.48,
-      "sl": 3715.9,
-      "tp1": 3694.84,
+      "sl": 3715.71,
+      "tp1": 3695.14,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T14:28:14.059106+00:00"
+      "checked_at": "2026-12-18T14:42:59.623503+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3634.48,
-      "entry_high": 3636.12,
-      "sl": 3631.12,
-      "tp1": 3652.02,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.53,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.53 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-18T13:43:53.506296+00:00",
-      "checked_at": "2026-12-18T14:14:20.645962+00:00",
-      "entry": 3636.12,
-      "entered_at": "2026-12-18T14:14:20.645962+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3669.334655226159,
-    "atr": 6.225000000000072,
-    "day_low": 3634.48,
+    "vwap": 3668.481283835192,
+    "atr": 5.869285714285785,
+    "day_low": 3629.23,
     "day_high": 3712.48,
-    "range_pos": 0.030000000000001865
+    "range_pos": 0.05201201201201114
   },
   "dxy": {
     "ok": true,
-    "last": 106.30699920654297,
-    "pct": 0.2442315687648054,
+    "last": 106.30799865722656,
+    "pct": 0.24517402002874403,
     "state": "up",
-    "corr": -0.4509054126854446
+    "corr": -0.4218534317584869
   },
   "oil": {
     "ok": true,
-    "last": 80.83999633789062,
-    "pct": 0.4972574395130542,
+    "last": 80.80000305175781,
+    "pct": 0.44753928322390657,
     "state": "up",
-    "corr": -0.21219205881475053
+    "corr": -0.1255569000243992
   },
   "news": {
-    "usd": 0.0,
-    "oil": 0.0,
-    "shock": false,
-    "usd_headlines": [],
-    "oil_headlines": []
+    "usd": 0.5390862529435223,
+    "oil": 1.0,
+    "shock": true,
+    "usd_headlines": [
+      "US Dollar: Hawkish Fed supports 3\u20136 month outlook - Nordea - FXStreet",
+      "United States Dollar Index eyes eighth straight weekly gain amid hawkish Fed outlook - FXStreet",
+      "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms \u2013 Kitco AM Report - Kitco"
+    ],
+    "oil_headlines": [
+      "Oil Prices Jump as WTI Crude Settles at 81.51 a Barrel on Tanker Attacks Near the Strait of Hormuz - kalkine.com",
+      "Crude Oil Forecast: Is a New Rally Ahead as Strait of Hormuz Risks Escalate? - Investing.com",
+      "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC"
+    ]
   },
   "events": [
     {
@@ -117,41 +102,41 @@
   ],
   "scorecard": [
     {
-      "style": "Fade the session range",
+      "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.29685917996402494,
-      "trust": 1.0039659985073481
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.2806566523944592,
-      "trust": 0.9969831933027132
+      "score": 0.4984878456656874,
+      "trust": 0.7912505486756942
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.12960254172947547,
-      "trust": 0.5891024624067066
+      "score": 0.4130529280417864,
+      "trust": 0.7375945143603327
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.2043011745074556,
+      "trust": 0.811010209049793
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09987845776865362,
-      "trust": 0.9987845776865362
+      "score": 0.1034582852365517,
+      "trust": 1.034582852365517
     },
     {
-      "style": "Trade the oil shock",
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06531861624681291,
-      "trust": 0.8164827030851614
+      "score": 0.09853120010691535,
+      "trust": 0.9853120010691535
     }
   ],
   "record": {
     "graded": 424,
     "wins": 100,
-    "losses": 240,
-    "scratches": 84,
-    "avg_r": -0.2489726433177627
+    "losses": 241,
+    "scratches": 83,
+    "avg_r": -0.2513311338838004
   }
 }
