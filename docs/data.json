@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18 04:24 UTC",
+  "updated": "2026-12-18 04:38 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3673.58,
+  "price": 3672.74,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3672.25,
-      "entry_high": 3675.89,
-      "sl": 3670.89,
-      "tp1": 3686.79,
+      "entry_low": 3670.87,
+      "entry_high": 3674.51,
+      "sl": 3669.51,
+      "tp1": 3685.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,16 +19,16 @@
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.35 (Trade the oil shock), oil supply news +0.70, price below VWAP.",
-      "created_at": "2026-12-18T04:09:28.737755+00:00",
-      "checked_at": "2026-12-18T04:24:01.563344+00:00"
+      "reason": "Score 0.35 (Trade the oil shock), oil supply news +0.69, price below VWAP.",
+      "created_at": "2026-12-18T04:38:39.459238+00:00",
+      "checked_at": "2026-12-18T04:38:39.459238+00:00"
     },
     {
       "side": "SELL",
       "entry_low": 3708.84,
       "entry_high": 3712.48,
       "sl": 3713.84,
-      "tp1": 3697.94,
+      "tp1": 3697.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T04:24:01.563344+00:00"
+      "checked_at": "2026-12-18T04:38:39.459238+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3690.4233969016836,
-    "atr": 2.469285714285726,
-    "day_low": 3672.25,
+    "vwap": 3689.700165484817,
+    "atr": 2.4642857142857144,
+    "day_low": 3670.87,
     "day_high": 3712.48,
-    "range_pos": 0.0330599055431252
+    "range_pos": 0.04494111992309265
   },
   "dxy": {
     "ok": true,
-    "last": 105.97599792480469,
-    "pct": -0.06789246242587099,
+    "last": 105.99099731445312,
+    "pct": -0.0537484991823336,
     "state": "flat",
-    "corr": -0.05746368036332288
+    "corr": -0.07475505593884851
   },
   "oil": {
     "ok": true,
-    "last": 80.6500015258789,
-    "pct": 0.2610630011176627,
+    "last": 80.66999816894531,
+    "pct": 0.28592207926223645,
     "state": "flat",
-    "corr": 0.22795111430065934
+    "corr": 0.22758966909574457
   },
   "news": {
-    "usd": 0.13120426767372062,
-    "oil": 0.6956997666982062,
+    "usd": 0.12999969790445515,
+    "oil": 0.6902266133596603,
     "shock": true,
     "usd_headlines": [
       "Will the Federal Reserve intervene to support the market again? Goldman Sachs states that such action would not occur before spring 2027 at the earliest, and...",
@@ -133,26 +133,26 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3494853061170282,
-      "trust": 0.7034338453554129
+      "score": 0.3473296674839373,
+      "trust": 0.703433845355413
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.09078828680693353,
-      "trust": 0.7565690567244461
+      "score": 0.09082940518017325,
+      "trust": 0.7569117098347772
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08714668892494609,
-      "trust": 0.8714668892494608
+      "score": 0.08716478123054477,
+      "trust": 0.8716478123054477
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08423087008514928,
-      "trust": 0.8423087008514927
+      "score": 0.08425306669392806,
+      "trust": 0.8425306669392805
     }
   ],
   "record": {
