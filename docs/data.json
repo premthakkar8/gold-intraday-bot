@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-18 12:00 UTC",
+  "updated": "2026-12-18 12:15 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3650.9,
+  "price": 3657.12,
   "stance": "Strategy: the BUY plan from 11:16 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.63,
-      "entry_high": 3647.04,
-      "sl": 3642.04,
-      "tp1": 3658.51,
+      "entry_high": 3647.05,
+      "sl": 3642.05,
+      "tp1": 3658.5,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.42,
+      "score": 0.65,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-18T10:17:22.788033+00:00",
-      "checked_at": "2026-12-18T12:00:58.939444+00:00"
+      "checked_at": "2026-12-18T12:15:35.791768+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.07,
+      "entry_low": 3709.06,
       "entry_high": 3712.48,
-      "sl": 3714.07,
-      "tp1": 3697.6,
+      "sl": 3714.06,
+      "tp1": 3697.61,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.12,
+      "score": 0.37,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T12:00:58.939444+00:00"
+      "checked_at": "2026-12-18T12:15:35.791768+00:00"
     }
   ],
   "active": [
@@ -72,34 +72,34 @@
     "structure": "down",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3674.1714692951264,
-    "atr": 2.890000000000035,
+    "vwap": 3673.777546457194,
+    "atr": 2.8707142857142895,
     "day_low": 3643.63,
     "day_high": 3712.48,
-    "range_pos": 0.10559186637617998
+    "range_pos": 0.19593318809004792
   },
   "dxy": {
     "ok": true,
-    "last": 106.10099792480469,
-    "pct": 0.049978694126578974,
+    "last": 106.11199951171875,
+    "pct": 0.060352852314361737,
     "state": "flat",
-    "corr": -0.1163944619942198
+    "corr": -0.30290840987306195
   },
   "oil": {
     "ok": true,
-    "last": 80.20999908447266,
-    "pct": -0.28593156383993373,
-    "state": "flat",
-    "corr": -0.06776562806092437
+    "last": 80.11000061035156,
+    "pct": -0.4102459237181973,
+    "state": "down",
+    "corr": -0.07025531694480786
   },
   "news": {
-    "usd": 0.02265453846753592,
+    "usd": 0.14362650527400725,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ",
-      "Japanese Yen: Rate hike offers limited lift against US Dollar - Commerzbank - FXStreet",
-      "NZD/USD Pricer Forecast: Recovery extends to near 0.5365 as US Dollar falls back - FXStreet"
+      "Ringgit ends marginally lower vs US dollar despite BOJ\u2019s hawkish stance - The Malaysian Reserve",
+      "Ringgit ends marginally lower vs US dollar despite BOJ's hawkish stance - Newswav",
+      "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ"
     ],
     "oil_headlines": [
       "Crude Oil Forecast: Is a New Rally Ahead as Strait of Hormuz Risks Escalate? - Investing.com",
@@ -125,34 +125,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.4825193871953567,
-      "trust": 0.8616417628488512
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.41507867349610644,
-      "trust": 0.6588550372954071
+      "score": 0.6470826848689223,
+      "trust": 1.027115372807813
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.4615895956455628,
+      "trust": 0.8242671350813621
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.12416653838975651,
-      "trust": 0.8490953867017959
+      "score": 0.36643258454033567,
+      "trust": 0.9914301529770985
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.12,
-      "trust": 1.0
+      "score": 0.11916673568042445,
+      "trust": 0.9930561306702038
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07834104650811417,
-      "trust": 0.7834104650811416
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
