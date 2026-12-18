@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-18 03:10 UTC",
+  "updated": "2026-12-18 03:25 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3678.32,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
+  "price": 3678.04,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3676.7,
-      "entry_high": 3679.04,
-      "sl": 3674.04,
-      "tp1": 3693.19,
+      "entry_high": 3679.41,
+      "sl": 3674.41,
+      "tp1": 3692.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.49,
+      "score": 0.53,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-18T02:41:22.078584+00:00",
-      "checked_at": "2026-12-18T03:10:35.328043+00:00"
+      "checked_at": "2026-12-18T03:25:22.000680+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3710.14,
+      "entry_low": 3709.77,
       "entry_high": 3712.48,
-      "sl": 3715.14,
-      "tp1": 3695.99,
+      "sl": 3714.77,
+      "tp1": 3696.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.1,
-      "style": "dollar_lead",
+      "score": 0.13,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 31.82 away from the entry (6.6 ATR). Unlikely to fill soon.",
+      "reason": "Price is 31.73 away from the entry (7.6 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T03:10:35.328043+00:00"
+      "checked_at": "2026-12-18T03:25:22.000680+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3694.3014501553725,
-    "atr": 4.834285714285833,
+    "vwap": 3693.295017041648,
+    "atr": 4.17000000000004,
     "day_low": 3676.7,
     "day_high": 3712.48,
-    "range_pos": 0.04527669088877408
+    "range_pos": 0.03745108999441414
   },
   "dxy": {
     "ok": true,
-    "last": 105.97799682617188,
-    "pct": -0.06600755989799369,
-    "state": "flat",
-    "corr": -0.0813620696778694
+    "last": 105.95099639892578,
+    "pct": -0.0914681325932525,
+    "state": "down",
+    "corr": -0.04717254535755605
   },
   "oil": {
     "ok": true,
-    "last": 80.7699966430664,
-    "pct": 0.41023643914049995,
-    "state": "up",
-    "corr": 0.21388102690383598
+    "last": 80.69999694824219,
+    "pct": 0.3232154387679458,
+    "state": "flat",
+    "corr": 0.1968799686751075
   },
   "news": {
-    "usd": 0.3517392445891482,
-    "oil": 0.8092046859160148,
+    "usd": 0.35201891937339025,
+    "oil": 0.8063152478625824,
     "shock": true,
     "usd_headlines": [
       "Yen Weakens Ahead of BOJ Rate Hike as Dollar Index Eyes Winning Streak - Global Banking & Finance Review",
@@ -125,34 +125,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.48963826877952404,
-      "trust": 0.8788349620508278
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46905245896402986,
-      "trust": 0.8375936767214818
+      "score": 0.5767480413085909,
+      "trust": 0.7588790017218302
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.10342893366116337,
-      "trust": 0.9752226943942863
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.5294471346943677,
+      "trust": 0.957399606379844
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.096479529156142,
-      "trust": 0.8598888516590194
+      "score": 0.12605987097771393,
+      "trust": 0.7102799423542314
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09237660450129814,
-      "trust": 0.9237660450129813
+      "score": 0.1,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.08336235375840999,
+      "trust": 0.7979750753069539
     }
   ],
   "record": {
