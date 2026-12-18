@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18 05:52 UTC",
+  "updated": "2026-12-18 06:07 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3672.8,
+  "price": 3672.94,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3670.08,
-      "entry_high": 3673.34,
-      "sl": 3668.34,
-      "tp1": 3685.19,
+      "entry_high": 3673.38,
+      "sl": 3668.38,
+      "tp1": 3685.13,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "valid",
       "reason": "Score 0.47 (Trade the oil shock), dollar softer -0.14%, oil supply news +0.77, price below VWAP.",
       "created_at": "2026-12-18T04:38:39.459238+00:00",
-      "checked_at": "2026-12-18T05:52:18.919157+00:00"
+      "checked_at": "2026-12-18T06:07:08.290572+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.22,
+      "entry_low": 3709.18,
       "entry_high": 3712.48,
-      "sl": 3714.22,
-      "tp1": 3697.37,
+      "sl": 3714.18,
+      "tp1": 3697.43,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T05:52:18.919157+00:00"
+      "checked_at": "2026-12-18T06:07:08.290572+00:00"
     }
   ],
   "active": [
@@ -70,31 +70,31 @@
   "blackout": null,
   "chart": {
     "structure": "sideways",
-    "htf": "down",
+    "htf": "sideways",
     "session": "asia",
-    "vwap": 3686.8953548166146,
-    "atr": 3.1621428571427908,
+    "vwap": 3686.3441557489273,
+    "atr": 3.086428571428574,
     "day_low": 3670.08,
     "day_high": 3712.48,
-    "range_pos": 0.06415094339623229
+    "range_pos": 0.0674528301886821
   },
   "dxy": {
     "ok": true,
-    "last": 105.8949966430664,
-    "pct": -0.14427418051164742,
+    "last": 105.9020004272461,
+    "pct": -0.1376698273796193,
     "state": "down",
-    "corr": 0.0704647243541911
+    "corr": -0.08243103186596795
   },
   "oil": {
     "ok": true,
-    "last": 80.68000030517578,
-    "pct": 0.29835636062337195,
+    "last": 80.55000305175781,
+    "pct": 0.1367486412393991,
     "state": "flat",
-    "corr": 0.20081698552406085
+    "corr": 0.2099266221608896
   },
   "news": {
-    "usd": 0.41900466603796593,
-    "oil": 0.7716049374502204,
+    "usd": 0.42140368438730147,
+    "oil": 0.7692969881969968,
     "shock": true,
     "usd_headlines": [
       "Indonesian Rupiah gains as US Dollar declines despite hawkish Fed outlook - FXStreet",
@@ -104,7 +104,7 @@
     "oil_headlines": [
       "Crude Oil Rises As Middle East Tanker Attacks Renew Fears Of Supply Disruption By Kedia Advisory - Investing.com India",
       "Oil Prices Today: Brent Near $89 As Iranian Attacks On Tankers Raise Strait Of Hormuz Supply Fears - NDTV Profit",
-      "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results - Benzinga"
+      "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - Moomoo"
     ]
   },
   "events": [
@@ -133,8 +133,14 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4677962930422716,
-      "trust": 0.8751949233271383
+      "score": 0.4678812511946129,
+      "trust": 0.8751949233271384
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.10455362141701842,
+      "trust": 0.7087758593684987
     },
     {
       "style": "Trade with the intraday trend",
@@ -143,16 +149,10 @@
       "trust": 1.0
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.09583914024681739,
-      "trust": 0.7083599849945994
-    },
-    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09226550898294675,
-      "trust": 0.9226550898294674
+      "score": 0.0922765382534297,
+      "trust": 0.922765382534297
     }
   ],
   "record": {
