@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18 12:59 UTC",
+  "updated": "2026-12-18 13:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3656.6,
+  "price": 3657.19,
   "stance": "Strategy: the BUY plan from 11:16 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.63,
-      "entry_high": 3646.93,
-      "sl": 3641.93,
-      "tp1": 3658.68,
+      "entry_high": 3646.73,
+      "sl": 3641.73,
+      "tp1": 3658.98,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T10:17:22.788033+00:00",
-      "checked_at": "2026-12-18T12:59:44.594351+00:00"
+      "checked_at": "2026-12-18T13:14:26.111758+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3709.18,
+      "entry_low": 3709.38,
       "entry_high": 3712.48,
-      "sl": 3714.18,
-      "tp1": 3697.43,
+      "sl": 3714.38,
+      "tp1": 3697.13,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.09,
+      "score": 0.11,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-18T01:57:29.056551+00:00",
-      "checked_at": "2026-12-18T12:59:44.594351+00:00"
+      "checked_at": "2026-12-18T13:14:26.111758+00:00"
     }
   ],
   "active": [],
@@ -49,28 +49,28 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3672.891810474162,
-    "atr": 3.0864285714286064,
+    "vwap": 3672.504566943135,
+    "atr": 3.451428571428583,
     "day_low": 3643.63,
     "day_high": 3712.48,
-    "range_pos": 0.18838053740014257
+    "range_pos": 0.1969498910675376
   },
   "dxy": {
     "ok": true,
-    "last": 106.13800048828125,
-    "pct": 0.08487097374568191,
+    "last": 106.16300201416016,
+    "pct": 0.10844664391306341,
     "state": "up",
-    "corr": -0.24030326986504766
+    "corr": -0.28156865183686025
   },
   "oil": {
     "ok": true,
-    "last": 80.26000213623047,
-    "pct": -0.22376964161195328,
+    "last": 80.30000305175781,
+    "pct": -0.17404200074510842,
     "state": "flat",
-    "corr": 0.034384353981282374
+    "corr": 0.04191502719342104
   },
   "news": {
-    "usd": 0.20242732682709288,
+    "usd": 0.2709330438618908,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -110,8 +110,14 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.32664787184136335,
+      "score": 0.3272288012451774,
       "trust": 0.5142784161515557
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.11240315678807486,
+      "trust": 0.8203478117378318
     },
     {
       "style": "Trade with the intraday trend",
@@ -120,16 +126,10 @@
       "trust": 1.0
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.09259345256736315,
-      "trust": 0.82009353168802
-    },
-    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07846322399124094,
-      "trust": 0.7846322399124093
+      "score": 0.07849366410008013,
+      "trust": 0.7849366410008013
     }
   ],
   "record": {
