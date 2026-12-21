@@ -1,119 +1,112 @@
 {
-  "updated": "2026-12-20 23:59 UTC",
+  "updated": "2026-12-21 00:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3672.79,
-  "stance": "Strategy: BUY is the trade (Trade with the intraday trend, confidence 53%).",
+  "price": 3672.34,
+  "stance": "Strategy: the BUY plan from 23:59 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3656.63,
-      "entry_high": 3659.67,
-      "sl": 3654.67,
-      "tp1": 3667.86,
-      "tp2": 3672.07,
-      "rr": 2.8,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.53,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.53 (Trade with the intraday trend), dollar softer -0.10%, oil supply news +1.00.",
-      "created_at": "2026-12-20T23:59:18.571467+00:00",
-      "checked_at": "2026-12-20T23:59:18.571467+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3673.15,
-      "entry_high": 3676.19,
-      "sl": 3678.15,
-      "tp1": 3667.86,
-      "tp2": 3660.75,
-      "rr": 2.0,
+      "entry_low": 3644.25,
+      "entry_high": 3647.14,
+      "sl": 3642.14,
+      "tp1": 3656.3,
+      "tp2": 3659.91,
+      "rr": 3.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "far",
+      "reason": "Price is 25.20 away from the entry (6.6 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-21T00:14:08.365663+00:00",
+      "checked_at": "2026-12-21T00:14:08.365663+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3673.3,
+      "entry_high": 3676.19,
+      "sl": 3678.3,
+      "tp1": 3660.53,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.42,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.42 (Fade the session range), price above VWAP.",
       "created_at": "2026-12-20T23:59:18.571467+00:00",
-      "checked_at": "2026-12-20T23:59:18.571467+00:00"
+      "checked_at": "2026-12-21T00:14:08.365663+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "up",
-    "session": "late",
-    "vwap": 3667.8603586026584,
-    "atr": 3.5614285714284506,
-    "day_low": 3656.63,
+    "session": "asia",
+    "vwap": 3656.303698997673,
+    "atr": 3.8357142857142077,
+    "day_low": 3644.25,
     "day_high": 3676.19,
-    "range_pos": 0.8261758691206492
+    "range_pos": 0.8794614902943049
   },
   "dxy": {
     "ok": true,
-    "last": 106.33200073242188,
-    "pct": -0.10240523645058733,
-    "state": "down",
-    "corr": -0.6324136529254561
+    "last": 106.31400299072266,
+    "pct": 0.022581686883592984,
+    "state": "flat",
+    "corr": -0.571939173017122
   },
   "oil": {
     "ok": true,
-    "last": 81.08000183105469,
-    "pct": 0.09876769266010801,
+    "last": 81.11000061035156,
+    "pct": 0.32158582700986893,
     "state": "flat",
-    "corr": 0.3518806709649593
+    "corr": 0.34918886605992955
   },
   "news": {
-    "usd": 0.5451180477770661,
-    "oil": 1.0,
+    "usd": 0.0,
+    "oil": 0.0,
     "shock": false,
-    "usd_headlines": [
-      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance",
-      "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-      "Treasury 1-Year Yield Hits 4.74%, Highest since 2024. Yield Curve Could Re-Invert as Short-Term Treasury Yields Surge - Wolf Street"
-    ],
-    "oil_headlines": [
-      "Crude Oil Jumps as Iran Widens Attacks, but Goldman, JPMorgan and BofA See Prices Falling in 2027 - Benzinga",
-      "Crude Oil Prices To Remain Volatile Amid West Asia Tensions, Strait Of Hormuz Risks - ABP Live English"
-    ]
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.5302723626153281,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.33351698233545524,
-      "trust": 1.0059928997370418
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.41895214276566334,
+      "trust": 0.6227980966703353
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.21853940455459064,
-      "trust": 0.9933609297935938
+      "score": 0.2171842552262428,
+      "trust": 0.9872011601192854
     },
     {
       "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.17188602937501624,
-      "trust": 0.9939986380065404
+      "bias": "flat",
+      "score": 0.10025820122280817,
+      "trust": 0.835485010190068
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.07800000000000001,
-      "trust": 0.78
+      "score": 0.08954496124405616,
+      "trust": 0.8954496124405615
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.06407746712380769,
+      "trust": 0.8009683390475961
     }
   ],
   "record": {
