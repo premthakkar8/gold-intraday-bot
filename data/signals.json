@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-21T04:40:02.858685+00:00",
-  "atr": 2.9157142857142975,
-  "price": 3669.0,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
+  "updated_at": "2026-12-21T04:54:47.647763+00:00",
+  "atr": 3.371428571428591,
+  "price": 3665.07,
+  "stance": "Strategy: the BUY plan from 04:40 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.9,
-      "entry_high": 3647.3,
-      "sl": 3642.3,
-      "tp1": 3658.81,
+      "entry_high": 3647.05,
+      "sl": 3642.05,
+      "tp1": 3659.18,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.7,
-      "style": "oil_shock",
+      "score": 0.6,
+      "style": "trend_align",
       "favored": true,
       "ready": true,
-      "status": "far",
-      "reason": "Price is 18.81 away from the entry (6.5 ATR). Unlikely to fill soon.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T02:56:54.478686+00:00",
-      "checked_at": "2026-12-21T04:53:10.819221+00:00"
+      "checked_at": "2026-12-21T05:07:55.841619+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.66,
+      "entry_low": 3686.91,
       "entry_high": 3690.06,
-      "sl": 3691.66,
-      "tp1": 3675.15,
+      "sl": 3691.91,
+      "tp1": 3674.78,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,16 +40,16 @@
       "status": "invalid",
       "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T04:53:10.819221+00:00"
+      "checked_at": "2026-12-21T05:07:55.841619+00:00"
     }
   ],
   "research": [
-    "Gold 3662.61 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3664.89, ATR 2.92, day range 3643.90-3690.06.",
-    "DXY 106.32 (-0.01% today, flat), gold-dollar corr -0.40.",
-    "WTI 81.25 (+0.15% today, flat), gold-oil corr +0.02.",
-    "Headlines: dollar -0.23, oil +1.00, fresh shock.",
+    "Gold 3668.07 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3664.99, ATR 3.37, day range 3643.90-3690.06.",
+    "DXY 106.29 (-0.04% today, flat), gold-dollar corr -0.47.",
+    "WTI 81.33 (+0.25% today, flat), gold-oil corr +0.09.",
+    "Headlines: dollar -0.24, oil +0.75, fresh shock.",
     "Dollar: Trump Claims Rate Cuts Could Generate 20 Trillion Dollars - cwibc.co.id",
-    "Oil: Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine",
+    "Oil: Nifty, Sensex open lower as crude surges above USD 90 per barrel - bfsi.economictimes.indiatimes.com",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -252,5 +252,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-21T04:53:10.819221+00:00"
+  "last_check": "2026-12-21T05:07:55.841619+00:00"
 }
