@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-21 04:54 UTC",
+  "updated": "2026-12-21 05:09 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3668.07,
+  "price": 3663.81,
   "stance": "Strategy: the BUY plan from 04:40 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.9,
-      "entry_high": 3647.05,
-      "sl": 3642.05,
-      "tp1": 3659.18,
+      "entry_high": 3647.06,
+      "sl": 3642.06,
+      "tp1": 3659.16,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.6,
-      "style": "trend_align",
+      "score": 0.56,
+      "style": "oil_shock",
       "favored": true,
       "ready": true,
-      "status": "far",
-      "reason": "Price is 21.02 away from the entry (6.2 ATR). Unlikely to fill soon.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T02:56:54.478686+00:00",
-      "checked_at": "2026-12-21T04:54:47.647763+00:00"
+      "checked_at": "2026-12-21T05:09:33.974328+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.91,
+      "entry_low": 3686.9,
       "entry_high": 3690.06,
-      "sl": 3691.91,
-      "tp1": 3674.78,
+      "sl": 3691.9,
+      "tp1": 3674.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,41 +37,41 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T04:54:47.647763+00:00"
+      "checked_at": "2026-12-21T05:09:33.974328+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
-    "htf": "up",
+    "htf": "sideways",
     "session": "asia",
-    "vwap": 3664.9910678990814,
-    "atr": 3.371428571428591,
+    "vwap": 3665.0530991148967,
+    "atr": 3.3435714285714897,
     "day_low": 3643.9,
     "day_high": 3690.06,
-    "range_pos": 0.5236135181975768
+    "range_pos": 0.4313258232235684
   },
   "dxy": {
     "ok": true,
-    "last": 106.29299926757812,
-    "pct": -0.0366789532549988,
+    "last": 106.3290023803711,
+    "pct": -0.0028198021575145792,
     "state": "flat",
-    "corr": -0.47135459423367343
+    "corr": -0.44134520584580417
   },
   "oil": {
     "ok": true,
     "last": 81.33000183105469,
     "pct": 0.246523584873279,
     "state": "flat",
-    "corr": 0.09105297374316128
+    "corr": -0.01713568828001708
   },
   "news": {
-    "usd": -0.2357316472823722,
-    "oil": 0.7480248738943395,
+    "usd": -0.23900336456218393,
+    "oil": 0.776195728987032,
     "shock": true,
     "usd_headlines": [
       "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars - cwibc.co.id",
@@ -79,9 +79,9 @@
       "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance"
     ],
     "oil_headlines": [
+      "Brent Crude Climbs Above $90 As Middle East Tensions Fuel Supply Disruption Fears - Free Press Journal",
       "Nifty, Sensex open lower as crude surges above USD 90 per barrel - bfsi.economictimes.indiatimes.com",
-      "Crude Oil Slips On Profit Booking After Persian Gulf Attacks Lifted Oil Prices By Kedia Advisory - Investing.com India",
-      "Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine"
+      "Crude Oil Slips On Profit Booking After Persian Gulf Attacks Lifted Oil Prices By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.6007571073543024,
-      "trust": 0.893983790705807
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5601552670745505,
-      "trust": 1.1090610469068012
+      "score": 0.5621129657449556,
+      "trust": 1.1089060595147933
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.4945403453048942,
+      "trust": 0.8941344510584727
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4864982675621788,
-      "trust": 0.8687469063610335
+      "score": 0.48649826756217884,
+      "trust": 0.8687469063610336
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.11784780172748098,
-      "trust": 0.9820650143956748
+      "score": 0.11785086023101457,
+      "trust": 0.9820905019251215
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08443909630298728,
-      "trust": 0.8443909630298727
+      "score": 0.08446121000856491,
+      "trust": 0.844612100085649
     }
   ],
   "record": {
