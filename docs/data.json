@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-21 12:33 UTC",
+  "updated": "2026-12-21 12:48 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3636.88,
+  "price": 3636.33,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3635.22,
+      "entry_high": 3638.82,
+      "sl": 3633.82,
+      "tp1": 3649.82,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.37 (Trade the oil shock), dollar softer -0.19%, oil supply news +0.73, price below VWAP.",
+      "created_at": "2026-12-21T12:33:21.607602+00:00",
+      "checked_at": "2026-12-21T12:48:37.417811+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3686.46,
+      "entry_high": 3690.06,
+      "sl": 3691.46,
+      "tp1": 3675.46,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-21T00:29:20.112188+00:00",
+      "checked_at": "2026-12-21T12:48:37.417811+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3636.26,
@@ -21,49 +61,9 @@
       "status": "valid",
       "reason": "Score 0.37 (Trade the oil shock), dollar softer -0.18%, oil supply news +0.73, price below VWAP.",
       "created_at": "2026-12-21T12:33:21.607602+00:00",
-      "checked_at": "2026-12-21T12:33:21.607602+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3686.62,
-      "entry_high": 3690.06,
-      "sl": 3691.62,
-      "tp1": 3675.21,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T12:33:21.607602+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3638.51,
-      "entry_high": 3641.99,
-      "sl": 3636.99,
-      "tp1": 3653.29,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.39,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.17%, oil supply news +0.78, price below VWAP.",
-      "created_at": "2026-12-21T12:03:49.801480+00:00",
-      "checked_at": "2026-12-21T12:04:53.466360+00:00",
-      "entry": 3641.99,
-      "entered_at": "2026-12-21T12:04:53.466360+00:00",
+      "checked_at": "2026-12-21T12:35:25.240493+00:00",
+      "entry": 3639.7,
+      "entered_at": "2026-12-21T12:35:25.240493+00:00",
       "closed": null
     }
   ],
@@ -72,33 +72,33 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3656.3724609401743,
-    "atr": 2.844285714285726,
-    "day_low": 3636.26,
+    "vwap": 3656.0241288035195,
+    "atr": 2.5457142857142765,
+    "day_low": 3635.22,
     "day_high": 3690.06,
-    "range_pos": 0.011524163568771263
+    "range_pos": 0.02024070021882065
   },
   "dxy": {
     "ok": true,
-    "last": 106.14399719238281,
-    "pct": -0.17680805283835688,
+    "last": 106.13400268554688,
+    "pct": -0.18620739336340547,
     "state": "down",
-    "corr": -0.4303445614466692
+    "corr": -0.43896101940271576
   },
   "oil": {
     "ok": true,
-    "last": 81.16000366210938,
-    "pct": 0.03698559066590144,
+    "last": 81.08999633789062,
+    "pct": -0.0493047169746558,
     "state": "flat",
-    "corr": -0.12287480934457709
+    "corr": -0.0649800287151538
   },
   "news": {
-    "usd": 0.872943974718423,
-    "oil": 0.7331990570734336,
+    "usd": 0.6520520295430915,
+    "oil": 0.7327420183397322,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Falls Early Monday in Lead Up to Holiday Period - marketscreener.com",
       "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
-      "AI rebound rekindles Federal Reserve rate hike bets - Deutsche Bank - www.tmgm.com",
       "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank - FXStreet"
     ],
     "oil_headlines": [
@@ -126,14 +126,14 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.37315732219254727,
+      "score": 0.37296322141208543,
       "trust": 0.7721676171131383
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.21740927249449202,
-      "trust": 0.8669767146324945
+      "score": 0.22531515809097766,
+      "trust": 0.8671720387281001
     },
     {
       "style": "Trade with the intraday trend",
@@ -144,8 +144,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08012250478841965,
-      "trust": 0.8012250478841965
+      "score": 0.08015169181206278,
+      "trust": 0.8015169181206278
     }
   ],
   "record": {
