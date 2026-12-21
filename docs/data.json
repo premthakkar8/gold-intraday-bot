@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21 08:50 UTC",
+  "updated": "2026-12-21 09:05 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3643.65,
+  "price": 3647.96,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3640.47,
-      "entry_high": 3643.62,
-      "sl": 3638.62,
-      "tp1": 3655.74,
+      "entry_high": 3643.51,
+      "sl": 3638.51,
+      "tp1": 3655.91,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "valid",
       "reason": "Score 0.48 (Trade the oil shock), oil supply news +0.77, price below VWAP.",
       "created_at": "2026-12-21T08:36:18.514472+00:00",
-      "checked_at": "2026-12-21T08:50:57.732951+00:00"
+      "checked_at": "2026-12-21T09:05:58.181094+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.91,
+      "entry_low": 3687.02,
       "entry_high": 3690.06,
-      "sl": 3691.91,
-      "tp1": 3674.79,
+      "sl": 3692.02,
+      "tp1": 3674.62,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.22,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T08:50:57.732951+00:00"
+      "checked_at": "2026-12-21T09:05:58.181094+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3660.4745251384697,
-    "atr": 3.3628571428570404,
+    "vwap": 3660.0920548321797,
+    "atr": 3.5614285714285154,
     "day_low": 3640.47,
     "day_high": 3690.06,
-    "range_pos": 0.06412583182093733
+    "range_pos": 0.15103851582980873
   },
   "dxy": {
     "ok": true,
-    "last": 106.33599853515625,
-    "pct": 0.0037597362100194385,
+    "last": 106.29000091552734,
+    "pct": -0.039498755412513374,
     "state": "flat",
-    "corr": -0.25079740814513357
+    "corr": -0.28480720937895876
   },
   "oil": {
     "ok": true,
-    "last": 80.47000122070312,
-    "pct": -0.8135043202987887,
+    "last": 80.37999725341797,
+    "pct": -0.9244422844700675,
     "state": "down",
-    "corr": 0.011352329558420516
+    "corr": 0.017123462535067868
   },
   "news": {
-    "usd": 0.6830202866637887,
-    "oil": 0.769324394532552,
+    "usd": 0.6824952569869683,
+    "oil": 0.7691641702867059,
     "shock": true,
     "usd_headlines": [
       "New Zealand Dollar gains against US Dollar despite Middle East risks, Fed hawkishness - FXStreet",
@@ -120,26 +120,26 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5041219116275552,
-      "trust": 0.7638210782235684
+      "score": 0.5364652230572501,
+      "trust": 0.812826095541288
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4836303954399858,
-      "trust": 0.9580040453184558
+      "score": 0.4844059437686253,
+      "trust": 0.9580646762426355
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2132172154119579,
-      "trust": 0.972069063184903
+      "score": 0.2178624306265722,
+      "trust": 0.9721093879858308
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0981795553543099,
-      "trust": 0.981795553543099
+      "score": 0.0981821835893893,
+      "trust": 0.9818218358938928
     },
     {
       "style": "Fade the session range",
@@ -150,9 +150,9 @@
   ],
   "record": {
     "graded": 424,
-    "wins": 101,
-    "losses": 241,
+    "wins": 102,
+    "losses": 240,
     "scratches": 82,
-    "avg_r": -0.2418971716196495
+    "avg_r": -0.23718019048757402
   }
 }
