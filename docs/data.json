@@ -1,105 +1,82 @@
 {
-  "updated": "2026-12-21 14:31 UTC",
+  "updated": "2026-12-21 14:46 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3615.61,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
+  "price": 3629.54,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.0,
-      "entry_high": 3614.71,
-      "sl": 3609.71,
-      "tp1": 3630.44,
+      "entry_high": 3614.56,
+      "sl": 3609.56,
+      "tp1": 3630.66,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.38,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.20%, oil supply news +0.80, price below VWAP.",
+      "reason": "Score 0.38 (Trade the oil shock), dollar softer -0.18%, oil supply news +0.78, price below VWAP.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-21T14:31:43.840637+00:00"
+      "checked_at": "2026-12-21T14:46:31.970737+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3688.35,
+      "entry_low": 3688.5,
       "entry_high": 3690.06,
-      "sl": 3693.35,
-      "tp1": 3672.62,
+      "sl": 3693.5,
+      "tp1": 3672.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
+      "score": 0.2,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T14:31:43.840637+00:00"
+      "checked_at": "2026-12-21T14:46:31.970737+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3619.89,
-      "entry_high": 3622.04,
-      "sl": 3617.04,
-      "tp1": 3636.66,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.39,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.24%, oil supply news +0.79, price below VWAP.",
-      "created_at": "2026-12-21T14:17:06.712571+00:00",
-      "checked_at": "2026-12-21T14:19:10.393857+00:00",
-      "entry": 3622.04,
-      "entered_at": "2026-12-21T14:19:10.393857+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3652.6982418747634,
-    "atr": 5.989285714285708,
+    "vwap": 3651.9997864937113,
+    "atr": 6.257142857142851,
     "day_low": 3613.0,
     "day_high": 3690.06,
-    "range_pos": 0.0338697119127969
+    "range_pos": 0.21463794445886292
   },
   "dxy": {
     "ok": true,
-    "last": 106.11599731445312,
-    "pct": -0.20314055644669915,
+    "last": 106.1449966430664,
+    "pct": -0.175868118785852,
     "state": "down",
-    "corr": -0.20543486549086185
+    "corr": -0.16557073294905988
   },
   "oil": {
     "ok": true,
-    "last": 81.87999725341797,
-    "pct": 0.9244422844700675,
+    "last": 81.62999725341797,
+    "pct": 0.6162948563133782,
     "state": "up",
-    "corr": -0.053714544950497836
+    "corr": -0.012091181649115592
   },
   "news": {
-    "usd": 0.6609324109280093,
-    "oil": 0.7956888074813461,
+    "usd": 0.7067974625950211,
+    "oil": 0.7814617584683919,
     "shock": true,
     "usd_headlines": [
+      "US Treasury yields rise amid shorter trading week - Breakingthenews.net",
       "January and March rate hikes expected from Federal Reserve - TD Securities - www.tmgm.com",
-      "US Dollar: Hawkish Fed limits scope for year-end selling - MUFG - FXStreet",
-      "Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet"
+      "US Dollar: Hawkish Fed limits scope for year-end selling - MUFG - FXStreet"
     ],
     "oil_headlines": [
       "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy",
@@ -120,39 +97,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5908077472522948,
-      "trust": 0.777378614805651
+      "score": 0.6248250356714888,
+      "trust": 0.8221382048309064
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.39003476217595795,
+      "score": 0.3841386957999663,
       "trust": 0.7535027589952091
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.2234043615677406,
-      "trust": 0.9980103196800125
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.2225710443630394,
+      "score": 0.20113622398435935,
       "trust": 1.0116865652865425
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.19405322392200125,
+      "trust": 0.9980131529777004
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10026481097635975,
-      "trust": 1.0026481097635975
+      "score": 0.10026443388647276,
+      "trust": 1.0026443388647275
     }
   ],
   "record": {
     "graded": 426,
-    "wins": 101,
+    "wins": 102,
     "losses": 243,
-    "scratches": 82,
-    "avg_r": -0.24406556908248
+    "scratches": 81,
+    "avg_r": -0.24171815124210444
   }
 }
