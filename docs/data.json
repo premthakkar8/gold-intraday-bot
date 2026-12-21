@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 18:56 UTC",
+  "updated": "2026-12-21 19:10 UTC",
   "symbol": "VANTAGE:XAUUSD",
   "price": 3620.45,
   "stance": "Strategy: the BUY plan from 18:12 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
@@ -7,28 +7,28 @@
     {
       "side": "BUY",
       "entry_low": 3613.0,
-      "entry_high": 3616.57,
-      "sl": 3611.57,
-      "tp1": 3627.64,
+      "entry_high": 3616.48,
+      "sl": 3611.48,
+      "tp1": 3627.78,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
-      "style": "dollar_lead",
+      "score": 0.35,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-21T18:56:16.458834+00:00"
+      "checked_at": "2026-12-21T19:10:59.966258+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.49,
+      "entry_low": 3686.58,
       "entry_high": 3690.06,
-      "sl": 3691.49,
-      "tp1": 3675.42,
+      "sl": 3691.58,
+      "tp1": 3675.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,48 +40,48 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T18:56:16.458834+00:00"
+      "checked_at": "2026-12-21T19:10:59.966258+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3645.4607477699965,
-    "atr": 2.5914285714286183,
+    "vwap": 3645.1813126342663,
+    "atr": 2.7642857142857986,
     "day_low": 3613.0,
     "day_high": 3690.06,
     "range_pos": 0.09667791331429826
   },
   "dxy": {
     "ok": true,
-    "last": 106.1520004272461,
-    "pct": -0.16928140534921493,
+    "last": 106.1719970703125,
+    "pct": -0.15047554923001463,
     "state": "down",
-    "corr": -0.5139142195900633
+    "corr": -0.5617149386027849
   },
   "oil": {
     "ok": true,
-    "last": 81.58999633789062,
-    "pct": 0.5669901393387224,
+    "last": 81.4800033569336,
+    "pct": 0.431413922549935,
     "state": "up",
-    "corr": -0.22378500631623766
+    "corr": -0.2080664598404111
   },
   "news": {
-    "usd": 0.5840018418836436,
-    "oil": 0.1979054378455026,
+    "usd": 0.454567093501049,
+    "oil": 0.4898973775221134,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Weakens Against Canada's Loonie as Bond Yields, Oil Prices Edge Higher - marketscreener.com",
       "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook - Nasdaq",
-      "US Dollar Falls Further in Colombia, Nearing Two-Month Lows - ColombiaOne.com",
-      "Australian Dollar gains ground amid softer US Dollar, RBA minutes loom - FXStreet"
+      "US Dollar Falls Further in Colombia, Nearing Two-Month Lows - ColombiaOne.com"
     ],
     "oil_headlines": [
       "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
-      "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
-      "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media"
+      "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media",
+      "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy"
     ]
   },
   "events": [
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4378028860534549,
-      "trust": 0.781790867952598
+      "score": 0.4245355440911071,
+      "trust": 0.7580991858769769
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.35066437737736,
+      "trust": 1.0034936106662045
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.2625104988118791,
-      "trust": 1.0
+      "score": 0.2546954163042901,
+      "trust": 0.9870336294895261
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
+      "bias": "long",
+      "score": 0.18400000000000002,
       "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.09030720383151947,
-      "trust": 1.1288400478939933
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07884920840490516,
-      "trust": 0.7884920840490515
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
