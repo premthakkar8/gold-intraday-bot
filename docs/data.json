@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-21 11:49 UTC",
+  "updated": "2026-12-21 12:03 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3641.98,
-  "stance": "Strategy: the BUY plan from 09:50 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3638.69,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3640.47,
-      "entry_high": 3644.03,
-      "sl": 3639.03,
-      "tp1": 3655.14,
+      "entry_low": 3638.51,
+      "entry_high": 3641.99,
+      "sl": 3636.99,
+      "tp1": 3653.29,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.39,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-21T08:36:18.514472+00:00",
-      "checked_at": "2026-12-21T11:49:08.984733+00:00"
+      "status": "valid",
+      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.17%, oil supply news +0.78, price below VWAP.",
+      "created_at": "2026-12-21T12:03:49.801480+00:00",
+      "checked_at": "2026-12-21T12:03:49.801480+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.5,
+      "entry_low": 3686.58,
       "entry_high": 3690.06,
-      "sl": 3691.5,
-      "tp1": 3675.39,
+      "sl": 3691.58,
+      "tp1": 3675.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T11:49:08.984733+00:00"
+      "checked_at": "2026-12-21T12:03:49.801480+00:00"
     }
   ],
   "active": [],
@@ -48,30 +48,30 @@
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
-    "session": "london",
-    "vwap": 3657.2908006226476,
-    "atr": 2.625,
-    "day_low": 3640.47,
+    "session": "overlap",
+    "vwap": 3656.9998905110683,
+    "atr": 2.764285714285669,
+    "day_low": 3638.51,
     "day_high": 3690.06,
-    "range_pos": 0.030449687436987574
+    "range_pos": 0.003491755577106445
   },
   "dxy": {
     "ok": true,
-    "last": 106.1449966430664,
-    "pct": -0.175868118785852,
+    "last": 106.15599822998047,
+    "pct": -0.16552166913919547,
     "state": "down",
-    "corr": -0.38073811619818027
+    "corr": -0.3963749784333052
   },
   "oil": {
     "ok": true,
-    "last": 81.04000091552734,
-    "pct": -0.11092856025806594,
+    "last": 80.8499984741211,
+    "pct": -0.3451236149093778,
     "state": "flat",
-    "corr": -0.032627908431489515
+    "corr": -0.04763694907579369
   },
   "news": {
-    "usd": 0.8749114632483408,
-    "oil": 0.790187206124232,
+    "usd": 0.8689280548936328,
+    "oil": 0.775472482268976,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
@@ -95,22 +95,22 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.4445529677886699,
-      "trust": 0.8638756467293807
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40946983922795605,
-      "trust": 0.7311961414784929
+      "score": 0.46064949162400276,
+      "trust": 0.8225883779000048
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.3911105156927961,
+      "trust": 0.7721676171131382
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.20919795057776636,
-      "trust": 0.8730233320607848
+      "score": 0.20358717507514162,
+      "trust": 0.8665980078782963
     },
     {
       "style": "Trade with the intraday trend",
@@ -121,15 +121,15 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.06468802174511974,
-      "trust": 0.6468802174511974
+      "score": 0.08006591513441758,
+      "trust": 0.8006591513441756
     }
   ],
   "record": {
-    "graded": 424,
+    "graded": 425,
     "wins": 101,
-    "losses": 241,
+    "losses": 242,
     "scratches": 82,
-    "avg_r": -0.2418971716196495
+    "avg_r": -0.24228689983326232
   }
 }

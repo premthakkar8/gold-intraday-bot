@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-21T11:49:08.984733+00:00",
-  "atr": 2.625,
-  "price": 3640.07,
-  "stance": "Strategy: the BUY plan from 09:50 UTC is still running (Fade the session range). It stays in charge until SL, TP, or 120 minutes.",
+  "updated_at": "2026-12-21T12:03:49.801480+00:00",
+  "atr": 2.764285714285669,
+  "price": 3643.56,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3640.47,
-      "entry_high": 3644.03,
-      "sl": 3639.03,
-      "tp1": 3655.14,
+      "entry_low": 3638.51,
+      "entry_high": 3641.99,
+      "sl": 3636.99,
+      "tp1": 3653.29,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.39,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-21T08:36:18.514472+00:00",
-      "checked_at": "2026-12-21T12:02:15.375894+00:00"
+      "status": "valid",
+      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.17%, oil supply news +0.78, price below VWAP.",
+      "created_at": "2026-12-21T12:03:49.801480+00:00",
+      "checked_at": "2026-12-21T12:16:58.130044+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.5,
+      "entry_low": 3686.58,
       "entry_high": 3690.06,
-      "sl": 3691.5,
-      "tp1": 3675.39,
+      "sl": 3691.58,
+      "tp1": 3675.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,41 +40,19 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T12:02:15.375894+00:00"
+      "checked_at": "2026-12-21T12:16:58.130044+00:00"
     }
   ],
   "research": [
-    "Gold 3641.98 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3657.29, ATR 2.62, day range 3640.47-3690.06.",
-    "DXY 106.14 (-0.18% today, down), gold-dollar corr -0.38.",
-    "WTI 81.04 (-0.11% today, flat), gold-oil corr -0.03.",
-    "Headlines: dollar +0.87, oil +0.79, fresh shock.",
+    "Gold 3638.69 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3657.00, ATR 2.76, day range 3638.51-3690.06.",
+    "DXY 106.16 (-0.17% today, down), gold-dollar corr -0.40.",
+    "WTI 80.85 (-0.35% today, flat), gold-oil corr -0.05.",
+    "Headlines: dollar +0.87, oil +0.78, fresh shock.",
     "Dollar: Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
     "Oil: Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3673.3,
-      "entry_high": 3676.19,
-      "sl": 3678.3,
-      "tp1": 3660.53,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.42,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.42 (Fade the session range), price above VWAP.",
-      "created_at": "2026-12-20T23:59:18.571467+00:00",
-      "checked_at": "2026-12-21T00:15:24.552178+00:00",
-      "entry": 3673.3,
-      "entered_at": "2026-12-21T00:15:24.552178+00:00",
-      "closed": "sl"
-    },
     {
       "side": "SELL",
       "entry_low": 3683.88,
@@ -250,7 +228,29 @@
       "entry": 3644.62,
       "entered_at": "2026-12-21T08:37:23.103029+00:00",
       "closed": "time"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3638.51,
+      "entry_high": 3641.99,
+      "sl": 3636.99,
+      "tp1": 3653.29,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.39,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.17%, oil supply news +0.78, price below VWAP.",
+      "created_at": "2026-12-21T12:03:49.801480+00:00",
+      "checked_at": "2026-12-21T12:04:53.466360+00:00",
+      "entry": 3641.99,
+      "entered_at": "2026-12-21T12:04:53.466360+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-21T12:02:15.375894+00:00"
+  "last_check": "2026-12-21T12:16:58.130044+00:00"
 }
