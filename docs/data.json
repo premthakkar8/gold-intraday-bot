@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-21 17:42 UTC",
+  "updated": "2026-12-21 17:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3624.48,
+  "price": 3622.68,
   "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.0,
-      "entry_high": 3616.74,
-      "sl": 3611.74,
-      "tp1": 3627.38,
+      "entry_high": 3616.81,
+      "sl": 3611.81,
+      "tp1": 3627.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.56,
+      "score": 0.55,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-21T17:42:49.711568+00:00"
+      "checked_at": "2026-12-21T17:57:31.204418+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.32,
+      "entry_low": 3686.25,
       "entry_high": 3690.06,
-      "sl": 3691.32,
-      "tp1": 3675.68,
+      "sl": 3691.25,
+      "tp1": 3675.78,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
+      "score": 0.11,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T17:42:49.711568+00:00"
+      "checked_at": "2026-12-21T17:57:31.204418+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3646.8872014236267,
-    "atr": 2.283571428571414,
+    "vwap": 3646.6251100505056,
+    "atr": 2.160000000000017,
     "day_low": 3613.0,
     "day_high": 3690.06,
-    "range_pos": 0.14897482481183527
+    "range_pos": 0.1256164028030086
   },
   "dxy": {
     "ok": true,
-    "last": 106.21700286865234,
-    "pct": -0.10814981659088359,
+    "last": 106.17900085449219,
+    "pct": -0.14388883579337752,
     "state": "down",
-    "corr": -0.3941033244781842
+    "corr": -0.49678884916772437
   },
   "oil": {
     "ok": true,
-    "last": 81.30000305175781,
-    "pct": 0.20954739812059034,
+    "last": 81.31999969482422,
+    "pct": 0.23419505465131185,
     "state": "flat",
-    "corr": -0.18039873205868603
+    "corr": -0.18691648627180624
   },
   "news": {
-    "usd": 0.7069740051208213,
-    "oil": 0.8077449431414498,
+    "usd": 0.5578680179527867,
+    "oil": 0.7855254159222906,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Falls Further in Colombia, Nearing Two-Month Lows - ColombiaOne.com",
       "Australian Dollar gains ground amid softer US Dollar, RBA minutes loom - FXStreet",
-      "Bond yields rise to start Christmas week - The Hill",
-      "US Treasury yields rise amid shorter trading week - Breakingthenews.net"
+      "Bond yields rise to start Christmas week - The Hill"
     ],
     "oil_headlines": [
       "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media",
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.6188338826838902,
-      "trust": 0.8142551087945923
+      "score": 0.5872361547488902,
+      "trust": 0.7726791509853819
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5589397524387413,
-      "trust": 1.0661504831900888
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.22000000000000003,
-      "trust": 1.0
+      "score": 0.5458627317443481,
+      "trust": 1.0660569886089137
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.18916122836660693,
-      "trust": 0.9945826812456413
+      "score": 0.23803094663880417,
+      "trust": 0.9945903378782704
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.1111111111110934,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10030498389651941,
-      "trust": 1.003049838965194
+      "score": 0.10030455284386045,
+      "trust": 1.0030455284386044
     }
   ],
   "record": {
