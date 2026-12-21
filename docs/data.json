@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-21 00:29 UTC",
+  "updated": "2026-12-21 00:44 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3685.44,
+  "price": 3686.44,
   "stance": "Strategy: the BUY plan from 23:59 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3644.25,
-      "entry_high": 3647.02,
-      "sl": 3642.02,
-      "tp1": 3657.75,
-      "tp2": 3660.09,
-      "rr": 3.4,
+      "entry_high": 3646.96,
+      "sl": 3641.96,
+      "tp1": 3659.33,
+      "tp2": 3660.18,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.27,
@@ -19,10 +19,31 @@
       "favored": false,
       "ready": false,
       "status": "far",
-      "reason": "Price is 38.42 away from the entry (9.5 ATR). Unlikely to fill soon.",
+      "reason": "Price is 39.48 away from the entry (9.5 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-21T00:14:08.365663+00:00",
-      "checked_at": "2026-12-21T00:29:20.112188+00:00"
+      "checked_at": "2026-12-21T00:44:07.968514+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3685.47,
+      "entry_high": 3688.18,
+      "sl": 3690.47,
+      "tp1": 3672.25,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.52,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.52 (Trade with the dollar), hawkish dollar news +0.73, price above VWAP.",
+      "created_at": "2026-12-21T00:29:20.112188+00:00",
+      "checked_at": "2026-12-21T00:44:07.968514+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3683.88,
@@ -40,43 +61,45 @@
       "status": "valid",
       "reason": "Score 0.44 (Trade with the dollar), hawkish dollar news +0.56, price above VWAP.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T00:29:20.112188+00:00"
+      "checked_at": "2026-12-21T00:30:24.354386+00:00",
+      "entry": 3683.88,
+      "entered_at": "2026-12-21T00:30:24.354386+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3657.7490868580853,
-    "atr": 4.049285714285653,
+    "vwap": 3659.329461779072,
+    "atr": 4.155714285714241,
     "day_low": 3644.25,
-    "day_high": 3686.65,
-    "range_pos": 0.9714622641509426
+    "day_high": 3688.18,
+    "range_pos": 0.9603915319827045
   },
   "dxy": {
     "ok": true,
-    "last": 106.3290023803711,
-    "pct": -0.0028198021575145792,
+    "last": 106.28299713134766,
+    "pct": -0.04608546884915049,
     "state": "flat",
-    "corr": -0.5571461835541146
+    "corr": -0.5479769687782003
   },
   "oil": {
     "ok": true,
-    "last": 81.25,
-    "pct": 0.1479141509239674,
+    "last": 81.20999908447266,
+    "pct": 0.0986094339493116,
     "state": "flat",
-    "corr": 0.4471799140710478
+    "corr": 0.4167744842603993
   },
   "news": {
-    "usd": 0.5583651472258713,
+    "usd": 0.7269085729998287,
     "oil": 1.0,
     "shock": false,
     "usd_headlines": [
+      "Euro gains as US Dollar struggles despite hawkish Fed outlook - FXStreet",
       "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance",
-      "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-      "Treasury 1-Year Yield Hits 4.74%, Highest since 2024. Yield Curve Could Re-Invert as Short-Term Treasury Yields Surge - Wolf Street"
+      "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai"
     ],
     "oil_headlines": [
       "Crude Oil Jumps as Iran Widens Attacks, but Goldman, JPMorgan and BofA See Prices Falling in 2027 - Benzinga",
@@ -88,8 +111,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4375023589981237,
-      "trust": 0.784140816959523
+      "score": 0.5210951573358232,
+      "trust": 0.784448104981253
     },
     {
       "style": "Stand aside",
@@ -100,20 +123,20 @@
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.312785033246334,
+      "score": 0.3024015743547296,
       "trust": 0.5219638637398052
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.27205150294195385,
-      "trust": 0.8015840917583867
+      "score": 0.27004077096271234,
+      "trust": 0.8015840917583869
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0893256802555247,
-      "trust": 0.893256802555247
+      "score": 0.08934087576655829,
+      "trust": 0.8934087576655828
     }
   ],
   "record": {
