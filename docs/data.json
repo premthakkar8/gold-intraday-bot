@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-21 09:20 UTC",
+  "updated": "2026-12-21 09:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3643.43,
+  "price": 3646.36,
   "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3640.47,
-      "entry_high": 3643.84,
-      "sl": 3638.84,
-      "tp1": 3655.42,
+      "entry_high": 3643.86,
+      "sl": 3638.86,
+      "tp1": 3655.38,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.56,
+      "score": 0.51,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.56 (Trade the oil shock), oil supply news +0.77, price below VWAP.",
+      "reason": "Score 0.51 (Trade the oil shock), oil supply news +0.80, price below VWAP.",
       "created_at": "2026-12-21T08:36:18.514472+00:00",
-      "checked_at": "2026-12-21T09:20:56.533895+00:00"
+      "checked_at": "2026-12-21T09:35:50.903747+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.69,
+      "entry_low": 3686.67,
       "entry_high": 3690.06,
-      "sl": 3691.69,
-      "tp1": 3675.11,
+      "sl": 3691.67,
+      "tp1": 3675.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.29,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T09:20:56.533895+00:00"
+      "checked_at": "2026-12-21T09:35:50.903747+00:00"
     }
   ],
   "active": [
@@ -69,42 +69,42 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3659.728870070956,
-    "atr": 2.9714285714285325,
+    "vwap": 3659.404747053728,
+    "atr": 2.920714285714309,
     "day_low": 3640.47,
     "day_high": 3690.06,
-    "range_pos": 0.059689453518855164
+    "range_pos": 0.1187739463601595
   },
   "dxy": {
     "ok": true,
-    "last": 106.2770004272461,
-    "pct": -0.051725073164179645,
+    "last": 106.25499725341797,
+    "pct": -0.07241797245749275,
     "state": "flat",
-    "corr": -0.4916616837317566
+    "corr": -0.4889773972959592
   },
   "oil": {
     "ok": true,
-    "last": 80.38999938964844,
-    "pct": -0.9121137542481003,
+    "last": 80.52999877929688,
+    "pct": -0.7395519467934114,
     "state": "down",
-    "corr": 0.12331475448853482
+    "corr": 0.10407800824059306
   },
   "news": {
-    "usd": 0.7792743955287669,
-    "oil": 0.7689981496722276,
+    "usd": 0.8595140360145365,
+    "oil": 0.7998889115560114,
     "shock": true,
     "usd_headlines": [
       "AI rebound rekindles Federal Reserve rate hike bets - Deutsche Bank - www.tmgm.com",
-      "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank - www.tmgm.com",
+      "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank - FXStreet",
       "New Zealand Dollar gains against US Dollar despite Middle East risks, Fed hawkishness - FXStreet"
     ],
     "oil_headlines": [
+      "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media",
       "Brent Crude Oil Surpasses $90 as Supply Disruption Fears Intensify - VT Markets",
-      "Nifty, Sensex open lower as crude surges above USD 90 per barrel - bfsi.economictimes.indiatimes.com",
-      "Crude Oil Slips On Profit Booking After Persian Gulf Attacks Lifted Oil Prices By Kedia Advisory - Investing.com India"
+      "Nifty, Sensex open lower as crude surges above USD 90 per barrel - bfsi.economictimes.indiatimes.com"
     ]
   },
   "events": [
@@ -120,32 +120,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5571693948953887,
-      "trust": 1.0685079298902709
+      "score": 0.513156622282008,
+      "trust": 0.9581851272288603
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5414281956876064,
-      "trust": 0.8203457510418277
+      "score": 0.49876399854955467,
+      "trust": 0.7557030281053858
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27478066353100505,
-      "trust": 0.981616826318785
+      "score": 0.29268086897630374,
+      "trust": 0.9721894982943372
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09818740491021896,
+      "trust": 0.9818740491021896
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09591061437909744,
-      "trust": 0.9591061437909744
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.0759822555477338,
-      "trust": 0.8855740739829113
+      "score": 0.06772562804723059,
+      "trust": 0.6772562804723059
     }
   ],
   "record": {
