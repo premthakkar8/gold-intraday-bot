@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T14:17:06.712571+00:00",
-  "atr": 5.178571428571461,
-  "price": 3624.79,
+  "updated_at": "2026-12-21T14:31:43.840637+00:00",
+  "atr": 5.989285714285708,
+  "price": 3626.76,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3619.89,
-      "entry_high": 3622.04,
-      "sl": 3617.04,
-      "tp1": 3636.66,
+      "entry_low": 3613.0,
+      "entry_high": 3614.71,
+      "sl": 3609.71,
+      "tp1": 3630.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,16 +19,16 @@
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.24%, oil supply news +0.79, price below VWAP.",
-      "created_at": "2026-12-21T14:17:06.712571+00:00",
-      "checked_at": "2026-12-21T14:30:13.655111+00:00"
+      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.20%, oil supply news +0.80, price below VWAP.",
+      "created_at": "2026-12-21T14:31:43.840637+00:00",
+      "checked_at": "2026-12-21T14:44:50.564647+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3687.91,
+      "entry_low": 3688.35,
       "entry_high": 3690.06,
-      "sl": 3692.91,
-      "tp1": 3673.29,
+      "sl": 3693.35,
+      "tp1": 3672.62,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,41 +40,19 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T14:30:13.655111+00:00"
+      "checked_at": "2026-12-21T14:44:50.564647+00:00"
     }
   ],
   "research": [
-    "Gold 3620.14 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3653.34, ATR 5.18, day range 3619.89-3690.06.",
-    "DXY 106.07 (-0.24% today, down), gold-dollar corr -0.14.",
-    "WTI 81.69 (+0.69% today, up), gold-oil corr +0.02.",
-    "Headlines: dollar +0.64, oil +0.79, fresh shock.",
+    "Gold 3615.61 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3652.70, ATR 5.99, day range 3613.00-3690.06.",
+    "DXY 106.12 (-0.20% today, down), gold-dollar corr -0.21.",
+    "WTI 81.88 (+0.92% today, up), gold-oil corr -0.05.",
+    "Headlines: dollar +0.66, oil +0.80, fresh shock.",
     "Dollar: January and March rate hikes expected from Federal Reserve - TD Securities - www.tmgm.com",
     "Oil: Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3648.18,
-      "entry_high": 3650.63,
-      "sl": 3645.63,
-      "tp1": 3664.51,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.46,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.46 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T02:42:13.324854+00:00",
-      "checked_at": "2026-12-21T02:43:17.712801+00:00",
-      "entry": 3650.63,
-      "entered_at": "2026-12-21T02:43:17.712801+00:00",
-      "closed": "sl"
-    },
     {
       "side": "BUY",
       "entry_low": 3644.94,
@@ -249,8 +227,30 @@
       "checked_at": "2026-12-21T14:19:10.393857+00:00",
       "entry": 3622.04,
       "entered_at": "2026-12-21T14:19:10.393857+00:00",
-      "closed": null
+      "closed": "sl"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3613.0,
+      "entry_high": 3614.71,
+      "sl": 3609.71,
+      "tp1": 3630.44,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.39,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.39 (Trade the oil shock), dollar softer -0.20%, oil supply news +0.80, price below VWAP.",
+      "created_at": "2026-12-21T14:31:43.840637+00:00",
+      "checked_at": "2026-12-21T14:33:47.494196+00:00",
+      "entry": 3614.71,
+      "entered_at": "2026-12-21T14:33:47.494196+00:00",
+      "closed": "tp"
     }
   ],
-  "last_check": "2026-12-21T14:30:13.655111+00:00"
+  "last_check": "2026-12-21T14:44:50.564647+00:00"
 }
