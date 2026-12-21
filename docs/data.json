@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-21 02:42 UTC",
+  "updated": "2026-12-21 02:56 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3650.19,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.46). Take an entry only if price reaches it.",
+  "price": 3648.57,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 51%).",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3648.18,
-      "entry_high": 3650.63,
-      "sl": 3645.63,
-      "tp1": 3664.51,
+      "entry_low": 3644.94,
+      "entry_high": 3647.52,
+      "sl": 3642.52,
+      "tp1": 3661.07,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.46,
+      "score": 0.51,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.46 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T02:42:13.324854+00:00",
-      "checked_at": "2026-12-21T02:42:13.324854+00:00"
+      "reason": "Score 0.51 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "created_at": "2026-12-21T02:56:54.478686+00:00",
+      "checked_at": "2026-12-21T02:56:54.478686+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3687.61,
+      "entry_low": 3687.48,
       "entry_high": 3690.06,
-      "sl": 3692.61,
-      "tp1": 3673.73,
+      "sl": 3692.48,
+      "tp1": 3673.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.28,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T02:42:13.324854+00:00"
+      "checked_at": "2026-12-21T02:56:54.478686+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3672.112433115948,
-    "atr": 4.638571428571497,
-    "day_low": 3648.18,
+    "vwap": 3670.13834307364,
+    "atr": 4.405714285714372,
+    "day_low": 3644.94,
     "day_high": 3690.06,
-    "range_pos": 0.0479942693409793
+    "range_pos": 0.08045212765957709
   },
   "dxy": {
     "ok": true,
-    "last": 106.29299926757812,
-    "pct": -0.0366789532549988,
+    "last": 106.31400299072266,
+    "pct": -0.016925988014190565,
     "state": "flat",
-    "corr": -0.454250846491059
+    "corr": -0.4502392635703121
   },
   "oil": {
     "ok": true,
-    "last": 81.37000274658203,
-    "pct": 0.2958283018479348,
+    "last": 81.27999877929688,
+    "pct": 0.18489033767665602,
     "state": "flat",
-    "corr": 0.1836187054287946
+    "corr": 0.22498722370916655
   },
   "news": {
-    "usd": 0.7042873778713332,
+    "usd": 0.678272738876435,
     "oil": 1.0,
     "shock": false,
     "usd_headlines": [
       "Euro gains as US Dollar struggles despite hawkish Fed outlook - FXStreet",
-      "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance"
+      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance",
+      "Fed Chair Warsh Reiterates Opposition to Forward Guidance As December Rate Hike Odds Remain as High as 83% - TradingKey"
     ],
     "oil_headlines": [
       "Oil Price Today (December 21): Brent crude rises to $91 as fresh strikes raises supply worries again. Wher - The Economic Times",
@@ -89,39 +89,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4629491254502615,
-      "trust": 0.8015840917583869
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "long",
-      "score": 0.3398907697505398,
-      "trust": 0.5219638637398052
+      "score": 0.5116922790602386,
+      "trust": 0.8765635271003376
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.2715042259781989,
-      "trust": 0.8484507061818715
+      "score": 0.3295898530101221,
+      "trust": 0.7490678477502777
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.266931780002434,
-      "trust": 0.7868847314373141
+      "score": 0.2798379455686882,
+      "trust": 0.8501744399802423
     },
     {
       "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.2051538543980224,
+      "trust": 0.7357140197167737
+    },
+    {
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08946136788333317,
-      "trust": 0.8946136788333316
+      "score": 0.07237106702085051,
+      "trust": 0.7237106702085051
     }
   ],
   "record": {
     "graded": 424,
-    "wins": 101,
-    "losses": 242,
+    "wins": 100,
+    "losses": 243,
     "scratches": 81,
-    "avg_r": -0.2513311338838004
+    "avg_r": -0.2560481150158759
   }
 }
