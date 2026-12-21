@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-21 17:13 UTC",
+  "updated": "2026-12-21 17:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3620.79,
-  "stance": "Strategy: the BUY plan from 15:16 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3620.36,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.0,
-      "entry_high": 3616.51,
-      "sl": 3611.51,
-      "tp1": 3627.73,
+      "entry_high": 3616.76,
+      "sl": 3611.76,
+      "tp1": 3627.37,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.52,
+      "score": 0.56,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-21T17:13:26.086341+00:00"
+      "checked_at": "2026-12-21T17:28:09.028711+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.55,
+      "entry_low": 3686.3,
       "entry_high": 3690.06,
-      "sl": 3691.55,
-      "tp1": 3675.33,
+      "sl": 3691.3,
+      "tp1": 3675.69,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.22,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T17:13:26.086341+00:00"
+      "checked_at": "2026-12-21T17:28:09.028711+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3647.495278331618,
-    "atr": 2.705714285714261,
+    "vwap": 3647.1866041467238,
+    "atr": 2.2614285714285285,
     "day_low": 3613.0,
     "day_high": 3690.06,
-    "range_pos": 0.10109005969374474
+    "range_pos": 0.09550999221386106
   },
   "dxy": {
     "ok": true,
-    "last": 106.21199798583984,
-    "pct": -0.11285666192251097,
+    "last": 106.2229995727539,
+    "pct": -0.10251021227585444,
     "state": "down",
-    "corr": -0.3394075392449738
+    "corr": -0.37997760643438483
   },
   "oil": {
     "ok": true,
-    "last": 81.16000366210938,
-    "pct": 0.03698559066590144,
+    "last": 81.08000183105469,
+    "pct": -0.061623843283410154,
     "state": "flat",
-    "corr": -0.14501918616507897
+    "corr": -0.15501288060183285
   },
   "news": {
-    "usd": 0.7183777587708498,
-    "oil": 0.8105768186033232,
+    "usd": 0.7064101935803577,
+    "oil": 0.809169572491713,
     "shock": true,
     "usd_headlines": [
       "Australian Dollar gains ground amid softer US Dollar, RBA minutes loom - FXStreet",
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.516043656451793,
-      "trust": 0.9814125653433283
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4705834510060372,
-      "trust": 0.8403275910822092
+      "score": 0.6597119827984683,
+      "trust": 0.8680420826295635
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.5598242435130032,
+      "trust": 1.0662440240065616
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.22000000000000003,
+      "trust": 1.0
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.15989559601247022,
-      "trust": 0.8769261859276212
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.18188251304617875,
+      "trust": 0.9945750208266249
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08049252783256461,
-      "trust": 0.8049252783256461
+      "score": 0.10030541516234417,
+      "trust": 1.0030541516234417
     }
   ],
   "record": {
