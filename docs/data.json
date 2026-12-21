@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-21 06:38 UTC",
+  "updated": "2026-12-21 06:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3656.58,
-  "stance": "Strategy: the BUY plan from 04:40 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3653.74,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.9,
-      "entry_high": 3647.0,
-      "sl": 3642.0,
-      "tp1": 3659.25,
+      "entry_high": 3647.25,
+      "sl": 3642.25,
+      "tp1": 3658.88,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.53,
+      "score": 0.54,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T02:56:54.478686+00:00",
-      "checked_at": "2026-12-21T06:38:16.109240+00:00"
+      "checked_at": "2026-12-21T06:52:51.686498+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.96,
+      "entry_low": 3686.71,
       "entry_high": 3690.06,
-      "sl": 3691.96,
-      "tp1": 3674.71,
+      "sl": 3691.71,
+      "tp1": 3675.08,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
+      "score": 0.16,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T06:38:16.109240+00:00"
+      "checked_at": "2026-12-21T06:52:51.686498+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3663.700684313596,
-    "atr": 3.4521428571428845,
+    "vwap": 3663.4460446175326,
+    "atr": 3.003571428571409,
     "day_low": 3643.9,
     "day_high": 3690.06,
-    "range_pos": 0.27469670710571653
+    "range_pos": 0.21317157712304424
   },
   "dxy": {
     "ok": true,
-    "last": 106.31999969482422,
-    "pct": -0.011286383699161406,
+    "last": 106.31400299072266,
+    "pct": -0.016925988014190565,
     "state": "flat",
-    "corr": -0.23454124792201908
+    "corr": -0.18421442427337525
   },
   "oil": {
     "ok": true,
-    "last": 80.83999633789062,
-    "pct": -0.35745214513134493,
+    "last": 80.81999969482422,
+    "pct": -0.3820998016620664,
     "state": "flat",
-    "corr": -0.015213290136277645
+    "corr": 0.07922028844658036
   },
   "news": {
-    "usd": 0.8182565342406141,
-    "oil": 0.7759840182804971,
+    "usd": 0.6624500883330032,
+    "oil": 0.7759564009594144,
     "shock": true,
     "usd_headlines": [
       "US Dollar weakness lifts Swiss Franc despite hawkish Fed signals - www.tmgm.com",
@@ -95,28 +95,28 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5289211078784708,
-      "trust": 0.801395617997683
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5280183030644717,
-      "trust": 1.0418852825168872
+      "score": 0.5361235155290399,
+      "trust": 1.0336723156954006
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.5289211078784709,
+      "trust": 0.8013956179976831
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20049667379674888,
-      "trust": 0.7916730137773653
+      "score": 0.16173153747029956,
+      "trust": 0.7919654806560719
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08969815028936567,
-      "trust": 0.8969815028936566
+      "score": 0.08971261288916804,
+      "trust": 0.8971261288916803
     },
     {
       "style": "Fade the session range",
@@ -128,8 +128,8 @@
   "record": {
     "graded": 424,
     "wins": 101,
-    "losses": 242,
-    "scratches": 81,
-    "avg_r": -0.24425566218568723
+    "losses": 241,
+    "scratches": 82,
+    "avg_r": -0.2418971716196495
   }
 }
