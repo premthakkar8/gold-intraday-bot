@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-21 05:39 UTC",
+  "updated": "2026-12-21 05:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3654.77,
+  "price": 3658.37,
   "stance": "Strategy: the BUY plan from 04:40 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.9,
-      "entry_high": 3646.86,
-      "sl": 3641.86,
-      "tp1": 3659.46,
+      "entry_high": 3646.9,
+      "sl": 3641.9,
+      "tp1": 3659.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.56,
+      "score": 0.58,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T02:56:54.478686+00:00",
-      "checked_at": "2026-12-21T05:39:05.998352+00:00"
+      "checked_at": "2026-12-21T05:53:54.151277+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3687.1,
+      "entry_low": 3687.06,
       "entry_high": 3690.06,
-      "sl": 3692.1,
-      "tp1": 3674.5,
+      "sl": 3692.06,
+      "tp1": 3674.56,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.15,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T05:39:05.998352+00:00"
+      "checked_at": "2026-12-21T05:53:54.151277+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "up",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3664.6721806525698,
-    "atr": 3.708571428571531,
+    "vwap": 3664.3841526168817,
+    "atr": 3.636428571428626,
     "day_low": 3643.9,
     "day_high": 3690.06,
-    "range_pos": 0.2354852686308476
+    "range_pos": 0.31347487001732766
   },
   "dxy": {
     "ok": true,
-    "last": 106.33300018310547,
-    "pct": 0.0009399340525048596,
+    "last": 106.31199645996094,
+    "pct": -0.018813031188303374,
     "state": "flat",
-    "corr": 0.029511176308232117
+    "corr": 0.07707416356271024
   },
   "oil": {
     "ok": true,
-    "last": 81.26000213623047,
-    "pct": 0.16024268114593454,
+    "last": 81.02999877929688,
+    "pct": -0.1232570904800331,
     "state": "flat",
-    "corr": -0.12367066680940027
+    "corr": -0.1098611599780598
   },
   "news": {
-    "usd": 0.17248905218594243,
-    "oil": 0.7760879102210154,
+    "usd": 0.6524209775911394,
+    "oil": 0.7760630643036106,
     "shock": true,
     "usd_headlines": [
       "CAPITAL IDEAS: How might the Federal Reserve\u2019s latest rate hike affect you? - The Berkshire Edge",
-      "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars - cwibc.co.id",
-      "Euro gains as US Dollar struggles despite hawkish Fed outlook - FXStreet"
+      "Euro gains as US Dollar struggles despite hawkish Fed outlook - FXStreet",
+      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance"
     ],
     "oil_headlines": [
       "Brent Crude Climbs Above $90 As Middle East Tensions Fuel Supply Disruption Fears - Free Press Journal",
@@ -97,32 +97,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5618904873580283,
-      "trust": 1.108596854796845
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.5581274544748934,
-      "trust": 0.8944350231969445
+      "score": 0.5769742708111437,
+      "trust": 1.1383875008344617
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4864982675621788,
-      "trust": 0.8687469063610335
+      "score": 0.5355192526045777,
+      "trust": 0.8113928069766327
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.5170365576644612,
+      "trust": 0.8957827277548572
     },
     {
       "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.11785696204168572,
-      "trust": 0.982141350347381
+      "bias": "short",
+      "score": 0.14671501494210676,
+      "trust": 0.8387052006470918
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08450532754617451,
-      "trust": 0.8450532754617451
+      "score": 0.0728378576856946,
+      "trust": 0.7283785768569461
     }
   ],
   "record": {
