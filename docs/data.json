@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-21 20:10 UTC",
+  "updated": "2026-12-21 20:25 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3613.42,
-  "stance": "Strategy: the BUY plan from 18:12 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3612.68,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3613.0,
-      "entry_high": 3616.73,
-      "sl": 3611.73,
-      "tp1": 3627.4,
+      "entry_low": 3612.17,
+      "entry_high": 3615.86,
+      "sl": 3610.86,
+      "tp1": 3626.63,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
+      "score": 0.26,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-21T20:10:19.551587+00:00"
+      "checked_at": "2026-12-21T20:25:00.938666+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.33,
+      "entry_low": 3686.37,
       "entry_high": 3690.06,
-      "sl": 3691.33,
-      "tp1": 3675.66,
+      "sl": 3691.37,
+      "tp1": 3675.6,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T20:10:19.551587+00:00"
+      "checked_at": "2026-12-21T20:25:00.938666+00:00"
     }
   ],
   "active": [],
@@ -49,33 +49,34 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3644.17556263797,
-    "atr": 2.3035714285714284,
-    "day_low": 3613.0,
+    "vwap": 3643.869491450449,
+    "atr": 2.3799999999999466,
+    "day_low": 3612.17,
     "day_high": 3690.06,
-    "range_pos": 0.005450298468726617
+    "range_pos": 0.006547695467964621
   },
   "dxy": {
     "ok": true,
-    "last": 106.15799713134766,
-    "pct": -0.16364180103418574,
+    "last": 106.18900299072266,
+    "pct": -0.13448232019922585,
     "state": "down",
-    "corr": -0.6215364932484293
+    "corr": -0.6149721591792551
   },
   "oil": {
     "ok": true,
-    "last": 81.55000305175781,
-    "pct": 0.5176948262772795,
+    "last": 81.56999969482422,
+    "pct": 0.5423424828080009,
     "state": "up",
-    "corr": 0.017932094285180507
+    "corr": 0.08661241347346528
   },
   "news": {
-    "usd": 1.0,
-    "oil": -0.12916939646836118,
+    "usd": 0.36321226855370486,
+    "oil": -0.03727637815701906,
     "shock": true,
     "usd_headlines": [
-      "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook - Nasdaq",
-      "Gold Extends Weekly Losses on Hawkish Fed Outlook; Rising Crude Oil Prices Weigh on Indian Equities: Aetram Group - The Tribune"
+      "US Dollar Weakens Against Canada's Loonie as Bond Yields, Oil Prices Edge Higher - marketscreener.com",
+      "US Dollar Falls Further in Colombia, Nearing Two-Month Lows - ColombiaOne.com",
+      "Australian Dollar gains ground amid softer US Dollar, RBA minutes loom - FXStreet"
     ],
     "oil_headlines": [
       "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
@@ -102,7 +103,7 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.28076062437997057,
+      "score": 0.2568876575813321,
       "trust": 1.0
     },
     {
@@ -120,8 +121,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07899945567927767,
-      "trust": 0.7899945567927766
+      "score": 0.07902913349224698,
+      "trust": 0.7902913349224697
     }
   ],
   "record": {
@@ -129,6 +130,6 @@
     "wins": 102,
     "losses": 244,
     "scratches": 80,
-    "avg_r": -0.24406556908248
+    "avg_r": -0.24472691922289655
   }
 }
