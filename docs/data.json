@@ -1,99 +1,76 @@
 {
-  "updated": "2026-12-21 01:57 UTC",
+  "updated": "2026-12-21 02:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3671.51,
-  "stance": "Strategy: the BUY plan from 23:59 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3662.56,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3667.29,
-      "entry_high": 3669.39,
-      "sl": 3664.39,
-      "tp1": 3677.06,
-      "tp2": 3684.14,
-      "rr": 2.2,
+      "entry_low": 3660.14,
+      "entry_high": 3662.45,
+      "sl": 3657.45,
+      "tp1": 3675.61,
+      "tp2": 3676.68,
+      "rr": 3.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.52,
+      "score": 0.47,
       "style": "oil_shock",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.52 (Trade the oil shock), dollar softer -0.08%, oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T00:58:50.733185+00:00",
-      "checked_at": "2026-12-21T01:57:35.590338+00:00"
+      "reason": "Score 0.47 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "created_at": "2026-12-21T02:12:31.244058+00:00",
+      "checked_at": "2026-12-21T02:12:31.244058+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3687.96,
+      "entry_low": 3687.75,
       "entry_high": 3690.06,
-      "sl": 3692.96,
-      "tp1": 3677.06,
-      "tp2": 3673.21,
-      "rr": 3.0,
+      "sl": 3692.75,
+      "tp1": 3675.61,
+      "tp2": 3673.52,
+      "rr": 3.5,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.23,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T01:57:35.590338+00:00"
+      "checked_at": "2026-12-21T02:12:31.244058+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3667.29,
-      "entry_high": 3669.63,
-      "sl": 3664.63,
-      "tp1": 3678.36,
-      "tp2": 3683.79,
-      "rr": 2.6,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.48,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.48 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T00:58:50.733185+00:00",
-      "checked_at": "2026-12-21T01:29:15.265951+00:00",
-      "entry": 3669.63,
-      "entered_at": "2026-12-21T01:29:15.265951+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3677.0567611142756,
-    "atr": 5.272857142857122,
-    "day_low": 3667.29,
+    "vwap": 3675.6136370299505,
+    "atr": 4.898571428571391,
+    "day_low": 3660.14,
     "day_high": 3690.06,
-    "range_pos": 0.1853315766359358
+    "range_pos": 0.08088235294117871
   },
   "dxy": {
     "ok": true,
-    "last": 106.24199676513672,
-    "pct": -0.084644290209159,
-    "state": "down",
-    "corr": -0.43789167486013525
+    "last": 106.26399993896484,
+    "pct": -0.06395139091584591,
+    "state": "flat",
+    "corr": -0.40073026514973764
   },
   "oil": {
     "ok": true,
-    "last": 81.31999969482422,
-    "pct": 0.23419505465131185,
+    "last": 81.29000091552734,
+    "pct": 0.1972188678986232,
     "state": "flat",
-    "corr": 0.2827440507769796
+    "corr": 0.23412999670747373
   },
   "news": {
-    "usd": 0.6472459492021846,
+    "usd": 0.5950758061924973,
     "oil": 1.0,
     "shock": false,
     "usd_headlines": [
@@ -102,8 +79,9 @@
       "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai"
     ],
     "oil_headlines": [
-      "Crude Oil Jumps as Iran Widens Attacks, but Goldman, JPMorgan and BofA See Prices Falling in 2027 - Benzinga",
-      "Crude Oil Prices To Remain Volatile Amid West Asia Tensions, Strait Of Hormuz Risks - ABP Live English"
+      "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data - Moneycontrol.com",
+      "Oil prices rise as Middle East attacks fuel supply disruption concerns - KLSE Screener",
+      "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India"
     ]
   },
   "events": [],
@@ -111,32 +89,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5184756315060707,
-      "trust": 0.8751949233271384
+      "score": 0.46902248258173596,
+      "trust": 0.8015840917583869
     },
     {
       "style": "Fade the session range",
       "bias": "long",
-      "score": 0.3880966234524044,
-      "trust": 0.7302961579594389
+      "score": 0.32442230618913415,
+      "trust": 0.5219638637398051
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.205237598848765,
-      "trust": 0.9328981765852954
+      "score": 0.3180078496798125,
+      "trust": 0.9937745302494141
     },
     {
       "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.1941093084262668,
-      "trust": 0.8031919845244176
+      "bias": "short",
+      "score": 0.2279253869065765,
+      "trust": 0.7862744857476123
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.08943119099892727,
+      "trust": 0.8943119099892727
     }
   ],
   "record": {
