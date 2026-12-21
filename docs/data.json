@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-21 19:25 UTC",
+  "updated": "2026-12-21 19:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3617.63,
+  "price": 3619.89,
   "stance": "Strategy: the BUY plan from 18:12 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3613.0,
-      "entry_high": 3616.58,
-      "sl": 3611.58,
-      "tp1": 3627.63,
+      "entry_high": 3616.64,
+      "sl": 3611.64,
+      "tp1": 3627.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "dollar_lead",
+      "score": 0.29,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-21T19:25:40.519031+00:00"
+      "checked_at": "2026-12-21T19:40:12.779371+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.48,
+      "entry_low": 3686.42,
       "entry_high": 3690.06,
-      "sl": 3691.48,
-      "tp1": 3675.43,
+      "sl": 3691.42,
+      "tp1": 3675.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.05,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T19:25:40.519031+00:00"
+      "checked_at": "2026-12-21T19:40:12.779371+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3644.949728333112,
-    "atr": 2.579285714285756,
+    "vwap": 3644.6826035915246,
+    "atr": 2.4735714285714687,
     "day_low": 3613.0,
     "day_high": 3690.06,
-    "range_pos": 0.06008305216714394
+    "range_pos": 0.0894108486893314
   },
   "dxy": {
     "ok": true,
-    "last": 106.15499877929688,
-    "pct": -0.16646160319170034,
+    "last": 106.197998046875,
+    "pct": -0.12602291372668212,
     "state": "down",
-    "corr": -0.6033054459820246
+    "corr": -0.6719678582551754
   },
   "oil": {
     "ok": true,
-    "last": 81.52999877929688,
-    "pct": 0.4930377658333452,
+    "last": 81.61000061035156,
+    "pct": 0.5916471997826568,
     "state": "up",
-    "corr": -0.21559469499349707
+    "corr": -0.19119361698977946
   },
   "news": {
-    "usd": 0.45435913527895205,
-    "oil": 0.20261668024233892,
+    "usd": 0.45414596560059195,
+    "oil": 0.20503007304907125,
     "shock": true,
     "usd_headlines": [
       "US Dollar Weakens Against Canada's Loonie as Bond Yields, Oil Prices Edge Higher - marketscreener.com",
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.43780288605345485,
-      "trust": 0.7817908679525979
+      "score": 0.5731200883601684,
+      "trust": 0.7541053794212742
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.29415797779584474,
+      "trust": 1.175164005216978
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.27910738040410826,
+      "score": 0.2623309265370273,
       "trust": 1.0
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Fade the session range",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.09030720383151947,
-      "trust": 1.1288400478939933
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.0789089899674591,
-      "trust": 0.789089899674591
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.05430963554701411,
+      "trust": 0.9874479190366201
     }
   ],
   "record": {
