@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-21 04:25 UTC",
+  "updated": "2026-12-21 04:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3654.59,
-  "stance": "Strategy: the BUY plan from 02:56 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3662.61,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3643.9,
-      "entry_high": 3647.24,
-      "sl": 3642.24,
-      "tp1": 3658.9,
+      "entry_high": 3647.3,
+      "sl": 3642.3,
+      "tp1": 3658.81,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.49,
+      "score": 0.7,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.49 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "reason": "Score 0.70 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
       "created_at": "2026-12-21T02:56:54.478686+00:00",
-      "checked_at": "2026-12-21T04:25:18.526127+00:00"
+      "checked_at": "2026-12-21T04:40:02.858685+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3686.72,
+      "entry_low": 3686.66,
       "entry_high": 3690.06,
-      "sl": 3691.72,
-      "tp1": 3675.06,
+      "sl": 3691.66,
+      "tp1": 3675.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,69 +37,46 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T04:25:18.526127+00:00"
+      "checked_at": "2026-12-21T04:40:02.858685+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3644.94,
-      "entry_high": 3647.52,
-      "sl": 3642.52,
-      "tp1": 3661.07,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.51,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.51 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T02:56:54.478686+00:00",
-      "checked_at": "2026-12-21T02:57:57.970680+00:00",
-      "entry": 3647.52,
-      "entered_at": "2026-12-21T02:57:57.970680+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "up",
     "session": "asia",
-    "vwap": 3665.089724228909,
-    "atr": 3.02428571428566,
+    "vwap": 3664.8872598445896,
+    "atr": 2.9157142857142975,
     "day_low": 3643.9,
     "day_high": 3690.06,
-    "range_pos": 0.23158578856152703
+    "range_pos": 0.40532928942807833
   },
   "dxy": {
     "ok": true,
-    "last": 106.31500244140625,
-    "pct": -0.015986053961685707,
+    "last": 106.3239974975586,
+    "pct": -0.007526647489141968,
     "state": "flat",
-    "corr": -0.4410267352717267
+    "corr": -0.4003082489005452
   },
   "oil": {
     "ok": true,
-    "last": 81.33000183105469,
-    "pct": 0.246523584873279,
+    "last": 81.25,
+    "pct": 0.1479141509239674,
     "state": "flat",
-    "corr": -0.017135688280017068
+    "corr": 0.019262523721577697
   },
   "news": {
-    "usd": -0.17111662980906414,
+    "usd": -0.23255374111208058,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
       "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars - cwibc.co.id",
       "Euro gains as US Dollar struggles despite hawkish Fed outlook - FXStreet",
-      "This Gold ETF Sees Best Day In Nearly Four Years As Treasury Yields Drop On Bessent's Bond Buyback Move - Stocktwits"
+      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance"
     ],
     "oil_headlines": [
       "Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine",
@@ -120,39 +97,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4901200771812691,
-      "trust": 0.7779683764782049
+      "score": 0.7020110157117542,
+      "trust": 1.1092159854396373
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.6006558955140111,
+      "trust": 0.8938331778482307
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.44386930369860744,
-      "trust": 0.7926237566046561
+      "score": 0.4864982675621788,
+      "trust": 0.8687469063610335
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.10072983644566162,
-      "trust": 0.8394153037138469
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.08959753881737723,
-      "trust": 0.8959753881737722
+      "score": 0.11784474418812871,
+      "trust": 0.9820395349010727
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.05024502930809194,
-      "trust": 0.5024502930809194
+      "score": 0.08441698956866918,
+      "trust": 0.8441698956866918
     }
   ],
   "record": {
     "graded": 424,
-    "wins": 100,
-    "losses": 243,
+    "wins": 101,
+    "losses": 242,
     "scratches": 81,
-    "avg_r": -0.2560481150158759
+    "avg_r": -0.24425566218568723
   }
 }
