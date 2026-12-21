@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21 02:27 UTC",
+  "updated": "2026-12-21 02:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3655.38,
+  "price": 3650.19,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.46). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3655.26,
-      "entry_high": 3657.64,
-      "sl": 3652.64,
-      "tp1": 3671.69,
+      "entry_low": 3648.18,
+      "entry_high": 3650.63,
+      "sl": 3645.63,
+      "tp1": 3664.51,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,91 +20,68 @@
       "ready": false,
       "status": "valid",
       "reason": "Score 0.46 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T02:27:28.210359+00:00",
-      "checked_at": "2026-12-21T02:27:28.210359+00:00"
+      "created_at": "2026-12-21T02:42:13.324854+00:00",
+      "checked_at": "2026-12-21T02:42:13.324854+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3687.68,
+      "entry_low": 3687.61,
       "entry_high": 3690.06,
-      "sl": 3692.68,
-      "tp1": 3674.2,
-      "tp2": 3673.63,
-      "rr": 3.9,
+      "sl": 3692.61,
+      "tp1": 3673.73,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 32.30 away from the entry (6.8 ATR). Unlikely to fill soon.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-21T02:27:28.210359+00:00"
+      "checked_at": "2026-12-21T02:42:13.324854+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3660.14,
-      "entry_high": 3662.45,
-      "sl": 3657.45,
-      "tp1": 3675.61,
-      "tp2": 3676.68,
-      "rr": 3.7,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.47,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.47 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-21T02:12:31.244058+00:00",
-      "checked_at": "2026-12-21T02:13:35.878822+00:00",
-      "entry": 3662.45,
-      "entered_at": "2026-12-21T02:13:35.878822+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3674.1967573731336,
-    "atr": 4.764285714285701,
-    "day_low": 3655.26,
+    "vwap": 3672.112433115948,
+    "atr": 4.638571428571497,
+    "day_low": 3648.18,
     "day_high": 3690.06,
-    "range_pos": 0.0034482758620658564
+    "range_pos": 0.0479942693409793
   },
   "dxy": {
     "ok": true,
-    "last": 106.28199768066406,
-    "pct": -0.04702540290165535,
+    "last": 106.29299926757812,
+    "pct": -0.0366789532549988,
     "state": "flat",
-    "corr": -0.42513575213573584
+    "corr": -0.454250846491059
   },
   "oil": {
     "ok": true,
-    "last": 81.41999816894531,
-    "pct": 0.35745214513134493,
+    "last": 81.37000274658203,
+    "pct": 0.2958283018479348,
     "state": "flat",
-    "corr": 0.18113708803038708
+    "corr": 0.1836187054287946
   },
   "news": {
-    "usd": 0.6625110431159945,
+    "usd": 0.7042873778713332,
     "oil": 1.0,
     "shock": false,
     "usd_headlines": [
       "Euro gains as US Dollar struggles despite hawkish Fed outlook - FXStreet",
-      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance",
-      "Fed Chair Warsh Reiterates Opposition to Forward Guidance As December Rate Hike Odds Remain as High as 83% - TradingKey"
+      "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+      "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale - BigGo Finance"
     ],
     "oil_headlines": [
-      "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data - TradingView",
-      "Oil prices rise as Middle East attacks fuel supply disruption concerns - KLSE Screener",
-      "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India"
+      "Oil Price Today (December 21): Brent crude rises to $91 as fresh strikes raises supply worries again. Wher - The Economic Times",
+      "Brent opens the week above $90 as traders price in Gulf supply risk - houseofsaud.com",
+      "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data - TradingView"
     ]
   },
   "events": [],
@@ -112,39 +89,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.46265074169600223,
-      "trust": 0.8015840917583867
+      "score": 0.4629491254502615,
+      "trust": 0.8015840917583869
     },
     {
       "style": "Fade the session range",
       "bias": "long",
-      "score": 0.35314394899849616,
+      "score": 0.3398907697505398,
       "trust": 0.5219638637398052
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.29118592146083777,
-      "trust": 0.9099560045651179
+      "score": 0.2715042259781989,
+      "trust": 0.8484507061818715
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.25067288506799895,
-      "trust": 0.7865818559290136
+      "score": 0.266931780002434,
+      "trust": 0.7868847314373141
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08944639057278825,
-      "trust": 0.8944639057278825
+      "score": 0.08946136788333317,
+      "trust": 0.8946136788333316
     }
   ],
   "record": {
     "graded": 424,
     "wins": 101,
-    "losses": 241,
-    "scratches": 82,
-    "avg_r": -0.2489726433177627
+    "losses": 242,
+    "scratches": 81,
+    "avg_r": -0.2513311338838004
   }
 }
