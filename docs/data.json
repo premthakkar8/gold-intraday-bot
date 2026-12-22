@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-22 00:14 UTC",
+  "updated": "2026-12-22 00:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3624.09,
+  "price": 3623.21,
   "stance": "Strategy: the BUY plan from 23:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3612.17,
-      "entry_high": 3615.31,
-      "sl": 3610.31,
-      "tp1": 3620.33,
-      "tp2": 3627.45,
+      "entry_high": 3615.28,
+      "sl": 3610.28,
+      "tp1": 3620.13,
+      "tp2": 3627.51,
       "rr": 1.9,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -21,15 +21,15 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-22T00:14:00.127047+00:00"
+      "checked_at": "2026-12-22T00:28:40.964614+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3626.87,
+      "entry_low": 3626.9,
       "entry_high": 3630.01,
-      "sl": 3631.87,
-      "tp1": 3620.33,
-      "tp2": 3614.73,
+      "sl": 3631.9,
+      "tp1": 3620.13,
+      "tp2": 3614.67,
       "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-22T00:14:00.127047+00:00",
-      "checked_at": "2026-12-22T00:14:00.127047+00:00"
+      "checked_at": "2026-12-22T00:28:40.964614+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3620.3308366262645,
-    "atr": 3.375714285714269,
+    "vwap": 3620.12968147059,
+    "atr": 3.4364285714285807,
     "day_low": 3612.17,
     "day_high": 3630.01,
-    "range_pos": 0.6681614349775771
+    "range_pos": 0.6188340807174817
   },
   "dxy": {
     "ok": true,
@@ -64,14 +64,14 @@
   },
   "oil": {
     "ok": true,
-    "last": 81.83000183105469,
-    "pct": 0.39258948158214035,
+    "last": 81.73999786376953,
+    "pct": -0.04891283458599199,
     "state": "flat",
-    "corr": 0.1110728914364482
+    "corr": 0.17010273198991632
   },
   "news": {
-    "usd": 0.344622126655803,
-    "oil": -0.5112885296869174,
+    "usd": 0.3448222572001812,
+    "oil": -0.5156442141331349,
     "shock": true,
     "usd_headlines": [
       "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
@@ -103,14 +103,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.31235634157250936,
-      "trust": 0.8657685675796092
+      "score": 0.31242473800038284,
+      "trust": 0.865958144256969
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09947238305551134,
-      "trust": 0.9947238305551134
+      "score": 0.09947312821531074,
+      "trust": 0.9947312821531074
     },
     {
       "style": "Trade the oil shock",
@@ -121,8 +121,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08608226216017395,
-      "trust": 0.8608226216017394
+      "score": 0.08610191834984922,
+      "trust": 0.8610191834984922
     }
   ],
   "record": {
