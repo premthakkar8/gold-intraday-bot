@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-22 06:51 UTC",
+  "updated": "2026-12-22 07:06 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3593.7,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "price": 3593.29,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3590.83,
+      "entry_high": 3593.89,
+      "sl": 3588.89,
+      "tp1": 3606.24,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.4,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.40 (Trade the oil shock), oil supply news +0.71, price below VWAP.",
+      "created_at": "2026-12-22T06:51:28.779705+00:00",
+      "checked_at": "2026-12-22T07:06:15.304748+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3624.77,
+      "entry_high": 3627.83,
+      "sl": 3629.77,
+      "tp1": 3612.42,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.13,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-22T00:58:06.209042+00:00",
+      "checked_at": "2026-12-22T07:06:15.304748+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3591.56,
@@ -21,62 +61,45 @@
       "status": "valid",
       "reason": "Score 0.34 (Trade the oil shock), oil supply news +0.72, price below VWAP.",
       "created_at": "2026-12-22T06:51:28.779705+00:00",
-      "checked_at": "2026-12-22T06:51:28.779705+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3624.95,
-      "entry_high": 3627.83,
-      "sl": 3629.95,
-      "tp1": 3612.15,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.14,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T06:51:28.779705+00:00"
+      "checked_at": "2026-12-22T06:52:34.106396+00:00",
+      "entry": 3594.44,
+      "entered_at": "2026-12-22T06:52:34.106396+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
-    "session": "asia",
-    "vwap": 3609.694512563077,
-    "atr": 3.8550000000000506,
-    "day_low": 3591.56,
+    "session": "london",
+    "vwap": 3609.1037112165827,
+    "atr": 3.5307142857143714,
+    "day_low": 3590.83,
     "day_high": 3627.83,
-    "range_pos": 0.059001929969668424
+    "range_pos": 0.06648648648648747
   },
   "dxy": {
     "ok": true,
-    "last": 106.30000305175781,
-    "pct": 0.11113356886915,
+    "last": 106.31600189208984,
+    "pct": 0.12620094417907488,
     "state": "up",
-    "corr": -0.24521473295356838
+    "corr": -0.1822622251578755
   },
   "oil": {
     "ok": true,
-    "last": 81.37999725341797,
-    "pct": -0.48911901669063024,
-    "state": "down",
-    "corr": -0.057256302808500206
+    "last": 81.62999725341797,
+    "pct": -0.18342079740514752,
+    "state": "flat",
+    "corr": 0.11030501897329878
   },
   "news": {
-    "usd": 0.575753661333056,
-    "oil": 0.7158169671284181,
+    "usd": 0.5814067276573629,
+    "oil": 0.7126247273931745,
     "shock": true,
     "usd_headlines": [
+      "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data - FXStreet",
       "Japanese bond yields rise for fourth straight session as global rates climb - The Economic Times",
-      "Gold falls to near three-week low as Treasury yields rise - Goa Chronicle",
-      "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 - BigGo Finance"
+      "Gold falls to near three-week low as Treasury yields rise - Goa Chronicle"
     ],
     "oil_headlines": [
       "Crude Oil Gains As Rising Middle East Geopolitical Tensions Support Oil Prices By Kedia Advisory - Investing.com India",
@@ -116,34 +139,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.6193038634519435,
-      "trust": 0.7037543902862995
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3397482050829173,
-      "trust": 0.7172233148512088
+      "score": 0.39714614866078496,
+      "trust": 0.8130088123581558
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.2314670514894922,
-      "trust": 0.8902578903442008
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.39417724678698696,
+      "trust": 0.7038879406910481
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.1413911219183522,
-      "trust": 0.8929418389306586
+      "score": 0.13444051472926807,
+      "trust": 0.8524445812656077
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09707959139420622,
-      "trust": 0.9707959139420621
+      "score": 0.06886958949845723,
+      "trust": 0.6886958949845723
     }
   ],
   "record": {
