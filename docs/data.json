@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-22 05:22 UTC",
+  "updated": "2026-12-22 05:37 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3605.65,
+  "price": 3600.48,
   "stance": "Strategy: the BUY plan from 05:08 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.28,
-      "entry_high": 3597.05,
-      "sl": 3592.05,
-      "tp1": 3610.12,
+      "entry_high": 3596.98,
+      "sl": 3591.98,
+      "tp1": 3610.24,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.59,
+      "score": 0.66,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.59 (Trade the oil shock), oil supply news +0.71, price below VWAP.",
+      "reason": "Score 0.66 (Trade the oil shock), oil supply news +0.72, price below VWAP.",
       "created_at": "2026-12-22T04:38:53.788289+00:00",
-      "checked_at": "2026-12-22T05:22:54.362870+00:00"
+      "checked_at": "2026-12-22T05:37:36.135332+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3625.06,
+      "entry_low": 3625.13,
       "entry_high": 3627.83,
-      "sl": 3630.06,
-      "tp1": 3611.99,
+      "sl": 3630.13,
+      "tp1": 3611.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.31,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T05:22:54.362870+00:00"
+      "checked_at": "2026-12-22T05:37:36.135332+00:00"
     }
   ],
   "active": [
@@ -69,37 +69,37 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3611.9201631018586,
-    "atr": 4.05142857142846,
+    "vwap": 3611.4794040922534,
+    "atr": 4.188571428571322,
     "day_low": 3594.28,
     "day_high": 3627.83,
-    "range_pos": 0.33889716840536466
+    "range_pos": 0.1847988077496235
   },
   "dxy": {
     "ok": true,
-    "last": 106.2699966430664,
-    "pct": 0.009405709236787007,
+    "last": 106.26100158691406,
+    "pct": 0.0009405709236787006,
     "state": "flat",
-    "corr": -0.8744892341470529
+    "corr": -0.8704342427488878
   },
   "oil": {
     "ok": true,
-    "last": 81.43000030517578,
-    "pct": -0.4279756411658178,
+    "last": 81.3499984741211,
+    "pct": -0.5258013103378018,
     "state": "down",
-    "corr": 0.6964317537102831
+    "corr": 0.6901979522513647
   },
   "news": {
-    "usd": 0.6921866805796338,
-    "oil": 0.7111290854562272,
+    "usd": 0.6939118528161321,
+    "oil": 0.71701371229457,
     "shock": true,
     "usd_headlines": [
+      "Japanese bond yields rise for fourth straight session as global rates climb - The Economic Times",
       "Gold falls to near three-week low as Treasury yields rise - Goa Chronicle",
-      "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 - BigGo Finance",
-      "Canadian Dollar steadies as US Dollar holds ground on Fed hawkish outlook - FXStreet"
+      "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 - BigGo Finance"
     ],
     "oil_headlines": [
       "Crude Oil Gains As Rising Middle East Geopolitical Tensions Support Oil Prices By Kedia Advisory - Investing.com India",
@@ -141,32 +141,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5887509577353828,
-      "trust": 1.022872695246319
+      "score": 0.662032045516808,
+      "trust": 1.1456076650929552
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4736024501401886,
-      "trust": 0.7175794699093766
+      "score": 0.5569513217832724,
+      "trust": 0.7140401561324006
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2678428483276479,
-      "trust": 0.8588920288308259
+      "score": 0.3050010077139323,
+      "trust": 0.9784326829515662
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.09163268872892949,
-      "trust": 0.9163268872892949
+      "bias": "long",
+      "score": 0.30151171334034726,
+      "trust": 0.9157844209572495
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07196171772342189,
-      "trust": 0.7196171772342188
+      "score": 0.09212665127169874,
+      "trust": 0.9212665127169873
     }
   ],
   "record": {
