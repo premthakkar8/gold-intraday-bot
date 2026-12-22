@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-22 00:58 UTC",
+  "updated": "2026-12-22 01:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3615.82,
-  "stance": "Strategy: the BUY plan from 23:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3610.38,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3613.12,
-      "entry_high": 3616.03,
-      "sl": 3611.4,
-      "tp1": 3620.45,
-      "tp2": 3627.3,
-      "rr": 1.8,
-      "risk_usd": 4.64,
+      "entry_low": 3603.52,
+      "entry_high": 3606.36,
+      "sl": 3601.36,
+      "tp1": 3616.54,
+      "tp2": 3619.27,
+      "rr": 3.2,
+      "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-22T00:58:06.209042+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-22T01:12:53.094812+00:00",
+      "checked_at": "2026-12-22T01:12:53.094812+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3624.77,
+      "entry_low": 3624.84,
       "entry_high": 3627.68,
-      "sl": 3629.4,
-      "tp1": 3620.45,
-      "tp2": 3613.5,
-      "rr": 1.8,
-      "risk_usd": 4.64,
+      "sl": 3629.84,
+      "tp1": 3616.54,
+      "tp2": 3611.93,
+      "rr": 2.7,
+      "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.17,
-      "style": "dollar_lead",
+      "score": 0.26,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.17. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T00:58:06.209042+00:00"
+      "checked_at": "2026-12-22T01:12:53.094812+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3620.451948349633,
-    "atr": 3.1342857142856895,
-    "day_low": 3613.12,
+    "vwap": 3616.536728059927,
+    "atr": 3.9357142857142793,
+    "day_low": 3603.52,
     "day_high": 3627.68,
-    "range_pos": 0.18543956043957988
+    "range_pos": 0.28394039735100035
   },
   "dxy": {
     "ok": true,
-    "last": 106.18199920654297,
-    "pct": 0.0018825592027146216,
+    "last": 106.18699645996094,
+    "pct": 0.0047063094077256905,
     "state": "flat",
-    "corr": -0.6781758589812322
+    "corr": -0.6748551017310416
   },
   "oil": {
     "ok": true,
-    "last": 81.7699966430664,
-    "pct": -0.012230540938820426,
+    "last": 81.63999938964844,
+    "pct": -0.17119025646632713,
     "state": "flat",
-    "corr": 0.16644335247429812
+    "corr": 0.3461459649559266
   },
   "news": {
-    "usd": 0.4097232437082778,
-    "oil": -0.5250481676620258,
+    "usd": 0.424194275552202,
+    "oil": -0.5301487508888477,
     "shock": true,
     "usd_headlines": [
       "CICC: The More Credible the Federal Reserve's Hawkish Guidance, the Fewer Actual Rate Hikes - BigGo Finance",
-      "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
-      "Dollar Falls for First Time After Eight-Week Rally as Market Awaits Core PCE - BigGo Finance"
+      "S&P 500 Rises for a Fourth Day as Treasury Yields Climb - StockInvest.us",
+      "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy"
     ],
     "oil_headlines": [
       "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.47645707308156865,
-      "trust": 0.8508162019313725
+      "score": 0.4053108173922471,
+      "trust": 0.7237693167718697
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.26344377664730867,
+      "trust": 0.7676100718161672
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "short",
+      "score": 0.25943538328027604,
+      "trust": 1.1138053534384749
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.16883353672084153,
-      "trust": 0.8126033874698374
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.12404067788344807,
-      "trust": 1.0336723156954006
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.0907331653302727,
-      "trust": 0.907331653302727
+      "score": 0.183349120489945,
+      "trust": 0.8682565337148008
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.053394918121933393,
-      "trust": 0.5339491812193339
+      "score": 0.07570553782709302,
+      "trust": 0.7570553782709302
     }
   ],
   "record": {
