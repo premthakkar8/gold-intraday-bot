@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-22 12:18 UTC",
+  "updated": "2026-12-22 12:33 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3590.63,
+  "price": 3587.65,
   "stance": "Strategy: the BUY plan from 10:49 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.77,
-      "entry_high": 3586.15,
-      "sl": 3581.15,
-      "tp1": 3597.71,
+      "entry_high": 3586.16,
+      "sl": 3581.16,
+      "tp1": 3597.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.64,
+      "score": 0.56,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-22T10:20:22.531508+00:00",
-      "checked_at": "2026-12-22T12:18:12.664224+00:00"
+      "checked_at": "2026-12-22T12:33:07.199069+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3624.45,
+      "entry_low": 3624.44,
       "entry_high": 3627.83,
-      "sl": 3629.45,
-      "tp1": 3612.89,
+      "sl": 3629.44,
+      "tp1": 3612.92,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
+      "score": 0.41,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T12:18:12.664224+00:00"
+      "checked_at": "2026-12-22T12:33:07.199069+00:00"
     }
   ],
   "active": [
@@ -72,30 +72,30 @@
     "structure": "down",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3602.5053938548876,
-    "atr": 2.9535714285713897,
+    "vwap": 3602.269120818994,
+    "atr": 2.9221428571427817,
     "day_low": 3582.77,
     "day_high": 3627.83,
-    "range_pos": 0.17443408788282594
+    "range_pos": 0.10830004438526665
   },
   "dxy": {
     "ok": true,
-    "last": 106.14299774169922,
-    "pct": -0.03673076899586829,
+    "last": 106.1240005493164,
+    "pct": -0.054621929950428555,
     "state": "flat",
-    "corr": -0.33109296579555547
+    "corr": -0.2514387067288551
   },
   "oil": {
     "ok": true,
-    "last": 82.76000213623047,
-    "pct": 1.1983411244335793,
+    "last": 82.9800033569336,
+    "pct": 1.4673570500718907,
     "state": "up",
-    "corr": -0.22189277361552406
+    "corr": -0.261946889987304
   },
   "news": {
-    "usd": 0.8030410899511723,
+    "usd": 0.7999326966922764,
     "oil": 1.0,
-    "shock": true,
+    "shock": false,
     "usd_headlines": [
       "New Zealand Dollar gains against US Dollar amid hawkish RBNZ signals - FXStreet",
       "US Dollar Index Price Forecast: Rally stalls but Fed rate hike bets support further upside - FXStreet",
@@ -141,32 +141,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.6364071735866205,
+      "score": 0.5555935642422878,
       "trust": 1.0101701168041595
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5321312050597125,
-      "trust": 0.8062594016056248
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.3678629220435961,
+      "score": 0.4127571124154185,
       "trust": 0.9953001137543183
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.25897740246529444,
-      "trust": 0.9842673119887321
+      "score": 0.3291247722389236,
+      "trust": 0.9842898767257074
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.2580030085137999,
+      "trust": 0.8062594016056248
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09914836553550987,
-      "trust": 0.9914836553550987
+      "score": 0.0991495869992341,
+      "trust": 0.991495869992341
     }
   ],
   "record": {
