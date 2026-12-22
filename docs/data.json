@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-22 11:33 UTC",
+  "updated": "2026-12-22 11:48 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3589.49,
+  "price": 3586.3,
   "stance": "Strategy: the BUY plan from 10:49 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3582.77,
+      "entry_high": 3586.14,
+      "sl": 3581.14,
+      "tp1": 3597.72,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.53,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.53 (Trade the oil shock), oil supply news +0.69, price below VWAP.",
+      "created_at": "2026-12-22T10:20:22.531508+00:00",
+      "checked_at": "2026-12-22T11:48:31.994888+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3624.46,
+      "entry_high": 3627.83,
+      "sl": 3629.46,
+      "tp1": 3612.88,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.21,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-22T00:58:06.209042+00:00",
+      "checked_at": "2026-12-22T11:48:31.994888+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3582.77,
@@ -21,57 +61,40 @@
       "status": "valid",
       "reason": "Score 0.44 (Trade the oil shock), oil supply news +0.70, price below VWAP.",
       "created_at": "2026-12-22T10:20:22.531508+00:00",
-      "checked_at": "2026-12-22T11:33:50.065149+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3624.5,
-      "entry_high": 3627.83,
-      "sl": 3629.5,
-      "tp1": 3612.83,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T11:33:50.065149+00:00"
+      "checked_at": "2026-12-22T11:39:56.469767+00:00",
+      "entry": 3586.1,
+      "entered_at": "2026-12-22T11:39:56.469767+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "down",
     "session": "london",
-    "vwap": 3603.2033456366116,
-    "atr": 3.032142857142844,
+    "vwap": 3602.939895141624,
+    "atr": 2.9721428571428015,
     "day_low": 3582.77,
     "day_high": 3627.83,
-    "range_pos": 0.14913448735019547
+    "range_pos": 0.07833999112295172
   },
   "dxy": {
     "ok": true,
-    "last": 106.1719970703125,
-    "pct": -0.009419804020654015,
+    "last": 106.1520004272461,
+    "pct": -0.028252226856759412,
     "state": "flat",
-    "corr": -0.11760419773004692
+    "corr": -0.11573879169518905
   },
   "oil": {
     "ok": true,
-    "last": 82.52999877929688,
-    "pct": 0.9170946578564481,
+    "last": 82.72000122070312,
+    "pct": 1.1494282898475876,
     "state": "up",
-    "corr": -0.22555567239201135
+    "corr": -0.21470449698248567
   },
   "news": {
-    "usd": 0.8205954462622997,
-    "oil": 0.6956905689937182,
+    "usd": 0.7456337143999237,
+    "oil": 0.6901914771995895,
     "shock": true,
     "usd_headlines": [
       "New Zealand Dollar gains against US Dollar amid hawkish RBNZ signals - FXStreet",
@@ -118,32 +141,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5659931963785219,
-      "trust": 0.725632303049387
+      "score": 0.5659931963785216,
+      "trust": 0.7256323030493868
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4375160368366263,
-      "trust": 0.9348601584044447
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.23234190535500318,
-      "trust": 0.9803403799631681
+      "score": 0.5294602769620689,
+      "trust": 0.9349522701810937
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.09935544179910127,
-      "trust": 0.9798367041331486
+      "score": 0.39743333172488626,
+      "trust": 0.9798652162842363
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.2123799310196661,
+      "trust": 0.980368179885389
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09839101072824992,
-      "trust": 0.9839101072824992
+      "score": 0.098393285938886,
+      "trust": 0.9839328593888599
     }
   ],
   "record": {
