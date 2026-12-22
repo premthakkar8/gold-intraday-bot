@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-22 14:17 UTC",
+  "updated": "2026-12-22 14:32 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3595.67,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 57%).",
+  "price": 3595.21,
+  "stance": "Strategy: the SELL plan from 14:17 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3567.95,
-      "entry_high": 3570.15,
-      "sl": 3565.15,
-      "tp1": 3584.66,
+      "entry_high": 3570.13,
+      "sl": 3565.13,
+      "tp1": 3584.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.46,
+      "score": 0.52,
       "style": "oil_shock",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.46 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "reason": "Score 0.52 (Trade the oil shock), dollar softer -0.08%, oil supply news +1.00, price below VWAP.",
       "created_at": "2026-12-22T13:02:51.558228+00:00",
-      "checked_at": "2026-12-22T14:17:26.762617+00:00"
+      "checked_at": "2026-12-22T14:32:14.513698+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3625.63,
+      "entry_low": 3625.65,
       "entry_high": 3627.83,
-      "sl": 3630.63,
-      "tp1": 3611.12,
+      "sl": 3630.65,
+      "tp1": 3611.1,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.57,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T14:17:26.762617+00:00"
+      "checked_at": "2026-12-22T14:32:14.513698+00:00"
     }
   ],
   "active": [],
@@ -49,25 +49,25 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3599.169349057819,
-    "atr": 5.097142857142964,
+    "vwap": 3599.054490525623,
+    "atr": 5.122857142857193,
     "day_low": 3567.95,
     "day_high": 3627.83,
-    "range_pos": 0.4629258517034102
+    "range_pos": 0.4552438209752867
   },
   "dxy": {
     "ok": true,
-    "last": 106.13600158691406,
-    "pct": -0.043319602166684255,
-    "state": "flat",
-    "corr": -0.3541603018623761
+    "last": 106.09500122070312,
+    "pct": -0.08193289492564283,
+    "state": "down",
+    "corr": -0.36654041411510124
   },
   "oil": {
     "ok": true,
-    "last": 84.47000122070312,
-    "pct": 3.289315824845966,
+    "last": 84.51000213623047,
+    "pct": 3.3382286594319583,
     "state": "up",
-    "corr": -0.2746761547429922
+    "corr": -0.2747889199620482
   },
   "news": {
     "usd": 1.0,
@@ -79,9 +79,9 @@
       "New Zealand Dollar gains against US Dollar amid hawkish RBNZ signals - FXStreet"
     ],
     "oil_headlines": [
+      "Four oil tankers ablaze in Strait of Hormuz for illegal crude oil transfer: IRGC - PressTV",
       "Oil Surges After String of Ship Attacks in Middle East; Brent Futures Hit Two-Week High of $91.6 - BigGo Finance",
-      "Crude Oil Gains As Rising Middle East Geopolitical Tensions Support Oil Prices By Kedia Advisory - Investing.com India",
-      "Crude oil prices fall despite rising tensions in Strait of Hormuz - BusinessLine"
+      "Crude Oil Gains As Rising Middle East Geopolitical Tensions Support Oil Prices By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -116,34 +116,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.5706763256044123,
-      "trust": 0.9831329734542407
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.458785009223042,
-      "trust": 0.7282301733699079
+      "score": 0.5227974486305478,
+      "trust": 0.8298372200484885
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.44456305431378984,
-      "trust": 0.673580385323924
+      "score": 0.4187955441272756,
+      "trust": 0.7478491859415635
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.16274402799461316,
+      "trust": 0.9912605372676997
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10280580489374101,
-      "trust": 1.02805804893741
+      "score": 0.10402982422813185,
+      "trust": 1.0402982422813185
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07802000538456617,
-      "trust": 0.7802000538456617
+      "score": 0.09915646269254043,
+      "trust": 0.9915646269254043
     }
   ],
   "record": {
