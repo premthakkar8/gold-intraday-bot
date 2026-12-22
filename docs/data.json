@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-22 09:51 UTC",
+  "updated": "2026-12-22 10:05 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3588.76,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "price": 3588.61,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3587.64,
-      "entry_high": 3590.31,
-      "sl": 3585.31,
-      "tp1": 3603.63,
+      "entry_low": 3586.28,
+      "entry_high": 3589.2,
+      "sl": 3584.2,
+      "tp1": 3601.89,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
+      "score": 0.44,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-22T07:20:59.699289+00:00",
-      "checked_at": "2026-12-22T09:51:05.915457+00:00"
+      "checked_at": "2026-12-22T10:05:46.511976+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3625.16,
+      "entry_low": 3624.91,
       "entry_high": 3627.83,
-      "sl": 3630.16,
-      "tp1": 3611.84,
+      "sl": 3629.91,
+      "tp1": 3612.22,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
-      "style": "dollar_lead",
+      "score": 0.14,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T09:51:05.915457+00:00"
+      "checked_at": "2026-12-22T10:05:46.511976+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "london",
-    "vwap": 3605.340710920383,
-    "atr": 4.228571428571448,
-    "day_low": 3587.64,
+    "vwap": 3604.9273468580536,
+    "atr": 3.773571428571391,
+    "day_low": 3586.28,
     "day_high": 3627.83,
-    "range_pos": 0.027867628763382536
+    "range_pos": 0.05607701564380126
   },
   "dxy": {
     "ok": true,
-    "last": 106.10099792480469,
-    "pct": -0.076285323636372,
-    "state": "flat",
-    "corr": -0.2982219609207222
+    "last": 106.07599639892578,
+    "pct": -0.09983124108540573,
+    "state": "down",
+    "corr": -0.36299902810014245
   },
   "oil": {
     "ok": true,
-    "last": 82.43000030517578,
-    "pct": 0.7948172359761129,
+    "last": 82.56999969482422,
+    "pct": 0.9660074924424399,
     "state": "up",
-    "corr": -0.16980670248811525
+    "corr": -0.22389473052183587
   },
   "news": {
-    "usd": 0.6909264607926021,
-    "oil": 0.6972270920267655,
+    "usd": 0.7512846992089813,
+    "oil": 0.6917922650933253,
     "shock": true,
     "usd_headlines": [
       "New Zealand Dollar gains against US Dollar amid hawkish RBNZ signals - FXStreet",
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4713213117105692,
-      "trust": 0.7141231995614684
+      "score": 0.533968836195582,
+      "trust": 0.7025905739415552
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.37225344357443685,
-      "trust": 0.8031792942416205
+      "score": 0.4351222943805392,
+      "trust": 0.8903751197832783
     },
     {
       "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.22376066070424447,
-      "trust": 0.9800719058380751
+      "bias": "long",
+      "score": 0.17513395650599708,
+      "trust": 0.9881038042513554
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.09815707930457462,
-      "trust": 0.9815707930457462
+      "bias": "short",
+      "score": 0.14300513387096297,
+      "trust": 1.0227772820171246
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07012390413260516,
-      "trust": 0.7012390413260516
+      "score": 0.09931871123473615,
+      "trust": 0.9931871123473615
     }
   ],
   "record": {
