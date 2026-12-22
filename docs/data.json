@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-22 10:20 UTC",
+  "updated": "2026-12-22 10:35 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3583.37,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
+  "price": 3588.3,
+  "stance": "Strategy: wait. Standing aside. The headline shock is larger than the lead of the best trade. Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3582.89,
-      "entry_high": 3586.02,
-      "sl": 3581.02,
-      "tp1": 3598.2,
+      "entry_low": 3582.77,
+      "entry_high": 3586.01,
+      "sl": 3581.01,
+      "tp1": 3597.91,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
+      "score": 0.5,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-22T10:20:22.531508+00:00",
-      "checked_at": "2026-12-22T10:20:22.531508+00:00"
+      "checked_at": "2026-12-22T10:35:04.708886+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3624.7,
+      "entry_low": 3624.59,
       "entry_high": 3627.83,
-      "sl": 3629.7,
-      "tp1": 3612.52,
+      "sl": 3629.59,
+      "tp1": 3612.69,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
+      "score": 0.08,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-22T00:58:06.209042+00:00",
-      "checked_at": "2026-12-22T10:20:22.531508+00:00"
+      "checked_at": "2026-12-22T10:35:04.708886+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "down",
     "session": "london",
-    "vwap": 3604.490532509056,
-    "atr": 3.4049999999999727,
-    "day_low": 3582.89,
+    "vwap": 3604.105614858817,
+    "atr": 3.2050000000000245,
+    "day_low": 3582.77,
     "day_high": 3627.83,
-    "range_pos": 0.010680907877169951
+    "range_pos": 0.12272525521527312
   },
   "dxy": {
     "ok": true,
-    "last": 106.00599670410156,
-    "pct": -0.16575549881957857,
+    "last": 106.09600067138672,
+    "pct": -0.08099163304409769,
     "state": "down",
-    "corr": -0.2882513692102035
+    "corr": -0.24755674341590986
   },
   "oil": {
     "ok": true,
-    "last": 82.61000061035156,
-    "pct": 1.014920327028432,
+    "last": 82.72000122070312,
+    "pct": 1.1494282898475876,
     "state": "up",
-    "corr": -0.2352642388795224
+    "corr": -0.24588790176817038
   },
   "news": {
-    "usd": 0.7498470136401173,
-    "oil": 0.6861885727143955,
+    "usd": 0.7485541937061976,
+    "oil": 0.7076168014962636,
     "shock": true,
     "usd_headlines": [
       "New Zealand Dollar gains against US Dollar amid hawkish RBNZ signals - FXStreet",
@@ -118,32 +118,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5339688361955821,
-      "trust": 0.7025905739415554
+      "score": 0.533968836195582,
+      "trust": 0.7025905739415552
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4535476205531494,
-      "trust": 0.8903751197832783
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.25201232228901954,
-      "trust": 1.0227772820171246
+      "score": 0.5042163889599192,
+      "trust": 0.8903751197832782
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.20987809665079213,
-      "trust": 0.9881205135577795
+      "score": 0.1368235954882513,
+      "trust": 0.9881373166019979
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09931966816777446,
-      "trust": 0.9931966816777446
+      "score": 0.09932063046912609,
+      "trust": 0.9932063046912608
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.08325407075619394,
+      "trust": 1.0227772820171246
     }
   ],
   "record": {
