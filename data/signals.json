@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-21T23:59:19.735545+00:00",
-  "atr": 3.085000000000004,
-  "price": 3625.14,
+  "updated_at": "2026-12-22T00:14:00.127047+00:00",
+  "atr": 3.375714285714269,
+  "price": 3623.37,
   "stance": "Strategy: the BUY plan from 23:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3612.17,
-      "entry_high": 3615.47,
-      "sl": 3610.47,
-      "tp1": 3627.22,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_high": 3615.31,
+      "sl": 3610.31,
+      "tp1": 3620.33,
+      "tp2": 3627.45,
+      "rr": 1.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.53,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-21T14:31:43.840637+00:00",
-      "checked_at": "2026-12-22T00:12:25.563231+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3686.76,
-      "entry_high": 3690.06,
-      "sl": 3691.76,
-      "tp1": 3675.01,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.31,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-21T00:29:20.112188+00:00",
-      "checked_at": "2026-12-22T00:12:25.563231+00:00"
+      "created_at": "2026-12-21T14:31:43.840637+00:00",
+      "checked_at": "2026-12-22T00:27:07.183865+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3626.87,
+      "entry_high": 3630.01,
+      "sl": 3631.87,
+      "tp1": 3620.33,
+      "tp2": 3614.73,
+      "rr": 2.4,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-22T00:14:00.127047+00:00",
+      "checked_at": "2026-12-22T00:27:07.183865+00:00"
     }
   ],
   "research": [
-    "Gold 3625.29 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3642.12, ATR 3.09, day range 3612.17-3690.06.",
+    "Gold 3624.09 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3620.33, ATR 3.38, day range 3612.17-3630.01.",
     "DXY 106.14 (-0.18% today, down), gold-dollar corr -0.61.",
-    "WTI 81.85 (+0.89% today, up), gold-oil corr +0.09.",
+    "WTI 81.83 (+0.39% today, flat), gold-oil corr +0.11.",
     "Headlines: dollar +0.34, oil -0.51, fresh shock.",
     "Dollar: Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
     "Oil: Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
@@ -186,5 +186,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-22T00:12:25.563231+00:00"
+  "last_check": "2026-12-22T00:27:07.183865+00:00"
 }
