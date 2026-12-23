@@ -1,79 +1,58 @@
 {
-  "updated_at": "2026-12-23T13:01:31.629998+00:00",
-  "atr": 2.89928571428566,
-  "price": 3598.3,
+  "updated_at": "2026-12-23T13:16:17.378809+00:00",
+  "atr": 3.1914285714285273,
+  "price": 3602.62,
   "stance": "Strategy: the SELL plan from 12:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3586.13,
-      "sl": 3581.13,
-      "tp1": 3597.61,
+      "entry_high": 3585.96,
+      "sl": 3580.96,
+      "tp1": 3597.85,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
-      "style": "oil_shock",
+      "score": 0.11,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "paused",
       "reason": "Core PCE Price Index m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T13:14:38.704018+00:00"
+      "checked_at": "2026-12-23T13:29:25.018643+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.05,
+      "entry_low": 3610.22,
       "entry_high": 3613.46,
-      "sl": 3615.05,
+      "sl": 3615.22,
       "tp1": 3600.93,
-      "tp2": 3598.57,
-      "rr": 3.3,
+      "tp2": 3598.33,
+      "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.43,
-      "style": "trend_align",
+      "score": 0.35,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "paused",
       "reason": "Core PCE Price Index m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T13:14:38.704018+00:00"
+      "checked_at": "2026-12-23T13:29:25.018643+00:00"
     }
   ],
   "research": [
-    "Gold 3602.13 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3600.93, ATR 2.90, day range 3582.72-3613.46.",
-    "DXY 106.32 (+0.18% today, up), gold-dollar corr -0.14.",
-    "WTI 82.09 (-2.64% today, down), gold-oil corr -0.27.",
-    "Headlines: dollar +0.00, oil +0.37, fresh shock.",
+    "Gold 3599.83 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3600.93, ATR 3.19, day range 3582.72-3613.46.",
+    "DXY 106.32 (+0.18% today, up), gold-dollar corr -0.20.",
+    "WTI 81.78 (-3.01% today, down), gold-oil corr -0.28.",
+    "Headlines: dollar +0.62, oil +0.18, fresh shock.",
+    "Dollar: US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact - FXStreet",
     "Oil: Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
     "US event blackout: Core PCE Price Index m/m at 13:30 UTC. Do not enter until it passes."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3597.25,
-      "entry_high": 3599.84,
-      "sl": 3595.36,
-      "tp1": 3603.82,
-      "tp2": 3610.2,
-      "rr": 1.7,
-      "risk_usd": 4.48,
-      "units": 1.0,
-      "score": 0.69,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.69 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
-      "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T01:14:40.957772+00:00",
-      "entry": 3599.84,
-      "entered_at": "2026-12-23T01:14:40.957772+00:00",
-      "closed": "tp"
-    },
     {
       "side": "BUY",
       "entry_low": 3595.8,
@@ -207,5 +186,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-23T13:14:38.704018+00:00"
+  "last_check": "2026-12-23T13:29:25.018643+00:00"
 }
