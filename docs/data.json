@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23 11:03 UTC",
+  "updated": "2026-12-23 11:17 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3607.63,
-  "stance": "Strategy: the SELL plan from 09:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3607.83,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
@@ -16,31 +16,31 @@
       "units": 1.0,
       "score": 0.25,
       "style": "oil_shock",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T11:03:10.530463+00:00"
+      "checked_at": "2026-12-23T11:17:57.295895+00:00"
     },
     {
       "side": "SELL",
       "entry_low": 3609.86,
       "entry_high": 3613.46,
       "sl": 3614.86,
-      "tp1": 3600.63,
+      "tp1": 3600.75,
       "tp2": 3598.86,
       "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
+      "score": 0.26,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T11:03:10.530463+00:00"
+      "checked_at": "2026-12-23T11:17:57.295895+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3600.6347138392557,
-    "atr": 2.551428571428557,
+    "vwap": 3600.7521550454408,
+    "atr": 2.5478571428571155,
     "day_low": 3582.72,
     "day_high": 3613.46,
-    "range_pos": 0.8103448275862107
+    "range_pos": 0.816851008458033
   },
   "dxy": {
     "ok": true,
-    "last": 106.28700256347656,
-    "pct": 0.14887991407953968,
+    "last": 106.26599884033203,
+    "pct": 0.12908916548171387,
     "state": "up",
-    "corr": -0.03952343598459261
+    "corr": -0.06689843600111033
   },
   "oil": {
     "ok": true,
-    "last": 81.66000366210938,
-    "pct": -3.1546442627396276,
+    "last": 81.54000091552734,
+    "pct": -3.296962511098679,
     "state": "down",
-    "corr": -0.3274604965606795
+    "corr": -0.33211997901885876
   },
   "news": {
-    "usd": 0.4522920548197836,
-    "oil": 0.4784774876326877,
+    "usd": 0.6290539589746682,
+    "oil": 0.48007258277797776,
     "shock": true,
     "usd_headlines": [
       "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
@@ -111,8 +111,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.44436294634238294,
-      "trust": 0.5846880872926091
+      "score": 0.44436294634238305,
+      "trust": 0.5846880872926092
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.26365799658432443,
+      "trust": 0.9897154738178059
     },
     {
       "style": "Trade the oil shock",
@@ -121,22 +127,16 @@
       "trust": 0.7215618718460994
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.249188344238262,
-      "trust": 0.9897008303560991
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.09941101068845566,
+      "trust": 0.9941101068845566
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.2049818585058818,
-      "trust": 0.9317357204812808
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09941017206523896,
-      "trust": 0.9941017206523896
+      "score": 0.05125080286216029,
+      "trust": 0.9318327793120053
     }
   ],
   "record": {
