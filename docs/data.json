@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-23 08:36 UTC",
+  "updated": "2026-12-23 08:50 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3602.96,
-  "stance": "Strategy: the BUY plan from 06:37 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3607.06,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3585.74,
-      "sl": 3580.74,
-      "tp1": 3598.18,
+      "entry_high": 3585.88,
+      "sl": 3580.88,
+      "tp1": 3597.98,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.21,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T08:36:03.386833+00:00"
+      "checked_at": "2026-12-23T08:50:45.591052+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3609.14,
+      "entry_low": 3609.0,
       "entry_high": 3612.16,
-      "sl": 3614.14,
-      "tp1": 3599.32,
-      "tp2": 3596.7,
+      "sl": 3614.0,
+      "tp1": 3599.49,
+      "tp2": 3596.9,
       "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.73,
-      "style": "trend_align",
+      "score": 0.28,
+      "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T08:36:03.386833+00:00"
+      "checked_at": "2026-12-23T08:50:45.591052+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "down",
     "session": "london",
-    "vwap": 3599.3233278678617,
-    "atr": 3.5935714285714573,
+    "vwap": 3599.489686583483,
+    "atr": 3.340714285714317,
     "day_low": 3582.72,
     "day_high": 3612.16,
-    "range_pos": 0.6875000000000068
+    "range_pos": 0.8267663043478295
   },
   "dxy": {
     "ok": true,
-    "last": 106.35700225830078,
-    "pct": 0.21483709474973656,
+    "last": 106.34600067138672,
+    "pct": 0.20447085447437696,
     "state": "up",
-    "corr": -0.03513232742346981
+    "corr": 0.008543886033580951
   },
   "oil": {
     "ok": true,
-    "last": 83.05000305175781,
-    "pct": -1.5061630071902883,
+    "last": 82.83999633789062,
+    "pct": -1.755222203854491,
     "state": "down",
-    "corr": -0.23398796676709593
+    "corr": -0.2856742474129852
   },
   "news": {
-    "usd": -0.1313944977535545,
+    "usd": 0.3449962188584853,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet",
       "Shafaq News..US dollar drops in Baghdad and Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "Indonesian Rupiah faces challenges as US Dollar gains on hawkish Fed outlook - FXStreet",
-      "US dollar index falls to 106.11 ahead of PCE inflation data - IDNFinancials"
+      "The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance throug..."
     ],
     "oil_headlines": [
       "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade",
@@ -109,28 +109,28 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.7297174075663678,
-      "trust": 0.9307619994468977
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.3882722084886418,
       "trust": 0.6933432294440032
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.386631618583553,
-      "trust": 0.6137009818786555
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24638657731447822,
+      "score": 0.2789177567862078,
       "trust": 1.0
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.21595950532000768,
+      "trust": 0.9308599367241709
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.2126473902209542,
+      "trust": 0.6137009818786556
     },
     {
       "style": "Fade the session range",
