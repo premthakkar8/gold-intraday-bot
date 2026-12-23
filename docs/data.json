@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-23 14:59 UTC",
+  "updated": "2026-12-23 15:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3581.97,
+  "price": 3577.11,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3574.96,
-      "entry_high": 3576.65,
-      "sl": 3571.65,
-      "tp1": 3592.42,
+      "entry_low": 3574.53,
+      "entry_high": 3576.15,
+      "sl": 3571.15,
+      "tp1": 3592.1,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.1,
-      "style": "trend_align",
-      "favored": false,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Dollar is up +0.30% with hawkish news (+0.75) and gold is moving against it (corr -0.34). Buying fights the dollar.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-23T14:00:51.344870+00:00",
-      "checked_at": "2026-12-23T14:59:43.898950+00:00"
+      "checked_at": "2026-12-23T15:14:26.632790+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3611.77,
+      "entry_low": 3611.84,
       "entry_high": 3613.46,
-      "sl": 3616.77,
-      "tp1": 3598.8,
-      "tp2": 3596.0,
-      "rr": 3.3,
+      "sl": 3616.84,
+      "tp1": 3598.35,
+      "tp2": 3595.89,
+      "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.29,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T14:59:43.898950+00:00"
+      "checked_at": "2026-12-23T15:14:26.632790+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3598.7989460868257,
-    "atr": 6.015000000000002,
-    "day_low": 3574.96,
+    "vwap": 3598.345061674325,
+    "atr": 6.148571428571456,
+    "day_low": 3574.53,
     "day_high": 3613.46,
-    "range_pos": 0.18207792207791593
+    "range_pos": 0.06627279732853682
   },
   "dxy": {
     "ok": true,
-    "last": 106.44499969482422,
-    "pct": 0.29775263936554586,
+    "last": 106.45600128173828,
+    "pct": 0.3081188796409054,
     "state": "up",
-    "corr": -0.3421551677918634
+    "corr": -0.2988812020752894
   },
   "oil": {
     "ok": true,
-    "last": 81.08000183105469,
-    "pct": -3.8425022242598637,
+    "last": 81.0199966430664,
+    "pct": -3.9136658725111158,
     "state": "down",
-    "corr": -0.2444298201250242
+    "corr": -0.23512822515602255
   },
   "news": {
-    "usd": 0.7505202162639443,
-    "oil": -0.014520390883767425,
+    "usd": 0.7837925215590356,
+    "oil": -0.01018794797971434,
     "shock": true,
     "usd_headlines": [
+      "British Pound nears 20-month low as US Dollar strengthens after PCE data - FXStreet",
       "Treasury Yields Rise After Hotter-than-expected PCE Reading - Briefs Finance",
-      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-      "Treasury Yields Rise After Hotter Inflation Reading - Oz Arab Media"
+      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters"
     ],
     "oil_headlines": [
       "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
@@ -89,32 +89,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.48523691622871784,
-      "trust": 0.638469626616734
+      "score": 0.40145904871364924,
+      "trust": 0.7168911584172307
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2857318092838099,
+      "score": 0.2855090531104075,
+      "trust": 0.9922918152800501
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1218792338360235,
-      "trust": 1.0156602819668625
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09745609106363595,
+      "trust": 0.8121340921969663
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.08213576701102604,
+      "trust": 0.8213576701102603
     }
   ],
   "record": {
