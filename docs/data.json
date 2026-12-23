@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-23 17:28 UTC",
+  "updated": "2026-12-23 17:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3603.42,
+  "price": 3606.98,
   "stance": "Strategy: the SELL plan from 16:28 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3571.44,
-      "sl": 3566.44,
-      "tp1": 3583.89,
+      "entry_high": 3571.51,
+      "sl": 3566.51,
+      "tp1": 3583.79,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 31.98 away from the entry (8.9 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T17:28:04.484760+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3610.44,
-      "entry_high": 3613.46,
-      "sl": 3615.44,
-      "tp1": 3597.99,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.39,
-      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-23T15:29:05.291655+00:00",
+      "checked_at": "2026-12-23T17:42:43.839181+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3610.37,
+      "entry_high": 3613.46,
+      "sl": 3615.37,
+      "tp1": 3598.09,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.37,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T17:28:04.484760+00:00"
+      "checked_at": "2026-12-23T17:42:43.839181+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3596.397126440137,
-    "atr": 3.5985714285713715,
+    "vwap": 3596.5039530456593,
+    "atr": 3.4807142857142543,
     "day_low": 3568.42,
     "day_high": 3613.46,
-    "range_pos": 0.7770870337477804
+    "range_pos": 0.8561278863232676
   },
   "dxy": {
     "ok": true,
-    "last": 106.3759994506836,
-    "pct": 0.23273719064824225,
+    "last": 106.35800170898438,
+    "pct": 0.21577882670262982,
     "state": "up",
-    "corr": -0.2692469777292116
+    "corr": -0.23184336909919964
   },
   "oil": {
     "ok": true,
-    "last": 81.51000213623047,
-    "pct": -3.3325398111525786,
+    "last": 81.4000015258789,
+    "pct": -3.4629959434458466,
     "state": "down",
-    "corr": -0.07696345646752067
+    "corr": -0.0611349788288128
   },
   "news": {
-    "usd": 0.7087049610184786,
-    "oil": -0.5050672419253953,
+    "usd": 0.7357378439127321,
+    "oil": -0.5894586971144651,
     "shock": true,
     "usd_headlines": [
+      "US dollar gains 8% in 2026 as investors anticipate further strength in 2027 - GhanaWeb",
       "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken - International Business Times",
-      "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
-      "U.S. Dollar Firms as Core PCE Tops Estimates and Euro Slips to $1.0673 - PrimeXBT"
+      "Dollar gains as inflation, growth data back Fed hike bets - Reuters"
     ],
     "oil_headlines": [
       "US crude oil inventories rise by 0.828 million barrels, defying forecasts for a draw - PrimeXBT",
       "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends - Investing.com",
-      "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com"
+      "Oil Slips to $82.10 WTI After Trump Says No Immediate Iran Strike Plan - Energy News Beat"
     ]
   },
   "events": [],
@@ -89,26 +89,26 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.39215089635736533,
-      "trust": 0.9090019026141164
+      "score": 0.3720873641409757,
+      "trust": 0.9091000147148438
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3531794371851222,
-      "trust": 0.6306775664020038
+      "score": 0.35317943718512207,
+      "trust": 0.6306775664020037
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09727185868679379,
-      "trust": 0.9727185868679379
+      "score": 0.09727570519075684,
+      "trust": 0.9727570519075683
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09342189228146852,
-      "trust": 0.9342189228146851
+      "score": 0.09343116699069497,
+      "trust": 0.9343116699069496
     },
     {
       "style": "Trade the oil shock",
