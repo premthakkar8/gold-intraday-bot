@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23 20:09 UTC",
+  "updated": "2026-12-23 20:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3611.87,
+  "price": 3616.54,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.46). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3572.34,
-      "sl": 3567.34,
-      "tp1": 3582.55,
+      "entry_high": 3572.21,
+      "sl": 3567.21,
+      "tp1": 3582.74,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T20:09:36.402457+00:00"
+      "checked_at": "2026-12-23T20:24:19.541462+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3609.54,
-      "entry_high": 3613.46,
-      "sl": 3614.54,
-      "tp1": 3599.33,
+      "entry_low": 3613.27,
+      "entry_high": 3617.06,
+      "sl": 3618.27,
+      "tp1": 3602.74,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,10 +37,10 @@
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T20:09:36.402457+00:00"
+      "status": "valid",
+      "reason": "Score 0.46 (Trade with the dollar), dollar firmer +0.22%, hawkish dollar news +0.81, price above VWAP.",
+      "created_at": "2026-12-23T20:24:19.541462+00:00",
+      "checked_at": "2026-12-23T20:24:19.541462+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3597.606320619273,
-    "atr": 1.9714285714285649,
+    "vwap": 3597.7691593866966,
+    "atr": 2.203571428571422,
     "day_low": 3568.42,
-    "day_high": 3613.46,
-    "range_pos": 0.964698046181169
+    "day_high": 3617.06,
+    "range_pos": 0.9893092105263162
   },
   "dxy": {
     "ok": true,
-    "last": 106.36599731445312,
-    "pct": 0.223312682325776,
+    "last": 106.35800170898438,
+    "pct": 0.21577882670262982,
     "state": "up",
-    "corr": -0.36258642535422825
+    "corr": -0.38547135504347624
   },
   "oil": {
     "ok": true,
-    "last": 81.2699966430664,
-    "pct": -3.6171763078706816,
+    "last": 81.44000244140625,
+    "pct": -3.415556527326162,
     "state": "down",
-    "corr": -0.060165211928420635
+    "corr": -0.028940444209791954
   },
   "news": {
-    "usd": 0.8081524731125501,
-    "oil": -0.6839317049004243,
+    "usd": 0.8079144489012849,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "Could Bitcoin Drop to $42K as US Dollar Surges Amid Mixed Inflation Signals? - Cryptonews.net",
@@ -89,20 +89,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46901328702859724,
-      "trust": 0.6171227460902595
+      "score": 0.4690132870285972,
+      "trust": 0.6171227460902594
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.46173903700793717,
+      "score": 0.4604458380687841,
       "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.2537421103318465,
-      "trust": 1.1533732287811203
+      "score": 0.25369433151843673,
+      "trust": 1.1531560523565305
     },
     {
       "style": "Fade the session range",
