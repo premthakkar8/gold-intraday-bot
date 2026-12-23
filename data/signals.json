@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-23T09:05:31.786626+00:00",
-  "atr": 3.495000000000021,
-  "price": 3605.79,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 58%).",
+  "updated_at": "2026-12-23T09:20:15.103888+00:00",
+  "atr": 3.3785714285714414,
+  "price": 3606.16,
+  "stance": "Strategy: the SELL plan from 09:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3585.8,
-      "sl": 3580.8,
-      "tp1": 3598.1,
+      "entry_high": 3585.86,
+      "sl": 3580.86,
+      "tp1": 3598.01,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.53,
       "style": "oil_shock",
-      "favored": false,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T09:18:39.795972+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3610.38,
-      "entry_high": 3613.46,
-      "sl": 3615.38,
-      "tp1": 3599.74,
-      "tp2": 3598.08,
-      "rr": 3.5,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.6,
-      "style": "trend_align",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-23T05:09:07.114870+00:00",
+      "checked_at": "2026-12-23T09:33:23.605103+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3610.32,
+      "entry_high": 3613.46,
+      "sl": 3615.32,
+      "tp1": 3599.93,
+      "tp2": 3598.17,
+      "rr": 3.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.27,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T09:18:39.795972+00:00"
+      "checked_at": "2026-12-23T09:33:23.605103+00:00"
     }
   ],
   "research": [
-    "Gold 3608.31 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3599.74, ATR 3.50, day range 3582.72-3613.46.",
-    "DXY 106.26 (+0.12% today, up), gold-dollar corr -0.02.",
-    "WTI 82.43 (-2.24% today, down), gold-oil corr -0.28.",
-    "Headlines: dollar +0.35, oil +1.00, fresh shock.",
-    "Dollar: US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet",
+    "Gold 3604.35 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3599.93, ATR 3.38, day range 3582.72-3613.46.",
+    "DXY 106.20 (+0.07% today, flat), gold-dollar corr +0.01.",
+    "WTI 82.28 (-2.42% today, down), gold-oil corr -0.29.",
+    "Headlines: dollar +0.55, oil +1.00, fresh shock.",
+    "Dollar: US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
     "Oil: US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade",
     "Next high-impact US release: Core PCE Price Index m/m Wed 13:30 UTC."
   ],
@@ -273,5 +273,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-23T09:18:39.795972+00:00"
+  "last_check": "2026-12-23T09:33:23.605103+00:00"
 }

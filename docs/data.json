@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-23 09:05 UTC",
+  "updated": "2026-12-23 09:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3608.31,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 58%).",
+  "price": 3604.35,
+  "stance": "Strategy: the SELL plan from 09:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3585.8,
-      "sl": 3580.8,
-      "tp1": 3598.1,
+      "entry_high": 3585.86,
+      "sl": 3580.86,
+      "tp1": 3598.01,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
+      "score": 0.53,
       "style": "oil_shock",
-      "favored": false,
-      "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T09:05:31.786626+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3610.38,
-      "entry_high": 3613.46,
-      "sl": 3615.38,
-      "tp1": 3599.74,
-      "tp2": 3598.08,
-      "rr": 3.5,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.6,
-      "style": "trend_align",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-23T05:09:07.114870+00:00",
+      "checked_at": "2026-12-23T09:20:15.103888+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3610.32,
+      "entry_high": 3613.46,
+      "sl": 3615.32,
+      "tp1": 3599.93,
+      "tp2": 3598.17,
+      "rr": 3.5,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.27,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T09:05:31.786626+00:00"
+      "checked_at": "2026-12-23T09:20:15.103888+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "down",
     "session": "london",
-    "vwap": 3599.739498518204,
-    "atr": 3.495000000000021,
+    "vwap": 3599.926038800284,
+    "atr": 3.3785714285714414,
     "day_low": 3582.72,
     "day_high": 3613.46,
-    "range_pos": 0.8324658425504212
+    "range_pos": 0.703643461288222
   },
   "dxy": {
     "ok": true,
-    "last": 106.26100158691406,
-    "pct": 0.1243805057172475,
-    "state": "up",
-    "corr": -0.02386668249573543
+    "last": 106.2020034790039,
+    "pct": 0.06878956532241019,
+    "state": "flat",
+    "corr": 0.005343716209862224
   },
   "oil": {
     "ok": true,
-    "last": 82.43000030517578,
-    "pct": -2.241460384830208,
+    "last": 82.27999877929688,
+    "pct": -2.4193559332431596,
     "state": "down",
-    "corr": -0.282639849287964
+    "corr": -0.2860576932319484
   },
   "news": {
-    "usd": 0.345171398833857,
+    "usd": 0.5494254047360745,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
-      "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet",
-      "Shafaq News..US dollar drops in Baghdad and Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance throug..."
+      "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
+      "US Dollar Index rises around 8% in 2026, on track for best annual performance since 2015 - Report.az",
+      "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet"
     ],
     "oil_headlines": [
       "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade",
@@ -109,34 +109,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.6025295962798458,
-      "trust": 0.9309581776251762
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.5316582599740214,
+      "trust": 0.843901999958764
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3519237333910756,
-      "trust": 0.6284352381983492
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.21264739022095416,
-      "trust": 0.6137009818786555
+      "score": 0.3788826257881389,
+      "trust": 0.6765761174788194
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20797905877898348,
-      "trust": 1.0
+      "score": 0.2652419541743485,
+      "trust": 0.9902819475669823
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.098793154681963,
+      "trust": 0.9879315468196299
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.06259497128196016,
+      "trust": 0.6259497128196017
     }
   ],
   "record": {
