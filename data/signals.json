@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T23:15:01.550309+00:00",
-  "atr": 2.1128571428571377,
-  "price": 3626.44,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 88%).",
+  "updated_at": "2026-12-23T23:29:45.298666+00:00",
+  "atr": 2.432857142857139,
+  "price": 3624.14,
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3572.26,
-      "sl": 3567.26,
-      "tp1": 3582.66,
+      "entry_high": 3572.08,
+      "sl": 3567.08,
+      "tp1": 3582.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,33 +21,33 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T23:28:12.293725+00:00"
+      "checked_at": "2026-12-23T23:42:52.147434+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3623.54,
-      "entry_high": 3627.38,
-      "sl": 3628.54,
-      "tp1": 3613.14,
+      "entry_low": 3625.61,
+      "entry_high": 3629.27,
+      "sl": 3630.61,
+      "tp1": 3614.76,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 1.03,
-      "style": "trend_align",
+      "score": 0.59,
+      "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 1.03 (Trade with the intraday trend), dollar firmer +0.21%, hawkish dollar news +0.79, price above VWAP.",
-      "created_at": "2026-12-23T23:15:01.550309+00:00",
-      "checked_at": "2026-12-23T23:28:12.293725+00:00"
+      "reason": "Score 0.59 (Trade with the dollar), dollar firmer +0.21%, hawkish dollar news +0.78, price above VWAP.",
+      "created_at": "2026-12-23T23:29:45.298666+00:00",
+      "checked_at": "2026-12-23T23:42:52.147434+00:00"
     }
   ],
   "research": [
-    "Gold 3627.38 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3599.11, ATR 2.11, day range 3568.42-3627.38.",
+    "Gold 3625.33 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3599.30, ATR 2.43, day range 3568.42-3629.27.",
     "DXY 106.35 (+0.21% today, up), gold-dollar corr -0.53.",
-    "WTI 81.19 (-3.71% today, down), gold-oil corr -0.01.",
-    "Headlines: dollar +0.79, oil -1.00.",
+    "WTI 81.19 (-3.71% today, down), gold-oil corr +0.01.",
+    "Headlines: dollar +0.78, oil -0.83.",
     "Dollar: US November PCE Up 3.8% Year-on-Year, Still Sticky; US Dollar Index Rises Intraday, Full-Year Gain Estimated at 8.2% - BigGo Finance",
     "Oil: NY Crude Falls for First Time in Three Sessions to $81 Handle as President Trump's Iran Remarks Ease Supply Concerns - BigGo Finance",
     "No high-impact US release in the next 24 hours."
@@ -184,7 +184,29 @@
       "entry": 3623.54,
       "entered_at": "2026-12-23T23:17:08.227199+00:00",
       "closed": "sl"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3625.61,
+      "entry_high": 3629.27,
+      "sl": 3630.61,
+      "tp1": 3614.76,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.59,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.59 (Trade with the dollar), dollar firmer +0.21%, hawkish dollar news +0.78, price above VWAP.",
+      "created_at": "2026-12-23T23:29:45.298666+00:00",
+      "checked_at": "2026-12-23T23:30:48.899271+00:00",
+      "entry": 3625.61,
+      "entered_at": "2026-12-23T23:30:48.899271+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-23T23:28:12.293725+00:00"
+  "last_check": "2026-12-23T23:42:52.147434+00:00"
 }

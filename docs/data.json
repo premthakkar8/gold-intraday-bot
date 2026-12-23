@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23 23:15 UTC",
+  "updated": "2026-12-23 23:29 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3627.38,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 88%).",
+  "price": 3625.33,
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3572.26,
-      "sl": 3567.26,
-      "tp1": 3582.66,
+      "entry_high": 3572.08,
+      "sl": 3567.08,
+      "tp1": 3582.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,62 +21,39 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T23:15:01.550309+00:00"
+      "checked_at": "2026-12-23T23:29:45.298666+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3623.54,
-      "entry_high": 3627.38,
-      "sl": 3628.54,
-      "tp1": 3613.14,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 1.03,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 1.03 (Trade with the intraday trend), dollar firmer +0.21%, hawkish dollar news +0.79, price above VWAP.",
-      "created_at": "2026-12-23T23:15:01.550309+00:00",
-      "checked_at": "2026-12-23T23:15:01.550309+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3622.44,
-      "entry_high": 3626.25,
-      "sl": 3627.44,
-      "tp1": 3611.96,
+      "entry_low": 3625.61,
+      "entry_high": 3629.27,
+      "sl": 3630.61,
+      "tp1": 3614.76,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.59,
-      "style": "range_fade",
+      "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.59 (Fade the session range), dollar firmer +0.20%, hawkish dollar news +0.79, price above VWAP.",
-      "created_at": "2026-12-23T22:01:25.467689+00:00",
-      "checked_at": "2026-12-23T23:01:20.883318+00:00",
-      "entry": 3622.44,
-      "entered_at": "2026-12-23T23:01:20.883318+00:00",
-      "closed": null
+      "reason": "Score 0.59 (Trade with the dollar), dollar firmer +0.21%, hawkish dollar news +0.78, price above VWAP.",
+      "created_at": "2026-12-23T23:29:45.298666+00:00",
+      "checked_at": "2026-12-23T23:29:45.298666+00:00"
     }
   ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3599.1082137535377,
-    "atr": 2.1128571428571377,
+    "vwap": 3599.302441132794,
+    "atr": 2.432857142857139,
     "day_low": 3568.42,
-    "day_high": 3627.38,
-    "range_pos": 1.0
+    "day_high": 3629.27,
+    "range_pos": 0.9352506162695142
   },
   "dxy": {
     "ok": true,
@@ -90,11 +67,11 @@
     "last": 81.19000244140625,
     "pct": -3.712046091966597,
     "state": "down",
-    "corr": -0.009941822060781709
+    "corr": 0.009903442202903736
   },
   "news": {
-    "usd": 0.7859700338485327,
-    "oil": -1.0,
+    "usd": 0.7847971831723513,
+    "oil": -0.831552370182042,
     "shock": false,
     "usd_headlines": [
       "US November PCE Up 3.8% Year-on-Year, Still Sticky; US Dollar Index Rises Intraday, Full-Year Gain Estimated at 8.2% - BigGo Finance",
@@ -110,41 +87,41 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 1.03307874714781,
-      "trust": 1.122911681682402
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6521309818223701,
-      "trust": 1.0
+      "score": 0.5945860152013023,
+      "trust": 0.9120866514090638
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.31880015190215655,
+      "trust": 0.4724130008755736
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.14587870945113907,
-      "trust": 0.663085042959723
+      "score": 0.1389653643397287,
+      "trust": 0.6316607469987668
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.08666305932436097,
+      "trust": 0.8666305932436097
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08127879307548105,
-      "trust": 0.6773232756290088
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.07066666666666667,
-      "trust": 0.7066666666666667
+      "score": 0.0780439880867168,
+      "trust": 0.6503665673893066
     }
   ],
   "record": {
-    "graded": 425,
+    "graded": 426,
     "wins": 92,
-    "losses": 248,
+    "losses": 249,
     "scratches": 85,
-    "avg_r": -0.26484704120172314
+    "avg_r": -0.2665727523726111
   }
 }
