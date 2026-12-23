@@ -1,83 +1,87 @@
 {
-  "updated": "2026-12-23 13:31 UTC",
+  "updated": "2026-12-23 13:45 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3606.16,
+  "price": 3584.82,
   "stance": "Strategy: the SELL plan from 12:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3585.49,
-      "sl": 3580.49,
-      "tp1": 3598.57,
+      "entry_high": 3585.28,
+      "sl": 3580.28,
+      "tp1": 3598.88,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
-      "style": "oil_shock",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "paused",
-      "reason": "Core PCE Price Index m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T13:31:04.303819+00:00"
+      "checked_at": "2026-12-23T13:45:50.975323+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.69,
+      "entry_low": 3610.9,
       "entry_high": 3613.46,
-      "sl": 3615.69,
-      "tp1": 3600.92,
-      "tp2": 3597.61,
+      "sl": 3615.9,
+      "tp1": 3600.75,
+      "tp2": 3597.3,
       "rr": 3.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "paused",
-      "reason": "Core PCE Price Index m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T13:31:04.303819+00:00"
+      "checked_at": "2026-12-23T13:45:50.975323+00:00"
     }
   ],
   "active": [],
-  "blackout": "Core PCE Price Index m/m at 13:30 UTC",
+  "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3600.924645197458,
-    "atr": 4.061428571428548,
+    "vwap": 3600.748829420413,
+    "atr": 4.431428571428569,
     "day_low": 3582.72,
     "day_high": 3613.46,
-    "range_pos": 0.7625243981782652
+    "range_pos": 0.0683148991542078
   },
   "dxy": {
     "ok": true,
-    "last": 106.33499908447266,
-    "pct": 0.19410461419901742,
+    "last": 106.35199737548828,
+    "pct": 0.2101212461917366,
     "state": "up",
-    "corr": -0.19615878613604545
+    "corr": -0.4646971025988786
   },
   "oil": {
     "ok": true,
-    "last": 82.06999969482422,
-    "pct": -2.66840608176391,
+    "last": 81.91000366210938,
+    "pct": -2.8581546980991934,
     "state": "down",
-    "corr": -0.20700191557380823
+    "corr": -0.2028966640220028
   },
   "news": {
-    "usd": 0.0,
-    "oil": 0.4762693609601629,
+    "usd": 0.5514608862254835,
+    "oil": 0.11736161220220531,
     "shock": true,
-    "usd_headlines": [],
+    "usd_headlines": [
+      "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact - FXStreet",
+      "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
+      "Shafaq News..US dollar drops in Baghdad and Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632"
+    ],
     "oil_headlines": [
       "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
       "LPG Tanker With 5 Indian Seafarers Hit By Projectile In Strait Of Hormuz - Marine Insight",
-      "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade"
+      "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - The Globe and Mail"
     ]
   },
   "events": [
@@ -107,20 +111,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39664618157117304,
-      "trust": 0.7082967528056661
+      "score": 0.42489457869765757,
+      "trust": 0.7587403191029599
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2677379571692357,
-      "trust": 0.9965532010905765
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.24730072275665654,
-      "trust": 0.7137105995863103
+      "score": 0.23865557578448948,
+      "trust": 0.992225790922593
     },
     {
       "style": "Trade with the intraday trend",
@@ -129,10 +127,16 @@
       "trust": 1.0
     },
     {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.09745609106363595,
+      "trust": 0.8121340921969663
+    },
+    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.0819827511522457,
+      "trust": 0.8198275115224569
     }
   ],
   "record": {
