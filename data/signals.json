@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-23T03:11:17.702698+00:00",
-  "atr": 3.694285714285635,
-  "price": 3603.29,
+  "updated_at": "2026-12-23T03:25:55.649031+00:00",
+  "atr": 2.869285714285622,
+  "price": 3600.53,
   "stance": "Strategy: the BUY plan from 01:57 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3593.74,
-      "entry_high": 3596.71,
-      "sl": 3591.71,
-      "tp1": 3603.75,
-      "tp2": 3609.29,
-      "rr": 2.4,
+      "entry_high": 3597.16,
+      "sl": 3592.16,
+      "tp1": 3603.78,
+      "tp2": 3608.61,
+      "rr": 2.5,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.64,
+      "score": 0.65,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.64 (Trade the oil shock), oil supply news +1.00.",
+      "reason": "Score 0.65 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
       "created_at": "2026-12-23T01:43:02.515897+00:00",
-      "checked_at": "2026-12-23T03:24:24.868606+00:00"
+      "checked_at": "2026-12-23T03:39:03.229225+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3609.19,
+      "entry_low": 3608.74,
       "entry_high": 3612.16,
-      "sl": 3614.19,
-      "tp1": 3603.75,
-      "tp2": 3596.61,
+      "sl": 3613.74,
+      "tp1": 3603.78,
+      "tp2": 3597.29,
       "rr": 2.0,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -37,17 +37,17 @@
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.34 (Trade with the dollar), hawkish dollar news +0.70, price above VWAP.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T03:24:24.868606+00:00"
+      "checked_at": "2026-12-23T03:39:03.229225+00:00"
     }
   ],
   "research": [
-    "Gold 3604.12 (VANTAGE:XAUUSD). 5m sideways, 1h up. VWAP 3603.75, ATR 3.69, day range 3593.74-3612.16.",
-    "DXY 106.20 (+0.06% today, flat), gold-dollar corr -0.09.",
-    "WTI 84.09 (-0.27% today, flat), gold-oil corr -0.07.",
-    "Headlines: dollar +0.70, oil +1.00, fresh shock.",
+    "Gold 3603.73 (VANTAGE:XAUUSD). 5m down, 1h up. VWAP 3603.78, ATR 2.87, day range 3593.74-3612.16.",
+    "DXY 106.21 (+0.08% today, flat), gold-dollar corr -0.13.",
+    "WTI 84.09 (-0.27% today, flat), gold-oil corr -0.01.",
+    "Headlines: dollar +0.71, oil +1.00, fresh shock.",
     "Dollar: After Dollar Surges 7% in Q4, Gao Fu Investment Director: Hard to Break 110 in 2027, De-dollarization Remains a Concern - BigGo Finance",
     "Oil: WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "Next high-impact US release: Core PCE Price Index m/m Wed 13:30 UTC."
@@ -204,8 +204,8 @@
       "checked_at": "2026-12-23T02:14:26.882416+00:00",
       "entry": 3607.58,
       "entered_at": "2026-12-23T02:14:26.882416+00:00",
-      "closed": null
+      "closed": "tp"
     }
   ],
-  "last_check": "2026-12-23T03:24:24.868606+00:00"
+  "last_check": "2026-12-23T03:39:03.229225+00:00"
 }
