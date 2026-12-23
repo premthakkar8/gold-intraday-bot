@@ -1,56 +1,56 @@
 {
-  "updated_at": "2026-12-23T13:45:50.975323+00:00",
-  "atr": 4.431428571428569,
-  "price": 3577.19,
+  "updated_at": "2026-12-23T14:00:51.344870+00:00",
+  "atr": 5.0707142857143355,
+  "price": 3589.08,
   "stance": "Strategy: the SELL plan from 12:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3582.72,
-      "entry_high": 3585.28,
-      "sl": 3580.28,
-      "tp1": 3598.88,
+      "entry_low": 3575.47,
+      "entry_high": 3577.68,
+      "sl": 3572.68,
+      "tp1": 3592.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T13:58:58.340042+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-23T14:00:51.344870+00:00",
+      "checked_at": "2026-12-23T14:14:00.910661+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.9,
+      "entry_low": 3611.25,
       "entry_high": 3613.46,
-      "sl": 3615.9,
-      "tp1": 3600.75,
-      "tp2": 3597.3,
+      "sl": 3616.25,
+      "tp1": 3600.25,
+      "tp2": 3596.78,
       "rr": 3.1,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.24,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T13:58:58.340042+00:00"
+      "checked_at": "2026-12-23T14:14:00.910661+00:00"
     }
   ],
   "research": [
-    "Gold 3584.82 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3600.75, ATR 4.43, day range 3582.72-3613.46.",
-    "DXY 106.35 (+0.21% today, up), gold-dollar corr -0.46.",
-    "WTI 81.91 (-2.86% today, down), gold-oil corr -0.20.",
-    "Headlines: dollar +0.55, oil +0.12, fresh shock.",
-    "Dollar: US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact - FXStreet",
-    "Oil: Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
-    "Next high-impact US release: Core PCE Price Index m/m Wed 13:30 UTC."
+    "Gold 3576.31 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3600.25, ATR 5.07, day range 3575.47-3613.46.",
+    "DXY 106.39 (+0.25% today, up), gold-dollar corr -0.43.",
+    "WTI 82.00 (-2.75% today, down), gold-oil corr -0.22.",
+    "Headlines: dollar +0.64, oil -0.39, fresh shock.",
+    "Dollar: Traders bet on further Fed rate hikes in 2027 - Idaho Statesman",
+    "Oil: World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - The Globe and Mail",
+    "No high-impact US release in the next 24 hours."
   ],
   "active": [
     {
@@ -140,7 +140,29 @@
       "entry": 3587.58,
       "entered_at": "2026-12-23T04:55:26.046842+00:00",
       "closed": "tp"
+    },
+    {
+      "side": "BUY",
+      "entry_low": 3575.47,
+      "entry_high": 3577.68,
+      "sl": 3572.68,
+      "tp1": 3592.15,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-23T14:00:51.344870+00:00",
+      "checked_at": "2026-12-23T14:01:56.419656+00:00",
+      "entry": 3577.68,
+      "entered_at": "2026-12-23T14:01:56.419656+00:00",
+      "closed": null
     }
   ],
-  "last_check": "2026-12-23T13:58:58.340042+00:00"
+  "last_check": "2026-12-23T14:14:00.910661+00:00"
 }

@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-23 13:45 UTC",
+  "updated": "2026-12-23 14:00 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3584.82,
+  "price": 3576.31,
   "stance": "Strategy: the SELL plan from 12:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3582.72,
-      "entry_high": 3585.28,
-      "sl": 3580.28,
-      "tp1": 3598.88,
+      "entry_low": 3575.47,
+      "entry_high": 3577.68,
+      "sl": 3572.68,
+      "tp1": 3592.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
-      "favored": false,
+      "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T13:45:50.975323+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-23T14:00:51.344870+00:00",
+      "checked_at": "2026-12-23T14:00:51.344870+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.9,
+      "entry_low": 3611.25,
       "entry_high": 3613.46,
-      "sl": 3615.9,
-      "tp1": 3600.75,
-      "tp2": 3597.3,
+      "sl": 3616.25,
+      "tp1": 3600.25,
+      "tp2": 3596.78,
       "rr": 3.1,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.24,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T13:45:50.975323+00:00"
+      "checked_at": "2026-12-23T14:00:51.344870+00:00"
     }
   ],
   "active": [],
@@ -49,94 +49,71 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3600.748829420413,
-    "atr": 4.431428571428569,
-    "day_low": 3582.72,
+    "vwap": 3600.25373388972,
+    "atr": 5.0707142857143355,
+    "day_low": 3575.47,
     "day_high": 3613.46,
-    "range_pos": 0.0683148991542078
+    "range_pos": 0.022111081863652023
   },
   "dxy": {
     "ok": true,
-    "last": 106.35199737548828,
-    "pct": 0.2101212461917366,
+    "last": 106.39399719238281,
+    "pct": 0.24969555459385473,
     "state": "up",
-    "corr": -0.4646971025988786
+    "corr": -0.427322013302155
   },
   "oil": {
     "ok": true,
-    "last": 81.91000366210938,
-    "pct": -2.8581546980991934,
+    "last": 82.0,
+    "pct": -2.7514227979374937,
     "state": "down",
-    "corr": -0.2028966640220028
+    "corr": -0.22229527184423334
   },
   "news": {
-    "usd": 0.5514608862254835,
-    "oil": 0.11736161220220531,
+    "usd": 0.6393978392396148,
+    "oil": -0.3876200022749512,
     "shock": true,
     "usd_headlines": [
+      "Traders bet on further Fed rate hikes in 2027 - Idaho Statesman",
       "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact - FXStreet",
-      "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
-      "Shafaq News..US dollar drops in Baghdad and Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632"
+      "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times"
     ],
     "oil_headlines": [
-      "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
-      "LPG Tanker With 5 Indian Seafarers Hit By Projectile In Strait Of Hormuz - Marine Insight",
-      "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - The Globe and Mail"
+      "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - The Globe and Mail",
+      "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy"
     ]
   },
-  "events": [
-    {
-      "title": "Core PCE Price Index m/m",
-      "when": "Wed 13:30 UTC",
-      "impact": "High",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "title": "Final GDP q/q",
-      "when": "Wed 13:30 UTC",
-      "impact": "High",
-      "forecast": "4.3%",
-      "previous": "4.3%"
-    },
-    {
-      "title": "Final GDP Price Index q/q",
-      "when": "Wed 13:30 UTC",
-      "impact": "Medium",
-      "forecast": "1.9%",
-      "previous": "1.9%"
-    }
-  ],
+  "events": [],
   "scorecard": [
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.42489457869765757,
-      "trust": 0.7587403191029599
+      "score": 0.3592072684202237,
+      "trust": 0.6414415507503994
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23865557578448948,
-      "trust": 0.992225790922593
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.09745609106363595,
-      "trust": 0.8121340921969663
+      "score": 0.23861357602554656,
+      "trust": 0.905991863174882
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0819827511522457,
-      "trust": 0.8198275115224569
+      "score": 0.0971820480004167,
+      "trust": 0.971820480004167
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09691052702195309,
+      "trust": 0.9691052702195309
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07739966385276702,
+      "trust": 0.6449971987730585
     }
   ],
   "record": {
