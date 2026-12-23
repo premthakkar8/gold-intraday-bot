@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23 15:43 UTC",
+  "updated": "2026-12-23 15:59 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3584.29,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
+  "price": 3578.81,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3570.24,
-      "sl": 3565.24,
-      "tp1": 3585.68,
+      "entry_high": 3570.48,
+      "sl": 3565.48,
+      "tp1": 3585.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T15:43:49.304641+00:00"
+      "checked_at": "2026-12-23T15:59:10.647625+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3611.64,
+      "entry_low": 3611.4,
       "entry_high": 3613.46,
-      "sl": 3616.64,
-      "tp1": 3597.49,
-      "tp2": 3596.2,
-      "rr": 3.7,
+      "sl": 3616.4,
+      "tp1": 3597.19,
+      "tp2": 3596.56,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.48,
+      "score": 0.26,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T15:43:49.304641+00:00"
+      "checked_at": "2026-12-23T15:59:10.647625+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3597.488593231986,
-    "atr": 5.773571428571423,
+    "vwap": 3597.1876303467043,
+    "atr": 5.33857142857138,
     "day_low": 3568.42,
     "day_high": 3613.46,
-    "range_pos": 0.3523534635879197
+    "range_pos": 0.2306838365896954
   },
   "dxy": {
     "ok": true,
-    "last": 106.43699645996094,
-    "pct": 0.2902115949488661,
+    "last": 106.43499755859375,
+    "pct": 0.2883281310430796,
     "state": "up",
-    "corr": -0.29140448441639594
+    "corr": -0.28069336645700943
   },
   "oil": {
     "ok": true,
-    "last": 80.97000122070312,
-    "pct": -3.9729583565531317,
+    "last": 81.13999938964844,
+    "pct": -3.7713476241520647,
     "state": "down",
-    "corr": -0.16728372157644303
+    "corr": -0.13672446805879504
   },
   "news": {
-    "usd": 0.6269189503049284,
-    "oil": -0.2544536516061778,
+    "usd": 0.627797977301337,
+    "oil": -0.2509072104961343,
     "shock": true,
     "usd_headlines": [
       "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
@@ -87,16 +87,16 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.4766860269437483,
-      "trust": 0.9923135849227691
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3635708120757143,
-      "trust": 0.6492335929923468
+      "score": 0.3635708120757142,
+      "trust": 0.6492335929923467
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.25972648723133374,
+      "trust": 0.9923249393677699
     },
     {
       "style": "Trade with the intraday trend",
@@ -113,8 +113,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08218621961222201,
-      "trust": 0.8218621961222201
+      "score": 0.08221253429697886,
+      "trust": 0.8221253429697886
     }
   ],
   "record": {
