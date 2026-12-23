@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-23T20:53:41.555709+00:00",
-  "atr": 2.9778571428571468,
-  "price": 3620.64,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-23T22:01:25.467689+00:00",
+  "atr": 2.3664285714286115,
+  "price": 3624.24,
+  "stance": "Strategy: SELL is the trade (Fade the session range, confidence 58%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3571.78,
-      "sl": 3566.78,
-      "tp1": 3583.38,
+      "entry_high": 3572.12,
+      "sl": 3567.12,
+      "tp1": 3582.87,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T20:59:48.702313+00:00"
+      "checked_at": "2026-12-23T22:02:29.031260+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3618.22,
-      "entry_high": 3621.58,
-      "sl": 3623.22,
-      "tp1": 3606.62,
+      "entry_low": 3622.19,
+      "entry_high": 3625.89,
+      "sl": 3627.19,
+      "tp1": 3611.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
-      "style": "dollar_lead",
+      "score": 0.59,
+      "style": "range_fade",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.44 (Trade with the dollar), dollar firmer +0.19%, hawkish dollar news +0.79, price above VWAP.",
-      "created_at": "2026-12-23T20:38:58.840186+00:00",
-      "checked_at": "2026-12-23T20:59:48.702313+00:00"
+      "reason": "Score 0.59 (Fade the session range), dollar firmer +0.20%, hawkish dollar news +0.78, price above VWAP.",
+      "created_at": "2026-12-23T22:01:25.467689+00:00",
+      "checked_at": "2026-12-23T22:02:29.031260+00:00"
     }
   ],
   "research": [
-    "Gold 3620.06 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3598.19, ATR 2.98, day range 3568.42-3621.58.",
-    "DXY 106.33 (+0.19% today, up), gold-dollar corr -0.39.",
-    "WTI 81.45 (-3.40% today, down), gold-oil corr -0.00.",
-    "Headlines: dollar +0.79, oil -1.00, fresh shock.",
-    "Dollar: US dollar gains 8% in 2026 as investors anticipate further strength in 2027 - GhanaWeb",
+    "Gold 3624.24 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3598.93, ATR 2.37, day range 3568.42-3625.89.",
+    "DXY 106.34 (+0.20% today, up), gold-dollar corr -0.52.",
+    "WTI 81.25 (-3.64% today, down), gold-oil corr +0.01.",
+    "Headlines: dollar +0.78, oil -1.00.",
+    "Dollar: Dollar gains as inflation, growth data back Fed hike bets - Reuters",
     "Oil: U.S. crude oil, gasoline and distillate inventories rise, EIA reports - Oil & Gas 360",
     "No high-impact US release in the next 24 hours."
   ],
@@ -139,8 +139,8 @@
       "checked_at": "2026-12-23T20:40:02.759535+00:00",
       "entry": 3617.97,
       "entered_at": "2026-12-23T20:40:02.759535+00:00",
-      "closed": null
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-23T20:59:48.702313+00:00"
+  "last_check": "2026-12-23T22:02:29.031260+00:00"
 }
