@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23 16:13 UTC",
+  "updated": "2026-12-23 16:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3577.97,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
+  "price": 3587.13,
+  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 70%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3570.89,
-      "sl": 3565.89,
-      "tp1": 3584.71,
+      "entry_high": 3571.09,
+      "sl": 3566.09,
+      "tp1": 3584.41,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,57 +21,57 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T16:13:48.030613+00:00"
+      "checked_at": "2026-12-23T16:28:33.378164+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.99,
+      "entry_low": 3610.79,
       "entry_high": 3613.46,
-      "sl": 3615.99,
-      "tp1": 3597.17,
+      "sl": 3615.79,
+      "tp1": 3597.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
-      "style": "dollar_lead",
+      "score": 0.7,
+      "style": "trend_align",
       "favored": false,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T16:13:48.030613+00:00"
+      "checked_at": "2026-12-23T16:28:33.378164+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3596.872296009239,
-    "atr": 4.597857142857167,
+    "vwap": 3596.606667959368,
+    "atr": 4.228571428571415,
     "day_low": 3568.42,
     "day_high": 3613.46,
-    "range_pos": 0.21203374777974546
+    "range_pos": 0.4154085257548857
   },
   "dxy": {
     "ok": true,
-    "last": 106.43199920654297,
-    "pct": 0.28550293518439973,
+    "last": 106.43000030517578,
+    "pct": 0.2836194712786132,
     "state": "up",
-    "corr": -0.28074210303854613
+    "corr": -0.2708115708642818
   },
   "oil": {
     "ok": true,
-    "last": 81.1500015258789,
-    "pct": -3.759485508086281,
+    "last": 81.54000091552734,
+    "pct": -3.296962511098679,
     "state": "down",
-    "corr": -0.16176270587142605
+    "corr": -0.1290226107507789
   },
   "news": {
-    "usd": 0.6937406186238548,
-    "oil": -0.2463852695511929,
+    "usd": 0.6946173923604017,
+    "oil": -0.37063648228390567,
     "shock": true,
     "usd_headlines": [
       "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken - International Business Times",
@@ -87,19 +87,25 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.3509798151040131,
-      "trust": 0.6267496698285948
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.7040662997306805,
+      "trust": 0.9566118202862506
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2636479889350022,
-      "trust": 0.9923357364667259
+      "score": 0.4771485809133241,
+      "trust": 0.9966115945913768
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.32414356004200084,
+      "trust": 0.5788277857892872
+    },
+    {
+      "style": "Fade the session range",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
@@ -107,21 +113,15 @@
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.09745609106363595,
-      "trust": 0.8121340921969663
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.08223755729504692,
-      "trust": 0.8223755729504691
+      "score": 0.0772606711854001,
+      "trust": 0.6438389265450009
     }
   ],
   "record": {
-    "graded": 426,
-    "wins": 93,
+    "graded": 425,
+    "wins": 92,
     "losses": 248,
     "scratches": 85,
-    "avg_r": -0.2653065749649519
+    "avg_r": -0.2682837669060459
   }
 }
