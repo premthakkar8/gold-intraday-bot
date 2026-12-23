@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-23 10:04 UTC",
+  "updated": "2026-12-23 10:19 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3603.9,
+  "price": 3607.59,
   "stance": "Strategy: the SELL plan from 09:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3586.02,
-      "sl": 3581.02,
-      "tp1": 3597.77,
+      "entry_high": 3586.19,
+      "sl": 3581.19,
+      "tp1": 3597.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.26,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T10:04:31.671320+00:00"
+      "checked_at": "2026-12-23T10:19:15.420401+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.16,
+      "entry_low": 3609.99,
       "entry_high": 3613.46,
-      "sl": 3615.16,
-      "tp1": 3600.22,
-      "tp2": 3598.41,
+      "sl": 3614.99,
+      "tp1": 3600.33,
+      "tp2": 3598.66,
       "rr": 3.5,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.21,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T10:04:31.671320+00:00"
+      "checked_at": "2026-12-23T10:19:15.420401+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "down",
     "session": "london",
-    "vwap": 3600.2160528530903,
-    "atr": 3.093571428571522,
+    "vwap": 3600.333923273026,
+    "atr": 2.785000000000082,
     "day_low": 3582.72,
     "day_high": 3613.46,
-    "range_pos": 0.6890045543266144
+    "range_pos": 0.8090435914118462
   },
   "dxy": {
     "ok": true,
-    "last": 106.2750015258789,
-    "pct": 0.13757194185128688,
+    "last": 106.25599670410156,
+    "pct": 0.11966465715924758,
     "state": "up",
-    "corr": -0.06977203529011461
+    "corr": -0.05268625005791218
   },
   "oil": {
     "ok": true,
-    "last": 81.68000030517578,
-    "pct": -3.130929078751512,
+    "last": 81.6500015258789,
+    "pct": -3.1665063788054115,
     "state": "down",
-    "corr": -0.4258454697869885
+    "corr": -0.41411603644951633
   },
   "news": {
-    "usd": 0.47543311036905556,
-    "oil": 1.0,
+    "usd": 0.4762873227163622,
+    "oil": 0.48429965002021536,
     "shock": true,
     "usd_headlines": [
       "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
@@ -79,9 +79,9 @@
       "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed - FXStreet"
     ],
     "oil_headlines": [
+      "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - The Globe and Mail",
       "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade",
-      "Crude Oil Rises As Renewed Attacks On Saudi Energy Facilities Raise Supply Fears By Kedia Advisory - Investing.com India",
-      "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy"
+      "Crude Oil Rises As Renewed Attacks On Saudi Energy Facilities Raise Supply Fears By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -109,34 +109,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.4673893939615747,
-      "trust": 0.7418879269231344
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3635186164868725,
-      "trust": 0.6491403865837009
+      "score": 0.36351861648687267,
+      "trust": 0.6491403865837011
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.2570641666788661,
+      "trust": 0.7418879269231344
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2283214853620455,
-      "trust": 0.9050005383212073
+      "score": 0.2087822377465003,
+      "trust": 0.9051351503777558
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09313492078371363,
-      "trust": 0.9313492078371363
+      "score": 0.09314464844337972,
+      "trust": 0.9314464844337971
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07984808091254432,
-      "trust": 0.7984808091254432
+      "score": 0.07987663571931716,
+      "trust": 0.7987663571931716
     }
   ],
   "record": {
