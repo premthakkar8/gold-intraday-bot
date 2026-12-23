@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-23 05:09 UTC",
+  "updated": "2026-12-23 05:23 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3585.26,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 59%).",
+  "price": 3587.95,
+  "stance": "Strategy: the BUY plan from 05:09 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3586.4,
-      "sl": 3581.4,
-      "tp1": 3597.19,
+      "entry_high": 3586.18,
+      "sl": 3581.18,
+      "tp1": 3597.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.59,
+      "score": 0.55,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.59 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
+      "reason": "Score 0.55 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T05:09:07.114870+00:00"
+      "checked_at": "2026-12-23T05:23:54.334096+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3608.48,
+      "entry_low": 3608.7,
       "entry_high": 3612.16,
-      "sl": 3613.48,
-      "tp1": 3600.74,
-      "tp2": 3597.69,
-      "rr": 3.0,
+      "sl": 3613.7,
+      "tp1": 3600.22,
+      "tp2": 3597.34,
+      "rr": 3.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "trend_align",
+      "score": 0.21,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T05:09:07.114870+00:00"
+      "checked_at": "2026-12-23T05:23:54.334096+00:00"
     }
   ],
   "active": [
@@ -72,28 +72,28 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3600.737873423007,
-    "atr": 2.3921428571428742,
+    "vwap": 3600.2240652676746,
+    "atr": 2.8064285714286337,
     "day_low": 3582.72,
     "day_high": 3612.16,
-    "range_pos": 0.08627717391305753
+    "range_pos": 0.1776494565217394
   },
   "dxy": {
     "ok": true,
-    "last": 106.21099853515625,
-    "pct": 0.07726515289844967,
-    "state": "flat",
-    "corr": -0.11298118967827182
+    "last": 106.28099822998047,
+    "pct": 0.1432223335686465,
+    "state": "up",
+    "corr": -0.6770984668224727
   },
   "oil": {
     "ok": true,
-    "last": 84.08000183105469,
-    "pct": -0.2846274485746505,
-    "state": "flat",
-    "corr": -0.12217981454764561
+    "last": 83.7300033569336,
+    "pct": -0.6997110294425684,
+    "state": "down",
+    "corr": 0.5793420784300896
   },
   "news": {
-    "usd": 0.4897994866815846,
+    "usd": 0.49283848376892475,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
@@ -102,9 +102,9 @@
       "After Dollar Surges 7% in Q4, Gao Fu Investment Director: Hard to Break 110 in 2027, De-dollarization Remains a Concern - BigGo Finance"
     ],
     "oil_headlines": [
+      "Crude Oil Rises As Renewed Attacks On Saudi Energy Facilities Raise Supply Fears By Kedia Advisory - Investing.com India",
       "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
-      "Crude Oil Soars As Gulf Supply Disruption Concerns Increase - Nasdaq",
-      "Crude oil surges 2.9% to its highest level since December 3 - investingLive"
+      "Crude Oil Soars As Gulf Supply Disruption Concerns Increase - Nasdaq"
     ]
   },
   "events": [
@@ -134,32 +134,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.5936846400124358,
-      "trust": 0.9423565714483109
+      "score": 0.5486783481802947,
+      "trust": 0.765347111487116
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3681094923534509,
-      "trust": 0.6573383792025909
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.2759232771142248,
-      "trust": 0.8039722526638251
+      "score": 0.38087861641354265,
+      "trust": 0.6801403864527547
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.13108725061556706,
-      "trust": 0.8878895171845652
+      "score": 0.2091747034075435,
+      "trust": 0.9060113896222484
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.1798489171602102,
+      "trust": 0.9205083521647747
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07932600408395425,
-      "trust": 0.7932600408395425
+      "score": 0.09743611188673416,
+      "trust": 0.9743611188673416
     }
   ],
   "record": {
