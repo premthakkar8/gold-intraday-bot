@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23 20:38 UTC",
+  "updated": "2026-12-23 20:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3620.26,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
+  "price": 3620.06,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3572.03,
-      "sl": 3567.03,
-      "tp1": 3583.01,
+      "entry_high": 3571.78,
+      "sl": 3566.78,
+      "tp1": 3583.38,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,8 +21,29 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T20:38:58.840186+00:00"
+      "checked_at": "2026-12-23T20:53:41.555709+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3618.22,
+      "entry_high": 3621.58,
+      "sl": 3623.22,
+      "tp1": 3606.62,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.44,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.44 (Trade with the dollar), dollar firmer +0.19%, hawkish dollar news +0.79, price above VWAP.",
+      "created_at": "2026-12-23T20:38:58.840186+00:00",
+      "checked_at": "2026-12-23T20:53:41.555709+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3617.97,
@@ -40,48 +61,50 @@
       "status": "valid",
       "reason": "Score 0.43 (Trade with the dollar), dollar firmer +0.20%, hawkish dollar news +0.81, price above VWAP.",
       "created_at": "2026-12-23T20:38:58.840186+00:00",
-      "checked_at": "2026-12-23T20:38:58.840186+00:00"
+      "checked_at": "2026-12-23T20:40:02.759535+00:00",
+      "entry": 3617.97,
+      "entered_at": "2026-12-23T20:40:02.759535+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3597.986322139568,
-    "atr": 2.5285714285714027,
+    "vwap": 3598.1888264857125,
+    "atr": 2.9778571428571468,
     "day_low": 3568.42,
     "day_high": 3621.58,
-    "range_pos": 0.975169300225739
+    "range_pos": 0.9714070729872087
   },
   "dxy": {
     "ok": true,
-    "last": 106.33799743652344,
-    "pct": 0.19692981005769725,
+    "last": 106.33399963378906,
+    "pct": 0.19316288224612416,
     "state": "up",
-    "corr": -0.35645753324985324
+    "corr": -0.3942757119802832
   },
   "oil": {
     "ok": true,
-    "last": 81.44000244140625,
-    "pct": -3.415556527326162,
+    "last": 81.44999694824219,
+    "pct": -3.4037034594038307,
     "state": "down",
-    "corr": -0.0070846917585464355
+    "corr": -0.0022909128262899904
   },
   "news": {
-    "usd": 0.807669321578278,
+    "usd": 0.79037420787705,
     "oil": -1.0,
     "shock": true,
     "usd_headlines": [
-      "Could Bitcoin Drop to $42K as US Dollar Surges Amid Mixed Inflation Signals? - Cryptonews.net",
       "US dollar gains 8% in 2026 as investors anticipate further strength in 2027 - GhanaWeb",
-      "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy"
+      "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy",
+      "Five-Year US Treasury Yields Climb 20 Basis Points in a Week - Investorideas.com"
     ],
     "oil_headlines": [
+      "U.S. crude oil, gasoline and distillate inventories rise, EIA reports - Oil & Gas 360",
       "US crude oil inventories rise by 0.828 million barrels, defying forecasts for a draw - PrimeXBT",
-      "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends - Investing.com",
-      "Oil Slips to $82.10 WTI After Trump Says No Immediate Iran Strike Plan - Energy News Beat"
+      "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends - Investing.com"
     ]
   },
   "events": [],
@@ -89,20 +112,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4690132870285972,
-      "trust": 0.6171227460902594
+      "score": 0.46901328702859707,
+      "trust": 0.6171227460902593
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4346171032704648,
+      "score": 0.43831771345657305,
       "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.25364682768281505,
-      "trust": 1.1529401258309773
+      "score": 0.2535992066195752,
+      "trust": 1.1527236664526144
     },
     {
       "style": "Fade the session range",
