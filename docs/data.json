@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23 23:29 UTC",
+  "updated": "2026-12-23 23:44 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3625.33,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 58%).",
+  "price": 3623.9,
+  "stance": "Strategy: the SELL plan from 23:29 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3568.42,
-      "entry_high": 3572.08,
-      "sl": 3567.08,
-      "tp1": 3582.93,
+      "entry_high": 3572.0,
+      "sl": 3567.0,
+      "tp1": 3583.05,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,8 +21,29 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T15:29:05.291655+00:00",
-      "checked_at": "2026-12-23T23:29:45.298666+00:00"
+      "checked_at": "2026-12-23T23:44:23.692382+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3625.69,
+      "entry_high": 3629.27,
+      "sl": 3630.69,
+      "tp1": 3614.64,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.59,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.59 (Trade with the dollar), dollar firmer +0.21%, hawkish dollar news +0.77, price above VWAP.",
+      "created_at": "2026-12-23T23:29:45.298666+00:00",
+      "checked_at": "2026-12-23T23:44:23.692382+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3625.61,
@@ -40,20 +61,22 @@
       "status": "valid",
       "reason": "Score 0.59 (Trade with the dollar), dollar firmer +0.21%, hawkish dollar news +0.78, price above VWAP.",
       "created_at": "2026-12-23T23:29:45.298666+00:00",
-      "checked_at": "2026-12-23T23:29:45.298666+00:00"
+      "checked_at": "2026-12-23T23:30:48.899271+00:00",
+      "entry": 3625.61,
+      "entered_at": "2026-12-23T23:30:48.899271+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "late",
-    "vwap": 3599.302441132794,
-    "atr": 2.432857142857139,
+    "vwap": 3599.460043172357,
+    "atr": 2.587857142857144,
     "day_low": 3568.42,
     "day_high": 3629.27,
-    "range_pos": 0.9352506162695142
+    "range_pos": 0.9117502054231734
   },
   "dxy": {
     "ok": true,
@@ -64,14 +87,14 @@
   },
   "oil": {
     "ok": true,
-    "last": 81.19000244140625,
-    "pct": -3.712046091966597,
+    "last": 81.2300033569336,
+    "pct": -3.664606675846913,
     "state": "down",
-    "corr": 0.009903442202903736
+    "corr": -0.006670644753289604
   },
   "news": {
-    "usd": 0.7847971831723513,
-    "oil": -0.831552370182042,
+    "usd": 0.7711886270816276,
+    "oil": -0.8287594554072432,
     "shock": false,
     "usd_headlines": [
       "US November PCE Up 3.8% Year-on-Year, Still Sticky; US Dollar Index Rises Intraday, Full-Year Gain Estimated at 8.2% - BigGo Finance",
@@ -89,20 +112,20 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5945860152013023,
-      "trust": 0.9120866514090638
+      "score": 0.5921839574961762,
+      "trust": 0.9122104682581739
     },
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.31880015190215655,
+      "score": 0.30858640426120615,
       "trust": 0.4724130008755736
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.1389653643397287,
-      "trust": 0.6316607469987668
+      "score": 0.13896536433972867,
+      "trust": 0.6316607469987667
     },
     {
       "style": "Trade with the intraday trend",
