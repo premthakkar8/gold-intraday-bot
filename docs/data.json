@@ -1,86 +1,82 @@
 {
-  "updated": "2026-12-23 13:16 UTC",
+  "updated": "2026-12-23 13:31 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3599.83,
+  "price": 3606.16,
   "stance": "Strategy: the SELL plan from 12:46 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3585.96,
-      "sl": 3580.96,
-      "tp1": 3597.85,
+      "entry_high": 3585.49,
+      "sl": 3580.49,
+      "tp1": 3598.57,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.11,
-      "style": "trend_align",
+      "score": 0.25,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "paused",
       "reason": "Core PCE Price Index m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T13:16:17.378809+00:00"
+      "checked_at": "2026-12-23T13:31:04.303819+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3610.22,
+      "entry_low": 3610.69,
       "entry_high": 3613.46,
-      "sl": 3615.22,
-      "tp1": 3600.93,
-      "tp2": 3598.33,
-      "rr": 3.2,
+      "sl": 3615.69,
+      "tp1": 3600.92,
+      "tp2": 3597.61,
+      "rr": 3.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "paused",
       "reason": "Core PCE Price Index m/m at 13:30 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T13:16:17.378809+00:00"
+      "checked_at": "2026-12-23T13:31:04.303819+00:00"
     }
   ],
   "active": [],
   "blackout": "Core PCE Price Index m/m at 13:30 UTC",
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3600.9278831063502,
-    "atr": 3.1914285714285273,
+    "vwap": 3600.924645197458,
+    "atr": 4.061428571428548,
     "day_low": 3582.72,
     "day_high": 3613.46,
-    "range_pos": 0.5566037735849055
+    "range_pos": 0.7625243981782652
   },
   "dxy": {
     "ok": true,
-    "last": 106.31700134277344,
-    "pct": 0.17714625025340497,
+    "last": 106.33499908447266,
+    "pct": 0.19410461419901742,
     "state": "up",
-    "corr": -0.20021975901799552
+    "corr": -0.19615878613604545
   },
   "oil": {
     "ok": true,
-    "last": 81.77999877929688,
-    "pct": -3.0123350625240284,
+    "last": 82.06999969482422,
+    "pct": -2.66840608176391,
     "state": "down",
-    "corr": -0.28491089754153026
+    "corr": -0.20700191557380823
   },
   "news": {
-    "usd": 0.6191899041456985,
-    "oil": 0.18104747088285839,
+    "usd": 0.0,
+    "oil": 0.4762693609601629,
     "shock": true,
-    "usd_headlines": [
-      "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact - FXStreet",
-      "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
-      "US Dollar Index rises around 8% in 2026, on track for best annual performance since 2015 - Report.az"
-    ],
+    "usd_headlines": [],
     "oil_headlines": [
       "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
-      "$81.00 in Focus as WTI Oil Slips After Trump Rules Out Immediate Attacks on Iran - www.tmgm.com",
+      "LPG Tanker With 5 Indian Seafarers Hit By Projectile In Strait Of Hormuz - Marine Insight",
       "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade"
     ]
   },
@@ -111,25 +107,25 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4852369162287178,
-      "trust": 0.6384696266167339
+      "score": 0.39664618157117304,
+      "trust": 0.7082967528056661
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3462557708227191,
-      "trust": 1.0
+      "score": 0.2677379571692357,
+      "trust": 0.9965532010905765
     },
     {
       "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.12189804150367939,
-      "trust": 1.0158170125306616
+      "bias": "long",
+      "score": 0.24730072275665654,
+      "trust": 0.7137105995863103
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.10710507039961706,
+      "bias": "flat",
+      "score": 0.1,
       "trust": 1.0
     },
     {
