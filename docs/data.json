@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-23 10:48 UTC",
+  "updated": "2026-12-23 11:03 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3605.93,
+  "price": 3607.63,
   "stance": "Strategy: the SELL plan from 09:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3582.72,
-      "entry_high": 3586.29,
-      "sl": 3581.29,
-      "tp1": 3597.37,
+      "entry_high": 3586.32,
+      "sl": 3581.32,
+      "tp1": 3597.32,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-23T05:09:07.114870+00:00",
-      "checked_at": "2026-12-23T10:48:36.521229+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3609.89,
-      "entry_high": 3613.46,
-      "sl": 3614.89,
-      "tp1": 3600.54,
-      "tp2": 3598.81,
-      "rr": 3.5,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.23,
-      "style": "dollar_lead",
+      "score": 0.25,
+      "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-23T05:09:07.114870+00:00",
+      "checked_at": "2026-12-23T11:03:10.530463+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3609.86,
+      "entry_high": 3613.46,
+      "sl": 3614.86,
+      "tp1": 3600.63,
+      "tp2": 3598.86,
+      "rr": 3.4,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.25,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T10:48:36.521229+00:00"
+      "checked_at": "2026-12-23T11:03:10.530463+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
-    "htf": "down",
+    "structure": "up",
+    "htf": "sideways",
     "session": "london",
-    "vwap": 3600.540716331501,
-    "atr": 2.6021428571428453,
+    "vwap": 3600.6347138392557,
+    "atr": 2.551428571428557,
     "day_low": 3582.72,
     "day_high": 3613.46,
-    "range_pos": 0.7550422901756623
+    "range_pos": 0.8103448275862107
   },
   "dxy": {
     "ok": true,
-    "last": 106.27300262451172,
-    "pct": 0.13568847794550032,
+    "last": 106.28700256347656,
+    "pct": 0.14887991407953968,
     "state": "up",
-    "corr": -0.020222532179160063
+    "corr": -0.03952343598459261
   },
   "oil": {
     "ok": true,
-    "last": 81.70999908447266,
-    "pct": -3.095351778697612,
+    "last": 81.66000366210938,
+    "pct": -3.1546442627396276,
     "state": "down",
-    "corr": -0.3498925373913108
+    "corr": -0.3274604965606795
   },
   "news": {
-    "usd": 0.4517380403324627,
-    "oil": 0.17740755145268672,
+    "usd": 0.4522920548197836,
+    "oil": 0.4784774876326877,
     "shock": true,
     "usd_headlines": [
       "US dollar\u2019s rally may continue into 2027 as Fed stays hawkish - The Economic Times",
@@ -80,8 +80,8 @@
     ],
     "oil_headlines": [
       "$81.00 in Focus as WTI Oil Slips After Trump Rules Out Immediate Attacks on Iran - www.tmgm.com",
-      "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - The Globe and Mail",
-      "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade"
+      "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade",
+      "Crude Oil Rises As Renewed Attacks On Saudi Energy Facilities Raise Supply Fears By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -111,32 +111,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3420058582170069,
-      "trust": 0.6107247468160837
+      "score": 0.44436294634238294,
+      "trust": 0.5846880872926091
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.2500211885946735,
+      "trust": 0.7215618718460994
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2328807643725465,
-      "trust": 0.9955931329127929
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.13287913083441577,
-      "trust": 1.107326090286798
+      "score": 0.249188344238262,
+      "trust": 0.9897008303560991
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "bias": "long",
+      "score": 0.2049818585058818,
+      "trust": 0.9317357204812808
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07548400871600924,
-      "trust": 0.7548400871600923
+      "score": 0.09941017206523896,
+      "trust": 0.9941017206523896
     }
   ],
   "record": {
