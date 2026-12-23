@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23 03:25 UTC",
+  "updated": "2026-12-23 03:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3603.73,
+  "price": 3602.55,
   "stance": "Strategy: the BUY plan from 01:57 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3593.74,
-      "entry_high": 3597.16,
-      "sl": 3592.16,
-      "tp1": 3603.78,
-      "tp2": 3608.61,
+      "entry_high": 3597.14,
+      "sl": 3592.14,
+      "tp1": 3603.6,
+      "tp2": 3608.64,
       "rr": 2.5,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -21,16 +21,16 @@
       "status": "valid",
       "reason": "Score 0.65 (Trade the oil shock), oil supply news +1.00, price below VWAP.",
       "created_at": "2026-12-23T01:43:02.515897+00:00",
-      "checked_at": "2026-12-23T03:25:55.649031+00:00"
+      "checked_at": "2026-12-23T03:40:30.675142+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3608.74,
+      "entry_low": 3608.76,
       "entry_high": 3612.16,
-      "sl": 3613.74,
-      "tp1": 3603.78,
-      "tp2": 3597.29,
-      "rr": 2.0,
+      "sl": 3613.76,
+      "tp1": 3603.6,
+      "tp2": 3597.26,
+      "rr": 2.1,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.34,
@@ -40,66 +40,43 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T03:25:55.649031+00:00"
+      "checked_at": "2026-12-23T03:40:30.675142+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3607.58,
-      "entry_high": 3610.2,
-      "sl": 3612.58,
-      "tp1": 3601.81,
-      "tp2": 3594.13,
-      "rr": 1.9,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.35,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.35 (Trade with the dollar), hawkish dollar news +0.76, price above VWAP.",
-      "created_at": "2026-12-23T01:13:37.438748+00:00",
-      "checked_at": "2026-12-23T02:14:26.882416+00:00",
-      "entry": 3607.58,
-      "entered_at": "2026-12-23T02:14:26.882416+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "up",
     "session": "asia",
-    "vwap": 3603.7773852192167,
-    "atr": 2.869285714285622,
+    "vwap": 3603.601813889817,
+    "atr": 2.9135714285713936,
     "day_low": 3593.74,
     "day_high": 3612.16,
-    "range_pos": 0.5423452768729748
+    "range_pos": 0.4782844733984998
   },
   "dxy": {
     "ok": true,
-    "last": 106.20999908447266,
-    "pct": 0.07632342094555639,
+    "last": 106.20099639892578,
+    "pct": 0.06784064457598339,
     "state": "flat",
-    "corr": -0.13222170165391994
+    "corr": -0.045918763785939516
   },
   "oil": {
     "ok": true,
-    "last": 84.08999633789062,
-    "pct": -0.2727743806523187,
+    "last": 84.0999984741211,
+    "pct": -0.26091226458653466,
     "state": "flat",
-    "corr": -0.006709767436905036
+    "corr": 0.003379539387563451
   },
   "news": {
-    "usd": 0.7072667344387876,
+    "usd": 0.7730781172269816,
     "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Indonesian Rupiah faces challenges as US Dollar gains on hawkish Fed outlook - FXStreet",
       "After Dollar Surges 7% in Q4, Gao Fu Investment Director: Hard to Break 110 in 2027, De-dollarization Remains a Concern - BigGo Finance",
-      "US Dollar Weakens Against Canada's Loonie as Oil Prices Jump - marketscreener.com",
-      "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq"
+      "US Dollar Weakens Against Canada's Loonie as Oil Prices Jump - marketscreener.com"
     ],
     "oil_headlines": [
       "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
@@ -134,7 +111,7 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.6463887080730294,
+      "score": 0.6469088261917457,
       "trust": 1.0260138223381419
     },
     {
@@ -146,20 +123,20 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.33652995048856027,
-      "trust": 0.8867702329166528
+      "score": 0.344952674250612,
+      "trust": 0.8869290943603059
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.28033862951794475,
-      "trust": 0.8020151584817503
+      "score": 0.32541001295760547,
+      "trust": 0.8022929313550431
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07911959984946522,
-      "trust": 0.7911959984946522
+      "score": 0.07914889506570925,
+      "trust": 0.7914889506570925
     }
   ],
   "record": {
