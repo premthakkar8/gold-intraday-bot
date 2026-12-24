@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24 08:34 UTC",
+  "updated": "2026-12-24 08:49 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3655.31,
+  "price": 3654.44,
   "stance": "Strategy: the SELL plan from 06:51 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.06,
-      "sl": 3605.06,
-      "tp1": 3621.51,
+      "entry_high": 3610.15,
+      "sl": 3605.15,
+      "tp1": 3621.38,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T08:34:44.945443+00:00"
+      "checked_at": "2026-12-24T08:49:22.609304+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.28,
+      "entry_low": 3658.19,
       "entry_high": 3661.7,
-      "sl": 3663.28,
-      "tp1": 3646.83,
+      "sl": 3663.19,
+      "tp1": 3646.96,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.7,
+      "score": 0.78,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
-      "status": "valid",
-      "reason": "Score 0.70 (Trade with the dollar), hawkish dollar news +0.87, price above VWAP.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T08:34:44.945443+00:00"
+      "checked_at": "2026-12-24T08:49:22.609304+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "sideways",
     "htf": "up",
     "session": "london",
-    "vwap": 3635.373777547133,
-    "atr": 2.8757142857143014,
+    "vwap": 3635.8187592446006,
+    "atr": 2.7164285714285206,
     "day_low": 3606.64,
     "day_high": 3661.7,
-    "range_pos": 0.8839447875045428
+    "range_pos": 0.8681438430802803
   },
   "dxy": {
     "ok": true,
@@ -70,13 +70,13 @@
     "corr": 0.09081370413048193
   },
   "news": {
-    "usd": 0.8737447795556857,
+    "usd": 1.0,
     "oil": -1.0,
     "shock": false,
     "usd_headlines": [
       "US Dollar Enjoys Hawkish Christmas. Forecast as of 24.12.2026 - LiteFinance",
       "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - \u5bcc\u9014\u725b\u725b",
-      "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Livemint"
+      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Rock Hill Herald"
     ],
     "oil_headlines": [
       "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
@@ -89,20 +89,20 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6964908373407007,
+      "score": 0.7778655229745989,
       "trust": 0.9915774065545898
     },
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.33939198288446687,
-      "trust": 0.5803040929421835
+      "score": 0.33264333928125767,
+      "trust": 0.5803040929421834
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.20564198358299032,
-      "trust": 0.6426311986968447
+      "score": 0.20564198358299038,
+      "trust": 0.6426311986968449
     },
     {
       "style": "Trade the oil shock",
@@ -113,8 +113,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09894476773083097,
-      "trust": 0.9894476773083096
+      "score": 0.09894625268222715,
+      "trust": 0.9894625268222714
     }
   ],
   "record": {
