@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-24 01:27 UTC",
+  "updated": "2026-12-24 01:41 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3607.26,
+  "price": 3618.6,
   "stance": "Strategy: the SELL plan from 00:43 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3606.97,
-      "entry_high": 3609.9,
-      "sl": 3605.1,
-      "tp1": 3614.77,
+      "entry_low": 3606.64,
+      "entry_high": 3609.32,
+      "sl": 3604.32,
+      "tp1": 3614.39,
       "tp2": 3621.64,
-      "rr": 1.9,
-      "risk_usd": 4.8,
+      "rr": 1.8,
+      "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
@@ -21,56 +21,56 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T01:27:17.549037+00:00"
+      "checked_at": "2026-12-24T01:41:57.201653+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3618.71,
+      "entry_low": 3618.96,
       "entry_high": 3621.64,
-      "sl": 3623.51,
-      "tp1": 3614.77,
-      "tp2": 3606.97,
+      "sl": 3623.96,
+      "tp1": 3614.39,
+      "tp2": 3606.64,
       "rr": 1.6,
-      "risk_usd": 4.8,
+      "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
-      "style": "trend_align",
+      "score": 0.52,
+      "style": "dollar_lead",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "valid",
-      "reason": "Score 0.35 (Trade with the intraday trend), hawkish dollar news +0.78.",
+      "reason": "Score 0.52 (Trade with the dollar), hawkish dollar news +0.77, price above VWAP.",
       "created_at": "2026-12-24T00:57:56.428328+00:00",
-      "checked_at": "2026-12-24T01:27:17.549037+00:00"
+      "checked_at": "2026-12-24T01:41:57.201653+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3614.765961608724,
-    "atr": 3.401428571428596,
-    "day_low": 3606.97,
+    "vwap": 3614.3879408211164,
+    "atr": 4.209285714285735,
+    "day_low": 3606.64,
     "day_high": 3621.64,
-    "range_pos": 0.019768234492189292
+    "range_pos": 0.7973333333333358
   },
   "dxy": {
     "ok": true,
-    "last": 106.3270034790039,
-    "pct": 0.0009471626057907083,
+    "last": 106.33100128173828,
+    "pct": 0.004707111131808368,
     "state": "flat",
-    "corr": -0.1802052107689066
+    "corr": -0.1440582018372102
   },
   "oil": {
     "ok": true,
-    "last": 81.31999969482422,
-    "pct": 0.16011485344120543,
+    "last": 81.30000305175781,
+    "pct": 0.1354854132821938,
     "state": "flat",
-    "corr": 0.05320374921514238
+    "corr": 0.2340149826819775
   },
   "news": {
-    "usd": 0.7753534446344312,
+    "usd": 0.7739472456597366,
     "oil": -1.0,
     "shock": false,
     "usd_headlines": [
@@ -79,42 +79,42 @@
       "US dollar gains 8% in 2026 as investors anticipate further strength in 2027 - GhanaWeb"
     ],
     "oil_headlines": [
+      "Oil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - TradingKey",
       "Crude oil drops, metals mixed, LME and SHFE aluminum, cast aluminum and alumina weaken, NY and SHFE silver, coking coal and coke rise [Overnight market] - Sh...",
-      "NY Crude Falls for First Time in Three Sessions to $81 Handle as President Trump's Iran Remarks Ease Supply Concerns - BigGo Finance",
-      "Fuel prices drop as Trump cools Iran war fears, crude falls 3% - Gulf News"
+      "NY Crude Falls for First Time in Three Sessions to $81 Handle as President Trump's Iran Remarks Ease Supply Concerns - BigGo Finance"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.35421003505763804,
-      "trust": 0.8256644173837715
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2807826871247276,
-      "trust": 0.9002955111987418
+      "score": 0.517004293629433,
+      "trust": 0.9340872553268091
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.3818473907723782,
+      "trust": 0.646405909886417
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.21015172588790043,
-      "trust": 0.6567241433996889
+      "score": 0.23828629958717368,
+      "trust": 0.7446446862099177
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1208130730226091,
-      "trust": 1.0067756085217425
+      "score": 0.1276472983398876,
+      "trust": 1.0637274861657302
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08161376043949344,
-      "trust": 0.8161376043949343
+      "score": 0.09316031385512437,
+      "trust": 0.9316031385512437
     }
   ],
   "record": {
