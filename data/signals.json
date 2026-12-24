@@ -1,50 +1,50 @@
 {
-  "updated_at": "2026-12-24T06:51:43.667907+00:00",
-  "atr": 3.8878571428571314,
-  "price": 3654.61,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 56%).",
+  "updated_at": "2026-12-24T07:06:17.863041+00:00",
+  "atr": 3.7928571428571365,
+  "price": 3652.32,
+  "stance": "Strategy: the SELL plan from 06:51 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3609.5,
-      "sl": 3604.5,
-      "tp1": 3622.35,
+      "entry_high": 3609.55,
+      "sl": 3604.55,
+      "tp1": 3622.27,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T07:04:50.170985+00:00"
+      "checked_at": "2026-12-24T07:19:22.954137+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.84,
+      "entry_low": 3658.79,
       "entry_high": 3661.7,
-      "sl": 3663.84,
-      "tp1": 3645.99,
+      "sl": 3663.79,
+      "tp1": 3646.07,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.56,
+      "score": 0.71,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "valid",
+      "reason": "Score 0.71 (Trade with the dollar), hawkish dollar news +0.91, price above VWAP.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T07:04:50.170985+00:00"
+      "checked_at": "2026-12-24T07:19:22.954137+00:00"
     }
   ],
   "research": [
-    "Gold 3656.97 (VANTAGE:XAUUSD). 5m up, 1h up. VWAP 3631.54, ATR 3.89, day range 3606.64-3661.70.",
+    "Gold 3654.69 (VANTAGE:XAUUSD). 5m down, 1h up. VWAP 3632.26, ATR 3.79, day range 3606.64-3661.70.",
     "DXY 106.26 (-0.06% today, flat), gold-dollar corr -0.38.",
     "WTI 80.84 (-0.43% today, down), gold-oil corr +0.09.",
     "Headlines: dollar +0.91, oil -1.00.",
@@ -361,5 +361,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-24T07:04:50.170985+00:00"
+  "last_check": "2026-12-24T07:19:22.954137+00:00"
 }
