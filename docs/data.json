@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-24 17:27 UTC",
+  "updated": "2026-12-24 17:41 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3631.54,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
+  "price": 3632.25,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.31). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.21,
-      "sl": 3605.21,
-      "tp1": 3621.28,
+      "entry_high": 3610.31,
+      "sl": 3605.31,
+      "tp1": 3621.13,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
+      "score": 0.31,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T17:27:06.713258+00:00"
+      "checked_at": "2026-12-24T17:41:46.181567+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.91,
+      "entry_low": 3658.81,
       "entry_high": 3662.48,
-      "sl": 3663.91,
-      "tp1": 3647.84,
+      "sl": 3663.81,
+      "tp1": 3647.99,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.1,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T17:27:06.713258+00:00"
+      "checked_at": "2026-12-24T17:41:46.181567+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3638.893443547317,
-    "atr": 2.592142857142822,
+    "vwap": 3638.799105810317,
+    "atr": 2.409285714285683,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.44591690544412654
+    "range_pos": 0.4586318051575942
   },
   "dxy": {
     "ok": true,
-    "last": 106.06600189208984,
-    "pct": -0.24452581272830118,
+    "last": 106.0479965209961,
+    "pct": -0.26145993204395324,
     "state": "down",
-    "corr": 0.16695578866732536
+    "corr": 0.17469888515362966
   },
   "oil": {
     "ok": true,
-    "last": 81.0999984741211,
-    "pct": -0.11085597312318214,
+    "last": 81.11000061035156,
+    "pct": -0.0985365545621504,
     "state": "flat",
-    "corr": -0.03132235905819962
+    "corr": -0.013950980024349132
   },
   "news": {
-    "usd": -0.20151264254579176,
-    "oil": -0.5819509630518387,
+    "usd": -0.2007376738270214,
+    "oil": -0.5815596766855933,
     "shock": true,
     "usd_headlines": [
       "Dollar Falls on Stock Strength and Crude Oil Weakness - Nasdaq",
@@ -89,32 +89,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.48573177927170175,
-      "trust": 0.6391207621996076
+      "score": 0.41357695223656143,
+      "trust": 0.7385302718510025
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.29601964436987344,
+      "score": 0.312232728402151,
       "trust": 1.0
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.15610775262855617,
+      "trust": 0.84841169906824
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10518449202719256,
-      "trust": 0.8765374335599381
+      "score": 0.10884442675769058,
+      "trust": 0.9070368896474216
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.09963799655428782,
-      "trust": 0.9963799655428781
     }
   ],
   "record": {
