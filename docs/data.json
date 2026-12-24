@@ -1,105 +1,82 @@
 {
-  "updated": "2026-12-24 03:54 UTC",
+  "updated": "2026-12-24 04:09 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3632.65,
-  "stance": "Strategy: the SELL plan from 02:55 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3632.69,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.25). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3609.52,
-      "sl": 3604.52,
-      "tp1": 3621.9,
+      "entry_high": 3609.87,
+      "sl": 3604.87,
+      "tp1": 3621.8,
       "tp2": null,
-      "rr": 3.9,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.09,
+      "score": 0.06,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T03:54:47.575196+00:00"
+      "checked_at": "2026-12-24T04:09:43.223198+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3632.29,
-      "entry_high": 3635.17,
-      "sl": 3637.29,
-      "tp1": 3621.9,
-      "tp2": 3619.49,
-      "rr": 3.3,
+      "entry_low": 3634.54,
+      "entry_high": 3637.77,
+      "sl": 3639.54,
+      "tp1": 3622.61,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
+      "score": 0.25,
       "style": "range_fade",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-24T02:55:32.884971+00:00",
-      "checked_at": "2026-12-24T03:54:47.575196+00:00"
+      "reason": "Strategy score is only 0.25. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-24T04:09:43.223198+00:00",
+      "checked_at": "2026-12-24T04:09:43.223198+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3632.06,
-      "entry_high": 3634.69,
-      "sl": 3637.06,
-      "tp1": 3619.08,
-      "tp2": null,
-      "rr": 3.9,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.61,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.61 (Trade with the dollar), hawkish dollar news +0.87, price above VWAP.",
-      "created_at": "2026-12-24T02:55:32.884971+00:00",
-      "checked_at": "2026-12-24T02:56:36.809155+00:00",
-      "entry": 3632.06,
-      "entered_at": "2026-12-24T02:56:36.809155+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "up",
     "session": "asia",
-    "vwap": 3621.903238372985,
-    "atr": 3.8542857142858145,
+    "vwap": 3622.4665498985923,
+    "atr": 3.2185714285715545,
     "day_low": 3606.64,
-    "day_high": 3635.17,
-    "range_pos": 0.911671924290222
+    "day_high": 3637.77,
+    "range_pos": 0.836813363315133
   },
   "dxy": {
     "ok": true,
-    "last": 106.23799896240234,
-    "pct": -0.08276192041810627,
+    "last": 106.23100280761719,
+    "pct": -0.08934183033863718,
     "state": "down",
-    "corr": -0.27342902370161865
+    "corr": -0.23515694421173874
   },
   "oil": {
     "ok": true,
-    "last": 81.11000061035156,
-    "pct": -0.11083293260218925,
+    "last": 80.94999694824219,
+    "pct": -0.30788178497020496,
     "state": "flat",
-    "corr": 0.20853792733639326
+    "corr": 0.1945273466664517
   },
   "news": {
-    "usd": 0.9035310226772696,
+    "usd": 0.9164853804137563,
     "oil": -1.0,
     "shock": false,
     "usd_headlines": [
       "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - \u5bcc\u9014\u725b\u725b",
-      "Biggest problem isn't China, it's the Fed, says Trump over rate hikes - Business Standard",
-      "US November PCE Up 3.8% Year-on-Year, Still Sticky; US Dollar Index Rises Intraday, Full-Year Gain Estimated at 8.2% - BigGo Finance"
+      "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Livemint",
+      "Biggest problem isn't China, it's the Fed, says Trump over rate hikes - Business Standard"
     ],
     "oil_headlines": [
       "Oil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - TradingKey",
@@ -112,8 +89,8 @@
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.27376251414024855,
-      "trust": 0.8240581934361603
+      "score": 0.2469583592284189,
+      "trust": 0.824310853210189
     },
     {
       "style": "Stand aside",
@@ -130,21 +107,21 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1218748795670279,
-      "trust": 1.218748795670279
+      "score": 0.12184346632741046,
+      "trust": 1.2184346632741045
     },
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.09285078754178568,
-      "trust": 0.8716119224441359
+      "score": 0.060366149547104654,
+      "trust": 0.5784629597461665
     }
   ],
   "record": {
-    "graded": 426,
+    "graded": 427,
     "wins": 93,
-    "losses": 249,
+    "losses": 250,
     "scratches": 84,
-    "avg_r": -0.26481847300511385
+    "avg_r": -0.2665402096022916
   }
 }
