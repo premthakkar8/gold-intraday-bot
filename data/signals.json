@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-24T12:59:41.712178+00:00",
-  "atr": 2.1035714285714806,
-  "price": 3643.37,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.18). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-24T13:14:29.706594+00:00",
+  "atr": 2.6250000000000324,
+  "price": 3639.89,
+  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 72%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.48,
-      "sl": 3605.48,
-      "tp1": 3620.88,
+      "entry_high": 3610.2,
+      "sl": 3605.2,
+      "tp1": 3621.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,60 +21,38 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T13:12:50.641343+00:00"
+      "checked_at": "2026-12-24T13:27:36.944263+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.64,
+      "entry_low": 3658.92,
       "entry_high": 3662.48,
-      "sl": 3663.64,
-      "tp1": 3648.24,
+      "sl": 3663.92,
+      "tp1": 3647.81,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.72,
       "style": "trend_align",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T13:12:50.641343+00:00"
+      "checked_at": "2026-12-24T13:27:36.944263+00:00"
     }
   ],
   "research": [
-    "Gold 3638.09 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3639.14, ATR 2.10, day range 3606.64-3662.48.",
+    "Gold 3641.85 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3639.20, ATR 2.63, day range 3606.64-3662.48.",
     "DXY 106.26 (-0.06% today, flat), gold-dollar corr -0.38.",
     "WTI 80.84 (-0.44% today, down), gold-oil corr +0.09.",
-    "Headlines: dollar +0.17, oil -0.77, fresh shock.",
+    "Headlines: dollar +0.17, oil -0.35, fresh shock.",
     "Dollar: US Dollar Falls Early Thursday Ahead of Long Holiday Weekend - marketscreener.com",
-    "Oil: Fujairah fuel oil inventories rise 39% in December - www.engine.online",
+    "Oil: Dollar-Yen Rises to 161.78, Supported by Crude Oil Gains and U.S. Yields; Position Adjustments Ahead of PCE - BigGo Finance",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3607.04,
-      "entry_high": 3609.96,
-      "sl": 3605.32,
-      "tp1": 3615.46,
-      "tp2": 3621.22,
-      "rr": 2.2,
-      "risk_usd": 4.64,
-      "units": 1.0,
-      "score": 0.39,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Fade the session range), price below VWAP.",
-      "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T01:21:47.452089+00:00",
-      "entry": 3609.96,
-      "entered_at": "2026-12-24T01:21:47.452089+00:00",
-      "closed": "tp"
-    },
     {
       "side": "BUY",
       "entry_low": 3606.97,
@@ -229,5 +207,5 @@
       "closed": "sl"
     }
   ],
-  "last_check": "2026-12-24T13:12:50.641343+00:00"
+  "last_check": "2026-12-24T13:27:36.944263+00:00"
 }
