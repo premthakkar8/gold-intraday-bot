@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24 10:17 UTC",
+  "updated": "2026-12-24 10:32 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3652.24,
-  "stance": "Strategy: the SELL plan from 09:04 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3644.82,
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 51%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.31,
-      "sl": 3605.31,
-      "tp1": 3621.14,
+      "entry_high": 3610.27,
+      "sl": 3605.27,
+      "tp1": 3621.19,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T10:17:25.415411+00:00"
+      "checked_at": "2026-12-24T10:32:08.804358+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.81,
+      "entry_low": 3658.85,
       "entry_high": 3662.48,
-      "sl": 3663.81,
-      "tp1": 3647.98,
+      "sl": 3663.85,
+      "tp1": 3647.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.78,
+      "score": 0.51,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T10:17:25.415411+00:00"
+      "checked_at": "2026-12-24T10:32:08.804358+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "sideways",
     "htf": "up",
     "session": "london",
-    "vwap": 3638.16682213456,
-    "atr": 2.4185714285714703,
+    "vwap": 3638.3808432456785,
+    "atr": 2.482857142857191,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.8166189111747814
+    "range_pos": 0.6837392550143301
   },
   "dxy": {
     "ok": true,
@@ -65,18 +65,18 @@
   "oil": {
     "ok": true,
     "last": 80.83999633789062,
-    "pct": -0.4433505220216093,
+    "pct": -0.431095076968645,
     "state": "down",
-    "corr": 0.09412506219805337
+    "corr": 0.09081370413048193
   },
   "news": {
-    "usd": 1.0,
+    "usd": 0.5037197260978087,
     "oil": -1.0,
     "shock": false,
     "usd_headlines": [
+      "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce - marketscreener.com",
       "US Dollar Enjoys Hawkish Christmas. Forecast as of 24.12.2026 - LiteFinance",
-      "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - \u5bcc\u9014\u725b\u725b",
-      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Rock Hill Herald"
+      "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - \u5bcc\u9014\u725b\u725b"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 39% in December - www.engine.online",
@@ -89,19 +89,19 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.7787692675057397,
-      "trust": 0.9927294471476086
+      "score": 0.5066480439917224,
+      "trust": 1.0969004337898325
     },
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.30978341823948047,
+      "score": 0.2538834366932343,
       "trust": 0.5803040929421834
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.20564198358299032,
+      "score": 0.14137886371330582,
       "trust": 0.6426311986968447
     },
     {
@@ -113,15 +113,15 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09895514681405673,
-      "trust": 0.9895514681405673
+      "score": 0.0989566267441371,
+      "trust": 0.989566267441371
     }
   ],
   "record": {
     "graded": 426,
-    "wins": 93,
-    "losses": 249,
+    "wins": 94,
+    "losses": 248,
     "scratches": 84,
-    "avg_r": -0.26481847300511385
+    "avg_r": -0.2530813838032359
   }
 }
