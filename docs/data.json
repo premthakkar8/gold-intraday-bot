@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-24 14:28 UTC",
+  "updated": "2026-12-24 14:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3636.38,
+  "price": 3634.09,
   "stance": "Strategy: the SELL plan from 13:14 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3609.26,
-      "sl": 3604.26,
-      "tp1": 3622.71,
+      "entry_high": 3609.28,
+      "sl": 3604.28,
+      "tp1": 3622.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.27,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T14:28:17.790726+00:00"
+      "checked_at": "2026-12-24T14:43:06.880185+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3659.86,
+      "entry_low": 3659.84,
       "entry_high": 3662.48,
-      "sl": 3664.86,
-      "tp1": 3646.41,
+      "sl": 3664.84,
+      "tp1": 3646.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T14:28:17.790726+00:00"
+      "checked_at": "2026-12-24T14:43:06.880185+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3639.3781690761944,
-    "atr": 4.327142857142917,
+    "vwap": 3639.2548781604405,
+    "atr": 4.286428571428554,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.5325931232091718
+    "range_pos": 0.4915830945558775
   },
   "dxy": {
     "ok": true,
-    "last": 106.26200103759766,
-    "pct": -0.06018787831342773,
-    "state": "flat",
-    "corr": -0.3842080531274178
+    "last": 106.08899688720703,
+    "pct": -0.22289893322941334,
+    "state": "down",
+    "corr": 0.24757743134613133
   },
   "oil": {
     "ok": true,
-    "last": 80.83999633789062,
-    "pct": -0.4433505220216093,
+    "last": 80.55000305175781,
+    "pct": -0.8004851242773919,
     "state": "down",
-    "corr": 0.09412506219805337
+    "corr": 0.2827482708129182
   },
   "news": {
-    "usd": -0.2698915481685113,
-    "oil": -0.21852533626152892,
+    "usd": -0.16198090293618167,
+    "oil": -0.21694438078126463,
     "shock": true,
     "usd_headlines": [
       "Shafaq News..US dollar drops across Baghdad, Erbil markets - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
@@ -89,14 +89,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3190024289967876,
-      "trust": 0.5696471946371207
+      "score": 0.35842007764932926,
+      "trust": 0.6400358529452308
     },
     {
       "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.2684331050265741,
+      "trust": 0.9970201263321941
+    },
+    {
+      "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.13543672873322554,
-      "trust": 1.128639406110213
+      "score": 0.11959626505729055,
+      "trust": 0.996635542144088
     },
     {
       "style": "Trade with the intraday trend",
@@ -107,14 +113,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08089915010559318,
-      "trust": 0.8089915010559316
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.06477408370352271,
-      "trust": 0.8096760462940338
+      "score": 0.08570628769130956,
+      "trust": 0.8570628769130955
     }
   ],
   "record": {
