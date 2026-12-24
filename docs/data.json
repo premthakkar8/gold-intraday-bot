@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24 10:32 UTC",
+  "updated": "2026-12-24 10:46 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3644.82,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 51%).",
+  "price": 3648.12,
+  "stance": "Strategy: the SELL plan from 10:32 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.27,
-      "sl": 3605.27,
-      "tp1": 3621.19,
+      "entry_high": 3610.26,
+      "sl": 3605.26,
+      "tp1": 3621.22,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,39 +21,39 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T10:32:08.804358+00:00"
+      "checked_at": "2026-12-24T10:46:51.141283+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.85,
+      "entry_low": 3658.86,
       "entry_high": 3662.48,
-      "sl": 3663.85,
-      "tp1": 3647.93,
+      "sl": 3663.86,
+      "tp1": 3647.9,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.51,
+      "score": 1.0,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T10:32:08.804358+00:00"
+      "checked_at": "2026-12-24T10:46:51.141283+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "up",
     "session": "london",
-    "vwap": 3638.3808432456785,
-    "atr": 2.482857142857191,
+    "vwap": 3638.5391767000674,
+    "atr": 2.516428571428605,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.6837392550143301
+    "range_pos": 0.7428366762177634
   },
   "dxy": {
     "ok": true,
@@ -70,13 +70,13 @@
     "corr": 0.09081370413048193
   },
   "news": {
-    "usd": 0.5037197260978087,
+    "usd": 1.0,
     "oil": -1.0,
     "shock": false,
     "usd_headlines": [
-      "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce - marketscreener.com",
       "US Dollar Enjoys Hawkish Christmas. Forecast as of 24.12.2026 - LiteFinance",
-      "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - \u5bcc\u9014\u725b\u725b"
+      "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - \u5bcc\u9014\u725b\u725b",
+      "Dollar gains as inflation, growth data back Fed hike bets - Reuters"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 39% in December - www.engine.online",
@@ -89,32 +89,32 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5066480439917224,
-      "trust": 1.0969004337898325
+      "score": 0.9992592906978237,
+      "trust": 1.2737972138894795
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.2538834366932343,
-      "trust": 0.5803040929421834
+      "score": 0.47719012729211435,
+      "trust": 0.9412034068877995
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.14137886371330582,
-      "trust": 0.6426311986968447
+      "score": 0.2724425086578101,
+      "trust": 0.6191875196768413
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10117447111904634,
-      "trust": 0.8431205926587195
+      "score": 0.10493050836852007,
+      "trust": 0.8744209030710006
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0989566267441371,
-      "trust": 0.989566267441371
+      "score": 0.09732423363744336,
+      "trust": 0.9732423363744335
     }
   ],
   "record": {
