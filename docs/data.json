@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24 18:40 UTC",
+  "updated": "2026-12-24 18:55 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3637.12,
+  "price": 3636.74,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.21,
-      "sl": 3605.21,
-      "tp1": 3621.28,
+      "entry_high": 3610.16,
+      "sl": 3605.16,
+      "tp1": 3621.36,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T18:40:29.749373+00:00"
+      "checked_at": "2026-12-24T18:55:12.254662+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.91,
+      "entry_low": 3658.96,
       "entry_high": 3662.48,
-      "sl": 3663.91,
-      "tp1": 3647.84,
+      "sl": 3663.96,
+      "tp1": 3647.76,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T18:40:29.749373+00:00"
+      "checked_at": "2026-12-24T18:55:12.254662+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "down",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3638.5515773441266,
-    "atr": 2.5971428571428663,
+    "vwap": 3638.545808469252,
+    "atr": 2.6850000000000103,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.5458452722063026
+    "range_pos": 0.5390401146131775
   },
   "dxy": {
     "ok": true,
@@ -65,13 +65,13 @@
   "oil": {
     "ok": true,
     "last": 80.52999877929688,
-    "pct": -0.8129124796931628,
+    "pct": -0.8251209287266071,
     "state": "down",
-    "corr": -0.03176206734108322
+    "corr": -0.035920107765092676
   },
   "news": {
-    "usd": -0.1886239346606848,
-    "oil": -0.6897102652893132,
+    "usd": -0.18499860787096256,
+    "oil": -0.6913167120150746,
     "shock": true,
     "usd_headlines": [
       "Dollar Falls on Stock Strength and Crude Oil Weakness - Nasdaq",
@@ -89,8 +89,8 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4647549502263449,
-      "trust": 0.6115196713504538
+      "score": 0.46483353813384093,
+      "trust": 0.611623076491896
     },
     {
       "style": "Trade with the intraday trend",
@@ -101,14 +101,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.2958991705121517,
+      "score": 0.29535537149369334,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10914441749623077,
-      "trust": 0.9095368124685898
+      "score": 0.10915977797393443,
+      "trust": 0.9096648164494536
     },
     {
       "style": "Fade the session range",
