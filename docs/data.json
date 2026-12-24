@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-24 01:56 UTC",
+  "updated": "2026-12-24 02:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3623.03,
+  "price": 3622.12,
   "stance": "Strategy: the SELL plan from 00:43 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3609.11,
-      "sl": 3604.11,
-      "tp1": 3615.59,
-      "tp2": 3622.93,
-      "rr": 2.0,
+      "entry_high": 3609.04,
+      "sl": 3604.04,
+      "tp1": 3616.62,
+      "tp2": 3623.04,
+      "rr": 2.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.11,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.11. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T01:56:40.075068+00:00"
+      "checked_at": "2026-12-24T02:11:24.003772+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3624.63,
+      "entry_high": 3627.03,
+      "sl": 3629.63,
+      "tp1": 3616.62,
+      "tp2": 3610.63,
+      "rr": 2.4,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.64,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": true,
+      "status": "valid",
+      "reason": "Score 0.64 (Trade the oil shock), hawkish dollar news +0.87, price above VWAP.",
+      "created_at": "2026-12-24T01:56:40.075068+00:00",
+      "checked_at": "2026-12-24T02:11:24.003772+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3623.27,
@@ -40,43 +61,45 @@
       "status": "valid",
       "reason": "Score 0.54 (Trade with the dollar), hawkish dollar news +0.76, price above VWAP.",
       "created_at": "2026-12-24T01:56:40.075068+00:00",
-      "checked_at": "2026-12-24T01:56:40.075068+00:00"
+      "checked_at": "2026-12-24T02:00:44.512505+00:00",
+      "entry": 3623.27,
+      "entered_at": "2026-12-24T02:00:44.512505+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3615.590235457774,
-    "atr": 4.597142857142866,
+    "vwap": 3616.616238021173,
+    "atr": 4.722142857142899,
     "day_low": 3606.64,
-    "day_high": 3625.74,
-    "range_pos": 0.8581151832460945
+    "day_high": 3627.03,
+    "range_pos": 0.7591956841588902
   },
   "dxy": {
     "ok": true,
-    "last": 106.27300262451172,
-    "pct": -0.04984084439259288,
-    "state": "flat",
-    "corr": -0.2253554774260295
+    "last": 106.20500183105469,
+    "pct": -0.11379584670632456,
+    "state": "down",
+    "corr": -0.2661830909069404
   },
   "oil": {
     "ok": true,
-    "last": 81.29000091552734,
-    "pct": 0.11084232840861535,
+    "last": 81.30000305175781,
+    "pct": 0.1354854132821938,
     "state": "flat",
-    "corr": 0.2573194073586613
+    "corr": 0.3650355136891053
   },
   "news": {
-    "usd": 0.7618138107249817,
+    "usd": 0.8702109076142666,
     "oil": -1.0,
     "shock": false,
     "usd_headlines": [
+      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Rock Hill Herald",
       "US November PCE Up 3.8% Year-on-Year, Still Sticky; US Dollar Index Rises Intraday, Full-Year Gain Estimated at 8.2% - BigGo Finance",
-      "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
-      "US dollar gains 8% in 2026 as investors anticipate further strength in 2027 - GhanaWeb"
+      "Dollar gains as inflation, growth data back Fed hike bets - Reuters"
     ],
     "oil_headlines": [
       "Oil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - TradingKey",
@@ -87,34 +110,34 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
+      "style": "Trade the oil shock",
       "bias": "short",
-      "score": 0.5362159592782109,
-      "trust": 0.9340872553268091
+      "score": 0.6386319543339105,
+      "trust": 1.056017079577631
     },
     {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.40567069509649883,
-      "trust": 0.6469064484950668
+      "score": 0.21931337465935083,
+      "trust": 0.822298180928747
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.23828629958717368,
-      "trust": 0.7446446862099177
+      "score": 0.16321748806401937,
+      "trust": 0.7418976730182698
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.1276472983398876,
-      "trust": 1.0637274861657302
+      "style": "Trade with the dollar",
+      "bias": "long",
+      "score": 0.10702256028934966,
+      "trust": 0.870327607893125
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.09316999593715651,
-      "trust": 0.931699959371565
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
