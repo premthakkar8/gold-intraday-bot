@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24 17:12 UTC",
+  "updated": "2026-12-24 17:27 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3631.96,
+  "price": 3631.54,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.12,
-      "sl": 3605.12,
-      "tp1": 3621.42,
+      "entry_high": 3610.21,
+      "sl": 3605.21,
+      "tp1": 3621.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T17:12:14.141852+00:00"
+      "checked_at": "2026-12-24T17:27:06.713258+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3659.0,
+      "entry_low": 3658.91,
       "entry_high": 3662.48,
-      "sl": 3664.0,
-      "tp1": 3647.7,
+      "sl": 3663.91,
+      "tp1": 3647.84,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T17:12:14.141852+00:00"
+      "checked_at": "2026-12-24T17:27:06.713258+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "down",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3638.9607575121177,
-    "atr": 2.7607142857142923,
+    "vwap": 3638.893443547317,
+    "atr": 2.592142857142822,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.45343839541547454
+    "range_pos": 0.44591690544412654
   },
   "dxy": {
     "ok": true,
-    "last": 106.05500030517578,
-    "pct": -0.25487284664913606,
+    "last": 106.06600189208984,
+    "pct": -0.24452581272830118,
     "state": "down",
-    "corr": 0.1769560966167354
+    "corr": 0.16695578866732536
   },
   "oil": {
     "ok": true,
-    "last": 80.93000030517578,
-    "pct": -0.3325081936129939,
+    "last": 81.0999984741211,
+    "pct": -0.11085597312318214,
     "state": "flat",
-    "corr": -0.026556567724129013
+    "corr": -0.03132235905819962
   },
   "news": {
-    "usd": -0.19128784422558726,
-    "oil": -0.406449350992249,
+    "usd": -0.20151264254579176,
+    "oil": -0.5819509630518387,
     "shock": true,
     "usd_headlines": [
+      "Dollar Falls on Stock Strength and Crude Oil Weakness - Nasdaq",
       "Canadian Dollar Hits Two-Week High As US Dollar Weakens - Finimize",
-      "Dollar Falls on Stock Strength and Crude Oil Weakness - Barchart.com",
       "Treasury Yields Hold Steady With Rate Hikes In View - Finimize"
     ],
     "oil_headlines": [
+      "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
       "Dollar-Yen Rises to 161.78, Supported by Crude Oil Gains and U.S. Yields; Position Adjustments Ahead of PCE - BigGo Finance",
-      "Fujairah fuel oil inventories rise 39% in December - https://www.engine.online/",
-      "Crude Oil Falls as Trump Rules Out Any Imminent US Military Action Against Iran By Kedia Advisory - Investing.com India"
+      "Fujairah fuel oil inventories rise 39% in December - https://www.engine.online/"
     ]
   },
   "events": [],
@@ -95,14 +95,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "long",
-      "score": 0.30446342161693357,
+      "score": 0.29601964436987344,
       "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10516325898354852,
-      "trust": 0.876360491529571
+      "score": 0.10518449202719256,
+      "trust": 0.8765374335599381
     },
     {
       "style": "Fade the session range",
@@ -113,8 +113,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.09963747774420205,
-      "trust": 0.9963747774420204
+      "score": 0.09963799655428782,
+      "trust": 0.9963799655428781
     }
   ],
   "record": {
