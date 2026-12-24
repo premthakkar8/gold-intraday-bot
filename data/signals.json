@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-24T02:26:04.943265+00:00",
-  "atr": 4.544999999999975,
-  "price": 3622.16,
+  "updated_at": "2026-12-24T02:40:44.848616+00:00",
+  "atr": 4.467142857142887,
+  "price": 3631.14,
   "stance": "Strategy: the SELL plan from 00:43 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3609.14,
-      "sl": 3604.14,
-      "tp1": 3617.32,
-      "tp2": 3622.89,
-      "rr": 2.5,
+      "entry_high": 3609.18,
+      "sl": 3604.18,
+      "tp1": 3617.91,
+      "tp2": 3622.83,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
+      "score": 0.13,
       "style": "trend_align",
       "favored": false,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.35 (Trade with the intraday trend), dollar softer -0.12%.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.13. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T02:39:12.648021+00:00"
+      "checked_at": "2026-12-24T02:53:51.780433+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3624.53,
-      "entry_high": 3627.03,
-      "sl": 3629.53,
-      "tp1": 3617.32,
-      "tp2": 3610.78,
+      "entry_low": 3625.22,
+      "entry_high": 3627.76,
+      "sl": 3630.22,
+      "tp1": 3617.91,
+      "tp2": 3611.57,
       "rr": 2.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.7,
+      "score": 0.71,
       "style": "oil_shock",
       "favored": true,
       "ready": true,
-      "status": "valid",
-      "reason": "Score 0.70 (Trade the oil shock), hawkish dollar news +0.87, price above VWAP.",
+      "status": "invalid",
+      "reason": "Price 3633.65 broke above the SL 3630.22 before the entry triggered.",
       "created_at": "2026-12-24T01:56:40.075068+00:00",
-      "checked_at": "2026-12-24T02:39:12.648021+00:00"
+      "checked_at": "2026-12-24T02:53:51.780433+00:00"
     }
   ],
   "research": [
-    "Gold 3624.09 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3617.32, ATR 4.54, day range 3606.64-3627.03.",
-    "DXY 106.19 (-0.12% today, down), gold-dollar corr -0.29.",
-    "WTI 81.28 (+0.11% today, flat), gold-oil corr +0.35.",
+    "Gold 3624.01 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3617.91, ATR 4.47, day range 3606.64-3627.76.",
+    "DXY 106.19 (-0.12% today, down), gold-dollar corr -0.30.",
+    "WTI 81.29 (+0.11% today, flat), gold-oil corr +0.38.",
     "Headlines: dollar +0.87, oil -1.00.",
     "Dollar: Sticky US inflation keeps Fed on track for 2027 rate hikes - Rock Hill Herald",
     "Oil: Oil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - TradingKey",
@@ -293,8 +293,8 @@
       "checked_at": "2026-12-24T02:00:44.512505+00:00",
       "entry": 3623.27,
       "entered_at": "2026-12-24T02:00:44.512505+00:00",
-      "closed": null
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-24T02:39:12.648021+00:00"
+  "last_check": "2026-12-24T02:53:51.780433+00:00"
 }
