@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24 11:45 UTC",
+  "updated": "2026-12-24 12:00 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3644.57,
+  "price": 3643.88,
   "stance": "Strategy: the SELL plan from 10:32 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3606.64,
-      "entry_high": 3610.57,
-      "sl": 3605.57,
-      "tp1": 3620.74,
+      "entry_high": 3610.55,
+      "sl": 3605.55,
+      "tp1": 3620.77,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T11:45:53.084985+00:00"
+      "checked_at": "2026-12-24T12:00:40.999497+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.55,
+      "entry_low": 3658.57,
       "entry_high": 3662.48,
-      "sl": 3663.55,
-      "tp1": 3648.38,
+      "sl": 3663.57,
+      "tp1": 3648.35,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.65,
+      "score": 0.63,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T11:45:53.084985+00:00"
+      "checked_at": "2026-12-24T12:00:40.999497+00:00"
     }
   ],
   "active": [],
@@ -48,19 +48,19 @@
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
-    "session": "london",
-    "vwap": 3639.0515967545016,
-    "atr": 1.9378571428571507,
+    "session": "overlap",
+    "vwap": 3639.1203742666835,
+    "atr": 1.9750000000000065,
     "day_low": 3606.64,
     "day_high": 3662.48,
-    "range_pos": 0.6792621776504333
+    "range_pos": 0.666905444126077
   },
   "dxy": {
     "ok": true,
     "last": 106.26200103759766,
     "pct": -0.06018787831342773,
     "state": "flat",
-    "corr": -0.3842080531274178
+    "corr": -0.38420805312741774
   },
   "oil": {
     "ok": true,
@@ -71,7 +71,7 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.7809624128644439,
+    "oil": -1.0,
     "shock": true,
     "usd_headlines": [
       "US Dollar Enjoys Hawkish Christmas. Forecast as of 24.12.2026 - LiteFinance",
@@ -89,32 +89,32 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6453664312595587,
-      "trust": 1.0969004337898323
+      "score": 0.6337615617367646,
+      "trust": 1.077176156546618
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.42413659113991753,
-      "trust": 0.6426311986968447
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.10117447111904634,
-      "trust": 0.8431205926587195
+      "score": 0.43227300293248283,
+      "trust": 0.6549590953522467
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0989640072054787,
-      "trust": 0.9896400720547869
+      "score": 0.11990534061688446,
+      "trust": 1.1990534061688445
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.09650035378897366,
+      "trust": 0.8041696149081139
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.058030409294218356,
-      "trust": 0.5803040929421835
+      "score": 0.06047961961570512,
+      "trust": 0.6047961961570512
     }
   ],
   "record": {
