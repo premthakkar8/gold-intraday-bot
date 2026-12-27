@@ -1,87 +1,84 @@
 {
-  "updated": "2026-12-24 19:24 UTC",
+  "updated": "2026-12-27 23:16 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3636.74,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3630.19,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3606.64,
-      "entry_high": 3610.16,
-      "sl": 3605.16,
-      "tp1": 3621.36,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3627.46,
+      "entry_high": 3630.57,
+      "sl": 3625.57,
+      "tp1": 3637.35,
+      "tp2": 3642.8,
+      "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-24T01:12:41.428885+00:00",
-      "checked_at": "2026-12-24T19:24:34.026204+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-27T23:16:02.705889+00:00",
+      "checked_at": "2026-12-27T23:16:02.705889+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3658.96,
-      "entry_high": 3662.48,
-      "sl": 3663.96,
-      "tp1": 3647.76,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3646.04,
+      "entry_high": 3649.15,
+      "sl": 3651.04,
+      "tp1": 3637.35,
+      "tp2": 3633.81,
+      "rr": 3.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
-      "style": "trend_align",
+      "score": 0.16,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-24T06:36:50.566917+00:00",
-      "checked_at": "2026-12-24T19:24:34.026204+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.16. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-27T23:16:02.705889+00:00",
+      "checked_at": "2026-12-27T23:16:02.705889+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
-    "session": "newyork",
-    "vwap": 3638.545808469252,
-    "atr": 2.6850000000000103,
-    "day_low": 3606.64,
-    "day_high": 3662.48,
-    "range_pos": 0.5390401146131775
+    "session": "late",
+    "vwap": 3637.354889329249,
+    "atr": 3.445000000000001,
+    "day_low": 3627.46,
+    "day_high": 3649.15,
+    "range_pos": 0.12586445366528407
   },
   "dxy": {
     "ok": true,
-    "last": 106.06400299072266,
-    "pct": -0.24640578699131,
-    "state": "down",
-    "corr": 0.1694220069111484
+    "last": 106.15599822998047,
+    "pct": 0.0047076837448495785,
+    "state": "flat",
+    "corr": 0.2961471698537097
   },
   "oil": {
     "ok": true,
-    "last": 80.52999877929688,
-    "pct": -0.8129124796931628,
-    "state": "down",
-    "corr": -0.031762067341083236
+    "last": 80.66000366210938,
+    "pct": -0.012389372831032221,
+    "state": "flat",
+    "corr": 0.0191856278783915
   },
   "news": {
-    "usd": 0.13877023976525724,
-    "oil": -0.33848337751990465,
+    "usd": 1.0,
+    "oil": 0.0,
     "shock": true,
     "usd_headlines": [
-      "Dollar Falls on Stock Strength and Crude Oil Weakness - Nasdaq",
-      "Gold Gains Ground Above $3,600 But Hawkish Fed Outlook Remains A Headwind - TalkMarkets - Howl.link",
-      "Canadian Dollar Hits Two-Week High As US Dollar Weakens - Finimize"
+      "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times"
     ],
     "oil_headlines": [
-      "Vietnam's retail fuel prices forecast to rise sharply on December 24 afternoon, tracking global crude oil gains - BigGo Finance",
-      "US crude oil inventories rise against market expectations - AzerNews",
-      "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters"
+      "Brent Crude Oil Price Jumps After Attack on Iran\u2019s South Pars Field - EnergyNow.com",
+      "Oil inventories climb at Cushing and across the U.S. - Oklahoma Energy Today"
     ]
   },
   "events": [],
@@ -89,39 +86,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.46483353813384104,
-      "trust": 0.6116230764918961
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.4,
-      "trust": 1.0
+      "score": 0.48089427786219296,
+      "trust": 0.7286276937305953
     },
     {
       "style": "Trade with the dollar",
-      "bias": "long",
-      "score": 0.26760558031304893,
-      "trust": 1.0
+      "bias": "short",
+      "score": 0.16109267441775196,
+      "trust": 0.8583026276004101
     },
     {
-      "style": "Trade the oil shock",
+      "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10919037757751747,
-      "trust": 0.9099198131459789
+      "score": 0.09624700568066497,
+      "trust": 0.9624700568066495
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.08196462067264401,
+      "trust": 0.8196462067264401
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07704281131937173,
+      "trust": 0.9630351414921465
     }
   ],
   "record": {
-    "graded": 426,
+    "graded": 427,
     "wins": 94,
     "losses": 246,
-    "scratches": 86,
-    "avg_r": -0.24838654812248476
+    "scratches": 87,
+    "avg_r": -0.2478048466046335
   }
 }
