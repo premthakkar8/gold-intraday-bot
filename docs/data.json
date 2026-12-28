@@ -1,110 +1,87 @@
 {
-  "updated": "2026-12-28 14:00 UTC",
+  "updated": "2026-12-28 14:15 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3594.14,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
+  "price": 3597.64,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3581.76,
-      "entry_high": 3584.01,
-      "sl": 3579.01,
-      "tp1": 3598.38,
+      "entry_high": 3584.23,
+      "sl": 3579.23,
+      "tp1": 3598.06,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
+      "score": 0.29,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Dollar is up +0.25% with hawkish news (+0.50) and gold is moving against it (corr -0.46). Buying fights the dollar.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-28T13:31:38.326645+00:00",
-      "checked_at": "2026-12-28T14:00:58.988514+00:00"
+      "checked_at": "2026-12-28T14:15:35.891628+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3640.85,
+      "entry_low": 3640.63,
       "entry_high": 3643.1,
-      "sl": 3645.85,
-      "tp1": 3626.48,
+      "sl": 3645.63,
+      "tp1": 3626.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
+      "score": 0.24,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T14:00:58.988514+00:00"
+      "checked_at": "2026-12-28T14:15:35.891628+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3581.76,
-      "entry_high": 3584.19,
-      "sl": 3579.19,
-      "tp1": 3598.11,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Fade the session range), price below VWAP.",
-      "created_at": "2026-12-28T13:31:38.326645+00:00",
-      "checked_at": "2026-12-28T13:32:41.908257+00:00",
-      "entry": 3584.19,
-      "entered_at": "2026-12-28T13:32:41.908257+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3603.9137566406907,
-    "atr": 4.999285714285699,
+    "vwap": 3603.7430327320985,
+    "atr": 4.603571428571448,
     "day_low": 3581.76,
     "day_high": 3643.1,
-    "range_pos": 0.20182588849037686
+    "range_pos": 0.2588849038147984
   },
   "dxy": {
     "ok": true,
-    "last": 106.4209976196289,
-    "pct": 0.25151976628699374,
+    "last": 106.39700317382812,
+    "pct": 0.22891633546711157,
     "state": "up",
-    "corr": -0.46355281515263075
+    "corr": -0.44140713712750457
   },
   "oil": {
     "ok": true,
-    "last": 81.23999786376953,
-    "pct": 1.1832070462194588,
+    "last": 80.88999938964844,
+    "pct": 0.7472891608910912,
     "state": "up",
-    "corr": -0.3189023145805771
+    "corr": -0.3736666467719639
   },
   "news": {
-    "usd": 0.5014410606377128,
-    "oil": 0.28515383004022077,
+    "usd": 0.5051732727366901,
+    "oil": 0.12409545651130553,
     "shock": true,
     "usd_headlines": [
+      "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba \u2013 Kitco AM Report - Kitco",
       "Shafaq News..US dollar gains ground in Baghdad, Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "Dollar strengthens amid shaky sentiment, yen on intervention watch - Reuters",
-      "US Dollar Gains Ahead Of Holiday Week - Finimize"
+      "Dollar strengthens amid shaky sentiment, yen on intervention watch - Reuters"
     ],
     "oil_headlines": [
-      "MCX Gold and Silver Fall, Crude Oil Gains in Evening Trade - alivenews.co.in",
       "WTI crude rebounds towards $81 as Strait of Hormuz tensions escalate - VT Markets",
-      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence"
+      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
+      "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -118,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.45227616299352225,
-      "trust": 0.9034905502575389
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3578253769829747,
-      "trust": 0.6389738874695976
+      "score": 0.3509225638926748,
+      "trust": 0.6266474355226335
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.28569119494268197,
+      "trust": 0.9036262433300049
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2581896298103387,
+      "score": 0.24331236405522502,
       "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10042979285377973,
-      "trust": 1.0042979285377973
+      "score": 0.10042918856152641,
+      "trust": 1.004291885615264
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999595643191454,
-      "trust": 0.9999595643191453
+      "score": 0.09999596211720421,
+      "trust": 0.9999596211720421
     }
   ],
   "record": {
