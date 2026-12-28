@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-28 19:25 UTC",
+  "updated": "2026-12-28 19:40 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3591.21,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
+  "price": 3589.9,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3581.76,
-      "entry_high": 3585.22,
-      "sl": 3580.22,
-      "tp1": 3596.58,
+      "entry_high": 3585.25,
+      "sl": 3580.25,
+      "tp1": 3596.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.07,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T13:31:38.326645+00:00",
-      "checked_at": "2026-12-28T19:25:37.668619+00:00"
+      "checked_at": "2026-12-28T19:40:20.377111+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3639.64,
+      "entry_low": 3639.61,
       "entry_high": 3643.1,
-      "sl": 3644.64,
-      "tp1": 3628.28,
+      "sl": 3644.61,
+      "tp1": 3628.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.3,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T19:25:37.668619+00:00"
+      "checked_at": "2026-12-28T19:40:20.377111+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3600.1507190916095,
-    "atr": 2.808571428571343,
+    "vwap": 3600.0346891434997,
+    "atr": 2.739285714285643,
     "day_low": 3581.76,
     "day_high": 3643.1,
-    "range_pos": 0.15405934137593522
+    "range_pos": 0.13270296706879547
   },
   "dxy": {
     "ok": true,
-    "last": 106.3949966430664,
-    "pct": 0.22702612805673672,
+    "last": 106.40899658203125,
+    "pct": 0.24021445732684282,
     "state": "up",
-    "corr": -0.5772212009821127
+    "corr": -0.4915739656708287
   },
   "oil": {
     "ok": true,
-    "last": 79.87999725341797,
-    "pct": -0.5106534530255361,
+    "last": 79.86000061035156,
+    "pct": -0.5355589740597738,
     "state": "down",
-    "corr": -0.06639716784385884
+    "corr": -0.12284080632257932
   },
   "news": {
-    "usd": 0.6506953782140839,
-    "oil": 0.20312639519813483,
+    "usd": 0.6478778033176524,
+    "oil": 0.20498519922220856,
     "shock": true,
     "usd_headlines": [
       "Trump calls Federal Reserve \u2018most dangerous enemy\u2019 over rate hikes - Crypto Briefing",
@@ -89,17 +89,17 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.35115842478461584,
-      "trust": 0.6270686156868139
+      "score": 0.49941578764910555,
+      "trust": 0.5675179405103472
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3044159696860259,
-      "trust": 1.1113170261560115
+      "score": 0.2683203633282757,
+      "trust": 1.0
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Fade the session range",
       "bias": "flat",
       "score": 0.1,
       "trust": 1.0
@@ -107,14 +107,14 @@
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08634417990798655,
-      "trust": 1.0793022488498318
+      "score": 0.08331801993559709,
+      "trust": 1.0414752491949637
     },
     {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.08003565663776273,
-      "trust": 0.8003565663776272
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.065,
+      "trust": 1.0
     }
   ],
   "record": {
