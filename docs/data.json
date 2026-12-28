@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-28 10:49 UTC",
+  "updated": "2026-12-28 11:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3598.19,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
+  "price": 3601.9,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3585.27,
-      "entry_high": 3588.99,
-      "sl": 3583.99,
-      "tp1": 3599.69,
+      "entry_high": 3588.86,
+      "sl": 3583.86,
+      "tp1": 3599.89,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.39,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T03:56:00.510390+00:00",
-      "checked_at": "2026-12-28T10:49:28.943324+00:00"
+      "checked_at": "2026-12-28T11:04:13.440395+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3639.38,
+      "entry_low": 3639.51,
       "entry_high": 3643.1,
-      "sl": 3644.38,
-      "tp1": 3628.68,
+      "sl": 3644.51,
+      "tp1": 3628.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
-      "style": "trend_align",
+      "score": 0.14,
+      "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T10:49:28.943324+00:00"
+      "checked_at": "2026-12-28T11:04:13.440395+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3606.7264619417965,
-    "atr": 2.3328571428570677,
+    "vwap": 3606.6107785629497,
+    "atr": 2.5699999999999688,
     "day_low": 3585.27,
     "day_high": 3643.1,
-    "range_pos": 0.22341345322497128
+    "range_pos": 0.2875670067439068
   },
   "dxy": {
     "ok": true,
-    "last": 106.34700012207031,
-    "pct": 0.18181207931655274,
+    "last": 106.33499908447266,
+    "pct": 0.17050677035640185,
     "state": "up",
-    "corr": -0.1986323842005578
+    "corr": -0.21025519169122986
   },
   "oil": {
     "ok": true,
-    "last": 81.25,
-    "pct": 1.1956645578851917,
+    "last": 81.13999938964844,
+    "pct": 1.058660436453815,
     "state": "up",
-    "corr": -0.3895592297149649
+    "corr": -0.4305716248363528
   },
   "news": {
-    "usd": 0.06022467713890486,
-    "oil": 0.05338120583089436,
+    "usd": 0.04384620053831027,
+    "oil": 0.05713297971104223,
     "shock": true,
     "usd_headlines": [
-      "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO - TradingView",
-      "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab\u2019s Colin Martin Favors Bonds In 2027 - TradingView",
-      "United States Dollar Index rises on FOMC caution, US-China chip tensions - FXStreet"
+      "Dollar strengthens amid fragile sentiment, yen on intervention watch - Reuters",
+      "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts - AOL.com",
+      "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO - TradingView"
     ],
     "oil_headlines": [
       "WTI crude rebounds towards $81 as Strait of Hormuz tensions escalate - VT Markets",
@@ -89,39 +89,39 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.4693034142293444,
-      "trust": 0.9277373056981502
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.3655820615887007,
-      "trust": 0.9946476997546643
+      "score": 0.39064971484807004,
+      "trust": 0.872190779653601
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.27725261094166204,
-      "trust": 0.49509394811011076
+      "score": 0.3739741188780464,
+      "trust": 0.6678109265679399
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.14657142125615835,
+      "score": 0.1409023884088522,
       "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09970469700810239,
-      "trust": 0.9970469700810238
+      "score": 0.0999004524872234,
+      "trust": 0.9990045248722339
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09859552804952394,
+      "trust": 0.9859552804952394
     }
   ],
   "record": {
-    "graded": 427,
-    "wins": 92,
+    "graded": 428,
+    "wins": 93,
     "losses": 248,
     "scratches": 87,
-    "avg_r": -0.2641982892275843
+    "avg_r": -0.26124455490695914
   }
 }
