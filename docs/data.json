@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-28 14:15 UTC",
+  "updated": "2026-12-28 14:30 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3597.64,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.29). Take an entry only if price reaches it.",
+  "price": 3591.84,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3581.76,
-      "entry_high": 3584.23,
-      "sl": 3579.23,
-      "tp1": 3598.06,
+      "entry_high": 3584.3,
+      "sl": 3579.3,
+      "tp1": 3597.94,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.29,
-      "style": "oil_shock",
+      "score": 0.1,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.10. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-28T13:31:38.326645+00:00",
-      "checked_at": "2026-12-28T14:15:35.891628+00:00"
+      "checked_at": "2026-12-28T14:30:15.028159+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3640.63,
+      "entry_low": 3640.56,
       "entry_high": 3643.1,
-      "sl": 3645.63,
-      "tp1": 3626.8,
+      "sl": 3645.56,
+      "tp1": 3626.92,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
+      "score": 0.23,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T14:15:35.891628+00:00"
+      "checked_at": "2026-12-28T14:30:15.028159+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3603.7430327320985,
-    "atr": 4.603571428571448,
+    "vwap": 3603.591744387077,
+    "atr": 4.465000000000016,
     "day_low": 3581.76,
     "day_high": 3643.1,
-    "range_pos": 0.2588849038147984
+    "range_pos": 0.16432996413433287
   },
   "dxy": {
     "ok": true,
-    "last": 106.39700317382812,
-    "pct": 0.22891633546711157,
+    "last": 106.37300109863281,
+    "pct": 0.20630571754680976,
     "state": "up",
-    "corr": -0.44140713712750457
+    "corr": -0.41253009421670184
   },
   "oil": {
     "ok": true,
-    "last": 80.88999938964844,
-    "pct": 0.7472891608910912,
+    "last": 80.68000030517578,
+    "pct": 0.48573842969407066,
     "state": "up",
-    "corr": -0.3736666467719639
+    "corr": -0.35036364148130206
   },
   "news": {
-    "usd": 0.5051732727366901,
-    "oil": 0.12409545651130553,
+    "usd": 0.5723605863778529,
+    "oil": 0.27650632188902224,
     "shock": true,
     "usd_headlines": [
       "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba \u2013 Kitco AM Report - Kitco",
       "Shafaq News..US dollar gains ground in Baghdad, Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "Dollar strengthens amid shaky sentiment, yen on intervention watch - Reuters"
+      "Gold heads for a dismal end to 2026 amid hawkish Fed outlook, strong US Dollar - Mitrade"
     ],
     "oil_headlines": [
+      "MCX Gold and Silver Fall, Crude Oil Gains in Evening Trade - alivenews.co.in",
       "WTI crude rebounds towards $81 as Strait of Hormuz tensions escalate - VT Markets",
-      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
-      "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India"
+      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence"
     ]
   },
   "events": [
@@ -97,39 +97,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3509225638926748,
-      "trust": 0.6266474355226335
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.28569119494268197,
-      "trust": 0.9036262433300049
+      "score": 0.47221993133615997,
+      "trust": 0.6213420149159999
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24331236405522502,
+      "score": 0.232694491641928,
       "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10042918856152641,
-      "trust": 1.004291885615264
+      "bias": "long",
+      "score": 0.1004285835830663,
+      "trust": 1.004285835830663
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999596211720421,
-      "trust": 0.9999596211720421
+      "score": 0.1,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.07524872444601037,
+      "trust": 0.9406090555751296
     }
   ],
   "record": {
-    "graded": 428,
+    "graded": 429,
     "wins": 93,
-    "losses": 249,
+    "losses": 250,
     "scratches": 86,
-    "avg_r": -0.26358100350508995
+    "avg_r": -0.265297597902514
   }
 }
