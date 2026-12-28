@@ -1,15 +1,34 @@
 {
-  "updated_at": "2026-12-28T06:38:18.353324+00:00",
-  "atr": 3.6135714285713414,
-  "price": 3607.99,
-  "stance": "Strategy: the SELL plan from 04:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "updated_at": "2026-12-28T06:53:15.464290+00:00",
+  "atr": 3.055714285714235,
+  "price": 3604.05,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.00). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3585.27,
-      "entry_high": 3588.28,
-      "sl": 3583.28,
-      "tp1": 3600.75,
+      "entry_high": 3588.59,
+      "sl": 3583.59,
+      "tp1": 3600.29,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-28T03:56:00.510390+00:00",
+      "checked_at": "2026-12-28T07:06:24.854233+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3639.78,
+      "entry_high": 3643.1,
+      "sl": 3644.78,
+      "tp1": 3628.08,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,34 +39,15 @@
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-28T03:56:00.510390+00:00",
-      "checked_at": "2026-12-28T06:51:26.050342+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3640.09,
-      "entry_high": 3643.1,
-      "sl": 3645.09,
-      "tp1": 3627.62,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.12,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T06:51:26.050342+00:00"
+      "checked_at": "2026-12-28T07:06:24.854233+00:00"
     }
   ],
   "research": [
-    "Gold 3605.33 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3609.94, ATR 3.61, day range 3585.27-3643.10.",
-    "DXY 106.28 (+0.12% today, up), gold-dollar corr -0.29.",
-    "WTI 81.16 (+1.08% today, up), gold-oil corr -0.21.",
-    "Headlines: dollar +0.01, oil -0.24, fresh shock.",
+    "Gold 3606.77 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3609.87, ATR 3.06, day range 3585.27-3643.10.",
+    "DXY 106.21 (+0.05% today, flat), gold-dollar corr -0.25.",
+    "WTI 81.08 (+0.98% today, up), gold-oil corr -0.21.",
+    "Headlines: dollar +0.10, oil -0.32, fresh shock.",
     "Dollar: Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab\u2019s Colin Martin Favors Bonds In 2027 - TradingView",
     "Oil: Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India",
     "No high-impact US release in the next 24 hours."
@@ -296,5 +296,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-28T06:51:26.050342+00:00"
+  "last_check": "2026-12-28T07:06:24.854233+00:00"
 }

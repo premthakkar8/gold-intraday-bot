@@ -1,15 +1,34 @@
 {
-  "updated": "2026-12-28 06:38 UTC",
+  "updated": "2026-12-28 06:53 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3605.33,
-  "stance": "Strategy: the SELL plan from 04:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3606.77,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.00). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3585.27,
-      "entry_high": 3588.28,
-      "sl": 3583.28,
-      "tp1": 3600.75,
+      "entry_high": 3588.59,
+      "sl": 3583.59,
+      "tp1": 3600.29,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-28T03:56:00.510390+00:00",
+      "checked_at": "2026-12-28T06:53:15.464290+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3639.78,
+      "entry_high": 3643.1,
+      "sl": 3644.78,
+      "tp1": 3628.08,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,27 +39,8 @@
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-28T03:56:00.510390+00:00",
-      "checked_at": "2026-12-28T06:38:18.353324+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3640.09,
-      "entry_high": 3643.1,
-      "sl": 3645.09,
-      "tp1": 3627.62,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.12,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T06:38:18.353324+00:00"
+      "checked_at": "2026-12-28T06:53:15.464290+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3609.9369804579155,
-    "atr": 3.6135714285713414,
+    "vwap": 3609.873559778984,
+    "atr": 3.055714285714235,
     "day_low": 3585.27,
     "day_high": 3643.1,
-    "range_pos": 0.3468787826387683
+    "range_pos": 0.3717793532768464
   },
   "dxy": {
     "ok": true,
-    "last": 106.27799987792969,
-    "pct": 0.11681194312099978,
-    "state": "up",
-    "corr": -0.28690365981290455
+    "last": 106.20600128173828,
+    "pct": 0.04898727646051403,
+    "state": "flat",
+    "corr": -0.24505848490069332
   },
   "oil": {
     "ok": true,
-    "last": 81.16000366210938,
-    "pct": 1.0835754597852802,
+    "last": 81.08000183105469,
+    "pct": 0.9839343710538742,
     "state": "up",
-    "corr": -0.21005463783811124
+    "corr": -0.20940053728759617
   },
   "news": {
-    "usd": 0.010506335571310095,
-    "oil": -0.24498723293926283,
+    "usd": 0.09732575139766625,
+    "oil": -0.3219572439993872,
     "shock": true,
     "usd_headlines": [
       "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab\u2019s Colin Martin Favors Bonds In 2027 - TradingView",
@@ -89,39 +89,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4145910952704021,
-      "trust": 0.7403412415542894
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.11510691529281258,
-      "trust": 0.953341091370974
+      "score": 0.400487370661853,
+      "trust": 0.7151560190390231
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10321824373536691,
-      "trust": 0.8601520311280576
+      "score": 0.10653656320305972,
+      "trust": 0.887804693358831
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.09926691868345289,
+      "trust": 0.9926691868345288
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "flat",
+      "score": 0.09360178011060231,
+      "trust": 0.7800148342550193
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09957313751070263,
-      "trust": 0.9957313751070263
+      "score": 0.09141490954216597,
+      "trust": 0.9141490954216596
     }
   ],
   "record": {
     "graded": 427,
     "wins": 93,
-    "losses": 248,
-    "scratches": 86,
-    "avg_r": -0.26185636885287705
+    "losses": 247,
+    "scratches": 87,
+    "avg_r": -0.2595144484781698
   }
 }
