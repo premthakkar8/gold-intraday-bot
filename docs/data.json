@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-28 01:43 UTC",
+  "updated": "2026-12-28 01:58 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3620.13,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
+  "price": 3616.14,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.14). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3616.55,
-      "entry_high": 3618.11,
-      "sl": 3613.11,
-      "tp1": 3626.44,
-      "tp2": 3634.22,
-      "rr": 2.2,
+      "entry_low": 3607.53,
+      "entry_high": 3608.69,
+      "sl": 3603.69,
+      "tp1": 3624.37,
+      "tp2": 3625.78,
+      "rr": 3.7,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -20,27 +20,27 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-28T00:14:56.745849+00:00",
-      "checked_at": "2026-12-28T01:43:34.003030+00:00"
+      "created_at": "2026-12-28T01:58:16.102162+00:00",
+      "checked_at": "2026-12-28T01:58:16.102162+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3641.54,
+      "entry_low": 3641.94,
       "entry_high": 3643.1,
-      "sl": 3646.54,
-      "tp1": 3626.44,
-      "tp2": 3625.43,
-      "rr": 3.8,
+      "sl": 3646.94,
+      "tp1": 3624.85,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.14,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.14. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T01:43:34.003030+00:00"
+      "checked_at": "2026-12-28T01:58:16.102162+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3626.437655989323,
-    "atr": 6.261428571428496,
-    "day_low": 3616.55,
+    "vwap": 3624.3735040923275,
+    "atr": 6.973571428571339,
+    "day_low": 3607.53,
     "day_high": 3643.1,
-    "range_pos": 0.1348399246704318
+    "range_pos": 0.24205791397244147
   },
   "dxy": {
     "ok": true,
-    "last": 106.12999725341797,
-    "pct": -0.022610617920301813,
-    "state": "flat",
-    "corr": -0.003766677114225895
+    "last": 106.25199890136719,
+    "pct": 0.09231830489074278,
+    "state": "up",
+    "corr": -0.07529143704057062
   },
   "oil": {
     "ok": true,
-    "last": 80.4000015258789,
-    "pct": 0.13700412143137664,
-    "state": "flat",
-    "corr": -0.06709347250525304
+    "last": 80.69999694824219,
+    "pct": 0.5106439507283084,
+    "state": "up",
+    "corr": -0.14173585557195809
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.5255828328070427,
+    "oil": -0.5287555027885741,
     "shock": true,
     "usd_headlines": [
       "\u3010TMGM Financial Recap\u3011US Dollar and Chinese Yuan Rally Together! Dollar Gains Over 8% This Year as Yuan Strengthens Past 6.68 - www.tmgm.com",
@@ -89,39 +89,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4402299289067405,
-      "trust": 0.6670150437980916
+      "score": 0.33706677245881667,
+      "trust": 0.6019049508193154
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22615647781597062,
-      "trust": 0.8417667627361025
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.12773035492171222,
-      "trust": 1.0644196243476018
+      "score": 0.13643580457268553,
+      "trust": 0.8589951213673939
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10879578918702587,
-      "trust": 1.0879578918702586
+      "score": 0.111049531840478,
+      "trust": 1.1104953184047799
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.09607544097098744,
+      "trust": 0.8006286747582287
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.07952550914371795,
-      "trust": 0.7952550914371794
+      "score": 0.08532620437446031,
+      "trust": 0.853262043744603
     }
   ],
   "record": {
     "graded": 427,
     "wins": 92,
-    "losses": 248,
-    "scratches": 87,
-    "avg_r": -0.2641982892275843
+    "losses": 249,
+    "scratches": 86,
+    "avg_r": -0.2665402096022916
   }
 }
