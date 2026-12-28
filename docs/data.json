@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-28 15:00 UTC",
+  "updated": "2026-12-28 15:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3588.64,
+  "price": 3594.07,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3581.76,
-      "entry_high": 3584.31,
-      "sl": 3579.31,
-      "tp1": 3597.93,
+      "entry_high": 3584.11,
+      "sl": 3579.11,
+      "tp1": 3598.23,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-28T13:31:38.326645+00:00",
-      "checked_at": "2026-12-28T15:00:02.047305+00:00"
+      "checked_at": "2026-12-28T15:14:45.455784+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3640.55,
+      "entry_low": 3640.75,
       "entry_high": 3643.1,
-      "sl": 3645.55,
-      "tp1": 3626.93,
+      "sl": 3645.75,
+      "tp1": 3626.63,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T15:00:02.047305+00:00"
+      "checked_at": "2026-12-28T15:14:45.455784+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3602.8007064953194,
-    "atr": 4.45214285714295,
+    "vwap": 3602.5970295581046,
+    "atr": 4.813571428571549,
     "day_low": 3581.76,
     "day_high": 3643.1,
-    "range_pos": 0.11216172155200015
+    "range_pos": 0.20068470818389317
   },
   "dxy": {
     "ok": true,
-    "last": 106.40699768066406,
-    "pct": 0.2383314370168876,
+    "last": 106.39800262451172,
+    "pct": 0.22985784562208916,
     "state": "up",
-    "corr": -0.29061976962629377
+    "corr": -0.32149585474675585
   },
   "oil": {
     "ok": true,
-    "last": 80.2699966430664,
-    "pct": -0.0249150233314655,
+    "last": 80.22000122070312,
+    "pct": -0.0871835770656735,
     "state": "flat",
-    "corr": -0.19403240507898795
+    "corr": -0.204053177095888
   },
   "news": {
-    "usd": 0.667732069504636,
-    "oil": 0.11040605390282686,
+    "usd": 0.6685012195981318,
+    "oil": 0.10818439353724583,
     "shock": true,
     "usd_headlines": [
       "Gold heads for a dismal end to 2026 amid hawkish Fed outlook, strong US Dollar - FXStreet",
@@ -89,14 +89,14 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.34939491347833185,
-      "trust": 0.623919488354164
+      "score": 0.34050183277652657,
+      "trust": 0.6080389871009403
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22774076031553,
-      "trust": 0.9491298099903303
+      "score": 0.22778382975638378,
+      "trust": 0.9492018641207888
     },
     {
       "style": "Trade with the intraday trend",
@@ -107,21 +107,21 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09975947318492968,
-      "trust": 0.9975947318492968
+      "score": 0.09975981387464421,
+      "trust": 0.997598138746442
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07133092482189345,
-      "trust": 0.891636560273668
+      "score": 0.07134320397150384,
+      "trust": 0.891790049643798
     }
   ],
   "record": {
     "graded": 429,
     "wins": 93,
-    "losses": 251,
-    "scratches": 85,
-    "avg_r": -0.2676286002335163
+    "losses": 252,
+    "scratches": 84,
+    "avg_r": -0.2699596025645187
   }
 }
