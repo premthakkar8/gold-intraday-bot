@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-28 03:56 UTC",
+  "updated": "2026-12-28 04:10 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3587.77,
+  "price": 3588.61,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.42). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3585.27,
+      "entry_high": 3588.51,
+      "sl": 3583.51,
+      "tp1": 3600.41,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-28T03:56:00.510390+00:00",
+      "checked_at": "2026-12-28T04:10:55.977161+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3639.86,
+      "entry_high": 3643.1,
+      "sl": 3644.86,
+      "tp1": 3627.96,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.42,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-28T01:14:13.539547+00:00",
+      "checked_at": "2026-12-28T04:10:55.977161+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3585.66,
@@ -21,57 +61,40 @@
       "status": "weak",
       "reason": "Strategy score is only 0.29. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-28T03:56:00.510390+00:00",
-      "checked_at": "2026-12-28T03:56:00.510390+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3640.13,
-      "entry_high": 3643.1,
-      "sl": 3645.13,
-      "tp1": 3627.55,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.42,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T03:56:00.510390+00:00"
+      "checked_at": "2026-12-28T03:57:05.358432+00:00",
+      "entry": 3588.63,
+      "entered_at": "2026-12-28T03:57:05.358432+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3613.0658368031545,
-    "atr": 3.6964285714285388,
-    "day_low": 3585.66,
+    "vwap": 3611.9544124730173,
+    "atr": 3.1964285714285716,
+    "day_low": 3585.27,
     "day_high": 3643.1,
-    "range_pos": 0.03673398328691026
+    "range_pos": 0.05775549022998703
   },
   "dxy": {
     "ok": true,
-    "last": 106.2959976196289,
-    "pct": 0.1337663130110163,
+    "last": 106.3489990234375,
+    "pct": 0.18369509962650796,
     "state": "up",
-    "corr": -0.412646855664025
+    "corr": -0.42854175434410924
   },
   "oil": {
     "ok": true,
-    "last": 80.93000030517578,
-    "pct": 0.7971097052567943,
+    "last": 80.95999908447266,
+    "pct": 0.8344727379567648,
     "state": "up",
-    "corr": -0.19666095254883642
+    "corr": -0.20137807812384587
   },
   "news": {
-    "usd": 0.49213557918387835,
-    "oil": 0.04495569223292437,
+    "usd": 0.492011700915935,
+    "oil": -0.05418227868268502,
     "shock": true,
     "usd_headlines": [
       "British Pound stays pressured as US Dollar gains on Fed caution, US-China tensions - FXStreet",
@@ -95,33 +118,33 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.358148588825128,
-      "trust": 0.6395510514734428
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.2853743640135015,
-      "trust": 0.8462087709929603
+      "score": 0.4211675708016215,
+      "trust": 0.7520849478600383
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.1876209946482204,
+      "score": 0.21638568930376842,
       "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.1015715492348834,
+      "trust": 0.8464295769573618
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10030300864029543,
-      "trust": 1.0030300864029542
+      "score": 0.10030257359523156,
+      "trust": 1.0030257359523156
     }
   ],
   "record": {
     "graded": 427,
-    "wins": 92,
-    "losses": 249,
+    "wins": 93,
+    "losses": 248,
     "scratches": 86,
-    "avg_r": -0.2665402096022916
+    "avg_r": -0.26185636885287705
   }
 }
