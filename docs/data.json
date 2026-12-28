@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-28 02:57 UTC",
+  "updated": "2026-12-28 03:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3598.21,
+  "price": 3594.51,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3592.78,
+      "entry_high": 3595.38,
+      "sl": 3590.38,
+      "tp1": 3608.88,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-28T02:57:10.958320+00:00",
+      "checked_at": "2026-12-28T03:11:52.228390+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3640.5,
+      "entry_high": 3643.1,
+      "sl": 3645.5,
+      "tp1": 3627.0,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.44,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "far",
+      "reason": "Price is 45.99 away from the entry (10.5 ATR). Unlikely to fill soon.",
+      "created_at": "2026-12-28T01:14:13.539547+00:00",
+      "checked_at": "2026-12-28T03:11:52.228390+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3594.76,
@@ -21,57 +61,40 @@
       "status": "valid",
       "reason": "Score 0.42 (Trade the oil shock), price below VWAP.",
       "created_at": "2026-12-28T02:57:10.958320+00:00",
-      "checked_at": "2026-12-28T02:57:10.958320+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3640.87,
-      "entry_high": 3643.1,
-      "sl": 3645.87,
-      "tp1": 3626.44,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.44,
-      "style": "trend_align",
-      "favored": true,
-      "ready": false,
-      "status": "far",
-      "reason": "Price is 42.66 away from the entry (8.5 ATR). Unlikely to fill soon.",
-      "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T02:57:10.958320+00:00"
+      "checked_at": "2026-12-28T02:58:15.057403+00:00",
+      "entry": 3596.99,
+      "entered_at": "2026-12-28T02:58:15.057403+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3618.5905405475896,
-    "atr": 5.044999999999943,
-    "day_low": 3594.76,
+    "vwap": 3616.875171235987,
+    "atr": 4.359285714285663,
+    "day_low": 3592.78,
     "day_high": 3643.1,
-    "range_pos": 0.07136946628050973
+    "range_pos": 0.034379968203498174
   },
   "dxy": {
     "ok": true,
-    "last": 106.25499725341797,
-    "pct": 0.09514283535567558,
+    "last": 106.27400207519531,
+    "pct": 0.11304590250108938,
     "state": "up",
-    "corr": -0.17508998855508187
+    "corr": -0.40519505839085285
   },
   "oil": {
     "ok": true,
-    "last": 81.30999755859375,
-    "pct": 1.2703906232851323,
+    "last": 80.87000274658203,
+    "pct": 0.7223836398568536,
     "state": "up",
-    "corr": -0.1485154303634323
+    "corr": -0.14250990301141628
   },
   "news": {
-    "usd": 0.047598115843125975,
-    "oil": 0.17083868699665583,
+    "usd": -0.042428682036647826,
+    "oil": -0.05076964193216857,
     "shock": true,
     "usd_headlines": [
       "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts - MLQ.ai",
@@ -79,9 +102,9 @@
       "\u3010TMGM Financial Recap\u3011US Dollar and Chinese Yuan Rally Together! Dollar Gains Over 8% This Year as Yuan Strengthens Past 6.68 - www.tmgm.com"
     ],
     "oil_headlines": [
+      "Oil falls as US push for direct talks with Iran reduces West Asia tensions - Business Standard",
       "Near $81.00: WTI gains amid Strait of Hormuz attacks, port blockade - www.tmgm.com",
-      "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade - FXStreet",
-      "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again - NewsBreak: Local News & Alerts"
+      "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade - FXStreet"
     ]
   },
   "events": [],
@@ -89,32 +112,32 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.43921068047931167,
-      "trust": 1.0850066217374297
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.42288610018034756,
-      "trust": 0.7868044251443567
+      "score": 0.4391620580129017,
+      "trust": 1.0848865069488676
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3446878428385636,
-      "trust": 0.6155140050688634
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1003077269915566,
-      "trust": 1.003077269915566
+      "score": 0.34468784283856346,
+      "trust": 0.6155140050688632
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.0961651439772615,
+      "score": 0.1349547384173643,
       "trust": 1.0
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.10030729217175349,
+      "trust": 1.003072921717535
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.09445268058902358,
+      "trust": 0.7871056715751965
     }
   ],
   "record": {
