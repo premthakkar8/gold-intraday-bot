@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-27T23:45:25.062966+00:00",
-  "atr": 3.7992857142856207,
-  "price": 3625.88,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-28T00:00:09.216142+00:00",
+  "atr": 4.07999999999996,
+  "price": 3619.62,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3622.88,
-      "entry_high": 3625.79,
-      "sl": 3620.79,
-      "tp1": 3636.67,
-      "tp2": 3638.51,
-      "rr": 3.5,
+      "entry_low": 3621.02,
+      "entry_high": 3623.78,
+      "sl": 3618.78,
+      "tp1": 3636.12,
+      "tp2": 3636.89,
+      "rr": 3.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "invalid",
+      "reason": "Price 3617.11 broke below the SL 3618.78 before the entry triggered.",
       "created_at": "2026-12-27T23:45:25.062966+00:00",
-      "checked_at": "2026-12-27T23:58:32.589735+00:00"
+      "checked_at": "2026-12-28T00:13:16.486482+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3646.24,
+      "entry_low": 3646.39,
       "entry_high": 3649.15,
-      "sl": 3651.24,
-      "tp1": 3636.67,
-      "tp2": 3633.52,
-      "rr": 3.1,
+      "sl": 3651.39,
+      "tp1": 3636.12,
+      "tp2": 3633.28,
+      "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
-      "style": "dollar_lead",
+      "score": 0.36,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
+      "status": "far",
+      "reason": "Price is 27.63 away from the entry (6.8 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-27T23:16:02.705889+00:00",
-      "checked_at": "2026-12-27T23:58:32.589735+00:00"
+      "checked_at": "2026-12-28T00:13:16.486482+00:00"
     }
   ],
   "research": [
-    "Gold 3626.51 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3636.67, ATR 3.80, day range 3622.88-3649.15.",
-    "DXY 106.15 (+0.00% today, flat), gold-dollar corr -0.05.",
-    "WTI 80.45 (-0.27% today, flat), gold-oil corr -0.03.",
+    "Gold 3621.09 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3636.12, ATR 4.08, day range 3621.02-3649.15.",
+    "DXY 106.14 (-0.01% today, flat), gold-dollar corr -0.06.",
+    "WTI 80.37 (-0.37% today, flat), gold-oil corr +0.00.",
     "Headlines: dollar +1.00, oil +0.00, fresh shock.",
     "Dollar: US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
     "Oil: Brent Crude Oil Price Jumps After Attack on Iran\u2019s South Pars Field - EnergyNow.com",
@@ -95,8 +95,8 @@
       "checked_at": "2026-12-27T23:46:28.592066+00:00",
       "entry": 3625.79,
       "entered_at": "2026-12-27T23:46:28.592066+00:00",
-      "closed": null
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-27T23:58:32.589735+00:00"
+  "last_check": "2026-12-28T00:13:16.486482+00:00"
 }
