@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-28 05:10 UTC",
+  "updated": "2026-12-28 05:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3614.81,
+  "price": 3606.74,
   "stance": "Strategy: the SELL plan from 04:40 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3585.27,
-      "entry_high": 3588.01,
-      "sl": 3583.01,
-      "tp1": 3601.16,
+      "entry_high": 3587.83,
+      "sl": 3582.83,
+      "tp1": 3601.42,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,29 +18,29 @@
       "style": "range_fade",
       "favored": true,
       "ready": false,
-      "status": "far",
-      "reason": "Price is 26.80 away from the entry (6.5 ATR). Unlikely to fill soon.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-28T03:56:00.510390+00:00",
-      "checked_at": "2026-12-28T05:10:04.420339+00:00"
+      "checked_at": "2026-12-28T05:24:48.673796+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3640.36,
+      "entry_low": 3640.54,
       "entry_high": 3643.1,
-      "sl": 3645.36,
-      "tp1": 3627.21,
+      "sl": 3645.54,
+      "tp1": 3626.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.16,
+      "score": 0.17,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T05:10:04.420339+00:00"
+      "checked_at": "2026-12-28T05:24:48.673796+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3611.0278765383214,
-    "atr": 4.110714285714299,
+    "vwap": 3610.980221692538,
+    "atr": 4.429285714285697,
     "day_low": 3585.27,
     "day_high": 3643.1,
-    "range_pos": 0.5108075393394432
+    "range_pos": 0.37126059138854967
   },
   "dxy": {
     "ok": true,
-    "last": 106.2750015258789,
-    "pct": 0.11398741265606699,
+    "last": 106.2959976196289,
+    "pct": 0.1337663130110163,
     "state": "up",
-    "corr": -0.11801023132371721
+    "corr": -0.07305464686598484
   },
   "oil": {
     "ok": true,
-    "last": 81.04000091552734,
-    "pct": 0.934113826688171,
+    "last": 81.0199966430664,
+    "pct": 0.9091988033567054,
     "state": "up",
-    "corr": -0.11911020373026851
+    "corr": -0.13559032916405678
   },
   "news": {
-    "usd": -0.03852137451989633,
-    "oil": -0.32163621624146277,
+    "usd": -0.03914941206642263,
+    "oil": -0.32289500232471946,
     "shock": true,
     "usd_headlines": [
       "Trump Calls Federal Reserve US\u2019s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared - NewsCord",
@@ -95,8 +95,8 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.16285236766313635,
-      "trust": 0.9529430753830387
+      "score": 0.16979374198359123,
+      "trust": 0.9530097919930762
     },
     {
       "style": "Trade the oil shock",
@@ -113,8 +113,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09956949623189046,
-      "trust": 0.9956949623189045
+      "score": 0.09957010659375005,
+      "trust": 0.9957010659375005
     }
   ],
   "record": {
