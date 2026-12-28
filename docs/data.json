@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-28 08:37 UTC",
+  "updated": "2026-12-28 08:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3599.93,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3600.75,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.16). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3585.27,
-      "entry_high": 3588.21,
-      "sl": 3583.21,
-      "tp1": 3600.85,
+      "entry_high": 3588.2,
+      "sl": 3583.2,
+      "tp1": 3600.88,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-28T03:56:00.510390+00:00",
-      "checked_at": "2026-12-28T08:37:02.928017+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3640.16,
-      "entry_high": 3643.1,
-      "sl": 3645.16,
-      "tp1": 3627.52,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.19,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-28T03:56:00.510390+00:00",
+      "checked_at": "2026-12-28T08:51:47.525656+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3640.17,
+      "entry_high": 3643.1,
+      "sl": 3645.17,
+      "tp1": 3627.49,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.16,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T08:37:02.928017+00:00"
+      "checked_at": "2026-12-28T08:51:47.525656+00:00"
     }
   ],
   "active": [],
@@ -49,68 +49,72 @@
     "structure": "sideways",
     "htf": "down",
     "session": "london",
-    "vwap": 3607.682541876377,
-    "atr": 3.7371428571428686,
+    "vwap": 3607.5423909395663,
+    "atr": 3.7700000000000142,
     "day_low": 3585.27,
     "day_high": 3643.1,
-    "range_pos": 0.2535016427459774
+    "range_pos": 0.2676811343593297
   },
   "dxy": {
     "ok": true,
-    "last": 106.41500091552734,
-    "pct": 0.24587070535712813,
+    "last": 106.37799835205078,
+    "pct": 0.21101326832169776,
     "state": "up",
-    "corr": -0.2405592577930037
+    "corr": -0.1744632877748529
   },
   "oil": {
     "ok": true,
-    "last": 81.16999816894531,
-    "pct": 1.0960234691537851,
+    "last": 81.02999877929688,
+    "pct": 0.9216563150224382,
     "state": "up",
-    "corr": -0.1507064743714453
+    "corr": -0.18527149915197821
   },
   "news": {
-    "usd": 0.07135440387702595,
-    "oil": 0.0,
+    "usd": 0.0726050905818253,
+    "oil": -0.41350162945188174,
     "shock": true,
     "usd_headlines": [
       "Below $42.00: XAG/USD remains subdued as US Dollar firms | Silver Price Forecast - www.tmgm.com",
       "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab\u2019s Colin Martin Favors Bonds In 2027 - TradingView",
       "Ringgit faces testing first half as further US rate hikes loom - KLSE Screener"
     ],
-    "oil_headlines": []
+    "oil_headlines": [
+      "Petrol-Diesel Price Today: Crude Oil Falls Below $90, Check Latest Fuel Rates - Dailyhunt",
+      "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India",
+      "Oil falls as US push for direct talks with Iran reduces West Asia tensions - Business Standard"
+    ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.40359112925435564,
-      "trust": 0.8703670094611899
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.33780608923222144,
-      "trust": 0.6032251593432525
+      "score": 0.316527917478125,
+      "trust": 0.5652284240680803
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.18751676596919645,
+      "score": 0.1595904512375383,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.10446610472166275,
+      "trust": 0.8705508726805229
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.1,
       "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09989903199669824,
-      "trust": 0.9989903199669823
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.09857548697523827,
-      "trust": 0.9857548697523827
+      "score": 0.09438491229813063,
+      "trust": 0.9438491229813063
     }
   ],
   "record": {
