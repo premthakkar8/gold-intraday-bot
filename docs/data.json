@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28 22:15 UTC",
+  "updated": "2026-12-28 22:30 UTC",
   "symbol": "VANTAGE:XAUUSD",
   "price": 3594.37,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
@@ -14,14 +14,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.15,
       "style": "trend_align",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Dollar is up +0.26% with hawkish news (+0.91) and gold is moving against it (corr -0.33). Buying fights the dollar.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T13:31:38.326645+00:00",
-      "checked_at": "2026-12-28T22:15:32.925273+00:00"
+      "checked_at": "2026-12-28T22:30:12.090684+00:00"
     },
     {
       "side": "SELL",
@@ -33,14 +33,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
+      "score": 0.27,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-28T01:14:13.539547+00:00",
-      "checked_at": "2026-12-28T22:15:32.925273+00:00"
+      "checked_at": "2026-12-28T22:30:12.090684+00:00"
     }
   ],
   "active": [],
@@ -57,8 +57,8 @@
   },
   "dxy": {
     "ok": true,
-    "last": 106.4260025024414,
-    "pct": 0.2562345041623014,
+    "last": 106.40799713134766,
+    "pct": 0.2392729471718652,
     "state": "up",
     "corr": -0.3312770438029217
   },
@@ -70,9 +70,9 @@
     "corr": -0.19067468594395556
   },
   "news": {
-    "usd": 0.9125566037888803,
-    "oil": -0.04509208646776162,
-    "shock": false,
+    "usd": 0.9091101309228524,
+    "oil": -0.18895657319533943,
+    "shock": true,
     "usd_headlines": [
       "US Treasury Yields Rise After Weak Auction Demand - Finimize",
       "US Treasury yields rise after weak auctions revive supply worries - Livemint",
@@ -80,28 +80,28 @@
     ],
     "oil_headlines": [
       "Oil falls to lows since mid-December after Trump\u2019s statements on Iran - Dem\u00f3crata",
-      "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com",
-      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence"
+      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
+      "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.3673464567207525,
-      "trust": 1.0
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.28854637409888206,
-      "trust": 0.6870151764259096
+      "score": 0.5221315340836912,
+      "trust": 0.6870151764259095
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.2662298256252607,
+      "trust": 1.0
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.18371872030405761,
+      "score": 0.1469749762432461,
       "trust": 1.0
     },
     {
