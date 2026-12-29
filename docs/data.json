@@ -1,100 +1,77 @@
 {
-  "updated": "2026-12-29 09:34 UTC",
+  "updated": "2026-12-29 09:49 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3610.6,
+  "price": 3608.51,
   "stance": "Strategy: the BUY plan from 09:19 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3597.94,
-      "sl": 3592.94,
-      "tp1": 3610.1,
+      "entry_high": 3598.18,
+      "sl": 3593.18,
+      "tp1": 3609.73,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.6,
       "style": "oil_shock",
       "favored": false,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T09:34:26.521877+00:00"
+      "checked_at": "2026-12-29T09:49:12.382207+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3620.94,
+      "entry_low": 3620.7,
       "entry_high": 3624.08,
-      "sl": 3625.94,
-      "tp1": 3610.62,
-      "tp2": 3608.78,
-      "rr": 3.5,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.6,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.60 (Trade with the intraday trend), hawkish dollar news +1.00.",
-      "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T09:34:26.521877+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3620.93,
-      "entry_high": 3624.08,
-      "sl": 3625.93,
-      "tp1": 3610.23,
-      "tp2": 3608.8,
+      "sl": 3625.7,
+      "tp1": 3610.61,
+      "tp2": 3609.15,
       "rr": 3.6,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "dollar_lead",
+      "score": 0.49,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.28. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.49 (Trade with the intraday trend), hawkish dollar news +1.00.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T08:51:15.880016+00:00",
-      "entry": 3620.93,
-      "entered_at": "2026-12-29T08:51:15.880016+00:00",
-      "closed": null
+      "checked_at": "2026-12-29T09:49:12.382207+00:00"
     }
   ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3610.6219064940155,
-    "atr": 3.3892857142857014,
+    "vwap": 3610.612900505578,
+    "atr": 2.9485714285713778,
     "day_low": 3594.8,
     "day_high": 3624.08,
-    "range_pos": 0.5396174863387931
+    "range_pos": 0.4682377049180381
   },
   "dxy": {
     "ok": true,
-    "last": 106.33899688720703,
-    "pct": -0.018808255288996874,
+    "last": 106.3740005493164,
+    "pct": 0.01410260484293206,
     "state": "flat",
-    "corr": -0.3577758939572192
+    "corr": -0.3503511207029269
   },
   "oil": {
     "ok": true,
-    "last": 80.94999694824219,
-    "pct": 1.0485536530904525,
+    "last": 81.01000213623047,
+    "pct": 1.1234571452026814,
     "state": "up",
-    "corr": 0.18385701068762247
+    "corr": 0.09916963759518549
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.31862924545219806,
+    "oil": 0.5127703809392758,
     "shock": true,
     "usd_headlines": [
       "Treasury yields rise as investors await Fed Minutes - CNBC",
@@ -102,9 +79,9 @@
       "Global markets react to Cuba strike: US dollar strengthens, oil eases to $88-$90, and gold dips below $3,610 - UkrMedia News"
     ],
     "oil_headlines": [
-      "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media",
-      "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India",
-      "Strait of Hormuz strikes and stalled US-Iran talks lift WTI to near $80.50 - www.tmgm.com"
+      "WTI crude oil rises as buyer support underpins upward price move - Traders Union",
+      "Near $80.50: WTI advances on Strait of Hormuz strikes and stalled US-Iran talks - www.tmgm.com",
+      "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media"
     ]
   },
   "events": [
@@ -118,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.596774638094892,
-      "trust": 0.9563696123315574
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.4567858657582389,
-      "trust": 0.6920997966033922
-    },
-    {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.44032679544937503,
-      "trust": 0.9344847635668996
+      "score": 0.6001595153917249,
+      "trust": 1.0525712139375243
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.494530056960929,
+      "trust": 0.7925161169245656
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.40920358962194453,
-      "trust": 0.7038049665854192
+      "score": 0.4844374066644436,
+      "trust": 0.8360049238789324
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.38904706598524447,
+      "trust": 0.5894652514927946
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09999748844908765,
-      "trust": 0.9999748844908765
+      "score": 0.09929437125950846,
+      "trust": 0.9929437125950845
     }
   ],
   "record": {
