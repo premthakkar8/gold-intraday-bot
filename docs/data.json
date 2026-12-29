@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-29 16:12 UTC",
+  "updated": "2026-12-29 16:27 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3562.89,
+  "price": 3562.41,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3559.43,
+      "entry_high": 3562.05,
+      "sl": 3557.05,
+      "tp1": 3575.5,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.32,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.32 (Trade the oil shock), oil supply news +0.49, price below VWAP.",
+      "created_at": "2026-12-29T15:28:28.239806+00:00",
+      "checked_at": "2026-12-29T16:27:23.083473+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3621.46,
+      "entry_high": 3624.08,
+      "sl": 3626.46,
+      "tp1": 3608.01,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.22,
+      "style": "dollar_lead",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-29T08:50:12.842101+00:00",
+      "checked_at": "2026-12-29T16:27:23.083473+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3559.43,
@@ -21,57 +61,40 @@
       "status": "valid",
       "reason": "Score 0.32 (Trade the oil shock), oil supply news +0.49, price below VWAP.",
       "created_at": "2026-12-29T15:28:28.239806+00:00",
-      "checked_at": "2026-12-29T16:12:36.022719+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3621.59,
-      "entry_high": 3624.08,
-      "sl": 3626.59,
-      "tp1": 3607.82,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.19,
-      "style": "dollar_lead",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T16:12:36.022719+00:00"
+      "checked_at": "2026-12-29T16:13:39.728880+00:00",
+      "entry": 3561.92,
+      "entered_at": "2026-12-29T16:13:39.728880+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3600.3072433868733,
-    "atr": 4.562142857142979,
+    "vwap": 3599.645789940691,
+    "atr": 4.332142857142896,
     "day_low": 3559.43,
     "day_high": 3624.08,
-    "range_pos": 0.05351894818252176
+    "range_pos": 0.04609435421500408
   },
   "dxy": {
     "ok": true,
-    "last": 106.52200317382812,
-    "pct": 0.1532564356405104,
+    "last": 106.5479965209961,
+    "pct": 0.1776956903199964,
     "state": "up",
-    "corr": -0.24840627863286172
+    "corr": -0.3099661949418676
   },
   "oil": {
     "ok": true,
-    "last": 79.83000183105469,
-    "pct": -0.34951788436348413,
+    "last": 79.83999633789062,
+    "pct": -0.337041905384842,
     "state": "flat",
-    "corr": 0.16098835842332843
+    "corr": 0.14900929359181678
   },
   "news": {
-    "usd": 0.8722866307921824,
-    "oil": 0.48682770356635074,
+    "usd": 0.8722384322378092,
+    "oil": 0.49121095923035196,
     "shock": true,
     "usd_headlines": [
       "Dow Opens Flat as Treasury Yields Rise - WSJ",
@@ -103,26 +126,26 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.3219046098502383,
+      "score": 0.32243600358195007,
       "trust": 0.8655595278837376
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.19465589272647044,
-      "trust": 0.9467333039233246
+      "score": 0.21535476912898316,
+      "trust": 0.9468090642452677
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1214580572237894,
-      "trust": 1.214580572237894
+      "score": 0.12142753779151212,
+      "trust": 1.2142753779151212
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08341725084580455,
-      "trust": 0.8341725084580455
+      "score": 0.08344083620977782,
+      "trust": 0.8344083620977782
     }
   ],
   "record": {
