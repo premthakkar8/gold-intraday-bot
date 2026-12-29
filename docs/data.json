@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29 19:24 UTC",
+  "updated": "2026-12-29 19:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3542.74,
+  "price": 3538.16,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3542.09,
-      "entry_high": 3545.82,
-      "sl": 3540.82,
-      "tp1": 3556.5,
+      "entry_low": 3537.75,
+      "entry_high": 3541.38,
+      "sl": 3536.38,
+      "tp1": 3552.31,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,16 +19,16 @@
       "favored": false,
       "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.37% with hawkish news (+0.91) and gold is moving against it (corr -0.37). Buying fights the dollar.",
-      "created_at": "2026-12-29T19:09:40.910147+00:00",
-      "checked_at": "2026-12-29T19:24:23.409343+00:00"
+      "reason": "Dollar is up +0.41% with hawkish news (+0.91) and gold is moving against it (corr -0.54). Buying fights the dollar.",
+      "created_at": "2026-12-29T19:39:02.643789+00:00",
+      "checked_at": "2026-12-29T19:39:02.643789+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3620.35,
+      "entry_low": 3620.45,
       "entry_high": 3624.08,
-      "sl": 3625.35,
-      "tp1": 3609.67,
+      "sl": 3625.45,
+      "tp1": 3609.52,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T19:24:23.409343+00:00"
+      "checked_at": "2026-12-29T19:39:02.643789+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3592.9376012118655,
-    "atr": 2.3157142857141935,
-    "day_low": 3542.09,
+    "vwap": 3592.3676295833093,
+    "atr": 2.497142857142827,
+    "day_low": 3537.75,
     "day_high": 3624.08,
-    "range_pos": 0.007927796072687376
+    "range_pos": 0.004749218116527914
   },
   "dxy": {
     "ok": true,
-    "last": 106.75399780273438,
-    "pct": 0.37138054960992956,
+    "last": 106.79299926757812,
+    "pct": 0.4080501915006054,
     "state": "up",
-    "corr": -0.36682157342146693
+    "corr": -0.5373128912014854
   },
   "oil": {
     "ok": true,
-    "last": 78.77999877929688,
-    "pct": -1.660219474374625,
+    "last": 78.91000366210938,
+    "pct": -1.497936511171525,
     "state": "down",
-    "corr": 0.04116436318686045
+    "corr": -0.1502134190071428
   },
   "news": {
-    "usd": 0.9059385846993189,
-    "oil": 0.2090332232397071,
+    "usd": 0.9063560300287357,
+    "oil": 0.2131179855985694,
     "shock": true,
     "usd_headlines": [
       "US Treasury Yields Climb As Investors Weigh Rate Outlook - Finimize",
@@ -101,16 +101,16 @@
       "trust": 0.8412779105013498
     },
     {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.3544739211445852,
+      "trust": 1.0
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.3451604668895357,
       "trust": 0.6163579765884566
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.3298247979004182,
-      "trust": 1.0
     },
     {
       "style": "Fade the session range",
@@ -121,8 +121,8 @@
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0695947006363,
-      "trust": 0.5799558386358333
+      "score": 0.06966575918038154,
+      "trust": 0.5805479931698462
     }
   ],
   "record": {
