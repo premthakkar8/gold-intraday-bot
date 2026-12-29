@@ -1,100 +1,77 @@
 {
-  "updated": "2026-12-29 08:35 UTC",
+  "updated": "2026-12-29 08:50 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3618.78,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
+  "price": 3618.37,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3597.92,
-      "sl": 3592.92,
-      "tp1": 3609.92,
+      "entry_high": 3597.95,
+      "sl": 3592.95,
+      "tp1": 3610.08,
       "tp2": null,
-      "rr": 3.9,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.27,
-      "style": "trend_align",
+      "score": 0.17,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T08:35:30.078182+00:00"
+      "checked_at": "2026-12-29T08:50:12.842101+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3618.93,
-      "entry_high": 3622.05,
-      "sl": 3623.93,
-      "tp1": 3609.92,
-      "tp2": 3606.73,
-      "rr": 3.1,
+      "entry_low": 3620.93,
+      "entry_high": 3624.08,
+      "sl": 3625.93,
+      "tp1": 3610.23,
+      "tp2": 3608.8,
+      "rr": 3.6,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.26,
+      "score": 0.28,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-29T07:36:38.239057+00:00",
-      "checked_at": "2026-12-29T08:35:30.078182+00:00"
+      "reason": "Strategy score is only 0.28. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-29T08:50:12.842101+00:00",
+      "checked_at": "2026-12-29T08:50:12.842101+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3618.22,
-      "entry_high": 3621.44,
-      "sl": 3623.22,
-      "tp1": 3609.64,
-      "tp2": 3606.27,
-      "rr": 3.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.6,
-      "style": "trend_align",
-      "favored": true,
-      "ready": true,
-      "status": "valid",
-      "reason": "Score 0.60 (Trade with the intraday trend), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-29T07:36:38.239057+00:00",
-      "checked_at": "2026-12-29T08:23:48.585895+00:00",
-      "entry": 3618.22,
-      "entered_at": "2026-12-29T08:23:48.585895+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3609.920929789722,
-    "atr": 3.420000000000105,
+    "vwap": 3610.231437170933,
+    "atr": 3.3664285714286444,
     "day_low": 3594.8,
-    "day_high": 3622.05,
-    "range_pos": 0.8800000000000007
+    "day_high": 3624.08,
+    "range_pos": 0.8049863387978112
   },
   "dxy": {
     "ok": true,
-    "last": 106.37300109863281,
-    "pct": 0.013162909403245333,
+    "last": 106.36499786376953,
+    "pct": 0.005638172638120345,
     "state": "flat",
-    "corr": -0.21442085763459404
+    "corr": -0.3594419744909028
   },
   "oil": {
     "ok": true,
     "last": 80.63999938964844,
     "pct": 0.6615887844948913,
     "state": "up",
-    "corr": 0.1871518419509
+    "corr": 0.26233762321832255
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.13737383673582232,
+    "oil": 0.32481475944452387,
     "shock": true,
     "usd_headlines": [
       "U.S. Treasury yields rise on inflation and fiscal concerns - Traders Union",
@@ -120,39 +97,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.5281872745985078,
-      "trust": 0.8002837493916785
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.2671098925246029,
-      "trust": 0.7782922276357891
+      "score": 0.4794052339668194,
+      "trust": 0.726371566616393
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.26252675387953434,
-      "trust": 0.482776326118709
+      "score": 0.28133106586574214,
+      "trust": 0.4835084037746117
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.1622600294138553,
-      "trust": 0.9579269166723936
+      "score": 0.16821234069838403,
+      "trust": 0.9579864668549828
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.1017471063327577,
+      "trust": 0.778606032502975
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0999974741574111,
-      "trust": 0.9999747415741109
+      "score": 0.09999747773248513,
+      "trust": 0.9999747773248512
     }
   ],
   "record": {
     "graded": 428,
-    "wins": 89,
-    "losses": 257,
+    "wins": 88,
+    "losses": 258,
     "scratches": 82,
-    "avg_r": -0.29161838668266005
+    "avg_r": -0.2987366191523636
   }
 }
