@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-29 05:47 UTC",
+  "updated": "2026-12-29 06:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3607.52,
-  "stance": "Strategy: the SELL plan from 04:19 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3615.66,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.30). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3598.2,
-      "sl": 3593.2,
-      "tp1": 3606.92,
-      "tp2": 3609.71,
-      "rr": 3.2,
+      "entry_high": 3597.72,
+      "sl": 3592.72,
+      "tp1": 3608.32,
+      "tp2": 3610.43,
+      "rr": 3.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
+      "score": 0.16,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T05:47:29.793108+00:00"
+      "checked_at": "2026-12-29T06:52:24.830758+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3613.33,
-      "entry_high": 3616.73,
-      "sl": 3618.33,
-      "tp1": 3606.92,
-      "tp2": 3601.82,
-      "rr": 2.5,
+      "entry_low": 3616.47,
+      "entry_high": 3619.39,
+      "sl": 3621.47,
+      "tp1": 3608.32,
+      "tp2": 3603.76,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.42,
+      "score": 0.3,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-29T01:12:50.348632+00:00",
-      "checked_at": "2026-12-29T05:47:29.793108+00:00"
+      "status": "valid",
+      "reason": "Score 0.30 (Trade with the dollar), dollar firmer +0.09%, hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-29T06:52:24.830758+00:00",
+      "checked_at": "2026-12-29T06:52:24.830758+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3606.917819700023,
-    "atr": 2.91571428571433,
+    "vwap": 3608.317231770555,
+    "atr": 3.790714285714265,
     "day_low": 3594.8,
-    "day_high": 3616.73,
-    "range_pos": 0.580027359781117
+    "day_high": 3619.39,
+    "range_pos": 0.8483123220821446
   },
   "dxy": {
     "ok": true,
-    "last": 106.44499969482422,
-    "pct": 0.08085684729884546,
+    "last": 106.45700073242188,
+    "pct": 0.09214036582271735,
     "state": "up",
-    "corr": -0.7152537533239262
+    "corr": -0.1668217797950669
   },
   "oil": {
     "ok": true,
-    "last": 80.88999938964844,
-    "pct": 0.9736596846262987,
+    "last": 80.62999725341797,
+    "pct": 0.649103281868174,
     "state": "up",
-    "corr": -0.18892516698751155
+    "corr": 0.2368183130184874
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.20868684632894435,
+    "oil": 0.3083042481823949,
     "shock": true,
     "usd_headlines": [
+      "US Treasury Yields Rise as Airstrike on Cuba Spurs Fiscal, Inflation Concerns - bloomingbit",
       "Japan bond yields rise as stock rally, US Treasury yields weigh - The Economic Times",
-      "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - \u5bcc\u9014\u725b\u725b",
-      "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall - TradingView"
+      "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - \u5bcc\u9014\u725b\u725b"
     ],
     "oil_headlines": [
       "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India",
@@ -87,41 +87,41 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.4240257959269069,
-      "trust": 0.9513208725947994
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.39590854729253855,
-      "trust": 0.961099503071502
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
       "score": 0.3808609132816537,
       "trust": 0.6801087737172388
     },
     {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.29751611265789335,
+      "trust": 0.9516241498065813
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.1639432493271393,
+      "trust": 0.961099503071502
+    },
+    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09871786776792224,
-      "trust": 0.9871786776792224
+      "score": 0.09872585561629191,
+      "trust": 0.987258556162919
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.07812546239251739,
-      "trust": 0.7812546239251739
+      "score": 0.07826174356944553,
+      "trust": 0.7826174356944552
     }
   ],
   "record": {
     "graded": 427,
     "wins": 90,
-    "losses": 254,
-    "scratches": 83,
-    "avg_r": -0.2829336522252424
+    "losses": 255,
+    "scratches": 82,
+    "avg_r": -0.2852755725999497
   }
 }
