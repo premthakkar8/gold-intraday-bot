@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-29 15:57 UTC",
+  "updated": "2026-12-29 16:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3564.96,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.42). Take an entry only if price reaches it.",
+  "price": 3562.89,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3559.43,
-      "entry_high": 3561.6,
-      "sl": 3556.6,
-      "tp1": 3576.17,
+      "entry_high": 3561.92,
+      "sl": 3556.92,
+      "tp1": 3575.69,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.42,
+      "score": 0.32,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "status": "valid",
+      "reason": "Score 0.32 (Trade the oil shock), oil supply news +0.49, price below VWAP.",
       "created_at": "2026-12-29T15:28:28.239806+00:00",
-      "checked_at": "2026-12-29T15:57:51.583583+00:00"
+      "checked_at": "2026-12-29T16:12:36.022719+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3621.91,
+      "entry_low": 3621.59,
       "entry_high": 3624.08,
-      "sl": 3626.91,
-      "tp1": 3607.34,
+      "sl": 3626.59,
+      "tp1": 3607.82,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.25,
+      "score": 0.19,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T15:57:51.583583+00:00"
+      "checked_at": "2026-12-29T16:12:36.022719+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3600.991650280401,
-    "atr": 5.136428571428659,
+    "vwap": 3600.3072433868733,
+    "atr": 4.562142857142979,
     "day_low": 3559.43,
     "day_high": 3624.08,
-    "range_pos": 0.08553750966744304
+    "range_pos": 0.05351894818252176
   },
   "dxy": {
     "ok": true,
-    "last": 106.41100311279297,
-    "pct": 0.048892855854234446,
-    "state": "flat",
-    "corr": -0.3142249011659842
+    "last": 106.52200317382812,
+    "pct": 0.1532564356405104,
+    "state": "up",
+    "corr": -0.24840627863286172
   },
   "oil": {
     "ok": true,
-    "last": 80.16000366210938,
-    "pct": 0.062417989485511575,
+    "last": 79.83000183105469,
+    "pct": -0.34951788436348413,
     "state": "flat",
-    "corr": 0.13088279650425433
+    "corr": 0.16098835842332843
   },
   "news": {
-    "usd": 0.862510138178148,
-    "oil": 0.482586827433324,
+    "usd": 0.8722866307921824,
+    "oil": 0.48682770356635074,
     "shock": true,
     "usd_headlines": [
       "Dow Opens Flat as Treasury Yields Rise - WSJ",
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4245854142783503,
-      "trust": 0.6433112337550762
+      "score": 0.383528310115886,
+      "trust": 0.6848719823497964
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.42100883131504013,
-      "trust": 1.1532745202637016
+      "score": 0.3219046098502383,
+      "trust": 0.8655595278837376
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24820310708622895,
-      "trust": 0.8972491137402605
+      "score": 0.19465589272647044,
+      "trust": 0.9467333039233246
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.22184123545089965,
-      "trust": 1.1801616092436167
+      "bias": "flat",
+      "score": 0.1214580572237894,
+      "trust": 1.214580572237894
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09338243873510693,
-      "trust": 0.9338243873510693
+      "score": 0.08341725084580455,
+      "trust": 0.8341725084580455
     }
   ],
   "record": {
