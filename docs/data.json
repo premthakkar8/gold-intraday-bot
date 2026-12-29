@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-29 00:57 UTC",
+  "updated": "2026-12-29 01:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3604.28,
-  "stance": "Strategy: the SELL plan from 00:28 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3607.89,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3597.6,
-      "entry_high": 3599.5,
-      "sl": 3595.85,
-      "tp1": 3603.08,
-      "tp2": 3607.08,
-      "rr": 1.7,
-      "risk_usd": 3.65,
+      "entry_high": 3600.17,
+      "sl": 3595.17,
+      "tp1": 3604.66,
+      "tp2": 3613.74,
+      "rr": 1.6,
+      "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
@@ -21,130 +21,99 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-29T00:57:54.192430+00:00",
-      "checked_at": "2026-12-29T00:57:54.192430+00:00"
+      "checked_at": "2026-12-29T01:12:50.348632+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3605.18,
-      "entry_high": 3607.08,
-      "sl": 3608.83,
-      "tp1": 3603.08,
-      "tp2": 3597.6,
-      "rr": 1.1,
-      "risk_usd": 3.65,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +0.89, price above VWAP.",
-      "created_at": "2026-12-29T00:57:54.192430+00:00",
-      "checked_at": "2026-12-29T00:57:54.192430+00:00"
-    }
-  ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3605.64,
-      "entry_high": 3608.88,
-      "sl": 3610.64,
-      "tp1": 3593.74,
-      "tp2": null,
-      "rr": 4.0,
+      "entry_low": 3611.22,
+      "entry_high": 3613.79,
+      "sl": 3616.22,
+      "tp1": 3604.66,
+      "tp2": 3597.65,
+      "rr": 2.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
-      "style": "dollar_lead",
+      "score": 0.44,
+      "style": "range_fade",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.38 (Trade with the dollar), dollar firmer +0.25%, hawkish dollar news +0.88, price above VWAP.",
-      "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:14:31.256066+00:00",
-      "entry": 3605.64,
-      "entered_at": "2026-12-29T00:14:31.256066+00:00",
-      "closed": null
+      "reason": "Score 0.44 (Fade the session range), price above VWAP.",
+      "created_at": "2026-12-29T01:12:50.348632+00:00",
+      "checked_at": "2026-12-29T01:12:50.348632+00:00"
     }
   ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "down",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3603.075228620032,
-    "atr": 3.182142857142805,
+    "vwap": 3604.658563647251,
+    "atr": 4.414999999999964,
     "day_low": 3597.6,
-    "day_high": 3607.08,
-    "range_pos": 0.7046413502109998
+    "day_high": 3613.79,
+    "range_pos": 0.6355775169857893
   },
   "dxy": {
     "ok": true,
-    "last": 106.35600280761719,
-    "pct": -0.0657731129407148,
+    "last": 106.3550033569336,
+    "pct": -0.003758781758746897,
     "state": "flat",
-    "corr": -0.6768901827731685
+    "corr": -0.6760343444685449
   },
   "oil": {
     "ok": true,
-    "last": 80.0999984741211,
-    "pct": -0.012485502626717377,
+    "last": 80.36000061035156,
+    "pct": 0.3120709001314073,
     "state": "flat",
-    "corr": 0.15623197270849776
+    "corr": 0.44865885358673757
   },
   "news": {
-    "usd": 0.8867329904742304,
-    "oil": -0.5219255278534022,
-    "shock": true,
-    "usd_headlines": [
-      "US Treasury Yields Rise After Weak Auction Demand - Finimize",
-      "US Treasury yields rise after weak auctions revive supply worries - Livemint",
-      "US Treasury yields rise after weak auctions revive supply worries - TradingView"
-    ],
-    "oil_headlines": [
-      "WTI oil falls below $80 as global surplus concerns outweigh geopolitical tensions - www.tmgm.com",
-      "Oil falls to lows since mid-December after Trump\u2019s statements on Iran - Dem\u00f3crata",
-      "WTI crude rebounds towards $81 as Strait of Hormuz tensions escalate - VT Markets"
-    ]
+    "usd": 0.0,
+    "oil": 0.0,
+    "shock": false,
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.39533389195684815,
-      "trust": 0.5989907453891639
+      "style": "Fade the session range",
+      "bias": "short",
+      "score": 0.43537972365200295,
+      "trust": 0.8488246625902933
     },
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.37133752926743085,
-      "trust": 0.6087839743784038
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.13577566357308582,
+      "trust": 0.6171621071503901
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.3290827510855983,
-      "trust": 1.0609224491170954
+      "bias": "flat",
+      "score": 0.096570558214083,
+      "trust": 0.96570558214083
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12081379243860102,
-      "trust": 1.0067816036550086
+      "score": 0.08510161753939326,
+      "trust": 1.0637702192424157
     },
     {
-      "style": "Fade the session range",
+      "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.0906700063827613,
-      "trust": 0.906700063827613
+      "score": 0.07263646346293176,
+      "trust": 0.605303862191098
     }
   ],
   "record": {
     "graded": 428,
-    "wins": 94,
-    "losses": 251,
+    "wins": 93,
+    "losses": 252,
     "scratches": 83,
-    "avg_r": -0.2659174521032208
+    "avg_r": -0.2705903492994825
   }
 }
