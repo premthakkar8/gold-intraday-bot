@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-29 00:28 UTC",
+  "updated": "2026-12-29 00:43 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3601.43,
-  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 52%).",
+  "price": 3602.38,
+  "stance": "Strategy: the SELL plan from 00:28 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3583.38,
-      "entry_high": 3586.59,
-      "sl": 3581.59,
-      "tp1": 3592.24,
-      "tp2": 3598.57,
-      "rr": 2.1,
+      "entry_high": 3586.51,
+      "sl": 3581.51,
+      "tp1": 3592.65,
+      "tp2": 3598.68,
+      "rr": 2.2,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:28:13.720932+00:00"
+      "checked_at": "2026-12-29T00:43:04.586911+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3605.67,
+      "entry_low": 3605.75,
       "entry_high": 3608.88,
-      "sl": 3610.67,
-      "tp1": 3593.69,
+      "sl": 3610.75,
+      "tp1": 3593.58,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.52,
-      "style": "trend_align",
+      "score": 0.45,
+      "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "valid",
-      "reason": "Score 0.52 (Trade with the intraday trend), dollar firmer +0.25%, hawkish dollar news +0.88, price above VWAP.",
+      "reason": "Score 0.45 (Trade with the dollar), dollar firmer +0.25%, hawkish dollar news +0.89, price above VWAP.",
       "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:28:13.720932+00:00"
+      "checked_at": "2026-12-29T00:43:04.586911+00:00"
     }
   ],
   "active": [
@@ -72,11 +72,11 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3592.240781443559,
-    "atr": 3.256428571428582,
+    "vwap": 3592.653709539795,
+    "atr": 3.391428571428508,
     "day_low": 3583.38,
     "day_high": 3608.88,
-    "range_pos": 0.7078431372548912
+    "range_pos": 0.7450980392156863
   },
   "dxy": {
     "ok": true,
@@ -90,11 +90,11 @@
     "last": 80.05000305175781,
     "pct": -0.07489396846415365,
     "state": "flat",
-    "corr": 0.024567741615139072
+    "corr": 0.08828728600108814
   },
   "news": {
-    "usd": 0.877223548087298,
-    "oil": 0.10507091395315347,
+    "usd": 0.8884673059118244,
+    "oil": -0.23981789729869737,
     "shock": true,
     "usd_headlines": [
       "US Treasury Yields Rise After Weak Auction Demand - Finimize",
@@ -102,24 +102,18 @@
       "US Treasury yields rise after weak auctions revive supply worries - TradingView"
     ],
     "oil_headlines": [
+      "WTI oil falls below $80 as global surplus concerns outweigh geopolitical tensions - www.tmgm.com",
       "Oil falls to lows since mid-December after Trump\u2019s statements on Iran - Dem\u00f3crata",
-      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
-      "WTI crude rebounds towards $81 as Strait of Hormuz tensions escalate - VT Markets"
+      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.5234449137892994,
-      "trust": 1.0570861165633731
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.44488122014104575,
-      "trust": 0.9518376905909162
+      "score": 0.44651882483197264,
+      "trust": 0.9519064846663441
     },
     {
       "style": "Stand aside",
@@ -128,10 +122,16 @@
       "trust": 0.6872504203798535
     },
     {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.1945038454476607,
+      "trust": 1.0570861165633731
+    },
+    {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09977227671281755,
-      "trust": 0.9977227671281754
+      "score": 0.09977260198818717,
+      "trust": 0.9977260198818717
     },
     {
       "style": "Trade the oil shock",
