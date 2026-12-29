@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-29 10:33 UTC",
+  "updated": "2026-12-29 10:47 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3594.2,
-  "stance": "Strategy: the BUY plan from 09:19 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3593.28,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3593.39,
-      "entry_high": 3596.61,
-      "sl": 3591.61,
-      "tp1": 3608.57,
+      "entry_low": 3584.25,
+      "entry_high": 3587.07,
+      "sl": 3582.07,
+      "tp1": 3600.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.19,
       "style": "oil_shock",
-      "favored": true,
+      "favored": false,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.44 (Trade the oil shock), price below VWAP.",
-      "created_at": "2026-12-29T10:33:22.293627+00:00",
-      "checked_at": "2026-12-29T10:33:22.293627+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.19. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-29T10:47:59.580126+00:00",
+      "checked_at": "2026-12-29T10:47:59.580126+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3620.86,
+      "entry_low": 3621.26,
       "entry_high": 3624.08,
-      "sl": 3625.86,
-      "tp1": 3610.31,
-      "tp2": 3608.9,
+      "sl": 3626.26,
+      "tp1": 3609.74,
+      "tp2": 3608.3,
       "rr": 3.6,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.24,
       "style": "dollar_lead",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 26.66 away from the entry (8.2 ATR). Unlikely to fill soon.",
+      "reason": "Price is 27.98 away from the entry (7.0 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T10:33:22.293627+00:00"
+      "checked_at": "2026-12-29T10:47:59.580126+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "up",
     "session": "london",
-    "vwap": 3610.3115884492972,
-    "atr": 3.2428571428571495,
-    "day_low": 3593.39,
+    "vwap": 3609.7359390703186,
+    "atr": 3.9721428571428663,
+    "day_low": 3584.25,
     "day_high": 3624.08,
-    "range_pos": 0.02639296187683102
+    "range_pos": 0.22671353251318646
   },
   "dxy": {
     "ok": true,
-    "last": 106.35399627685547,
-    "pct": -0.0047056504460648175,
+    "last": 106.40399932861328,
+    "pct": 0.04230781452879618,
     "state": "flat",
-    "corr": -0.47106179535351844
+    "corr": -0.5362512529233826
   },
   "oil": {
     "ok": true,
-    "last": 81.0,
-    "pct": 1.110971642575964,
+    "last": 80.61000061035156,
+    "pct": 0.6241418002628146,
     "state": "up",
-    "corr": -0.016187267159435866
+    "corr": 0.12210676965533486
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.2928497805285349,
+    "oil": 0.34574972555286765,
     "shock": true,
     "usd_headlines": [
       "Treasury yields rise as investors await Fed Minutes - CNBC",
@@ -79,8 +79,8 @@
       "US Dollar Gains as Trump Takes on Cuba. Forecast as of 29.12.2026 - LiteFinance"
     ],
     "oil_headlines": [
+      "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India",
       "WTI crude oil rises as buyer support underpins upward price move - Traders Union",
-      "Near $80.50: WTI advances on Strait of Hormuz strikes and stalled US-Iran talks - www.tmgm.com",
       "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media"
     ]
   },
@@ -101,28 +101,28 @@
       "trust": 0.6920997966033922
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.43940677368042896,
-      "trust": 0.9348553904499685
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2371363930838885,
-      "trust": 0.7054805743980695
+      "score": 0.24391933640591784,
+      "trust": 0.7058948520265942
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.21340199414651423,
-      "trust": 0.9566164342232123
+      "score": 0.21341560744657292,
+      "trust": 0.956677458519692
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.18668105056069395,
+      "trust": 0.6611080451583553
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0999975026572068,
-      "trust": 0.999975026572068
+      "score": 0.09999750617002519,
+      "trust": 0.9999750617002519
     }
   ],
   "record": {
