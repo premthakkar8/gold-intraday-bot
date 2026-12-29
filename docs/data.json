@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-29 09:49 UTC",
+  "updated": "2026-12-29 10:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3608.51,
+  "price": 3609.28,
   "stance": "Strategy: the BUY plan from 09:19 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3598.18,
-      "sl": 3593.18,
-      "tp1": 3609.73,
+      "entry_high": 3598.11,
+      "sl": 3593.11,
+      "tp1": 3609.83,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.6,
+      "score": 0.54,
       "style": "oil_shock",
       "favored": false,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T09:49:12.382207+00:00"
+      "checked_at": "2026-12-29T10:04:00.171938+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3620.7,
+      "entry_low": 3620.77,
       "entry_high": 3624.08,
-      "sl": 3625.7,
-      "tp1": 3610.61,
-      "tp2": 3609.15,
-      "rr": 3.6,
+      "sl": 3625.77,
+      "tp1": 3610.58,
+      "tp2": 3609.05,
+      "rr": 3.5,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.49,
-      "style": "trend_align",
+      "score": 0.5,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.49 (Trade with the intraday trend), hawkish dollar news +1.00.",
+      "reason": "Score 0.50 (Trade with the dollar), hawkish dollar news +1.00.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T09:49:12.382207+00:00"
+      "checked_at": "2026-12-29T10:04:00.171938+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
-    "htf": "sideways",
+    "htf": "up",
     "session": "london",
-    "vwap": 3610.612900505578,
-    "atr": 2.9485714285713778,
+    "vwap": 3610.575635754708,
+    "atr": 3.0657142857142583,
     "day_low": 3594.8,
     "day_high": 3624.08,
-    "range_pos": 0.4682377049180381
+    "range_pos": 0.494535519125688
   },
   "dxy": {
     "ok": true,
-    "last": 106.3740005493164,
-    "pct": 0.01410260484293206,
+    "last": 106.43499755859375,
+    "pct": 0.07145271965434702,
     "state": "flat",
-    "corr": -0.3503511207029269
+    "corr": -0.4051719502634171
   },
   "oil": {
     "ok": true,
-    "last": 81.01000213623047,
-    "pct": 1.1234571452026814,
+    "last": 80.91999816894531,
+    "pct": 1.0111066688583756,
     "state": "up",
-    "corr": 0.09916963759518549
+    "corr": 0.04567961910500061
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.5127703809392758,
+    "oil": 0.5119573746084161,
     "shock": true,
     "usd_headlines": [
       "Treasury yields rise as investors await Fed Minutes - CNBC",
@@ -97,32 +97,32 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.6001595153917249,
+      "score": 0.5416824515683603,
       "trust": 1.0525712139375243
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.494530056960929,
-      "trust": 0.7925161169245656
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4844374066644436,
+      "score": 0.4964679085684143,
       "trust": 0.8360049238789324
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.38904706598524447,
+      "score": 0.4597828961643798,
       "trust": 0.5894652514927946
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.3215643282101664,
+      "trust": 0.7928114600842366
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09929437125950846,
-      "trust": 0.9929437125950845
+      "score": 0.09929537568750875,
+      "trust": 0.9929537568750875
     }
   ],
   "record": {
