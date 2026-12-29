@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-29 18:40 UTC",
+  "updated": "2026-12-29 18:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3550.15,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 58%).",
+  "price": 3546.32,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3547.83,
-      "entry_high": 3551.61,
-      "sl": 3546.61,
-      "tp1": 3562.16,
+      "entry_low": 3545.0,
+      "entry_high": 3548.74,
+      "sl": 3543.74,
+      "tp1": 3559.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.61,
+      "score": 0.32,
       "style": "oil_shock",
-      "favored": true,
-      "ready": true,
+      "favored": false,
+      "ready": false,
       "status": "invalid",
-      "reason": "Dollar is up +0.38% with hawkish news (+0.91) and gold is moving against it (corr -0.34). Buying fights the dollar.",
-      "created_at": "2026-12-29T17:41:03.984134+00:00",
-      "checked_at": "2026-12-29T18:40:01.309091+00:00"
+      "reason": "Dollar is up +0.38% with hawkish news (+0.91) and gold is moving against it (corr -0.35). Buying fights the dollar.",
+      "created_at": "2026-12-29T18:54:50.511608+00:00",
+      "checked_at": "2026-12-29T18:54:50.511608+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3620.3,
+      "entry_low": 3620.34,
       "entry_high": 3624.08,
-      "sl": 3625.3,
-      "tp1": 3609.75,
+      "sl": 3625.34,
+      "tp1": 3609.68,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.36,
-      "style": "dollar_lead",
-      "favored": false,
+      "style": "trend_align",
+      "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T18:40:01.309091+00:00"
+      "checked_at": "2026-12-29T18:54:50.511608+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3594.483393612747,
-    "atr": 2.214999999999983,
-    "day_low": 3547.83,
+    "vwap": 3593.979239296947,
+    "atr": 2.298571428571417,
+    "day_low": 3545.0,
     "day_high": 3624.08,
-    "range_pos": 0.030426229508198867
+    "range_pos": 0.016691957511382964
   },
   "dxy": {
     "ok": true,
-    "last": 106.76200103759766,
-    "pct": 0.37890528637505455,
+    "last": 106.76799774169922,
+    "pct": 0.3845434590131749,
     "state": "up",
-    "corr": -0.34228331759397285
+    "corr": -0.35278980484810685
   },
   "oil": {
     "ok": true,
-    "last": 79.05000305175781,
-    "pct": -1.3231775689897827,
+    "last": 79.04000091552734,
+    "pct": -1.3356630716165,
     "state": "down",
-    "corr": 0.1452814568789036
+    "corr": 0.056743126289930675
   },
   "news": {
-    "usd": 0.9101062231182823,
-    "oil": 0.33109573160046657,
+    "usd": 0.9104665311877203,
+    "oil": 0.3336470762985969,
     "shock": true,
     "usd_headlines": [
       "US Treasury Yields Climb As Investors Weigh Rate Outlook - Finimize",
@@ -95,41 +95,41 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.6124901405253078,
-      "trust": 1.07117606828923
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.36275903500818213,
+      "trust": 0.8412779105013499
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3710338323684895,
-      "trust": 0.6625604149437312
+      "score": 0.34516046688953567,
+      "trust": 0.6163579765884565
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3590162987212657,
-      "trust": 1.0991665988899757
+      "score": 0.32817251689793236,
+      "trust": 1.0
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.32324368915034696,
+      "trust": 0.5787592683849664
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08254355496520109,
-      "trust": 0.8254355496520108
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
     "graded": 429,
     "wins": 90,
-    "losses": 258,
-    "scratches": 81,
-    "avg_r": -0.29337825873475903
+    "losses": 259,
+    "scratches": 80,
+    "avg_r": -0.29570926106576134
   }
 }
