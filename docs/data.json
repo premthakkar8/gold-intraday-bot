@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29 08:05 UTC",
+  "updated": "2026-12-29 08:20 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3612.83,
+  "price": 3619.61,
   "stance": "Strategy: the SELL plan from 07:21 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3598.2,
-      "sl": 3593.2,
-      "tp1": 3609.39,
+      "entry_high": 3598.02,
+      "sl": 3593.02,
+      "tp1": 3609.64,
       "tp2": null,
       "rr": 3.9,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T08:05:54.795390+00:00"
+      "checked_at": "2026-12-29T08:20:43.048016+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3618.04,
+      "entry_low": 3618.22,
       "entry_high": 3621.44,
-      "sl": 3623.04,
-      "tp1": 3609.39,
-      "tp2": 3606.53,
-      "rr": 3.1,
+      "sl": 3623.22,
+      "tp1": 3609.64,
+      "tp2": 3606.27,
+      "rr": 3.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.63,
+      "score": 0.6,
       "style": "trend_align",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.63 (Trade with the intraday trend), dollar firmer +0.11%, hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.60 (Trade with the intraday trend), hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-29T07:36:38.239057+00:00",
-      "checked_at": "2026-12-29T08:05:54.795390+00:00"
+      "checked_at": "2026-12-29T08:20:43.048016+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3609.388121518241,
-    "atr": 2.9164285714286313,
+    "vwap": 3609.638797904953,
+    "atr": 3.2314285714286206,
     "day_low": 3594.8,
     "day_high": 3621.44,
-    "range_pos": 0.6768018018017955
+    "range_pos": 0.9313063063063087
   },
   "dxy": {
     "ok": true,
-    "last": 106.48100280761719,
-    "pct": 0.11470740287046113,
-    "state": "up",
-    "corr": -0.22452788525547254
+    "last": 106.44100189208984,
+    "pct": 0.07709806554009857,
+    "state": "flat",
+    "corr": -0.15462214758566548
   },
   "oil": {
     "ok": true,
-    "last": 80.5,
-    "pct": 0.48682984231314935,
+    "last": 80.44999694824219,
+    "pct": 0.4244118528276378,
     "state": "up",
-    "corr": 0.24125699805294976
+    "corr": 0.17568184527672553
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.08163669008793549,
+    "oil": 0.0101290607403713,
     "shock": true,
     "usd_headlines": [
       "Global markets react to Cuba strike: US dollar strengthens, oil eases to $88-$90, and gold dips below $3,610 - UkrMedia News",
@@ -120,32 +120,32 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.6294230960241932,
-      "trust": 0.8551944239459146
+      "score": 0.5965807188308074,
+      "trust": 0.95605884428014
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3495492797903634,
-      "trust": 1.0
+      "score": 0.5256835905080514,
+      "trust": 0.9954463615826873
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3368236005182596,
-      "trust": 0.6014707152111778
+      "score": 0.5229283317714394,
+      "trust": 0.7923156541991505
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09973884362732886,
-      "trust": 0.9973884362732885
+      "score": 0.09999747055995523,
+      "trust": 0.9999747055995521
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07772949330174148,
-      "trust": 0.9716186662717684
+      "score": 0.07472144922844677,
+      "trust": 0.9340181153555845
     }
   ],
   "record": {
