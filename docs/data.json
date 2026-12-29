@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-29 14:44 UTC",
+  "updated": "2026-12-29 14:58 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3579.15,
+  "price": 3576.0,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3574.68,
+      "entry_high": 3576.69,
+      "sl": 3571.69,
+      "tp1": 3591.67,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.39,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.39 (Trade the oil shock), oil supply news +0.47, price below VWAP.",
+      "created_at": "2026-12-29T14:44:17.261057+00:00",
+      "checked_at": "2026-12-29T14:58:56.911035+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3622.07,
+      "entry_high": 3624.08,
+      "sl": 3627.07,
+      "tp1": 3607.09,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.4,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-29T08:50:12.842101+00:00",
+      "checked_at": "2026-12-29T14:58:56.911035+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3574.91,
@@ -21,62 +61,45 @@
       "status": "valid",
       "reason": "Score 0.39 (Trade the oil shock), oil supply news +0.46, price below VWAP.",
       "created_at": "2026-12-29T14:44:17.261057+00:00",
-      "checked_at": "2026-12-29T14:44:17.261057+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3621.81,
-      "entry_high": 3624.08,
-      "sl": 3626.81,
-      "tp1": 3607.48,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.4,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T14:44:17.261057+00:00"
+      "checked_at": "2026-12-29T14:45:20.279414+00:00",
+      "entry": 3577.18,
+      "entered_at": "2026-12-29T14:45:20.279414+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3604.449740433682,
-    "atr": 4.967142857142887,
-    "day_low": 3574.91,
+    "vwap": 3603.8415178461987,
+    "atr": 5.444285714285765,
+    "day_low": 3574.68,
     "day_high": 3624.08,
-    "range_pos": 0.0862314419361446
+    "range_pos": 0.02672064777328262
   },
   "dxy": {
     "ok": true,
-    "last": 106.34700012207031,
-    "pct": -0.011283518523871886,
+    "last": 106.43199920654297,
+    "pct": 0.06863363333528685,
     "state": "flat",
-    "corr": -0.3720663878051067
+    "corr": -0.406453952033519
   },
   "oil": {
     "ok": true,
-    "last": 80.19999694824219,
-    "pct": 0.11234095269623048,
+    "last": 80.12999725341797,
+    "pct": 0.024961481605359454,
     "state": "flat",
-    "corr": -0.2219979002183768
+    "corr": -0.08686270296661469
   },
   "news": {
-    "usd": 0.8267879479146816,
-    "oil": 0.46316630602132164,
+    "usd": 0.8369159858122385,
+    "oil": 0.4668203498871016,
     "shock": true,
     "usd_headlines": [
+      "Federal Reserve 2027 Outlook: Sticky Inflation Keeps US Interest Rates in Focus - kalkine.ca",
       "U.S. Dollar Gains and Travel Stocks Slide After Cuba Strike While Holiday Retail Sales and Returns Rise - Crowdfund Insider",
-      "Treasury yields jump to multi-week highs as haven demand fades, inflation worries - Investing.com Australia",
-      "Treasury yields rise ahead of 7-year note auction, Fed minutes - Quartz"
+      "Gold struggles near $3,600 amid hawkish Fed outlook - FXStreet"
     ],
     "oil_headlines": [
       "Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns - EnergyNow.com",
@@ -97,8 +120,8 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.40483994757920005,
-      "trust": 1.1796035768624709
+      "score": 0.4047530100237207,
+      "trust": 1.1793502623068783
     },
     {
       "style": "Stand aside",
@@ -109,20 +132,20 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.386048806279574,
+      "score": 0.38836656990705537,
       "trust": 1.1532745202637016
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2469009122140676,
-      "trust": 0.8965187650195476
+      "score": 0.2538277473736584,
+      "trust": 0.8966647159160117
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09333540140453017,
-      "trust": 0.9333540140453017
+      "score": 0.09334480121638754,
+      "trust": 0.9334480121638753
     }
   ],
   "record": {
