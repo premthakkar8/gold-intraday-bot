@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-29 11:46 UTC",
+  "updated": "2026-12-29 12:01 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3593.96,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.00). Take an entry only if price reaches it.",
+  "price": 3590.08,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3584.25,
+      "entry_high": 3587.43,
+      "sl": 3582.43,
+      "tp1": 3599.48,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.34,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.34 (Trade the oil shock), oil supply news +0.50, price below VWAP.",
+      "created_at": "2026-12-29T10:47:59.580126+00:00",
+      "checked_at": "2026-12-29T12:01:37.395397+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3620.9,
+      "entry_high": 3624.08,
+      "sl": 3625.9,
+      "tp1": 3608.85,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-29T08:50:12.842101+00:00",
+      "checked_at": "2026-12-29T12:01:37.395397+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3584.25,
@@ -21,63 +61,46 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-29T10:47:59.580126+00:00",
-      "checked_at": "2026-12-29T11:46:54.746903+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3620.88,
-      "entry_high": 3624.08,
-      "sl": 3625.88,
-      "tp1": 3608.88,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T11:46:54.746903+00:00"
+      "checked_at": "2026-12-29T11:56:00.285741+00:00",
+      "entry": 3587.45,
+      "entered_at": "2026-12-29T11:56:00.285741+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
-    "htf": "up",
-    "session": "london",
-    "vwap": 3608.4988235218084,
-    "atr": 3.27428571428566,
+    "htf": "sideways",
+    "session": "overlap",
+    "vwap": 3608.131739039068,
+    "atr": 3.3092857142856764,
     "day_low": 3584.25,
     "day_high": 3624.08,
-    "range_pos": 0.243786090886268
+    "range_pos": 0.14637208134571775
   },
   "dxy": {
     "ok": true,
-    "last": 106.30799865722656,
-    "pct": -0.04795316041454772,
+    "last": 106.3239974975586,
+    "pct": -0.03291086013192893,
     "state": "flat",
-    "corr": -0.4691628429592388
+    "corr": -0.5149221607522613
   },
   "oil": {
     "ok": true,
-    "last": 79.87999725341797,
-    "pct": -0.2871094185260479,
+    "last": 80.36000061035156,
+    "pct": 0.3120709001314073,
     "state": "flat",
-    "corr": -0.15143421034524848
+    "corr": -0.16745462109603007
   },
   "news": {
     "usd": 0.0,
-    "oil": 0.16039328271487138,
+    "oil": 0.502810174909335,
     "shock": true,
     "usd_headlines": [],
     "oil_headlines": [
+      "Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns - EnergyNow.com",
       "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India",
-      "WTI crude oil rises as buyer support underpins upward price move - Traders Union",
-      "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media"
+      "WTI crude oil rises as buyer support underpins upward price move - Traders Union"
     ]
   },
   "events": [
@@ -93,32 +116,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.31786746000645516,
-      "trust": 0.5676204642972413
+      "score": 0.3912611445268518,
+      "trust": 0.698680615226521
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.34412949434559886,
+      "trust": 0.9651766787001176
     },
     {
       "style": "Trade with the dollar",
       "bias": "flat",
-      "score": 0.09387339637121159,
-      "trust": 0.7822783030934299
+      "score": 0.10670488317457452,
+      "trust": 0.889207359788121
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09981323680377126,
+      "trust": 0.9981323680377125
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08671370904217353,
-      "trust": 0.8671370904217353
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.06040972665588708,
-      "trust": 0.7551215831985885
+      "score": 0.08673251198244701,
+      "trust": 0.86732511982447
     }
   ],
   "record": {
