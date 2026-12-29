@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-29 07:36 UTC",
+  "updated": "2026-12-29 07:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3615.52,
+  "price": 3616.79,
   "stance": "Strategy: the SELL plan from 07:21 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3598.36,
-      "sl": 3593.36,
-      "tp1": 3609.12,
+      "entry_high": 3598.38,
+      "sl": 3593.38,
+      "tp1": 3609.27,
       "tp2": null,
-      "rr": 3.9,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.21,
-      "style": "oil_shock",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T07:36:38.239057+00:00"
+      "checked_at": "2026-12-29T07:51:11.556292+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3617.88,
+      "entry_low": 3617.86,
       "entry_high": 3621.44,
-      "sl": 3622.88,
-      "tp1": 3609.12,
-      "tp2": 3606.78,
-      "rr": 3.3,
+      "sl": 3622.86,
+      "tp1": 3609.27,
+      "tp2": 3606.81,
+      "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.31,
+      "score": 0.52,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.31 (Trade with the dollar), dollar firmer +0.09%, hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.52 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-29T07:36:38.239057+00:00",
-      "checked_at": "2026-12-29T07:36:38.239057+00:00"
+      "checked_at": "2026-12-29T07:51:11.556292+00:00"
     }
   ],
   "active": [
@@ -69,37 +69,37 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3609.1215858798046,
-    "atr": 2.6192857142857844,
+    "vwap": 3609.2732858396594,
+    "atr": 2.582142857142929,
     "day_low": 3594.8,
     "day_high": 3621.44,
-    "range_pos": 0.777777777777774
+    "range_pos": 0.8254504504504462
   },
   "dxy": {
     "ok": true,
-    "last": 106.4540023803711,
-    "pct": 0.08932127950365717,
-    "state": "up",
-    "corr": -0.15706119897201565
+    "last": 106.44000244140625,
+    "pct": 0.07615837010041183,
+    "state": "flat",
+    "corr": -0.13419984801494753
   },
   "oil": {
     "ok": true,
-    "last": 80.73999786376953,
-    "pct": 0.7864152398178392,
-    "state": "up",
-    "corr": 0.21719430273470947
+    "last": 80.36000061035156,
+    "pct": 0.3120709001314073,
+    "state": "flat",
+    "corr": 0.2527157844144432
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.011518953236311524,
+    "oil": 0.00854656698821632,
     "shock": true,
     "usd_headlines": [
       "Global markets react to Cuba strike: US dollar strengthens, oil eases to $88-$90, and gold dips below $3,610 - UkrMedia News",
-      "US Dollar Gains as Trump Takes on Cuba. Forecast as of 29.12.2026 - LiteFinance",
-      "US Treasury Yields Rise as Airstrike on Cuba Spurs Fiscal, Inflation Concerns - bloomingbit"
+      "US Treasury Yields Rise as Airstrike on Cuba Spurs Fiscal, Inflation Concerns - bloomingbit",
+      "Japan bond yields rise as stock rally, US Treasury yields weigh - The Economic Times"
     ],
     "oil_headlines": [
       "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media",
@@ -118,34 +118,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.4448450564839049,
-      "trust": 0.5853224427419801
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.30595424114357483,
-      "trust": 0.9954269966327204
+      "score": 0.5197643172815413,
+      "trust": 0.994331380980457
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.2111140761378776,
-      "trust": 1.0507824540111246
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.5115049972433506,
+      "trust": 0.7750075715808342
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.11682574311427449,
-      "trust": 1.0
+      "bias": "flat",
+      "score": 0.09689090684893872,
+      "trust": 0.9689090684893872
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.08051868556892382,
+      "trust": 1.0064835696115477
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09973810654401881,
-      "trust": 0.997381065440188
+      "score": 0.07821863097311937,
+      "trust": 0.7821863097311936
     }
   ],
   "record": {
