@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-29 05:18 UTC",
+  "updated": "2026-12-29 05:32 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3603.48,
+  "price": 3606.03,
   "stance": "Strategy: the SELL plan from 04:19 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3598.28,
-      "sl": 3593.28,
-      "tp1": 3606.98,
-      "tp2": 3609.58,
+      "entry_high": 3598.4,
+      "sl": 3593.4,
+      "tp1": 3606.89,
+      "tp2": 3609.4,
       "rr": 3.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
+      "score": 0.4,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T05:18:07.883023+00:00"
+      "checked_at": "2026-12-29T05:32:47.716206+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3613.25,
+      "entry_low": 3613.13,
       "entry_high": 3616.73,
-      "sl": 3618.25,
-      "tp1": 3606.98,
-      "tp2": 3601.95,
+      "sl": 3618.13,
+      "tp1": 3606.89,
+      "tp2": 3602.13,
       "rr": 2.5,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.68,
-      "style": "trend_align",
+      "score": 0.45,
+      "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T01:12:50.348632+00:00",
-      "checked_at": "2026-12-29T05:18:07.883023+00:00"
+      "checked_at": "2026-12-29T05:32:47.716206+00:00"
     }
   ],
   "active": [],
@@ -49,31 +49,35 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3606.983531594855,
-    "atr": 2.7578571428571195,
+    "vwap": 3606.8883584324094,
+    "atr": 2.549999999999987,
     "day_low": 3594.8,
     "day_high": 3616.73,
-    "range_pos": 0.395804833561327
+    "range_pos": 0.5120839033287781
   },
   "dxy": {
     "ok": true,
-    "last": 106.44599914550781,
-    "pct": 0.08179654273853218,
+    "last": 106.45099639892578,
+    "pct": 0.0864950199369658,
     "state": "up",
-    "corr": -0.7037436950616621
+    "corr": -0.7234545298101256
   },
   "oil": {
     "ok": true,
-    "last": 80.91999816894531,
-    "pct": 1.0111066688583756,
+    "last": 80.9800033569336,
+    "pct": 1.0860101609706045,
     "state": "up",
-    "corr": -0.1889697852191522
+    "corr": -0.18563938019032095
   },
   "news": {
-    "usd": 0.0,
-    "oil": 0.21615447193127443,
+    "usd": 1.0,
+    "oil": 0.2124738914064671,
     "shock": true,
-    "usd_headlines": [],
+    "usd_headlines": [
+      "Japan bond yields rise as stock rally, US Treasury yields weigh - The Economic Times",
+      "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - \u5bcc\u9014\u725b\u725b",
+      "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall - TradingView"
+    ],
     "oil_headlines": [
       "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India",
       "Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance",
@@ -83,34 +87,34 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
+      "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6761314549581772,
-      "trust": 0.9186568681496972
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.3588271358221153,
-      "trust": 0.6407627425394915
+      "score": 0.45331272615723217,
+      "trust": 1.0
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.34945178790631476,
-      "trust": 0.816903872432871
+      "score": 0.39852166735341776,
+      "trust": 0.8673586477419978
     },
     {
-      "style": "Trade with the dollar",
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.36770878193239126,
+      "trust": 0.65662282487927
+    },
+    {
+      "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.29360795759441377,
-      "trust": 1.0
+      "score": 0.16099262975440232,
+      "trust": 0.8749599443174038
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10026428137891721,
-      "trust": 1.002642813789172
+      "score": 0.1002613378932865,
+      "trust": 1.002613378932865
     }
   ],
   "record": {
