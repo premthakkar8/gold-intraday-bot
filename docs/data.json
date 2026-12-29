@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-29 00:43 UTC",
+  "updated": "2026-12-29 00:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3602.38,
+  "price": 3604.28,
   "stance": "Strategy: the SELL plan from 00:28 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3583.38,
-      "entry_high": 3586.51,
-      "sl": 3581.51,
-      "tp1": 3592.65,
-      "tp2": 3598.68,
-      "rr": 2.2,
-      "risk_usd": 5.0,
+      "entry_low": 3597.6,
+      "entry_high": 3599.5,
+      "sl": 3595.85,
+      "tp1": 3603.08,
+      "tp2": 3607.08,
+      "rr": 1.7,
+      "risk_usd": 3.65,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
@@ -20,27 +20,27 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:43:04.586911+00:00"
+      "created_at": "2026-12-29T00:57:54.192430+00:00",
+      "checked_at": "2026-12-29T00:57:54.192430+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3605.75,
-      "entry_high": 3608.88,
-      "sl": 3610.75,
-      "tp1": 3593.58,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
+      "entry_low": 3605.18,
+      "entry_high": 3607.08,
+      "sl": 3608.83,
+      "tp1": 3603.08,
+      "tp2": 3597.6,
+      "rr": 1.1,
+      "risk_usd": 3.65,
       "units": 1.0,
-      "score": 0.45,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.45 (Trade with the dollar), dollar firmer +0.25%, hawkish dollar news +0.89, price above VWAP.",
-      "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:43:04.586911+00:00"
+      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +0.89, price above VWAP.",
+      "created_at": "2026-12-29T00:57:54.192430+00:00",
+      "checked_at": "2026-12-29T00:57:54.192430+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3592.653709539795,
-    "atr": 3.391428571428508,
-    "day_low": 3583.38,
-    "day_high": 3608.88,
-    "range_pos": 0.7450980392156863
+    "vwap": 3603.075228620032,
+    "atr": 3.182142857142805,
+    "day_low": 3597.6,
+    "day_high": 3607.08,
+    "range_pos": 0.7046413502109998
   },
   "dxy": {
     "ok": true,
-    "last": 106.4219970703125,
-    "pct": 0.2524612764419713,
-    "state": "up",
-    "corr": -0.2375754613942841
+    "last": 106.35600280761719,
+    "pct": -0.0657731129407148,
+    "state": "flat",
+    "corr": -0.6768901827731685
   },
   "oil": {
     "ok": true,
-    "last": 80.05000305175781,
-    "pct": -0.07489396846415365,
+    "last": 80.0999984741211,
+    "pct": -0.012485502626717377,
     "state": "flat",
-    "corr": 0.08828728600108814
+    "corr": 0.15623197270849776
   },
   "news": {
-    "usd": 0.8884673059118244,
-    "oil": -0.23981789729869737,
+    "usd": 0.8867329904742304,
+    "oil": -0.5219255278534022,
     "shock": true,
     "usd_headlines": [
       "US Treasury Yields Rise After Weak Auction Demand - Finimize",
@@ -104,40 +104,40 @@
     "oil_headlines": [
       "WTI oil falls below $80 as global surplus concerns outweigh geopolitical tensions - www.tmgm.com",
       "Oil falls to lows since mid-December after Trump\u2019s statements on Iran - Dem\u00f3crata",
-      "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence"
+      "WTI crude rebounds towards $81 as Strait of Hormuz tensions escalate - VT Markets"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.44651882483197264,
-      "trust": 0.9519064846663441
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.384860235412718,
-      "trust": 0.6872504203798535
+      "score": 0.39533389195684815,
+      "trust": 0.5989907453891639
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.37133752926743085,
+      "trust": 0.6087839743784038
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.1945038454476607,
-      "trust": 1.0570861165633731
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09977260198818717,
-      "trust": 0.9977260198818717
+      "score": 0.3290827510855983,
+      "trust": 1.0609224491170954
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0872126861354522,
-      "trust": 1.0901585766931525
+      "score": 0.12081379243860102,
+      "trust": 1.0067816036550086
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0906700063827613,
+      "trust": 0.906700063827613
     }
   ],
   "record": {

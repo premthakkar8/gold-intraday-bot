@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T00:43:04.586911+00:00",
-  "atr": 3.391428571428508,
-  "price": 3603.52,
+  "updated_at": "2026-12-29T00:57:54.192430+00:00",
+  "atr": 3.182142857142805,
+  "price": 3607.08,
   "stance": "Strategy: the SELL plan from 00:28 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3583.38,
-      "entry_high": 3586.51,
-      "sl": 3581.51,
-      "tp1": 3592.65,
-      "tp2": 3598.68,
-      "rr": 2.2,
-      "risk_usd": 5.0,
+      "entry_low": 3597.6,
+      "entry_high": 3599.5,
+      "sl": 3595.85,
+      "tp1": 3603.08,
+      "tp2": 3607.08,
+      "rr": 1.7,
+      "risk_usd": 3.65,
       "units": 1.0,
       "score": 0.0,
       "style": "range_fade",
@@ -20,34 +20,34 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:56:13.652211+00:00"
+      "created_at": "2026-12-29T00:57:54.192430+00:00",
+      "checked_at": "2026-12-29T01:11:02.033115+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3605.75,
-      "entry_high": 3608.88,
-      "sl": 3610.75,
-      "tp1": 3593.58,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
+      "entry_low": 3605.18,
+      "entry_high": 3607.08,
+      "sl": 3608.83,
+      "tp1": 3603.08,
+      "tp2": 3597.6,
+      "rr": 1.1,
+      "risk_usd": 3.65,
       "units": 1.0,
-      "score": 0.45,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.45 (Trade with the dollar), dollar firmer +0.25%, hawkish dollar news +0.89, price above VWAP.",
-      "created_at": "2026-12-29T00:13:27.158068+00:00",
-      "checked_at": "2026-12-29T00:56:13.652211+00:00"
+      "status": "invalid",
+      "reason": "Price 3609.72 broke above the SL 3608.83 before the entry triggered.",
+      "created_at": "2026-12-29T00:57:54.192430+00:00",
+      "checked_at": "2026-12-29T01:11:02.033115+00:00"
     }
   ],
   "research": [
-    "Gold 3602.38 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3592.65, ATR 3.39, day range 3583.38-3608.88.",
-    "DXY 106.42 (+0.25% today, up), gold-dollar corr -0.24.",
-    "WTI 80.05 (-0.07% today, flat), gold-oil corr +0.09.",
-    "Headlines: dollar +0.89, oil -0.24, fresh shock.",
+    "Gold 3604.28 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3603.08, ATR 3.18, day range 3597.60-3607.08.",
+    "DXY 106.36 (-0.07% today, flat), gold-dollar corr -0.68.",
+    "WTI 80.10 (-0.01% today, flat), gold-oil corr +0.16.",
+    "Headlines: dollar +0.89, oil -0.52, fresh shock.",
     "Dollar: US Treasury Yields Rise After Weak Auction Demand - Finimize",
     "Oil: WTI oil falls below $80 as global surplus concerns outweigh geopolitical tensions - www.tmgm.com",
     "No high-impact US release in the next 24 hours."
@@ -95,8 +95,8 @@
       "checked_at": "2026-12-29T00:14:31.256066+00:00",
       "entry": 3605.64,
       "entered_at": "2026-12-29T00:14:31.256066+00:00",
-      "closed": null
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-29T00:56:13.652211+00:00"
+  "last_check": "2026-12-29T01:11:02.033115+00:00"
 }
