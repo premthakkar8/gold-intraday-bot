@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-29 03:49 UTC",
+  "updated": "2026-12-29 04:04 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3610.59,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3611.88,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3594.8,
-      "entry_high": 3597.6,
-      "sl": 3592.6,
-      "tp1": 3606.35,
-      "tp2": 3610.6,
-      "rr": 2.8,
+      "entry_high": 3597.59,
+      "sl": 3592.59,
+      "tp1": 3606.62,
+      "tp2": 3610.62,
+      "rr": 2.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
+      "score": 0.22,
       "style": "oil_shock",
       "favored": true,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.20. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.22. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-29T02:11:36.411357+00:00",
-      "checked_at": "2026-12-29T03:49:53.142526+00:00"
+      "checked_at": "2026-12-29T04:04:31.181157+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3612.25,
-      "entry_high": 3615.05,
-      "sl": 3617.25,
-      "tp1": 3606.35,
-      "tp2": 3599.25,
-      "rr": 2.0,
+      "entry_low": 3613.79,
+      "entry_high": 3616.58,
+      "sl": 3618.79,
+      "tp1": 3606.62,
+      "tp2": 3600.76,
+      "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
+      "score": 0.38,
       "style": "dollar_lead",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T01:12:50.348632+00:00",
-      "checked_at": "2026-12-29T03:49:53.142526+00:00"
+      "checked_at": "2026-12-29T04:04:31.181157+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,39 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3606.3540091293103,
-    "atr": 4.00428571428571,
+    "vwap": 3606.62038943855,
+    "atr": 4.024285714285725,
     "day_low": 3594.8,
-    "day_high": 3615.05,
-    "range_pos": 0.7797530864197513
+    "day_high": 3616.58,
+    "range_pos": 0.7842056932966082
   },
   "dxy": {
     "ok": true,
-    "last": 106.4749984741211,
-    "pct": 0.10906205698470958,
+    "last": 106.45999908447266,
+    "pct": 0.09495945214177752,
     "state": "up",
-    "corr": -0.6697834795240176
+    "corr": -0.6700766473998596
   },
   "oil": {
     "ok": true,
-    "last": 80.75,
-    "pct": 0.7989007424445567,
+    "last": 80.83000183105469,
+    "pct": 0.8987657161621451,
     "state": "up",
-    "corr": 0.2526248462844276
+    "corr": 0.2404198207549041
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.40694484412978055,
+    "oil": 0.5673410445456316,
     "shock": true,
     "usd_headlines": [
+      "Indian Markets 2026: Crude Oil, Rupee and Rate Hikes - HDFC Sky",
       "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - \u5bcc\u9014\u725b\u725b",
-      "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall - TradingView",
-      "US Treasury Yields Rise After Weak Auction Demand - Finimize"
+      "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall - TradingView"
     ],
     "oil_headlines": [
       "Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance",
       "WTI climbs to near $80.50 on Strait of Hormuz strikes, stalled US-Iran talks - FXStreet",
-      "WTI oil falls below $80 as global surplus concerns outweigh geopolitical tensions - www.tmgm.com"
+      "Crude Oil Rises Under the Influence of Current Support \u2013 Analysis \u201329-12-2026 - Economies.com"
     ]
   },
   "events": [],
@@ -89,19 +89,19 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3958740536341953,
-      "trust": 0.8587566352186286
+      "score": 0.3842619603101587,
+      "trust": 0.8587566352186287
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3390150453030787,
-      "trust": 0.6053840094697833
+      "score": 0.3390150453030786,
+      "trust": 0.6053840094697831
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.20074931941792137,
+      "score": 0.218548012690091,
       "trust": 0.8006286747582287
     },
     {
@@ -113,8 +113,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08736224950321773,
-      "trust": 0.8736224950321773
+      "score": 0.08738004127625487,
+      "trust": 0.8738004127625487
     }
   ],
   "record": {
