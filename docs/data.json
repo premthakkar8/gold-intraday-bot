@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29 12:31 UTC",
+  "updated": "2026-12-29 12:46 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3590.71,
+  "price": 3589.4,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.31). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3584.25,
-      "entry_high": 3587.66,
-      "sl": 3582.66,
-      "tp1": 3599.14,
+      "entry_high": 3587.75,
+      "sl": 3582.75,
+      "tp1": 3599.0,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -19,16 +19,16 @@
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.31 (Trade the oil shock), oil supply news +0.42, price below VWAP.",
+      "reason": "Score 0.31 (Trade the oil shock), oil supply news +0.41, price below VWAP.",
       "created_at": "2026-12-29T10:47:59.580126+00:00",
-      "checked_at": "2026-12-29T12:31:15.510407+00:00"
+      "checked_at": "2026-12-29T12:46:04.876329+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3620.67,
+      "entry_low": 3620.58,
       "entry_high": 3624.08,
-      "sl": 3625.67,
-      "tp1": 3609.19,
+      "sl": 3625.58,
+      "tp1": 3609.33,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T08:50:12.842101+00:00",
-      "checked_at": "2026-12-29T12:31:15.510407+00:00"
+      "checked_at": "2026-12-29T12:46:04.876329+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3607.5365290003847,
-    "atr": 2.8914285714286376,
+    "vwap": 3607.2289367902513,
+    "atr": 2.7321428571429545,
     "day_low": 3584.25,
     "day_high": 3624.08,
-    "range_pos": 0.16218930454431454
+    "range_pos": 0.12929952297263622
   },
   "dxy": {
     "ok": true,
-    "last": 106.41799926757812,
-    "pct": 0.05547072393204151,
+    "last": 106.43900299072266,
+    "pct": 0.07521867466072511,
     "state": "flat",
-    "corr": -0.4429605358975931
+    "corr": -0.43250219343880775
   },
   "oil": {
     "ok": true,
-    "last": 80.0199966430664,
-    "pct": -0.11235047634430578,
+    "last": 79.91000366210938,
+    "pct": -0.2496529106458957,
     "state": "flat",
-    "corr": -0.2315567124882162
+    "corr": -0.2442543037674181
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.4163915110469813,
+    "oil": 0.41472213159116045,
     "shock": true,
     "usd_headlines": [
       "US Treasury yields rise as 10-year tops 5.09% ahead of $44 billion auction, Fed minutes | Hindustan Times - Hindustan Times",
@@ -126,14 +126,14 @@
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.30858950437213406,
+      "score": 0.30767261090475173,
       "trust": 0.998621988422959
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.28955877571746935,
-      "trust": 0.8719616325943649
+      "score": 0.2882421806254561,
+      "trust": 0.8719616325943648
     },
     {
       "style": "Trade with the intraday trend",
@@ -144,8 +144,8 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08432219910099784,
-      "trust": 0.8432219910099783
+      "score": 0.08434455527661498,
+      "trust": 0.8434455527661497
     }
   ],
   "record": {
