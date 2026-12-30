@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-30T19:09:07.682642+00:00",
-  "atr": 2.973571428571534,
-  "price": 3531.07,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.19). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-30T19:23:44.206857+00:00",
+  "atr": 3.4057142857143714,
+  "price": 3522.53,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3513.72,
-      "entry_high": 3517.08,
-      "sl": 3512.08,
-      "tp1": 3528.67,
+      "entry_high": 3516.85,
+      "sl": 3511.85,
+      "tp1": 3529.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
+      "score": 0.28,
+      "style": "trend_align",
+      "favored": true,
       "ready": false,
-      "status": "paused",
-      "reason": "FOMC Meeting Minutes at 19:00 UTC is a high-impact US release. Wait until it passes.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.28. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T17:55:40.237595+00:00",
-      "checked_at": "2026-12-30T19:22:17.704859+00:00"
+      "checked_at": "2026-12-30T19:36:50.760157+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.41,
+      "entry_low": 3569.64,
       "entry_high": 3572.77,
-      "sl": 3574.41,
-      "tp1": 3557.82,
+      "sl": 3574.64,
+      "tp1": 3557.46,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.19,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
-      "status": "paused",
-      "reason": "FOMC Meeting Minutes at 19:00 UTC is a high-impact US release. Wait until it passes.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T19:22:17.704859+00:00"
+      "checked_at": "2026-12-30T19:36:50.760157+00:00"
     }
   ],
   "research": [
-    "Gold 3529.56 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3544.64, ATR 2.97, day range 3513.72-3572.77.",
-    "DXY 106.94 (+0.16% today, up), gold-dollar corr -0.20.",
-    "Headlines: dollar +0.90, oil -0.89, fresh shock.",
-    "Dollar: Fed Rate Hikes Could Backfire in 2027: 5 ETFs to Watch as the Dollar Rally Faces a Test - TradingView",
+    "Gold 3529.41 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3544.47, ATR 3.41, day range 3513.72-3572.77.",
+    "DXY 106.92 (+0.13% today, up), gold-dollar corr -0.23.",
+    "Headlines: dollar +0.91, oil -0.88, fresh shock.",
+    "Dollar: Fed minutes signal more rate hikes, heightened inflation concerns - The Korea Times",
     "Oil: Energy Transfer (TXSE:ET) Stock Slips Today as Crude Oil Eases on U.S. Inventory Build - kalkine.com",
-    "US event blackout: FOMC Meeting Minutes at 19:00 UTC. Do not enter until it passes."
+    "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
   ],
   "active": [
     {
@@ -140,5 +140,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-30T19:22:17.704859+00:00"
+  "last_check": "2026-12-30T19:36:50.760157+00:00"
 }
