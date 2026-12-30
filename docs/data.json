@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-30 12:29 UTC",
+  "updated": "2026-12-30 12:44 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3527.63,
+  "price": 3530.04,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
   "setups": [
+    {
+      "side": "BUY",
+      "entry_low": 3526.73,
+      "entry_high": 3529.89,
+      "sl": 3524.89,
+      "tp1": 3541.98,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-30T12:29:48.385092+00:00",
+      "checked_at": "2026-12-30T12:44:23.270870+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3569.61,
+      "entry_high": 3572.77,
+      "sl": 3574.61,
+      "tp1": 3557.52,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.43,
+      "style": "trend_align",
+      "favored": false,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-30T06:21:57.488572+00:00",
+      "checked_at": "2026-12-30T12:44:23.270870+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "BUY",
       "entry_low": 3527.56,
@@ -21,62 +61,45 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T12:29:48.385092+00:00",
-      "checked_at": "2026-12-30T12:29:48.385092+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3569.48,
-      "entry_high": 3572.77,
-      "sl": 3574.48,
-      "tp1": 3557.7,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.43,
-      "style": "trend_align",
-      "favored": false,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T12:29:48.385092+00:00"
+      "checked_at": "2026-12-30T12:30:51.092926+00:00",
+      "entry": 3530.85,
+      "entered_at": "2026-12-30T12:30:51.092926+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3552.3811749276015,
-    "atr": 3.11000000000003,
-    "day_low": 3527.56,
+    "vwap": 3551.9305875212112,
+    "atr": 3.3371428571428754,
+    "day_low": 3526.73,
     "day_high": 3572.77,
-    "range_pos": 0.00154833001548692
+    "range_pos": 0.07189400521285726
   },
   "dxy": {
     "ok": true,
-    "last": 106.90599822998047,
-    "pct": 0.1264336778044871,
+    "last": 106.91999816894531,
+    "pct": 0.1395457948368842,
     "state": "up",
-    "corr": -0.36321149136258013
+    "corr": -0.3344410251661572
   },
   "oil": {
     "ok": true,
-    "last": 76.83000183105469,
-    "pct": -2.227029726675831,
+    "last": 76.75,
+    "pct": -2.3288391300742806,
     "state": "down",
-    "corr": -0.17729354521129762
+    "corr": -0.20814108051455799
   },
   "news": {
-    "usd": 0.8741781061674267,
-    "oil": -0.5427801117966391,
+    "usd": 0.8904839489779478,
+    "oil": -0.5420269875803375,
     "shock": true,
     "usd_headlines": [
+      "US Dollar Gains Ground Against Most Major Currencies - Finimize",
       "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
-      "Treasury yields jump to one-month high as weak bond auctions, AI worries rattle Wall Street - CEO Economy",
-      "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn"
+      "Treasury yields jump to one-month high as weak bond auctions, AI worries rattle Wall Street - CEO Economy"
     ],
     "oil_headlines": [
       "Oil falls over 2% on rising US inventories - Crypto Briefing",
@@ -109,14 +132,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22673156918696874,
-      "trust": 1.0894618803647593
+      "score": 0.23122140590892157,
+      "trust": 1.0893363853985112
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09112931553897435,
-      "trust": 0.9112931553897435
+      "score": 0.09114175912100614,
+      "trust": 0.9114175912100613
     },
     {
       "style": "Trade the oil shock",
