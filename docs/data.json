@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-30 11:31 UTC",
+  "updated": "2026-12-30 11:45 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3540.88,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
+  "price": 3540.48,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.76,
-      "sl": 3529.76,
-      "tp1": 3545.32,
+      "entry_high": 3534.81,
+      "sl": 3529.81,
+      "tp1": 3545.24,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.48,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T11:31:08.652414+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3568.99,
-      "entry_high": 3572.77,
-      "sl": 3573.99,
-      "tp1": 3558.43,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.42,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-30T01:12:44.122973+00:00",
+      "checked_at": "2026-12-30T11:45:45.638169+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3568.94,
+      "entry_high": 3572.77,
+      "sl": 3573.94,
+      "tp1": 3558.51,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.36,
+      "style": "trend_align",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T11:31:08.652414+00:00"
+      "checked_at": "2026-12-30T11:45:45.638169+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3553.6901187100125,
-    "atr": 2.2271428571429106,
+    "vwap": 3553.4602086602795,
+    "atr": 2.1300000000000443,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.23689877961234984
+    "range_pos": 0.2273271117492225
   },
   "dxy": {
     "ok": true,
-    "last": 106.89800262451172,
-    "pct": 0.1189451226818974,
+    "last": 106.9229965209961,
+    "pct": 0.14235400300785533,
     "state": "up",
-    "corr": -0.5267135859492174
+    "corr": -0.5197433742162089
   },
   "oil": {
-    "ok": true,
-    "last": 76.88999938964844,
-    "pct": -2.1506775286665416,
-    "state": "down",
-    "corr": -0.10016928222388938
+    "ok": false,
+    "last": null,
+    "pct": 0.0,
+    "state": "flat",
+    "corr": null
   },
   "news": {
-    "usd": 0.889157422394568,
-    "oil": 1.0,
+    "usd": 0.8864751121533082,
+    "oil": -0.5134041534594979,
     "shock": true,
     "usd_headlines": [
       "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
@@ -79,7 +79,9 @@
       "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn"
     ],
     "oil_headlines": [
-      "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains - WSJ"
+      "Oil falls over 2% on rising US inventories - Crypto Briefing",
+      "Crude Oil Falls As Middle East Tensions Raise Geopolitical Supply Risks Further By Kedia Advisory - Investing.com India",
+      "Oil Prices Fall Over 1% as US Crude Inventories Rise - grafa.com"
     ]
   },
   "events": [
@@ -93,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade the oil shock",
-      "bias": "long",
-      "score": 0.48064873041847406,
-      "trust": 0.7629344927277366
-    },
-    {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.42109442060752345,
-      "trust": 1.0402530153347909
+      "score": 0.3622067648631951,
+      "trust": 0.9359234389056392
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.31675653232563217,
-      "trust": 0.5656366648672002
+      "score": 0.3298683989802034,
+      "trust": 0.5890507124646489
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2713878036167435,
-      "trust": 1.1851867511954666
+      "score": 0.2319256622630355,
+      "trust": 0.9656704602793537
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.10987489499326787,
+      "trust": 0.915624124943899
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09085617517443483,
-      "trust": 0.9085617517443482
+      "score": 0.0997774114240695,
+      "trust": 0.997774114240695
     }
   ],
   "record": {
