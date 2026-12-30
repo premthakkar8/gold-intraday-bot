@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-30 01:56 UTC",
+  "updated": "2026-12-30 02:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3555.86,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
+  "price": 3547.82,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3532.88,
-      "sl": 3527.88,
-      "tp1": 3544.62,
-      "tp2": 3548.12,
-      "rr": 3.1,
+      "entry_high": 3533.02,
+      "sl": 3528.02,
+      "tp1": 3545.23,
+      "tp2": 3547.92,
+      "rr": 3.3,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.1,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.10. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T01:56:54.958087+00:00"
+      "checked_at": "2026-12-30T02:11:37.528562+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3554.56,
+      "entry_high": 3556.6,
+      "sl": 3559.56,
+      "tp1": 3545.23,
+      "tp2": 3539.66,
+      "rr": 2.6,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.34,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.34 (Trade with the dollar), hawkish dollar news +0.96, price above VWAP.",
+      "created_at": "2026-12-30T01:56:54.958087+00:00",
+      "checked_at": "2026-12-30T02:11:37.528562+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3554.7,
@@ -40,43 +61,45 @@
       "status": "weak",
       "reason": "Strategy score is only 0.24. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T01:56:54.958087+00:00"
+      "checked_at": "2026-12-30T01:57:59.679589+00:00",
+      "entry": 3554.7,
+      "entered_at": "2026-12-30T01:57:59.679589+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3544.618981589622,
-    "atr": 5.629999999999882,
+    "vwap": 3545.234221030148,
+    "atr": 5.37785714285701,
     "day_low": 3530.98,
     "day_high": 3556.6,
-    "range_pos": 0.9711163153786189
+    "range_pos": 0.6572989851678461
   },
   "dxy": {
     "ok": true,
-    "last": 106.82099914550781,
-    "pct": 0.04682490621978095,
+    "last": 106.78500366210938,
+    "pct": 0.013112117032397078,
     "state": "flat",
-    "corr": -0.1484439192545713
+    "corr": -0.2722246563187177
   },
   "oil": {
     "ok": true,
-    "last": 78.45999908447266,
-    "pct": -0.1527141050976743,
-    "state": "flat",
-    "corr": 0.6094216878975004
+    "last": 78.25,
+    "pct": -0.4199565072092825,
+    "state": "down",
+    "corr": 0.6027879380488577
   },
   "news": {
-    "usd": 0.9585217776821079,
-    "oil": -0.2522346104830864,
+    "usd": 0.9615019767654608,
+    "oil": -0.24942249198355043,
     "shock": true,
     "usd_headlines": [
+      "Global Gold Hits More Than One-Month Low as US Dollar and Treasury Yields Rise Together - BigGo Finance",
       "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
-      "The Dollar Index Advanced Over 8% in 2026, with Signals for Further Gains on Hawkish Fed / Turbulent Geopolitical Situation - Action Forex",
-      "Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes - Nation Thailand"
+      "The Dollar Index Advanced Over 8% in 2026, with Signals for Further Gains on Hawkish Fed / Turbulent Geopolitical Situation - Action Forex"
     ],
     "oil_headlines": [
       "WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - TradingKey",
@@ -97,32 +120,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40868255344041765,
-      "trust": 0.6192159900612388
+      "score": 0.440121974609829,
+      "trust": 0.564258941807473
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24359092768150942,
-      "trust": 0.48117116579744945
+      "score": 0.3415029744373558,
+      "trust": 0.6321890902985784
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.09956200512076722,
+      "trust": 0.7765260476794227
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08662503061063598,
-      "trust": 0.8662503061063598
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.0767956288791399,
-      "trust": 0.767956288791399
+      "score": 0.09776332358120832,
+      "trust": 0.9776332358120832
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0756468067714902,
-      "trust": 0.9455850846436274
+      "score": 0.07370371809184441,
+      "trust": 0.9212964761480551
     }
   ],
   "record": {
