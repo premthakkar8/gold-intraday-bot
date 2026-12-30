@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T18:25:06.167172+00:00",
-  "atr": 1.9914285714285467,
-  "price": 3522.0,
+  "updated_at": "2026-12-30T18:39:42.484142+00:00",
+  "atr": 2.24857142857143,
+  "price": 3526.3,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3513.72,
-      "entry_high": 3517.62,
-      "sl": 3512.62,
-      "tp1": 3527.86,
+      "entry_high": 3517.48,
+      "sl": 3512.48,
+      "tp1": 3528.08,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,17 +18,17 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "status": "paused",
+      "reason": "FOMC Meeting Minutes at 19:00 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-30T17:55:40.237595+00:00",
-      "checked_at": "2026-12-30T18:38:13.085060+00:00"
+      "checked_at": "2026-12-30T18:52:48.593779+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3568.87,
+      "entry_low": 3569.01,
       "entry_high": 3572.77,
-      "sl": 3573.87,
-      "tp1": 3558.63,
+      "sl": 3574.01,
+      "tp1": 3558.41,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,19 +37,19 @@
       "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "paused",
+      "reason": "FOMC Meeting Minutes at 19:00 UTC is a high-impact US release. Wait until it passes.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T18:38:13.085060+00:00"
+      "checked_at": "2026-12-30T18:52:48.593779+00:00"
     }
   ],
   "research": [
-    "Gold 3520.18 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3545.35, ATR 1.99, day range 3513.72-3572.77.",
-    "DXY 106.96 (+0.17% today, up), gold-dollar corr -0.24.",
-    "Headlines: dollar +0.89, oil -0.81, fresh shock.",
+    "Gold 3522.66 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3545.06, ATR 2.25, day range 3513.72-3572.77.",
+    "DXY 106.96 (+0.17% today, up), gold-dollar corr -0.25.",
+    "Headlines: dollar +0.87, oil -0.88, fresh shock.",
     "Dollar: Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
     "Oil: Dow Dips Over 300 Points; US Crude Oil Inventories Rise - Benzinga",
-    "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
+    "US event blackout: FOMC Meeting Minutes at 19:00 UTC. Do not enter until it passes."
   ],
   "active": [
     {
@@ -140,5 +140,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-30T18:38:13.085060+00:00"
+  "last_check": "2026-12-30T18:52:48.593779+00:00"
 }
