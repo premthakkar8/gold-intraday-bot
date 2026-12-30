@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T16:56:34.252478+00:00",
-  "atr": 3.649285714285757,
-  "price": 3520.79,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-30T17:11:28.930273+00:00",
+  "atr": 3.6471428571428532,
+  "price": 3518.5,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3521.53,
-      "entry_high": 3524.52,
-      "sl": 3519.52,
-      "tp1": 3537.04,
+      "entry_low": 3515.9,
+      "entry_high": 3518.89,
+      "sl": 3513.89,
+      "tp1": 3531.41,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,10 +18,10 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T17:09:43.007077+00:00"
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "created_at": "2026-12-30T17:11:28.930273+00:00",
+      "checked_at": "2026-12-30T17:24:38.465765+00:00"
     },
     {
       "side": "SELL",
@@ -33,47 +33,25 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
+      "score": 0.4,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T17:09:43.007077+00:00"
+      "checked_at": "2026-12-30T17:24:38.465765+00:00"
     }
   ],
   "research": [
-    "Gold 3524.89 (VANTAGE:XAUUSD). 5m down, 1h sideways. VWAP 3547.63, ATR 3.65, day range 3521.53-3572.77.",
-    "DXY 106.97 (+0.18% today, up), gold-dollar corr -0.33.",
-    "Headlines: dollar +0.91, oil -0.81, fresh shock.",
+    "Gold 3521.40 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3547.17, ATR 3.65, day range 3515.90-3572.77.",
+    "DXY 106.99 (+0.20% today, up), gold-dollar corr -0.34.",
+    "Headlines: dollar +0.92, oil -0.75, fresh shock.",
     "Dollar: Dollar gains before Fed meeting minutes - San Luis Obispo Tribune",
     "Oil: US crude oil inventories rise 4.960M vs -2.100M expected - investingLive",
     "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
   ],
   "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3562.09,
-      "entry_high": 3565.59,
-      "sl": 3567.09,
-      "tp1": 3550.83,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.42,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.42 (Trade with the dollar), hawkish dollar news +0.86, price above VWAP.",
-      "created_at": "2026-12-30T05:23:05.621878+00:00",
-      "checked_at": "2026-12-30T05:24:09.126426+00:00",
-      "entry": 3562.09,
-      "entered_at": "2026-12-30T05:24:09.126426+00:00",
-      "closed": "sl"
-    },
     {
       "side": "SELL",
       "entry_low": 3565.18,
@@ -228,5 +206,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-30T17:09:43.007077+00:00"
+  "last_check": "2026-12-30T17:24:38.465765+00:00"
 }
