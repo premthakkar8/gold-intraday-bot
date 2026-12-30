@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 08:49 UTC",
+  "updated": "2026-12-30 09:03 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3556.83,
+  "price": 3555.93,
   "stance": "Strategy: the SELL plan from 08:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.5,
-      "sl": 3529.5,
-      "tp1": 3545.7,
+      "entry_high": 3534.28,
+      "sl": 3529.28,
+      "tp1": 3546.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,57 +21,57 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T08:49:09.037925+00:00"
+      "checked_at": "2026-12-30T09:03:49.307238+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.25,
+      "entry_low": 3569.47,
       "entry_high": 3572.77,
-      "sl": 3574.25,
-      "tp1": 3558.05,
+      "sl": 3574.47,
+      "tp1": 3557.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
-      "style": "dollar_lead",
+      "score": 0.38,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T08:49:09.037925+00:00"
+      "checked_at": "2026-12-30T09:03:49.307238+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3554.8514445190845,
-    "atr": 2.6857142857143117,
+    "vwap": 3554.859867934106,
+    "atr": 3.0964285714285973,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.6185690356544612
+    "range_pos": 0.5970327829624273
   },
   "dxy": {
     "ok": true,
-    "last": 106.89600372314453,
-    "pct": 0.11707298390124996,
+    "last": 106.86100006103516,
+    "pct": 0.08428911853632474,
     "state": "up",
-    "corr": -0.45614259321401956
+    "corr": -0.42272207058700473
   },
   "oil": {
     "ok": true,
-    "last": 77.94999694824219,
-    "pct": -0.8017369154139203,
+    "last": 78.20999908447266,
+    "pct": -0.47086120890850724,
     "state": "down",
-    "corr": 0.014064841563459378
+    "corr": -0.001755070918304725
   },
   "news": {
-    "usd": 0.8795066460445361,
-    "oil": -0.24039034822532823,
+    "usd": 0.8798481256928199,
+    "oil": -0.23848554459779098,
     "shock": true,
     "usd_headlines": [
       "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39496470551551155,
-      "trust": 0.7052941169919849
+      "score": 0.47025335918002753,
+      "trust": 0.8397381413929063
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.37791767453757646,
+      "trust": 0.8328251770149994
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3933036199743512,
-      "trust": 0.9968277862022316
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
+      "score": 0.3542205552573248,
       "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08154158739443802,
-      "trust": 0.8154158739443802
+      "score": 0.0935717200351932,
+      "trust": 0.935717200351932
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07502492745758822,
-      "trust": 0.6252077288132352
+      "score": 0.05430248980231856,
+      "trust": 0.678781122528982
     }
   ],
   "record": {
