@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 09:33 UTC",
+  "updated": "2026-12-30 09:48 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3550.22,
+  "price": 3549.08,
   "stance": "Strategy: the SELL plan from 08:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.66,
-      "sl": 3529.66,
-      "tp1": 3545.46,
+      "entry_high": 3534.7,
+      "sl": 3529.7,
+      "tp1": 3545.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T09:33:24.479570+00:00"
+      "checked_at": "2026-12-30T09:48:07.790324+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.09,
+      "entry_low": 3569.05,
       "entry_high": 3572.77,
-      "sl": 3574.09,
-      "tp1": 3558.29,
+      "sl": 3574.05,
+      "tp1": 3558.35,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.61,
+      "score": 0.69,
       "style": "trend_align",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T09:33:24.479570+00:00"
+      "checked_at": "2026-12-30T09:48:07.790324+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3554.7511324786324,
-    "atr": 2.404285714285769,
+    "vwap": 3554.6604279348953,
+    "atr": 2.324285714285744,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.46039722421631485
+    "range_pos": 0.43311797080641123
   },
   "dxy": {
     "ok": true,
-    "last": 106.9209976196289,
-    "pct": 0.1404818642272079,
+    "last": 106.88999938964844,
+    "pct": 0.1114494219914426,
     "state": "up",
-    "corr": -0.546301356682095
+    "corr": -0.5371103402118084
   },
   "oil": {
-    "ok": true,
-    "last": 77.9000015258789,
-    "pct": -0.8653605107286294,
-    "state": "down",
-    "corr": -0.16079568565594746
+    "ok": false,
+    "last": null,
+    "pct": 0.0,
+    "state": "flat",
+    "corr": null
   },
   "news": {
-    "usd": 0.880639829390433,
-    "oil": -0.23721994075190417,
+    "usd": 0.8847856503680582,
+    "oil": -0.3851492434700397,
     "shock": true,
     "usd_headlines": [
       "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
@@ -79,9 +79,9 @@
       "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn"
     ],
     "oil_headlines": [
+      "Oil Prices Fall Over 1% as US Crude Inventories Rise - grafa.com",
       "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media",
-      "Crude Oil Falls As Middle East Tensions Raise Geopolitical Supply Risks Further By Kedia Advisory - Investing.com India",
-      "Crude Oil: Prices Fall Below $90 Amid Thin Holiday Trading; Situation in the Strait of Hormuz Takes Center Stage - Sunsirs"
+      "Crude Oil Falls As Middle East Tensions Raise Geopolitical Supply Risks Further By Kedia Advisory - Investing.com India"
     ]
   },
   "events": [
@@ -97,32 +97,32 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.6129593302830396,
-      "trust": 0.8328251770149994
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.47025335918002753,
-      "trust": 0.8397381413929063
+      "score": 0.6888396510345506,
+      "trust": 0.9359234389056392
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.44096473532813685,
-      "trust": 1.0
+      "score": 0.39690207383698667,
+      "trust": 0.9652794903441169
     },
     {
-      "style": "Fade the session range",
+      "style": "Stand aside",
       "bias": "flat",
-      "score": 0.09359000350709896,
-      "trust": 0.9359000350709896
+      "score": 0.33557374834420034,
+      "trust": 0.5992388363289292
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08145373470347783,
-      "trust": 0.6787811225289819
+      "score": 0.10987489499326787,
+      "trust": 0.915624124943899
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0997748764223822,
+      "trust": 0.997748764223822
     }
   ],
   "record": {
