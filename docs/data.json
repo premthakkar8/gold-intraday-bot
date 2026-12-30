@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 20:22 UTC",
+  "updated": "2026-12-30 20:37 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3526.99,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.20). Take an entry only if price reaches it.",
+  "price": 3526.64,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3513.72,
-      "entry_high": 3516.63,
-      "sl": 3511.63,
-      "tp1": 3529.35,
+      "entry_high": 3516.77,
+      "sl": 3511.77,
+      "tp1": 3529.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,49 +18,49 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-30T17:55:40.237595+00:00",
-      "checked_at": "2026-12-30T20:22:27.335119+00:00"
+      "checked_at": "2026-12-30T20:37:13.501557+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.86,
+      "entry_low": 3569.72,
       "entry_high": 3572.77,
-      "sl": 3574.86,
-      "tp1": 3557.14,
+      "sl": 3574.72,
+      "tp1": 3557.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.2,
-      "style": "dollar_lead",
+      "score": 0.4,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T20:22:27.335119+00:00"
+      "checked_at": "2026-12-30T20:37:13.501557+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3543.469179802041,
-    "atr": 3.7935714285714375,
+    "vwap": 3543.2414218902954,
+    "atr": 3.5514285714286222,
     "day_low": 3513.72,
     "day_high": 3572.77,
-    "range_pos": 0.22472480948348758
+    "range_pos": 0.2187976291278583
   },
   "dxy": {
     "ok": true,
-    "last": 106.9469985961914,
-    "pct": 0.16483395951135463,
+    "last": 106.95899963378906,
+    "pct": 0.1760739377631043,
     "state": "up",
-    "corr": -0.22164000403767445
+    "corr": -0.25056647965227924
   },
   "oil": {
     "ok": false,
@@ -70,13 +70,13 @@
     "corr": null
   },
   "news": {
-    "usd": 0.9411088294702002,
-    "oil": -0.89921110413061,
+    "usd": 0.9301735941900053,
+    "oil": -0.8996302385374793,
     "shock": true,
     "usd_headlines": [
       "US Dollar Holds Gains as Fed Minutes Signal More Rate Hikes - Global Banking & Finance Review",
       "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-      "Fed minutes signal more rate hikes ahead in 2027 - Proactive financial news"
+      "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show - International Business Times"
     ],
     "oil_headlines": [
       "CME : WTI Crude Oil futures drop below $77 on inventory build. - www.marketscreener.com",
@@ -87,34 +87,34 @@
   "events": [],
   "scorecard": [
     {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.4038780615330583,
+      "trust": 0.936637433982046
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4179440980118764,
-      "trust": 0.7463287464497792
+      "score": 0.38210226978335843,
+      "trust": 0.6823254817559972
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20389384548744546,
-      "trust": 0.9547307411492153
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.108657963982263,
-      "trust": 1.08657963982263
+      "score": 0.21552990014656642,
+      "trust": 0.9673827304696133
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.09673348978588972,
-      "trust": 0.8061124148824144
+      "score": 0.12369562166771665,
+      "trust": 1.030796847230972
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08590697716940587,
-      "trust": 0.8590697716940587
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
