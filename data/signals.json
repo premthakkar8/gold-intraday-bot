@@ -1,80 +1,58 @@
 {
-  "updated_at": "2026-12-30T02:26:14.726913+00:00",
-  "atr": 4.709999999999939,
-  "price": 3551.9,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.35). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-30T02:41:17.243781+00:00",
+  "atr": 4.1049999999998885,
+  "price": 3549.06,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3533.39,
-      "sl": 3528.39,
-      "tp1": 3545.69,
-      "tp2": 3547.37,
-      "rr": 3.6,
+      "entry_high": 3533.72,
+      "sl": 3528.72,
+      "tp1": 3546.37,
+      "tp2": null,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.15,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.15. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T02:39:21.272774+00:00"
+      "checked_at": "2026-12-30T02:54:26.099477+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3554.19,
+      "entry_low": 3553.86,
       "entry_high": 3556.6,
-      "sl": 3559.19,
-      "tp1": 3545.69,
-      "tp2": 3540.21,
-      "rr": 2.6,
+      "sl": 3558.86,
+      "tp1": 3546.37,
+      "tp2": 3540.71,
+      "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.35,
+      "score": 0.4,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.35 (Trade with the dollar), hawkish dollar news +0.96, price above VWAP.",
+      "reason": "Score 0.40 (Trade with the dollar), hawkish dollar news +0.96, price above VWAP.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T02:39:21.272774+00:00"
+      "checked_at": "2026-12-30T02:54:26.099477+00:00"
     }
   ],
   "research": [
-    "Gold 3551.74 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3545.69, ATR 4.71, day range 3530.98-3556.60.",
-    "DXY 106.78 (+0.00% today, flat), gold-dollar corr -0.33.",
-    "WTI 78.23 (-0.45% today, down), gold-oil corr +0.61.",
+    "Gold 3551.35 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3546.37, ATR 4.10, day range 3530.98-3556.60.",
+    "DXY 106.77 (+0.00% today, flat), gold-dollar corr -0.28.",
+    "WTI 78.23 (-0.45% today, down), gold-oil corr +0.63.",
     "Headlines: dollar +0.96, oil -0.32, fresh shock.",
-    "Dollar: Global Gold Hits More Than One-Month Low as US Dollar and Treasury Yields Rise Together - BigGo Finance",
-    "Oil: WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - TradingKey",
+    "Dollar: Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
+    "Oil: WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - NewsBreak: Local News & Alerts",
     "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3574.91,
-      "entry_high": 3577.18,
-      "sl": 3572.18,
-      "tp1": 3591.51,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.39,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.39 (Trade the oil shock), oil supply news +0.46, price below VWAP.",
-      "created_at": "2026-12-29T14:44:17.261057+00:00",
-      "checked_at": "2026-12-29T14:45:20.279414+00:00",
-      "entry": 3577.18,
-      "entered_at": "2026-12-29T14:45:20.279414+00:00",
-      "closed": "sl"
-    },
     {
       "side": "BUY",
       "entry_low": 3559.43,
@@ -230,5 +208,5 @@
       "closed": null
     }
   ],
-  "last_check": "2026-12-30T02:39:21.272774+00:00"
+  "last_check": "2026-12-30T02:54:26.099477+00:00"
 }
