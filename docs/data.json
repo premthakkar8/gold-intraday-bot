@@ -1,34 +1,15 @@
 {
-  "updated": "2026-12-30 15:57 UTC",
+  "updated": "2026-12-30 16:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3535.36,
+  "price": 3526.81,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3521.53,
-      "entry_high": 3524.08,
-      "sl": 3519.08,
-      "tp1": 3537.71,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.62,
-      "style": "range_fade",
-      "favored": true,
-      "ready": true,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T15:57:22.124357+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3570.22,
-      "entry_high": 3572.77,
-      "sl": 3575.22,
-      "tp1": 3556.59,
+      "entry_high": 3524.13,
+      "sl": 3519.13,
+      "tp1": 3537.63,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -39,8 +20,27 @@
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-30T13:29:00.128166+00:00",
+      "checked_at": "2026-12-30T16:12:01.282184+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3570.17,
+      "entry_high": 3572.77,
+      "sl": 3575.17,
+      "tp1": 3556.67,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.28,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T15:57:22.124357+00:00"
+      "checked_at": "2026-12-30T16:12:01.282184+00:00"
     }
   ],
   "active": [],
@@ -49,32 +49,40 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3548.950887492986,
-    "atr": 4.457142857142799,
+    "vwap": 3548.665585961786,
+    "atr": 4.366428571428579,
     "day_low": 3521.53,
     "day_high": 3572.77,
-    "range_pos": 0.26990632318501145
+    "range_pos": 0.1030444964871149
   },
   "dxy": {
     "ok": true,
-    "last": 106.7699966430664,
-    "pct": -0.0009432149581887814,
+    "last": 106.77799987792969,
+    "pct": 0.006552485732266005,
     "state": "flat",
-    "corr": -0.2169135094361402
+    "corr": -0.2730930970552394
   },
   "oil": {
     "ok": true,
-    "last": 76.87999725341797,
-    "pct": -2.1634061313611217,
+    "last": 76.87000274658203,
+    "pct": -2.176125024976606,
     "state": "down",
-    "corr": -0.2546551405007401
+    "corr": -0.2142981514649099
   },
   "news": {
-    "usd": 0.0,
-    "oil": 0.0,
-    "shock": false,
-    "usd_headlines": [],
-    "oil_headlines": []
+    "usd": 0.9240638232719516,
+    "oil": -0.7709888110330855,
+    "shock": true,
+    "usd_headlines": [
+      "Dollar gains before Fed meeting minutes - Lexington Herald Leader",
+      "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
+      "US Treasury Yields Rise for a Ninth Session, Putting Equity Valuations Under Scrutiny - kalkine.ca"
+    ],
+    "oil_headlines": [
+      "US crude oil inventories rise 4.960M vs -2.100M expected - investingLive",
+      "Southwest Airlines (NYSE:LUV) Stock Rises Today as Crude Oil Slips and Jet Fuel Costs Ease - kalkine.com",
+      "SM Energy (NYSE:SM) Stock Slips Today as Crude Oil Eases on a Surprise Inventory Build - kalkine.com"
+    ]
   },
   "events": [
     {
@@ -87,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Fade the session range",
-      "bias": "long",
-      "score": 0.6209830587053081,
-      "trust": 0.9830562639200922
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.13106534167410394,
-      "trust": 0.5957515530641089
+      "score": 0.39817280856480697,
+      "trust": 0.6032921341891014
     },
     {
       "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.11276033976016175,
-      "trust": 0.939669498001348
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.11063720767380808,
-      "trust": 0.9219767306150674
+      "bias": "short",
+      "score": 0.27606094246829366,
+      "trust": 0.9612403220659226
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.10845717359322676,
+      "trust": 1.0845717359322675
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.10287755772910374,
+      "trust": 0.8573129810758646
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08312064017032167,
+      "trust": 0.8312064017032167
     }
   ],
   "record": {
