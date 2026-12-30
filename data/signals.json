@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-30T15:12:41.620800+00:00",
-  "atr": 4.809285714285644,
-  "price": 3548.79,
+  "updated_at": "2026-12-30T15:27:28.809421+00:00",
+  "atr": 4.730714285714222,
+  "price": 3543.9,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3521.53,
-      "entry_high": 3523.88,
-      "sl": 3518.88,
-      "tp1": 3538.0,
+      "entry_high": 3523.93,
+      "sl": 3518.93,
+      "tp1": 3537.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.41,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.41 (Trade with the intraday trend), price below VWAP.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T15:25:50.708606+00:00"
+      "checked_at": "2026-12-30T15:40:37.821430+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3570.42,
+      "entry_low": 3570.37,
       "entry_high": 3572.77,
-      "sl": 3575.42,
-      "tp1": 3556.3,
+      "sl": 3575.37,
+      "tp1": 3556.37,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.51,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": false,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T15:25:50.708606+00:00"
+      "checked_at": "2026-12-30T15:40:37.821430+00:00"
     }
   ],
   "research": [
-    "Gold 3551.54 (VANTAGE:XAUUSD). 5m sideways, 1h sideways. VWAP 3549.27, ATR 4.81, day range 3521.53-3572.77.",
-    "DXY 106.83 (+0.05% today, flat), gold-dollar corr -0.31.",
-    "WTI 76.94 (-2.09% today, down), gold-oil corr -0.25.",
-    "Headlines: dollar +0.93, oil -0.42, fresh shock.",
-    "Dollar: US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
+    "Gold 3548.12 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3549.27, ATR 4.73, day range 3521.53-3572.77.",
+    "DXY 106.86 (+0.09% today, up), gold-dollar corr -0.33.",
+    "WTI 76.90 (-2.14% today, down), gold-oil corr -0.25.",
+    "Headlines: dollar +0.93, oil -0.41, fresh shock.",
+    "Dollar: Dollar gains before Fed meeting minutes - Lexington Herald Leader",
     "Oil: Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
     "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
   ],
@@ -251,5 +251,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-30T15:25:50.708606+00:00"
+  "last_check": "2026-12-30T15:40:37.821430+00:00"
 }

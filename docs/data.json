@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-30 15:12 UTC",
+  "updated": "2026-12-30 15:27 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3551.54,
+  "price": 3548.12,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3521.53,
-      "entry_high": 3523.88,
-      "sl": 3518.88,
-      "tp1": 3538.0,
+      "entry_high": 3523.93,
+      "sl": 3518.93,
+      "tp1": 3537.93,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.41,
+      "style": "trend_align",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.41 (Trade with the intraday trend), price below VWAP.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T15:12:41.620800+00:00"
+      "checked_at": "2026-12-30T15:27:28.809421+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3570.42,
+      "entry_low": 3570.37,
       "entry_high": 3572.77,
-      "sl": 3575.42,
-      "tp1": 3556.3,
+      "sl": 3575.37,
+      "tp1": 3556.37,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.51,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": false,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T15:12:41.620800+00:00"
+      "checked_at": "2026-12-30T15:27:28.809421+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3549.2746597718174,
-    "atr": 4.809285714285644,
+    "vwap": 3549.271864625426,
+    "atr": 4.730714285714222,
     "day_low": 3521.53,
     "day_high": 3572.77,
-    "range_pos": 0.5856752537080385
+    "range_pos": 0.5189305230288799
   },
   "dxy": {
     "ok": true,
-    "last": 106.8280029296875,
-    "pct": 0.05338453751991202,
-    "state": "flat",
-    "corr": -0.30836915184689995
+    "last": 106.86199951171875,
+    "pct": 0.08522518792664846,
+    "state": "up",
+    "corr": -0.32633066319258464
   },
   "oil": {
     "ok": true,
-    "last": 76.94000244140625,
-    "pct": -2.0870442242727365,
+    "last": 76.9000015258789,
+    "pct": -2.137948925971961,
     "state": "down",
-    "corr": -0.24742634212461276
+    "corr": -0.24566747242326073
   },
   "news": {
-    "usd": 0.9290814973494002,
-    "oil": -0.41583541385507033,
+    "usd": 0.9348483585150482,
+    "oil": -0.4121047529615249,
     "shock": true,
     "usd_headlines": [
+      "Dollar gains before Fed meeting minutes - Lexington Herald Leader",
       "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
-      "US Treasury Yields Rise for a Ninth Session, Putting Equity Valuations Under Scrutiny - kalkine.ca",
-      "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the ..."
+      "US Treasury Yields Rise for a Ninth Session, Putting Equity Valuations Under Scrutiny - kalkine.ca"
     ],
     "oil_headlines": [
       "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.513181342891677,
-      "trust": 0.9612403220659226
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39817280856480697,
-      "trust": 0.6032921341891014
+      "score": 0.4650537749589992,
+      "trust": 0.6119128617881568
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.10850561496956175,
-      "trust": 1.0850561496956175
+      "bias": "long",
+      "score": 0.40539442854417945,
+      "trust": 1.0134860713604485
     },
     {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.10287755772910374,
-      "trust": 0.8573129810758646
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.3678019818574622,
+      "trust": 1.087944671827984
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08302395781979521,
-      "trust": 0.8302395781979521
+      "score": 0.09127975590683199,
+      "trust": 0.9127975590683198
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.08921631036586301,
+      "trust": 0.7434692530488585
     }
   ],
   "record": {
