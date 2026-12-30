@@ -1,53 +1,54 @@
 {
-  "updated_at": "2026-12-30T03:10:44.685819+00:00",
-  "atr": 3.890000000000003,
-  "price": 3553.64,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.45). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-30T03:25:28.822679+00:00",
+  "atr": 3.69571428571427,
+  "price": 3550.97,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.33). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3533.84,
-      "sl": 3528.84,
-      "tp1": 3546.69,
+      "entry_high": 3533.95,
+      "sl": 3528.95,
+      "tp1": 3546.53,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.1,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T03:23:52.844922+00:00"
+      "checked_at": "2026-12-30T03:38:35.956372+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3553.74,
+      "entry_low": 3553.63,
       "entry_high": 3556.6,
-      "sl": 3558.74,
-      "tp1": 3547.15,
-      "tp2": 3540.89,
+      "sl": 3558.63,
+      "tp1": 3547.49,
+      "tp2": 3541.05,
       "rr": 2.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.45,
-      "style": "oil_shock",
+      "score": 0.33,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.45 (Trade the oil shock), price above VWAP.",
+      "reason": "Score 0.33 (Trade with the dollar), hawkish dollar news +0.83, price above VWAP.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T03:23:52.844922+00:00"
+      "checked_at": "2026-12-30T03:38:35.956372+00:00"
     }
   ],
   "research": [
-    "Gold 3550.35 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3547.15, ATR 3.89, day range 3530.98-3556.60.",
-    "DXY 106.78 (+0.01% today, flat), gold-dollar corr -0.24.",
-    "WTI 78.57 (-0.01% today, flat), gold-oil corr +0.44.",
-    "Headlines: dollar +0.00, oil -0.51, fresh shock.",
+    "Gold 3552.14 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3547.49, ATR 3.70, day range 3530.98-3556.60.",
+    "DXY 106.83 (+0.06% today, flat), gold-dollar corr -0.26.",
+    "WTI 78.48 (-0.13% today, flat), gold-oil corr +0.50.",
+    "Headlines: dollar +0.83, oil -0.32, fresh shock.",
+    "Dollar: Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes - FXStreet",
     "Oil: WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - NewsBreak: Local News & Alerts",
     "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
   ],
@@ -207,5 +208,5 @@
       "closed": null
     }
   ],
-  "last_check": "2026-12-30T03:23:52.844922+00:00"
+  "last_check": "2026-12-30T03:38:35.956372+00:00"
 }
