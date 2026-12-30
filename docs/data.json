@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 03:40 UTC",
+  "updated": "2026-12-30 03:54 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3551.33,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
+  "price": 3550.72,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3533.86,
-      "sl": 3528.86,
-      "tp1": 3546.66,
+      "entry_high": 3534.01,
+      "sl": 3529.01,
+      "tp1": 3546.44,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,29 +18,29 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T03:40:11.000934+00:00"
+      "checked_at": "2026-12-30T03:54:54.738552+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3553.72,
+      "entry_low": 3553.57,
       "entry_high": 3556.6,
-      "sl": 3558.72,
-      "tp1": 3547.64,
-      "tp2": 3540.92,
+      "sl": 3558.57,
+      "tp1": 3547.76,
+      "tp2": 3541.14,
       "rr": 2.1,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.23,
+      "score": 0.44,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.23. Take it only with a clear reaction at the entry.",
+      "status": "valid",
+      "reason": "Score 0.44 (Trade with the dollar), hawkish dollar news +0.84, price above VWAP.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T03:40:11.000934+00:00"
+      "checked_at": "2026-12-30T03:54:54.738552+00:00"
     }
   ],
   "active": [
@@ -69,32 +69,32 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3547.6355473925832,
-    "atr": 3.851428571428609,
+    "vwap": 3547.763202249994,
+    "atr": 3.588571428571478,
     "day_low": 3530.98,
     "day_high": 3556.6,
-    "range_pos": 0.7943013270882122
+    "range_pos": 0.7704918032786833
   },
   "dxy": {
     "ok": true,
-    "last": 106.8280029296875,
-    "pct": 0.05338453751991202,
+    "last": 106.83200073242188,
+    "pct": 0.057128815081206874,
     "state": "flat",
-    "corr": -0.2736936862887549
+    "corr": -0.31806167370005844
   },
   "oil": {
     "ok": true,
-    "last": 78.44999694824219,
-    "pct": -0.16544270779225445,
+    "last": 78.36000061035156,
+    "pct": -0.27997100480618836,
     "state": "flat",
-    "corr": 0.4468791188573553
+    "corr": 0.438574996320354
   },
   "news": {
-    "usd": 0.8297866458351163,
-    "oil": -0.32134398462394714,
+    "usd": 0.8350467060424938,
+    "oil": -0.3211525311108182,
     "shock": true,
     "usd_headlines": [
       "Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes - FXStreet",
@@ -120,39 +120,39 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40868255344041765,
-      "trust": 0.6192159900612388
+      "score": 0.4609480993768339,
+      "trust": 0.6984062111770211
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.22921338267510102,
-      "trust": 0.48117116579744945
+      "score": 0.44014315138695836,
+      "trust": 0.8971958269157205
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.3862571945017296,
+      "trust": 0.7923944508246878
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08675734038279666,
-      "trust": 0.8675734038279665
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.07702517445541422,
-      "trust": 0.7702517445541421
+      "score": 0.09913402015449307,
+      "trust": 0.9913402015449306
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.0756468067714902,
-      "trust": 0.9455850846436274
+      "score": 0.09815067294520394,
+      "trust": 1.2268834118150491
     }
   ],
   "record": {
     "graded": 430,
-    "wins": 90,
+    "wins": 91,
     "losses": 262,
-    "scratches": 78,
-    "avg_r": -0.301998309295841
+    "scratches": 77,
+    "avg_r": -0.29967272790049215
   }
 }
