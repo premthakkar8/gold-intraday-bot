@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 10:02 UTC",
+  "updated": "2026-12-30 10:17 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3548.04,
-  "stance": "Strategy: the SELL plan from 08:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3549.01,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.44). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.75,
-      "sl": 3529.75,
-      "tp1": 3545.32,
+      "entry_high": 3534.87,
+      "sl": 3529.87,
+      "tp1": 3545.15,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T10:02:48.858158+00:00"
+      "checked_at": "2026-12-30T10:17:30.580652+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.0,
+      "entry_low": 3568.88,
       "entry_high": 3572.77,
-      "sl": 3574.0,
-      "tp1": 3558.43,
+      "sl": 3573.88,
+      "tp1": 3558.6,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.78,
-      "style": "trend_align",
+      "score": 0.44,
+      "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T10:02:48.858158+00:00"
+      "checked_at": "2026-12-30T10:17:30.580652+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "down",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3554.5329691558395,
-    "atr": 2.2342857142856962,
+    "vwap": 3554.443839743339,
+    "atr": 2.022142857142821,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.40823163436228666
+    "range_pos": 0.4314429289303713
   },
   "dxy": {
     "ok": true,
-    "last": 106.92900085449219,
-    "pct": 0.1479775649176627,
+    "last": 106.91899871826172,
+    "pct": 0.13860972544656047,
     "state": "up",
-    "corr": -0.5672047323109278
+    "corr": -0.5560284487859132
   },
   "oil": {
     "ok": true,
-    "last": 77.44000244140625,
-    "pct": -1.4507500166510705,
+    "last": 77.25,
+    "pct": -1.6925449224526143,
     "state": "down",
-    "corr": -0.020902671115202193
+    "corr": -0.047854321494240466
   },
   "news": {
-    "usd": 0.8853262116061311,
-    "oil": -0.38607276793817547,
+    "usd": 0.8859679872965054,
+    "oil": -0.2555405192243615,
     "shock": true,
     "usd_headlines": [
       "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
@@ -95,41 +95,41 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.775729088505101,
-      "trust": 1.0539797398167132
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.4702533591800276,
+      "trust": 0.8397381413929064
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.5392470938680154,
-      "trust": 1.1867682121357646
+      "score": 0.44251204400996136,
+      "trust": 1.0
     },
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.3294179513250976,
-      "trust": 0.58824634165196
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.09155213912732839,
-      "trust": 0.7629344927277366
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.3358491546946848,
+      "trust": 0.8826186982134671
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09077808858501518,
-      "trust": 0.9077808858501517
+      "score": 0.09361716066535536,
+      "trust": 0.9361716066535535
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.08145373470347783,
+      "trust": 0.6787811225289819
     }
   ],
   "record": {
     "graded": 429,
     "wins": 91,
-    "losses": 260,
-    "scratches": 78,
-    "avg_r": -0.29570926106576134
+    "losses": 259,
+    "scratches": 79,
+    "avg_r": -0.29337825873475903
   }
 }
