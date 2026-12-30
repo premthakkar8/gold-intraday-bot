@@ -2,33 +2,6 @@
   "half_life_days": 5.0,
   "observations": [
     {
-      "id": "81d2dfdf",
-      "opened_at": "2026-11-26T00:56:17.324084+00:00",
-      "resolved_at": "2026-11-26T01:10:52.075368+00:00",
-      "horizon_minutes": 120,
-      "regime": {
-        "dxy": "flat",
-        "oil": "flat",
-        "structure": "sideways",
-        "news": "usd",
-        "session": "asia"
-      },
-      "style": "range_fade",
-      "bias": "long",
-      "entry_low": 3561.29,
-      "entry_high": 3562.857607142857,
-      "invalidation": 3557.857607142857,
-      "target": 3573.4843911717444,
-      "price_at_plan": 3562.4,
-      "atr": 6.2407142857143105,
-      "outcome": "loss",
-      "r_multiple": -1.0,
-      "tier": "normal",
-      "units": 1.0,
-      "risk_usd": 5.0,
-      "confidence": 0.58
-    },
-    {
       "id": "7fd6ca5d",
       "opened_at": "2026-11-26T01:10:52.075368+00:00",
       "resolved_at": "2026-11-26T01:25:27.585873+00:00",
@@ -13477,7 +13450,7 @@
     {
       "id": "22008fc7",
       "opened_at": "2026-12-30T04:39:02.217866+00:00",
-      "resolved_at": null,
+      "resolved_at": "2026-12-30T06:51:33.506089+00:00",
       "horizon_minutes": 120,
       "regime": {
         "dxy": "flat",
@@ -13494,12 +13467,39 @@
       "target": 3545.404017857143,
       "price_at_plan": 3548.99,
       "atr": 2.3321428571428635,
-      "outcome": null,
-      "r_multiple": null,
+      "outcome": "scratch",
+      "r_multiple": 0.0,
       "tier": "normal",
       "units": 1.0,
       "risk_usd": 5.0,
       "confidence": 0.6610721749521175
+    },
+    {
+      "id": "30af2d17",
+      "opened_at": "2026-12-30T06:51:33.506089+00:00",
+      "resolved_at": null,
+      "horizon_minutes": 120,
+      "regime": {
+        "dxy": "flat",
+        "oil": "down",
+        "structure": "up",
+        "news": "mixed",
+        "session": "asia"
+      },
+      "style": "stand_aside",
+      "bias": "flat",
+      "entry_low": null,
+      "entry_high": null,
+      "invalidation": null,
+      "target": null,
+      "price_at_plan": 3567.13,
+      "atr": 2.5514285714286222,
+      "outcome": null,
+      "r_multiple": null,
+      "tier": null,
+      "units": null,
+      "risk_usd": null,
+      "confidence": 0.4697008894414874
     }
   ]
 }

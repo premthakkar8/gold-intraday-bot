@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-30 06:36 UTC",
+  "updated": "2026-12-30 06:51 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3567.16,
-  "stance": "Strategy: the BUY plan from 04:39 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3567.13,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.22,
-      "sl": 3529.22,
-      "tp1": 3546.12,
+      "entry_high": 3534.58,
+      "sl": 3529.58,
+      "tp1": 3545.58,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.04,
+      "score": 0.11,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T06:36:41.970790+00:00"
+      "checked_at": "2026-12-30T06:51:33.506089+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.53,
+      "entry_low": 3569.17,
       "entry_high": 3572.77,
-      "sl": 3574.53,
-      "tp1": 3557.63,
+      "sl": 3574.17,
+      "tp1": 3558.17,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.39,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.36 (Trade with the dollar), hawkish dollar news +0.86, price above VWAP.",
+      "reason": "Score 0.39 (Trade with the dollar), hawkish dollar news +0.91, price above VWAP.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T06:36:41.970790+00:00"
+      "checked_at": "2026-12-30T06:51:33.506089+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3552.7183009883047,
-    "atr": 3.200714285714347,
+    "vwap": 3553.186886198593,
+    "atr": 2.5514285714286222,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.8657573582196666
+    "range_pos": 0.8650394831299383
   },
   "dxy": {
     "ok": true,
-    "last": 106.75599670410156,
-    "pct": -0.014055331990585857,
+    "last": 106.78099822998047,
+    "pct": 0.00936069390323715,
     "state": "flat",
-    "corr": -0.2788565600028581
+    "corr": -0.38575463499788676
   },
   "oil": {
     "ok": true,
-    "last": 78.0,
-    "pct": -0.7381036110201155,
+    "last": 78.0199966430664,
+    "pct": -0.712656114710051,
     "state": "down",
-    "corr": 0.20560218769728353
+    "corr": 0.037487367629124385
   },
   "news": {
-    "usd": 0.8642546832605589,
-    "oil": -0.35952242968983456,
+    "usd": 0.9070351918957119,
+    "oil": -0.3628139397792099,
     "shock": true,
     "usd_headlines": [
       "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85%...",
@@ -126,33 +126,33 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3588681723219631,
-      "trust": 0.7256840287388144
+      "score": 0.39436590835595603,
+      "trust": 0.7256840287388145
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11635059436843746,
-      "trust": 0.9695882864036456
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.0974174980697774,
-      "trust": 0.974174980697774
+      "score": 0.11721937882150137,
+      "trust": 0.9768281568458448
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.04040723424907101,
-      "trust": 0.7245335171072441
+      "score": 0.10659840577036721,
+      "trust": 0.724927283307399
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0974211896331258,
+      "trust": 0.9742118963312578
     }
   ],
   "record": {
     "graded": 430,
     "wins": 91,
-    "losses": 262,
-    "scratches": 77,
-    "avg_r": -0.29967272790049215
+    "losses": 261,
+    "scratches": 78,
+    "avg_r": -0.2973471465051433
   }
 }
