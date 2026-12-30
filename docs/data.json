@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30 15:27 UTC",
+  "updated": "2026-12-30 15:42 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3548.12,
+  "price": 3543.19,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
@@ -14,14 +14,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
+      "score": 0.51,
       "style": "trend_align",
       "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.41 (Trade with the intraday trend), price below VWAP.",
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T15:27:28.809421+00:00"
+      "checked_at": "2026-12-30T15:42:21.478486+00:00"
     },
     {
       "side": "SELL",
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T15:27:28.809421+00:00"
+      "checked_at": "2026-12-30T15:42:21.478486+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "up",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3549.271864625426,
-    "atr": 4.730714285714222,
+    "vwap": 3549.1525867951677,
+    "atr": 4.731428571428523,
     "day_low": 3521.53,
     "day_high": 3572.77,
-    "range_pos": 0.5189305230288799
+    "range_pos": 0.4227166276346594
   },
   "dxy": {
     "ok": true,
-    "last": 106.86199951171875,
-    "pct": 0.08522518792664846,
-    "state": "up",
-    "corr": -0.32633066319258464
+    "last": 106.8010025024414,
+    "pct": 0.028096372845441583,
+    "state": "flat",
+    "corr": -0.22486912340660414
   },
   "oil": {
-    "ok": true,
-    "last": 76.9000015258789,
-    "pct": -2.137948925971961,
-    "state": "down",
-    "corr": -0.24566747242326073
+    "ok": false,
+    "last": null,
+    "pct": 0.0,
+    "state": "flat",
+    "corr": null
   },
   "news": {
-    "usd": 0.9348483585150482,
-    "oil": -0.4121047529615249,
+    "usd": 0.9340021594784997,
+    "oil": -0.4082373409326215,
     "shock": true,
     "usd_headlines": [
       "Dollar gains before Fed meeting minutes - Lexington Herald Leader",
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.4650537749589992,
-      "trust": 0.6119128617881568
-    },
-    {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.40539442854417945,
-      "trust": 1.0134860713604485
+      "score": 0.5134639368264454,
+      "trust": 0.8228588731193034
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.4151141473560276,
+      "trust": 0.6289608293273145
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3678019818574622,
-      "trust": 1.087944671827984
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09127975590683199,
-      "trust": 0.9127975590683198
+      "score": 0.3727124882809349,
+      "trust": 0.7246222350105078
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.08921631036586301,
-      "trust": 0.7434692530488585
+      "score": 0.14558343546013333,
+      "trust": 1.2131952955011112
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.0942304745229889,
+      "trust": 0.9423047452298889
     }
   ],
   "record": {

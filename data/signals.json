@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T15:27:28.809421+00:00",
-  "atr": 4.730714285714222,
-  "price": 3543.9,
+  "updated_at": "2026-12-30T15:42:21.478486+00:00",
+  "atr": 4.731428571428523,
+  "price": 3537.01,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
@@ -14,14 +14,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
+      "score": 0.51,
       "style": "trend_align",
       "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.41 (Trade with the intraday trend), price below VWAP.",
+      "ready": true,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T15:40:37.821430+00:00"
+      "checked_at": "2026-12-30T15:55:28.818832+00:00"
     },
     {
       "side": "SELL",
@@ -40,13 +40,12 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T15:40:37.821430+00:00"
+      "checked_at": "2026-12-30T15:55:28.818832+00:00"
     }
   ],
   "research": [
-    "Gold 3548.12 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3549.27, ATR 4.73, day range 3521.53-3572.77.",
-    "DXY 106.86 (+0.09% today, up), gold-dollar corr -0.33.",
-    "WTI 76.90 (-2.14% today, down), gold-oil corr -0.25.",
+    "Gold 3543.19 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3549.15, ATR 4.73, day range 3521.53-3572.77.",
+    "DXY 106.80 (+0.03% today, flat), gold-dollar corr -0.22.",
     "Headlines: dollar +0.93, oil -0.41, fresh shock.",
     "Dollar: Dollar gains before Fed meeting minutes - Lexington Herald Leader",
     "Oil: Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
@@ -251,5 +250,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-30T15:40:37.821430+00:00"
+  "last_check": "2026-12-30T15:55:28.818832+00:00"
 }
