@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 17:11 UTC",
+  "updated": "2026-12-30 17:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3521.4,
+  "price": 3517.93,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3515.9,
-      "entry_high": 3518.89,
-      "sl": 3513.89,
-      "tp1": 3531.41,
+      "entry_high": 3519.14,
+      "sl": 3514.14,
+      "tp1": 3531.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-30T17:11:28.930273+00:00",
-      "checked_at": "2026-12-30T17:11:28.930273+00:00"
+      "checked_at": "2026-12-30T17:26:17.346962+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.78,
+      "entry_low": 3569.53,
       "entry_high": 3572.77,
-      "sl": 3574.78,
-      "tp1": 3557.26,
+      "sl": 3574.53,
+      "tp1": 3557.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T17:11:28.930273+00:00"
+      "checked_at": "2026-12-30T17:26:17.346962+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "down",
     "htf": "down",
     "session": "newyork",
-    "vwap": 3547.165941431337,
-    "atr": 3.6471428571428532,
+    "vwap": 3546.7962418870516,
+    "atr": 3.1935714285713988,
     "day_low": 3515.9,
     "day_high": 3572.77,
-    "range_pos": 0.0967117988394586
+    "range_pos": 0.035695445753468426
   },
   "dxy": {
     "ok": true,
     "last": 106.98899841308594,
     "pct": 0.20417031060854587,
     "state": "up",
-    "corr": -0.34283198091402006
+    "corr": -0.28300261091215995
   },
   "oil": {
     "ok": false,
@@ -70,18 +70,18 @@
     "corr": null
   },
   "news": {
-    "usd": 0.9221375277643687,
-    "oil": -0.7547036595916571,
+    "usd": 0.913976899858383,
+    "oil": -0.8227681463780476,
     "shock": true,
     "usd_headlines": [
       "Dollar gains before Fed meeting minutes - San Luis Obispo Tribune",
-      "Treasury yields rise for second day as investors brace for Fed minutes By Investing.com - Investing.com",
+      "US: Dollar gains before Fed meeting minutes - Forex Factory",
       "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca"
     ],
     "oil_headlines": [
+      "Dow Dips Over 300 Points; US Crude Oil Inventories Rise - Benzinga",
       "US crude oil inventories rise 4.960M vs -2.100M expected - investingLive",
-      "Southwest Airlines (NYSE:LUV) Stock Rises Today as Crude Oil Slips and Jet Fuel Costs Ease - kalkine.com",
-      "SM Energy (NYSE:SM) Stock Slips Today as Crude Oil Eases on a Surprise Inventory Build - kalkine.com"
+      "Tidewater (NYSE:TDW) Stock Slips Today as Crude Oil Eases on a Surprise Inventory Build - kalkine.com"
     ]
   },
   "events": [
@@ -103,20 +103,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3513409542832507,
-      "trust": 0.6273945612200904
+      "score": 0.3435608673036003,
+      "trust": 0.613501548756429
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.24202661557580737,
-      "trust": 0.9667302410806555
+      "score": 0.23303670052481934,
+      "trust": 0.9667776323756249
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12369562166771662,
-      "trust": 1.0307968472309719
+      "score": 0.12369562166771665,
+      "trust": 1.030796847230972
     },
     {
       "style": "Fade the session range",
@@ -126,10 +126,10 @@
     }
   ],
   "record": {
-    "graded": 429,
+    "graded": 430,
     "wins": 90,
-    "losses": 260,
+    "losses": 261,
     "scratches": 79,
-    "avg_r": -0.2980402633967637
+    "avg_r": -0.29967272790049215
   }
 }
