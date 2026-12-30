@@ -1,28 +1,49 @@
 {
-  "updated": "2026-12-30 05:37 UTC",
+  "updated": "2026-12-30 05:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3567.29,
+  "price": 3563.79,
   "stance": "Strategy: the BUY plan from 04:39 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.12,
-      "sl": 3529.12,
-      "tp1": 3546.28,
+      "entry_high": 3533.9,
+      "sl": 3528.9,
+      "tp1": 3546.59,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.18,
+      "score": 0.04,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T05:37:48.619913+00:00"
+      "checked_at": "2026-12-30T05:52:32.608589+00:00"
     },
+    {
+      "side": "SELL",
+      "entry_low": 3565.87,
+      "entry_high": 3568.79,
+      "sl": 3570.87,
+      "tp1": 3553.18,
+      "tp2": null,
+      "rr": 4.0,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.38,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.38 (Trade with the dollar), hawkish dollar news +0.86, price above VWAP.",
+      "created_at": "2026-12-30T05:37:48.619913+00:00",
+      "checked_at": "2026-12-30T05:52:32.608589+00:00"
+    }
+  ],
+  "active": [
     {
       "side": "SELL",
       "entry_low": 3565.18,
@@ -40,38 +61,40 @@
       "status": "valid",
       "reason": "Score 0.42 (Trade the oil shock), hawkish dollar news +0.86, price above VWAP.",
       "created_at": "2026-12-30T05:37:48.619913+00:00",
-      "checked_at": "2026-12-30T05:37:48.619913+00:00"
+      "checked_at": "2026-12-30T05:38:52.575814+00:00",
+      "entry": 3565.18,
+      "entered_at": "2026-12-30T05:38:52.575814+00:00",
+      "closed": null
     }
   ],
-  "active": [],
   "blackout": null,
   "chart": {
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3549.9358547297834,
-    "atr": 3.390714285714369,
+    "vwap": 3550.6692231345714,
+    "atr": 3.7750000000000585,
     "day_low": 3530.98,
-    "day_high": 3568.32,
-    "range_pos": 0.972415640064269
+    "day_high": 3568.79,
+    "range_pos": 0.8677598518910339
   },
   "dxy": {
     "ok": true,
-    "last": 106.78099822998047,
-    "pct": 0.00936069390323715,
+    "last": 106.77100372314453,
+    "pct": 0.0,
     "state": "flat",
-    "corr": -0.26195030799834385
+    "corr": -0.3794747579173169
   },
   "oil": {
     "ok": true,
-    "last": 78.29000091552734,
-    "pct": -0.36905180551005773,
-    "state": "flat",
-    "corr": 0.3036285017623205
+    "last": 78.2300033569336,
+    "pct": -0.445404003519347,
+    "state": "down",
+    "corr": 0.10973200488930285
   },
   "news": {
-    "usd": 0.8631075160137595,
-    "oil": -0.4625093599890304,
+    "usd": 0.8594168353205205,
+    "oil": -0.46492405251244145,
     "shock": true,
     "usd_headlines": [
       "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn",
@@ -97,32 +120,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4858477550575641,
-      "trust": 0.6228817372532873
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "short",
-      "score": 0.4232474376668635,
-      "trust": 1.1140306117648375
+      "score": 0.4697008894414875,
+      "trust": 0.6021806274890865
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2759468043621268,
-      "trust": 0.5637010373198938
+      "score": 0.3763236497395696,
+      "trust": 0.7256840287388144
     },
     {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.18389087341823704,
-      "trust": 0.824327028053779
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.11635059436843746,
+      "trust": 0.9695882864036456
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09209371421493695,
-      "trust": 0.9209371421493695
+      "score": 0.09740649669125391,
+      "trust": 0.9740649669125391
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.04034178934108637,
+      "trust": 0.7233600383913639
     }
   ],
   "record": {
