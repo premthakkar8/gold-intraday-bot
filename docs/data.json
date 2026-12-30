@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-30 05:52 UTC",
+  "updated": "2026-12-30 06:07 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3563.79,
+  "price": 3567.28,
   "stance": "Strategy: the BUY plan from 04:39 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3533.9,
-      "sl": 3528.9,
-      "tp1": 3546.59,
+      "entry_high": 3533.92,
+      "sl": 3528.92,
+      "tp1": 3546.57,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.04,
+      "score": 0.06,
       "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T05:52:32.608589+00:00"
+      "checked_at": "2026-12-30T06:07:11.855137+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3565.87,
+      "entry_low": 3565.85,
       "entry_high": 3568.79,
-      "sl": 3570.87,
-      "tp1": 3553.18,
+      "sl": 3570.85,
+      "tp1": 3553.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
+      "score": 0.36,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.38 (Trade with the dollar), hawkish dollar news +0.86, price above VWAP.",
+      "reason": "Score 0.36 (Trade with the dollar), hawkish dollar news +0.86, price above VWAP.",
       "created_at": "2026-12-30T05:37:48.619913+00:00",
-      "checked_at": "2026-12-30T05:52:32.608589+00:00"
+      "checked_at": "2026-12-30T06:07:11.855137+00:00"
     }
   ],
   "active": [
@@ -72,29 +72,29 @@
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3550.6692231345714,
-    "atr": 3.7750000000000585,
+    "vwap": 3551.326454732035,
+    "atr": 3.7400000000000415,
     "day_low": 3530.98,
     "day_high": 3568.79,
-    "range_pos": 0.8677598518910339
+    "range_pos": 0.9600634752710985
   },
   "dxy": {
     "ok": true,
-    "last": 106.77100372314453,
-    "pct": 0.0,
+    "last": 106.75900268554688,
+    "pct": -0.011239978251749647,
     "state": "flat",
-    "corr": -0.3794747579173169
+    "corr": -0.29434025946402337
   },
   "oil": {
     "ok": true,
-    "last": 78.2300033569336,
-    "pct": -0.445404003519347,
+    "last": 78.22000122070312,
+    "pct": -0.45813260621392715,
     "state": "down",
-    "corr": 0.10973200488930285
+    "corr": 0.20378384278831074
   },
   "news": {
-    "usd": 0.8594168353205205,
-    "oil": -0.46492405251244145,
+    "usd": 0.8648283895961865,
+    "oil": -0.4674170387966511,
     "shock": true,
     "usd_headlines": [
       "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn",
@@ -126,7 +126,7 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.3763236497395696,
+      "score": 0.3620206547341262,
       "trust": 0.7256840287388144
     },
     {
@@ -138,14 +138,14 @@
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09740649669125391,
-      "trust": 0.9740649669125391
+      "score": 0.09741015291602291,
+      "trust": 0.9741015291602291
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.04034178934108637,
-      "trust": 0.7233600383913639
+      "score": 0.062399638057135,
+      "trust": 0.7237500351483821
     }
   ],
   "record": {
