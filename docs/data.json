@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 08:19 UTC",
+  "updated": "2026-12-30 08:34 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3558.68,
+  "price": 3556.69,
   "stance": "Strategy: the SELL plan from 08:05 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.4,
-      "sl": 3529.4,
-      "tp1": 3545.84,
+      "entry_high": 3534.43,
+      "sl": 3529.43,
+      "tp1": 3545.8,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,14 +21,14 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T08:19:47.040425+00:00"
+      "checked_at": "2026-12-30T08:34:30.448201+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.35,
+      "entry_low": 3569.32,
       "entry_high": 3572.77,
-      "sl": 3574.35,
-      "tp1": 3557.91,
+      "sl": 3574.32,
+      "tp1": 3557.95,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -37,64 +37,41 @@
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.40 (Trade with the dollar), hawkish dollar news +0.87, price above VWAP.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T08:19:47.040425+00:00"
+      "checked_at": "2026-12-30T08:34:30.448201+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3568.19,
-      "entry_high": 3571.32,
-      "sl": 3573.19,
-      "tp1": 3556.02,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), hawkish dollar news +0.90, price above VWAP.",
-      "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T06:24:01.865251+00:00",
-      "entry": 3568.19,
-      "entered_at": "2026-12-30T06:24:01.865251+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "sideways",
     "htf": "sideways",
     "session": "london",
-    "vwap": 3554.7086934038657,
-    "atr": 2.8649999999999767,
+    "vwap": 3554.813161322204,
+    "atr": 2.8128571428571183,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.6628379995214129
+    "range_pos": 0.6152189519023704
   },
   "dxy": {
     "ok": true,
-    "last": 106.81900024414062,
-    "pct": 0.04495276743913352,
-    "state": "flat",
-    "corr": -0.41741735236160804
+    "last": 106.9010009765625,
+    "pct": 0.12175333085286855,
+    "state": "up",
+    "corr": -0.45395193862614025
   },
   "oil": {
     "ok": true,
-    "last": 78.27999877929688,
-    "pct": -0.3817804082046379,
-    "state": "flat",
-    "corr": -0.11254035696228834
+    "last": 78.0,
+    "pct": -0.7381036110201155,
+    "state": "down",
+    "corr": -0.015229526213853529
   },
   "news": {
-    "usd": 0.8741970523633982,
-    "oil": -0.23741001227591724,
+    "usd": 0.8801482611883764,
+    "oil": -0.2395849658884346,
     "shock": true,
     "usd_headlines": [
       "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
@@ -118,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5334921262783315,
-      "trust": 0.8083214034520174
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.40294234120205613,
-      "trust": 0.7521185576581692
+      "score": 0.3973234254788986,
+      "trust": 0.9968233111672694
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.3949647055155116,
+      "trust": 0.705294116991985
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0973008169602931,
-      "trust": 0.9730081696029309
+      "score": 0.1,
+      "trust": 1.0
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08134293250342206,
-      "trust": 0.8134293250342206
+      "score": 0.08151554815275303,
+      "trust": 0.8151554815275301
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.06062294628881447,
-      "trust": 0.7577868286101809
+      "score": 0.07502492745758822,
+      "trust": 0.6252077288132352
     }
   ],
   "record": {
