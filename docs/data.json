@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 11:45 UTC",
+  "updated": "2026-12-30 12:00 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3540.48,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.36). Take an entry only if price reaches it.",
+  "price": 3534.93,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.81,
-      "sl": 3529.81,
-      "tp1": 3545.24,
+      "entry_high": 3534.65,
+      "sl": 3529.65,
+      "tp1": 3545.47,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T11:45:45.638169+00:00"
+      "checked_at": "2026-12-30T12:00:28.476602+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3568.94,
+      "entry_low": 3569.1,
       "entry_high": 3572.77,
-      "sl": 3573.94,
-      "tp1": 3558.51,
+      "sl": 3574.1,
+      "tp1": 3558.28,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.43,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T11:45:45.638169+00:00"
+      "checked_at": "2026-12-30T12:00:28.476602+00:00"
     }
   ],
   "active": [],
@@ -48,35 +48,35 @@
   "chart": {
     "structure": "down",
     "htf": "sideways",
-    "session": "london",
-    "vwap": 3553.4602086602795,
-    "atr": 2.1300000000000443,
+    "session": "overlap",
+    "vwap": 3553.134083964518,
+    "atr": 2.409285714285748,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.2273271117492225
+    "range_pos": 0.09452022014835658
   },
   "dxy": {
     "ok": true,
-    "last": 106.9229965209961,
-    "pct": 0.14235400300785533,
+    "last": 106.91600036621094,
+    "pct": 0.13580151727558934,
     "state": "up",
-    "corr": -0.5197433742162089
+    "corr": -0.5126179527109577
   },
   "oil": {
-    "ok": false,
-    "last": null,
-    "pct": 0.0,
-    "state": "flat",
-    "corr": null
+    "ok": true,
+    "last": 76.76000213623047,
+    "pct": -2.3161105273797,
+    "state": "down",
+    "corr": -0.10870187015440484
   },
   "news": {
-    "usd": 0.8864751121533082,
-    "oil": -0.5134041534594979,
+    "usd": 0.8725848811247519,
+    "oil": -0.5122201598253158,
     "shock": true,
     "usd_headlines": [
-      "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
       "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
-      "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn"
+      "US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more - LinkedIn",
+      "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire"
     ],
     "oil_headlines": [
       "Oil falls over 2% on rising US inventories - Crypto Briefing",
@@ -97,32 +97,32 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.3622067648631951,
-      "trust": 0.9359234389056392
+      "score": 0.43032312160589137,
+      "trust": 1.0630511897378736
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3298683989802034,
-      "trust": 0.5890507124646489
+      "score": 0.33476058844175827,
+      "trust": 0.5977867650745683
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.2319256622630355,
-      "trust": 0.9656704602793537
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.10987489499326787,
-      "trust": 0.915624124943899
+      "score": 0.2555607724177349,
+      "trust": 1.0897148585917455
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0997774114240695,
-      "trust": 0.997774114240695
+      "score": 0.09110423122353235,
+      "trust": 0.9110423122353235
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.08933538922288721,
+      "trust": 0.7444615768573934
     }
   ],
   "record": {
