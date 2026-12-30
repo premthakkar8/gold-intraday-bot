@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-30 04:24 UTC",
+  "updated": "2026-12-30 04:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3548.18,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.41). Take an entry only if price reaches it.",
+  "price": 3548.99,
+  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 66%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.49,
-      "sl": 3529.49,
-      "tp1": 3545.72,
+      "entry_high": 3534.7,
+      "sl": 3529.7,
+      "tp1": 3545.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
+      "score": 0.66,
+      "style": "oil_shock",
+      "favored": true,
+      "ready": true,
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T04:24:18.863296+00:00"
+      "checked_at": "2026-12-30T04:39:02.217866+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3553.09,
+      "entry_low": 3552.88,
       "entry_high": 3556.6,
-      "sl": 3558.09,
-      "tp1": 3547.87,
-      "tp2": 3541.86,
-      "rr": 2.1,
+      "sl": 3557.88,
+      "tp1": 3547.89,
+      "tp2": 3542.18,
+      "rr": 2.2,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.41,
+      "score": 0.37,
       "style": "dollar_lead",
-      "favored": true,
+      "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T04:24:18.863296+00:00"
+      "checked_at": "2026-12-30T04:39:02.217866+00:00"
     }
   ],
   "active": [],
@@ -49,39 +49,37 @@
     "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3547.871333224902,
-    "atr": 2.711428571428574,
+    "vwap": 3547.8904432732675,
+    "atr": 2.3321428571428635,
     "day_low": 3530.98,
     "day_high": 3556.6,
-    "range_pos": 0.6713505074160769
+    "range_pos": 0.702966432474623
   },
   "dxy": {
     "ok": true,
-    "last": 106.8290023803711,
-    "pct": 0.054320606910235734,
+    "last": 106.81500244140625,
+    "pct": 0.04120848987783866,
     "state": "flat",
-    "corr": -0.3243065640373868
+    "corr": -0.30833196130650997
   },
   "oil": {
     "ok": true,
-    "last": 78.12999725341797,
-    "pct": -0.5726706123069568,
+    "last": 77.98999786376953,
+    "pct": -0.7508322137146956,
     "state": "down",
-    "corr": 0.44223878452219867
+    "corr": 0.44728881332574666
   },
   "news": {
-    "usd": 0.8365371045698362,
-    "oil": -0.32075146226503076,
+    "usd": 0.8422234707150293,
+    "oil": 1.0,
     "shock": true,
     "usd_headlines": [
+      "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
       "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
-      "Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes - FXStreet",
-      "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire"
+      "Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes - FXStreet"
     ],
     "oil_headlines": [
-      "WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - NewsBreak: Local News & Alerts",
-      "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market - NDTV Profit",
-      "UKMTO says tanker struck by unknown projectile in Strait of Hormuz - FXStreet"
+      "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains - WSJ"
     ]
   },
   "events": [
@@ -95,34 +93,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5694403923058045,
-      "trust": 0.8627884731906128
+      "style": "Trade the oil shock",
+      "bias": "long",
+      "score": 0.6610721749521175,
+      "trust": 0.9483266502346391
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.40969862446322763,
-      "trust": 0.8311289472905585
+      "score": 0.36592950134398655,
+      "trust": 0.7444838377869878
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.356598023342571,
+      "trust": 0.5403000353675318
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.305400398664981,
-      "trust": 0.7488046562116736
+      "score": 0.18071843917826985,
+      "trust": 0.885874701854264
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09779171322000235,
-      "trust": 0.9779171322000235
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.077836312529736,
-      "trust": 0.9729539066216999
+      "score": 0.0973880786629448,
+      "trust": 0.973880786629448
     }
   ],
   "record": {
