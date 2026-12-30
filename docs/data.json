@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 16:41 UTC",
+  "updated": "2026-12-30 16:56 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3526.52,
-  "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3524.89,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.24). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3521.53,
-      "entry_high": 3524.31,
-      "sl": 3519.31,
-      "tp1": 3537.36,
+      "entry_high": 3524.52,
+      "sl": 3519.52,
+      "tp1": 3537.04,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T16:41:42.179601+00:00"
+      "checked_at": "2026-12-30T16:56:34.252478+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.99,
+      "entry_low": 3569.78,
       "entry_high": 3572.77,
-      "sl": 3574.99,
-      "tp1": 3556.94,
+      "sl": 3574.78,
+      "tp1": 3557.26,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.24,
       "style": "trend_align",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T16:41:42.179601+00:00"
+      "checked_at": "2026-12-30T16:56:34.252478+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3547.9388218143145,
-    "atr": 4.0414285714285985,
+    "vwap": 3547.6280096179134,
+    "atr": 3.649285714285757,
     "day_low": 3521.53,
     "day_high": 3572.77,
-    "range_pos": 0.09738485558157305
+    "range_pos": 0.06557377049179716
   },
   "dxy": {
     "ok": true,
-    "last": 106.90899658203125,
-    "pct": 0.12924188597545827,
+    "last": 106.96700286865234,
+    "pct": 0.18356963845355906,
     "state": "up",
-    "corr": -0.34369439532004487
+    "corr": -0.32543291137009284
   },
   "oil": {
     "ok": false,
@@ -70,8 +70,8 @@
     "corr": null
   },
   "news": {
-    "usd": 0.9226089629091021,
-    "oil": -0.7665906757717822,
+    "usd": 0.9106945940888519,
+    "oil": -0.813405781021193,
     "shock": true,
     "usd_headlines": [
       "Dollar gains before Fed meeting minutes - San Luis Obispo Tribune",
@@ -95,22 +95,22 @@
   ],
   "scorecard": [
     {
-      "style": "Trade with the intraday trend",
-      "bias": "short",
-      "score": 0.3892486832626871,
-      "trust": 0.961582715569879
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.37495013636025876,
-      "trust": 0.6695538149290334
+      "score": 0.37495013636025865,
+      "trust": 0.6695538149290332
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.2414492980041624,
+      "trust": 0.961582715569879
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.20374772655995246,
-      "trust": 0.9666347246685768
+      "score": 0.2281120684348729,
+      "trust": 0.9666824474764517
     },
     {
       "style": "Trade the oil shock",
@@ -128,8 +128,8 @@
   "record": {
     "graded": 429,
     "wins": 91,
-    "losses": 260,
-    "scratches": 78,
-    "avg_r": -0.29570926106576134
+    "losses": 259,
+    "scratches": 79,
+    "avg_r": -0.29337825873475903
   }
 }
