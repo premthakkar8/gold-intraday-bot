@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 14:57 UTC",
+  "updated": "2026-12-30 15:12 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3553.63,
+  "price": 3551.54,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3521.53,
-      "entry_high": 3523.71,
-      "sl": 3518.71,
-      "tp1": 3538.26,
+      "entry_high": 3523.88,
+      "sl": 3518.88,
+      "tp1": 3538.0,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T14:57:38.952263+00:00"
+      "checked_at": "2026-12-30T15:12:41.620800+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3570.59,
+      "entry_low": 3570.42,
       "entry_high": 3572.77,
-      "sl": 3575.59,
-      "tp1": 3556.04,
+      "sl": 3575.42,
+      "tp1": 3556.3,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.44,
+      "score": 0.51,
       "style": "dollar_lead",
       "favored": false,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T14:57:38.952263+00:00"
+      "checked_at": "2026-12-30T15:12:41.620800+00:00"
     }
   ],
   "active": [],
@@ -49,29 +49,29 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3549.136940572691,
-    "atr": 5.125714285714301,
+    "vwap": 3549.2746597718174,
+    "atr": 4.809285714285644,
     "day_low": 3521.53,
     "day_high": 3572.77,
-    "range_pos": 0.626463700234193
+    "range_pos": 0.5856752537080385
   },
   "dxy": {
     "ok": true,
-    "last": 106.83399963378906,
-    "pct": 0.059000953861854305,
+    "last": 106.8280029296875,
+    "pct": 0.05338453751991202,
     "state": "flat",
-    "corr": -0.3470746091444035
+    "corr": -0.30836915184689995
   },
   "oil": {
     "ok": true,
-    "last": 76.7699966430664,
-    "pct": -2.3033916337642157,
+    "last": 76.94000244140625,
+    "pct": -2.0870442242727365,
     "state": "down",
-    "corr": -0.2240970662729302
+    "corr": -0.24742634212461276
   },
   "news": {
-    "usd": 0.9277914764360108,
-    "oil": -0.33701261556967976,
+    "usd": 0.9290814973494002,
+    "oil": -0.41583541385507033,
     "shock": true,
     "usd_headlines": [
       "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
@@ -95,34 +95,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.5066583430268402,
-      "trust": 0.767664156101273
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.43584071989017414,
-      "trust": 0.8020544074439919
+      "score": 0.513181342891677,
+      "trust": 0.9612403220659226
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.39817280856480697,
+      "trust": 0.6032921341891014
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.09189166014971673,
-      "trust": 0.9189166014971671
+      "score": 0.10850561496956175,
+      "trust": 1.0850561496956175
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.06424203223708742,
-      "trust": 0.5353502686423952
+      "score": 0.10287755772910374,
+      "trust": 0.8573129810758646
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08302395781979521,
+      "trust": 0.8302395781979521
     }
   ],
   "record": {
