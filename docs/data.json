@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-30 06:51 UTC",
+  "updated": "2026-12-30 07:06 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3567.13,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.39). Take an entry only if price reaches it.",
+  "price": 3565.08,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.49). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.58,
-      "sl": 3529.58,
-      "tp1": 3545.58,
+      "entry_high": 3534.61,
+      "sl": 3529.61,
+      "tp1": 3545.54,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.11,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T06:51:33.506089+00:00"
+      "checked_at": "2026-12-30T07:06:21.058685+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.17,
+      "entry_low": 3569.14,
       "entry_high": 3572.77,
-      "sl": 3574.17,
-      "tp1": 3558.17,
+      "sl": 3574.14,
+      "tp1": 3558.21,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.39,
+      "score": 0.49,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.39 (Trade with the dollar), hawkish dollar news +0.91, price above VWAP.",
+      "reason": "Score 0.49 (Trade with the dollar), hawkish dollar news +0.91, price above VWAP.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T06:51:33.506089+00:00"
+      "checked_at": "2026-12-30T07:06:21.058685+00:00"
     }
   ],
   "active": [
@@ -69,32 +69,32 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
-    "session": "asia",
-    "vwap": 3553.186886198593,
-    "atr": 2.5514285714286222,
+    "session": "london",
+    "vwap": 3553.6151688321975,
+    "atr": 2.493571428571483,
     "day_low": 3530.98,
     "day_high": 3572.77,
-    "range_pos": 0.8650394831299383
+    "range_pos": 0.8159846853314175
   },
   "dxy": {
     "ok": true,
-    "last": 106.78099822998047,
-    "pct": 0.00936069390323715,
+    "last": 106.80500030517578,
+    "pct": 0.03184065040673644,
     "state": "flat",
-    "corr": -0.38575463499788676
+    "corr": -0.4035387844388201
   },
   "oil": {
     "ok": true,
-    "last": 78.0199966430664,
-    "pct": -0.712656114710051,
+    "last": 78.11000061035156,
+    "pct": -0.5981181086170213,
     "state": "down",
-    "corr": 0.037487367629124385
+    "corr": 0.07490678955860662
   },
   "news": {
-    "usd": 0.9070351918957119,
-    "oil": -0.3628139397792099,
+    "usd": 0.9053859585995883,
+    "oil": -0.36622849759028425,
     "shock": true,
     "usd_headlines": [
       "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85%...",
@@ -118,34 +118,34 @@
   ],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.4697008894414874,
-      "trust": 0.6021806274890864
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.39436590835595603,
-      "trust": 0.7256840287388145
+      "score": 0.4947713553569247,
+      "trust": 0.9040146350952702
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.36841161534394873,
+      "trust": 0.5581994171878011
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.0995367579559987,
+      "trust": 0.9953675795599869
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.11721937882150137,
-      "trust": 0.9768281568458448
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.10659840577036721,
-      "trust": 0.724927283307399
+      "score": 0.09643423275277925,
+      "trust": 0.8036186062731604
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.0974211896331258,
-      "trust": 0.9742118963312578
+      "score": 0.07125851780232455,
+      "trust": 0.7125851780232454
     }
   ],
   "record": {
