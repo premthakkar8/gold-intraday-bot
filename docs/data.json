@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 04:09 UTC",
+  "updated": "2026-12-30 04:24 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3548.17,
+  "price": 3548.18,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.41). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.22,
-      "sl": 3529.22,
-      "tp1": 3546.12,
+      "entry_high": 3534.49,
+      "sl": 3529.49,
+      "tp1": 3545.72,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,15 +21,15 @@
       "status": "invalid",
       "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T04:09:31.941257+00:00"
+      "checked_at": "2026-12-30T04:24:18.863296+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3553.36,
+      "entry_low": 3553.09,
       "entry_high": 3556.6,
-      "sl": 3558.36,
-      "tp1": 3547.85,
-      "tp2": 3541.46,
+      "sl": 3558.09,
+      "tp1": 3547.87,
+      "tp2": 3541.86,
       "rr": 2.1,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -40,7 +40,7 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T04:09:31.941257+00:00"
+      "checked_at": "2026-12-30T04:24:18.863296+00:00"
     }
   ],
   "active": [],
@@ -49,34 +49,34 @@
     "structure": "down",
     "htf": "down",
     "session": "asia",
-    "vwap": 3547.846403787926,
-    "atr": 3.2007142857143145,
+    "vwap": 3547.871333224902,
+    "atr": 2.711428571428574,
     "day_low": 3530.98,
     "day_high": 3556.6,
-    "range_pos": 0.6709601873536349
+    "range_pos": 0.6713505074160769
   },
   "dxy": {
     "ok": true,
     "last": 106.8290023803711,
     "pct": 0.054320606910235734,
     "state": "flat",
-    "corr": -0.33141115119763265
+    "corr": -0.3243065640373868
   },
   "oil": {
     "ok": true,
-    "last": 78.22000122070312,
-    "pct": -0.45813260621392715,
+    "last": 78.12999725341797,
+    "pct": -0.5726706123069568,
     "state": "down",
-    "corr": 0.4416904042107793
+    "corr": 0.44223878452219867
   },
   "news": {
-    "usd": 0.8337858585230848,
-    "oil": -0.32095634908876103,
+    "usd": 0.8365371045698362,
+    "oil": -0.32075146226503076,
     "shock": true,
     "usd_headlines": [
+      "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
       "Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes - FXStreet",
-      "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
-      "Global Gold Hits More Than One-Month Low as US Dollar and Treasury Yields Rise Together - BigGo Finance"
+      "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire"
     ],
     "oil_headlines": [
       "WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - NewsBreak: Local News & Alerts",
@@ -103,26 +103,26 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4100152325965303,
-      "trust": 0.8308884603902371
+      "score": 0.40969862446322763,
+      "trust": 0.8311289472905585
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "short",
-      "score": 0.1527561498671814,
-      "trust": 0.7488046562116735
+      "score": 0.305400398664981,
+      "trust": 0.7488046562116736
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09778856842973652,
-      "trust": 0.9778856842973651
+      "score": 0.09779171322000235,
+      "trust": 0.9779171322000235
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.07783323125272232,
-      "trust": 0.972915390659029
+      "score": 0.077836312529736,
+      "trust": 0.9729539066216999
     }
   ],
   "record": {
