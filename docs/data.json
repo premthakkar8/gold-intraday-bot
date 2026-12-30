@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 12:59 UTC",
+  "updated": "2026-12-30 13:14 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3527.19,
+  "price": 3526.52,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
-      "entry_low": 3526.73,
-      "entry_high": 3529.85,
-      "sl": 3524.85,
-      "tp1": 3542.05,
+      "entry_low": 3524.47,
+      "entry_high": 3527.69,
+      "sl": 3522.69,
+      "tp1": 3539.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -20,15 +20,15 @@
       "ready": false,
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-30T12:29:48.385092+00:00",
-      "checked_at": "2026-12-30T12:59:21.598742+00:00"
+      "created_at": "2026-12-30T13:14:06.162312+00:00",
+      "checked_at": "2026-12-30T13:14:06.162312+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3569.65,
+      "entry_low": 3569.55,
       "entry_high": 3572.77,
-      "sl": 3574.65,
-      "tp1": 3557.45,
+      "sl": 3574.55,
+      "tp1": 3557.6,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -40,66 +40,43 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T12:59:21.598742+00:00"
+      "checked_at": "2026-12-30T13:14:06.162312+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3527.56,
-      "entry_high": 3530.85,
-      "sl": 3525.85,
-      "tp1": 3542.63,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-30T12:29:48.385092+00:00",
-      "checked_at": "2026-12-30T12:30:51.092926+00:00",
-      "entry": 3530.85,
-      "entered_at": "2026-12-30T12:30:51.092926+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
     "structure": "down",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3551.501945021329,
-    "atr": 3.413571428571426,
-    "day_low": 3526.73,
+    "vwap": 3550.855666058319,
+    "atr": 3.2357142857142986,
+    "day_low": 3524.47,
     "day_high": 3572.77,
-    "range_pos": 0.009991311902694108
+    "range_pos": 0.042443064182198224
   },
   "dxy": {
     "ok": true,
-    "last": 106.9219970703125,
-    "pct": 0.14141793361753163,
+    "last": 106.94499969482422,
+    "pct": 0.1629618207307072,
     "state": "up",
-    "corr": -0.3153903680074587
+    "corr": -0.23695056597238048
   },
   "oil": {
     "ok": true,
-    "last": 76.80000305175781,
-    "pct": -2.2652058256804755,
+    "last": 76.88999938964844,
+    "pct": -2.1506775286665416,
     "state": "down",
-    "corr": -0.24014839114047237
+    "corr": -0.15694965474688857
   },
   "news": {
-    "usd": 0.9025964446460595,
-    "oil": -0.5412327721324024,
+    "usd": 0.9133176468132617,
+    "oil": -0.43949043755466877,
     "shock": true,
     "usd_headlines": [
+      "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the ...",
       "US Dollar Gains Ground Against Most Major Currencies - Finimize",
-      "Treasury Yields Rise Before Federal Reserve Minutes - Oz Arab Media",
-      "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
+      "Treasury Yields Rise Before Federal Reserve Minutes - Oz Arab Media"
     ],
     "oil_headlines": [
       "Oil falls over 2% on rising US inventories - Crypto Briefing",
@@ -126,20 +103,20 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.33476058844175827,
-      "trust": 0.5977867650745683
+      "score": 0.35576353675840666,
+      "trust": 0.6352920299257261
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.23036819582080797,
-      "trust": 1.0892077110397258
+      "score": 0.23141495153635075,
+      "trust": 1.0890811893447383
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09115451795896433,
-      "trust": 0.9115451795896432
+      "score": 0.09116706334733682,
+      "trust": 0.9116706334733681
     },
     {
       "style": "Trade the oil shock",
@@ -150,9 +127,9 @@
   ],
   "record": {
     "graded": 430,
-    "wins": 90,
-    "losses": 262,
+    "wins": 91,
+    "losses": 261,
     "scratches": 78,
-    "avg_r": -0.301998309295841
+    "avg_r": -0.2973471465051433
   }
 }
