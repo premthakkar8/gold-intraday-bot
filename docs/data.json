@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 05:08 UTC",
+  "updated": "2026-12-30 05:23 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3562.35,
+  "price": 3564.16,
   "stance": "Strategy: the BUY plan from 04:39 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.62,
-      "sl": 3529.62,
-      "tp1": 3545.52,
+      "entry_high": 3534.48,
+      "sl": 3529.48,
+      "tp1": 3545.74,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T05:08:24.894237+00:00"
+      "checked_at": "2026-12-30T05:23:05.621878+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3560.14,
-      "entry_high": 3563.78,
-      "sl": 3565.14,
-      "tp1": 3549.24,
+      "entry_low": 3562.09,
+      "entry_high": 3565.59,
+      "sl": 3567.09,
+      "tp1": 3550.83,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.42,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-30T05:08:24.894237+00:00",
-      "checked_at": "2026-12-30T05:08:24.894237+00:00"
+      "status": "valid",
+      "reason": "Score 0.42 (Trade with the dollar), hawkish dollar news +0.86, price above VWAP.",
+      "created_at": "2026-12-30T05:23:05.621878+00:00",
+      "checked_at": "2026-12-30T05:23:05.621878+00:00"
     }
   ],
   "active": [],
@@ -49,35 +49,39 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3548.49055296892,
-    "atr": 2.467857142857156,
+    "vwap": 3549.1909369759005,
+    "atr": 2.7357142857143635,
     "day_low": 3530.98,
-    "day_high": 3563.78,
-    "range_pos": 0.9564024390243816
+    "day_high": 3565.59,
+    "range_pos": 0.9586824617162587
   },
   "dxy": {
     "ok": true,
-    "last": 106.75900268554688,
-    "pct": -0.04213153869265364,
+    "last": 106.76599884033203,
+    "pct": -0.004687492519483642,
     "state": "flat",
-    "corr": -0.3737987508780571
+    "corr": -0.26928383462870853
   },
   "oil": {
     "ok": true,
-    "last": 78.01000213623047,
-    "pct": -0.7253750083255353,
+    "last": 78.25,
+    "pct": -0.4199565072092825,
     "state": "down",
-    "corr": -0.7268735466024441
+    "corr": 0.3102725940815556
   },
   "news": {
-    "usd": 0.0,
-    "oil": -0.3845358565500279,
+    "usd": 0.856022150696226,
+    "oil": -0.35572096602862074,
     "shock": true,
-    "usd_headlines": [],
+    "usd_headlines": [
+      "Mega Bank forecasts US dollar gains against Taiwan dollar in first half of 2027 - Taiwan News",
+      "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
+      "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
+    ],
     "oil_headlines": [
+      "Crude Oil Falls As Middle East Tensions Raise Geopolitical Supply Risks Further By Kedia Advisory - Investing.com India",
       "WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - NewsBreak: Local News & Alerts",
-      "UKMTO says tanker struck by unknown projectile in Strait of Hormuz - FXStreet",
-      "WTI Crude Falls for Fourth Straight Session, Settles in the $78 Range; Middle East Uncertainty Provides Support - BigGo Finance"
+      "UKMTO says tanker struck by unknown projectile in Strait of Hormuz - FXStreet"
     ]
   },
   "events": [
@@ -91,34 +95,34 @@
   ],
   "scorecard": [
     {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.41703946054992974,
+      "trust": 0.854592902325453
+    },
+    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3716260658909843,
-      "trust": 0.663617974805329
+      "score": 0.41473788736876677,
+      "trust": 0.6283907384375254
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1038029350117782,
-      "trust": 0.865024458431485
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "flat",
-      "score": 0.09712837519258129,
-      "trust": 0.809403126604844
+      "score": 0.11305039335145858,
+      "trust": 0.9420866112621549
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09273025895843778,
-      "trust": 0.9273025895843777
+      "score": 0.08133408436677435,
+      "trust": 0.8133408436677434
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.07852489005511273,
+      "trust": 0.7852489005511273
     }
   ],
   "record": {
