@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30 00:13 UTC",
+  "updated": "2026-12-30 00:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3541.23,
+  "price": 3543.81,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.27). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3537.54,
-      "entry_high": 3541.17,
-      "sl": 3536.17,
-      "tp1": 3546.71,
-      "tp2": 3552.1,
-      "rr": 2.3,
+      "entry_high": 3541.14,
+      "sl": 3536.14,
+      "tp1": 3546.16,
+      "tp2": 3552.13,
+      "rr": 2.1,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,16 +21,16 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-29T19:39:02.643789+00:00",
-      "checked_at": "2026-12-30T00:13:50.227113+00:00"
+      "checked_at": "2026-12-30T00:28:34.314924+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3555.95,
+      "entry_low": 3555.98,
       "entry_high": 3559.58,
-      "sl": 3560.95,
-      "tp1": 3546.71,
-      "tp2": 3545.02,
-      "rr": 3.5,
+      "sl": 3560.98,
+      "tp1": 3546.16,
+      "tp2": 3544.99,
+      "rr": 3.6,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.27,
@@ -40,7 +40,7 @@
       "status": "weak",
       "reason": "Strategy score is only 0.27. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-30T00:13:50.227113+00:00",
-      "checked_at": "2026-12-30T00:13:50.227113+00:00"
+      "checked_at": "2026-12-30T00:28:34.314924+00:00"
     }
   ],
   "active": [],
@@ -49,11 +49,11 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3546.7115020534256,
-    "atr": 2.4985714285713976,
+    "vwap": 3546.1606568729208,
+    "atr": 2.537857142857092,
     "day_low": 3537.54,
     "day_high": 3559.58,
-    "range_pos": 0.16742286751361438
+    "range_pos": 0.2844827586206893
   },
   "dxy": {
     "ok": true,
@@ -64,19 +64,19 @@
   },
   "oil": {
     "ok": true,
-    "last": 78.62000274658203,
-    "pct": -0.25373883407325165,
+    "last": 78.62999725341797,
+    "pct": 0.06362359531470911,
     "state": "flat",
-    "corr": 0.20072755105918058
+    "corr": 0.16743485483104947
   },
   "news": {
-    "usd": 0.9629367377707317,
-    "oil": 0.05555034451588052,
+    "usd": 0.9646593691399906,
+    "oil": 0.059286332233503554,
     "shock": true,
     "usd_headlines": [
+      "Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes - Nation Thailand",
       "Gold holds decline as Treasury yields rise on inflation risk after US airstrikes - Crypto Briefing",
-      "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg",
-      "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - The Motley Fool"
+      "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg"
     ],
     "oil_headlines": [
       "UKMTO says tanker struck by unknown projectile in Strait of Hormuz - FXStreet",
@@ -103,20 +103,20 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27139663565511674,
-      "trust": 0.8460588308941731
+      "score": 0.2715869044342884,
+      "trust": 0.8462770455448232
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09935230176988932,
-      "trust": 0.9935230176988932
+      "score": 0.0993532198949356,
+      "trust": 0.993532198949356
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0812162334210716,
-      "trust": 0.812162334210716
+      "score": 0.08124285978155545,
+      "trust": 0.8124285978155544
     },
     {
       "style": "Trade the oil shock",
