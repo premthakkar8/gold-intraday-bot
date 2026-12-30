@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-30T04:39:02.217866+00:00",
-  "atr": 2.3321428571428635,
-  "price": 3554.39,
-  "stance": "Strategy: BUY is the trade (Trade the oil shock, confidence 66%).",
+  "updated_at": "2026-12-30T04:53:42.284683+00:00",
+  "atr": 2.1371428571428948,
+  "price": 3559.24,
+  "stance": "Strategy: the BUY plan from 04:39 UTC is still running (Trade the oil shock). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3530.98,
-      "entry_high": 3534.7,
-      "sl": 3529.7,
-      "tp1": 3545.4,
+      "entry_high": 3534.8,
+      "sl": 3529.8,
+      "tp1": 3545.24,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.66,
-      "style": "oil_shock",
-      "favored": true,
-      "ready": true,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
-      "created_at": "2026-12-30T01:12:44.122973+00:00",
-      "checked_at": "2026-12-30T04:52:10.787181+00:00"
-    },
-    {
-      "side": "SELL",
-      "entry_low": 3552.88,
-      "entry_high": 3556.6,
-      "sl": 3557.88,
-      "tp1": 3547.89,
-      "tp2": 3542.18,
-      "rr": 2.2,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "created_at": "2026-12-30T01:12:44.122973+00:00",
+      "checked_at": "2026-12-30T05:06:49.015285+00:00"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3552.78,
+      "entry_high": 3556.6,
+      "sl": 3557.78,
+      "tp1": 3548.05,
+      "tp2": 3542.34,
+      "rr": 2.2,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.35,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T01:56:54.958087+00:00",
-      "checked_at": "2026-12-30T04:52:10.787181+00:00"
+      "checked_at": "2026-12-30T05:06:49.015285+00:00"
     }
   ],
   "research": [
-    "Gold 3548.99 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3547.89, ATR 2.33, day range 3530.98-3556.60.",
-    "DXY 106.82 (+0.04% today, flat), gold-dollar corr -0.31.",
+    "Gold 3554.42 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3548.05, ATR 2.14, day range 3530.98-3556.60.",
+    "DXY 106.78 (+0.01% today, flat), gold-dollar corr -0.27.",
     "WTI 77.99 (-0.75% today, down), gold-oil corr +0.45.",
-    "Headlines: dollar +0.84, oil +1.00, fresh shock.",
+    "Headlines: dollar +0.84, oil -0.19, fresh shock.",
     "Dollar: Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
-    "Oil: Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains - WSJ",
+    "Oil: WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low - NewsBreak: Local News & Alerts",
     "Next high-impact US release: FOMC Meeting Minutes Wed 19:00 UTC."
   ],
   "active": [
@@ -186,5 +186,5 @@
       "closed": "time"
     }
   ],
-  "last_check": "2026-12-30T04:52:10.787181+00:00"
+  "last_check": "2026-12-30T05:06:49.015285+00:00"
 }
