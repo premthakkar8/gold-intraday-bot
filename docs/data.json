@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30 16:12 UTC",
+  "updated": "2026-12-30 16:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3526.81,
+  "price": 3523.27,
   "stance": "Strategy: the SELL plan from 14:42 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3521.53,
-      "entry_high": 3524.13,
-      "sl": 3519.13,
-      "tp1": 3537.63,
+      "entry_high": 3524.25,
+      "sl": 3519.25,
+      "tp1": 3537.45,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T13:29:00.128166+00:00",
-      "checked_at": "2026-12-30T16:12:01.282184+00:00"
+      "checked_at": "2026-12-30T16:26:52.720471+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3570.17,
+      "entry_low": 3570.05,
       "entry_high": 3572.77,
-      "sl": 3575.17,
-      "tp1": 3556.67,
+      "sl": 3575.05,
+      "tp1": 3556.85,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
+      "score": 0.2,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T06:21:57.488572+00:00",
-      "checked_at": "2026-12-30T16:12:01.282184+00:00"
+      "checked_at": "2026-12-30T16:26:52.720471+00:00"
     }
   ],
   "active": [],
@@ -49,32 +49,32 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "overlap",
-    "vwap": 3548.665585961786,
-    "atr": 4.366428571428579,
+    "vwap": 3548.2724610825535,
+    "atr": 4.140000000000035,
     "day_low": 3521.53,
     "day_high": 3572.77,
-    "range_pos": 0.1030444964871149
+    "range_pos": 0.03395784543325115
   },
   "dxy": {
     "ok": true,
-    "last": 106.77799987792969,
-    "pct": 0.006552485732266005,
-    "state": "flat",
-    "corr": -0.2730930970552394
+    "last": 106.89299774169922,
+    "pct": 0.11425763016241375,
+    "state": "up",
+    "corr": -0.36888118282476523
   },
   "oil": {
-    "ok": true,
-    "last": 76.87000274658203,
-    "pct": -2.176125024976606,
-    "state": "down",
-    "corr": -0.2142981514649099
+    "ok": false,
+    "last": null,
+    "pct": 0.0,
+    "state": "flat",
+    "corr": null
   },
   "news": {
-    "usd": 0.9240638232719516,
-    "oil": -0.7709888110330855,
+    "usd": 0.9264061100451175,
+    "oil": -0.8150724761036441,
     "shock": true,
     "usd_headlines": [
-      "Dollar gains before Fed meeting minutes - Lexington Herald Leader",
+      "Dollar gains before Fed meeting minutes - San Luis Obispo Tribune",
       "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
       "US Treasury Yields Rise for a Ninth Session, Putting Equity Valuations Under Scrutiny - kalkine.ca"
     ],
@@ -97,32 +97,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.39817280856480697,
-      "trust": 0.6032921341891014
+      "score": 0.36303154142653044,
+      "trust": 0.6482706096902329
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.27606094246829366,
-      "trust": 0.9612403220659226
+      "score": 0.19720743582254532,
+      "trust": 0.9536923449708176
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.10845717359322676,
-      "trust": 1.0845717359322675
+      "score": 0.11865466388388989,
+      "trust": 1.1865466388388988
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.10287755772910374,
-      "trust": 0.8573129810758646
+      "score": 0.10399520383415459,
+      "trust": 0.8666266986179549
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08312064017032167,
-      "trust": 0.8312064017032167
+      "score": 0.08558370832381693,
+      "trust": 0.8558370832381692
     }
   ],
   "record": {
