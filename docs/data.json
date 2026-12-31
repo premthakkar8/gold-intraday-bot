@@ -1,89 +1,66 @@
 {
-  "updated": "2026-12-31 15:56 UTC",
+  "updated": "2026-12-31 16:11 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3573.4,
+  "price": 3568.77,
   "stance": "Strategy: the SELL plan from 15:41 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3510.53,
-      "sl": 3505.53,
-      "tp1": 3527.35,
+      "entry_high": 3511.18,
+      "sl": 3506.18,
+      "tp1": 3526.39,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.11,
+      "score": 0.26,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T15:56:34.900550+00:00"
+      "checked_at": "2026-12-31T16:11:17.988179+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3592.72,
+      "entry_low": 3592.07,
       "entry_high": 3593.99,
-      "sl": 3597.72,
-      "tp1": 3575.9,
+      "sl": 3597.07,
+      "tp1": 3576.86,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.6,
-      "style": "dollar_lead",
+      "score": 0.78,
+      "style": "trend_align",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.60 (Trade with the dollar), dollar firmer +0.25%, hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.78 (Trade with the intraday trend), dollar firmer +0.27%, hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T15:56:34.900550+00:00"
+      "checked_at": "2026-12-31T16:11:17.988179+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3590.42,
-      "entry_high": 3591.3,
-      "sl": 3595.42,
-      "tp1": 3572.62,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.43,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.43 (Trade with the dollar), dollar firmer +0.23%, hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T15:04:39.910282+00:00",
-      "entry": 3590.42,
-      "entered_at": "2026-12-31T15:04:39.910282+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "down",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3560.427413690334,
-    "atr": 6.773571428571391,
+    "vwap": 3560.6022837174637,
+    "atr": 5.606428571428588,
     "day_low": 3509.26,
     "day_high": 3593.99,
-    "range_pos": 0.7569928006609253
+    "range_pos": 0.7023486368464543
   },
   "dxy": {
     "ok": true,
-    "last": 107.21900177001953,
-    "pct": 0.2505870726945765,
+    "last": 107.23999786376953,
+    "pct": 0.270218581008613,
     "state": "up",
-    "corr": 0.023558065018513954
+    "corr": 0.01346791658101569
   },
   "oil": {
     "ok": false,
@@ -94,12 +71,12 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.6117142075700298,
+    "oil": 0.7283487765724406,
     "shock": false,
     "usd_headlines": [
-      "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 - CTV News",
       "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Idaho State Journal",
-      "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Herald Bulletin"
+      "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Herald Bulletin",
+      "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - The Killeen Daily Herald"
     ],
     "oil_headlines": [
       "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
@@ -110,34 +87,34 @@
   "events": [],
   "scorecard": [
     {
+      "style": "Trade with the intraday trend",
+      "bias": "short",
+      "score": 0.7799998636353873,
+      "trust": 0.7959182281993749
+    },
+    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.601628687687497,
-      "trust": 1.0701644871934475
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "short",
-      "score": 0.3345955513089934,
-      "trust": 0.8741403433662012
-    },
-    {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.1610848932126851,
-      "trust": 0.7322040600576596
+      "score": 0.5703114684187123,
+      "trust": 0.9708687001930691
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.112254575245221,
-      "trust": 0.8666266986179549
+      "score": 0.2582942516452833,
+      "trust": 0.9211166156889848
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Stand aside",
       "bias": "flat",
-      "score": 0.09450475093254072,
-      "trust": 0.9450475093254072
+      "score": 0.16627462789085365,
+      "trust": 0.7557937631402438
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {

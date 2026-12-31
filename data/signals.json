@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-31T15:56:34.900550+00:00",
-  "atr": 6.773571428571391,
-  "price": 3569.94,
+  "updated_at": "2026-12-31T16:11:17.988179+00:00",
+  "atr": 5.606428571428588,
+  "price": 3573.19,
   "stance": "Strategy: the SELL plan from 15:41 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3510.53,
-      "sl": 3505.53,
-      "tp1": 3527.35,
+      "entry_high": 3511.18,
+      "sl": 3506.18,
+      "tp1": 3526.39,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.11,
+      "score": 0.26,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T16:09:43.404926+00:00"
+      "checked_at": "2026-12-31T16:24:24.593595+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3592.72,
+      "entry_low": 3592.07,
       "entry_high": 3593.99,
-      "sl": 3597.72,
-      "tp1": 3575.9,
+      "sl": 3597.07,
+      "tp1": 3576.86,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.6,
-      "style": "dollar_lead",
+      "score": 0.78,
+      "style": "trend_align",
       "favored": true,
       "ready": true,
       "status": "valid",
-      "reason": "Score 0.60 (Trade with the dollar), dollar firmer +0.25%, hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.78 (Trade with the intraday trend), dollar firmer +0.27%, hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T16:09:43.404926+00:00"
+      "checked_at": "2026-12-31T16:24:24.593595+00:00"
     }
   ],
   "research": [
-    "Gold 3573.40 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3560.43, ATR 6.77, day range 3509.26-3593.99.",
-    "DXY 107.22 (+0.25% today, up), gold-dollar corr +0.02.",
-    "Headlines: dollar +1.00, oil +0.61.",
-    "Dollar: Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 - CTV News",
+    "Gold 3568.77 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3560.60, ATR 5.61, day range 3509.26-3593.99.",
+    "DXY 107.24 (+0.27% today, up), gold-dollar corr +0.01.",
+    "Headlines: dollar +1.00, oil +0.73.",
+    "Dollar: Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Idaho State Journal",
     "Oil: Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
     "No high-impact US release in the next 24 hours."
   ],
@@ -119,5 +119,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-31T16:09:43.404926+00:00"
+  "last_check": "2026-12-31T16:24:24.593595+00:00"
 }
