@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T22:01:18.419048+00:00",
+  "updated_at": "2026-12-31T22:16:02.720097+00:00",
   "atr": 2.5364285714286194,
   "price": 3577.07,
-  "stance": "Strategy: the SELL plan from 20:06 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
+  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 79%).",
   "setups": [
     {
       "side": "BUY",
@@ -14,14 +14,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.24,
+      "score": 0.15,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Dollar is up +0.48% with hawkish news (+1.00) and gold is moving against it (corr -0.33). Buying fights the dollar.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T22:02:21.816367+00:00"
+      "checked_at": "2026-12-31T22:16:02.720097+00:00"
     },
     {
       "side": "SELL",
@@ -33,22 +33,22 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.62,
+      "score": 0.79,
       "style": "dollar_lead",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T22:02:21.816367+00:00"
+      "checked_at": "2026-12-31T22:16:02.720097+00:00"
     }
   ],
   "research": [
     "Gold 3577.07 (VANTAGE:XAUUSD). 5m up, 1h sideways. VWAP 3564.42, ATR 2.54, day range 3509.26-3593.99.",
-    "DXY 107.47 (+0.48% today, up), gold-dollar corr -0.33.",
-    "Headlines: dollar +1.00, oil +1.00, fresh shock.",
-    "Dollar: Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-    "Oil: U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone - TipRanks",
+    "DXY 107.46 (+0.48% today, up), gold-dollar corr -0.25.",
+    "Headlines: dollar +1.00, oil +0.70.",
+    "Dollar: Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - Nasdaq",
+    "Oil: Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Barchart.com",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
