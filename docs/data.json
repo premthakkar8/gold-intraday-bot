@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31 09:04 UTC",
+  "updated": "2026-12-31 09:19 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3564.69,
+  "price": 3565.33,
   "stance": "Strategy: the SELL plan from 08:05 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3512.17,
-      "sl": 3507.17,
-      "tp1": 3524.9,
+      "entry_high": 3512.2,
+      "sl": 3507.2,
+      "tp1": 3524.84,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T09:04:33.848775+00:00"
+      "checked_at": "2026-12-31T09:19:07.510060+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3576.38,
+      "entry_low": 3576.35,
       "entry_high": 3579.29,
-      "sl": 3581.38,
-      "tp1": 3563.65,
+      "sl": 3581.35,
+      "tp1": 3563.71,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.51,
+      "score": 0.45,
       "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T03:39:45.392330+00:00",
-      "checked_at": "2026-12-31T09:04:33.848775+00:00"
+      "checked_at": "2026-12-31T09:19:07.510060+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "sideways",
     "htf": "up",
     "session": "london",
-    "vwap": 3555.320978539248,
-    "atr": 3.802142857142826,
+    "vwap": 3555.606577781103,
+    "atr": 3.7378571428571052,
     "day_low": 3509.26,
     "day_high": 3579.29,
-    "range_pos": 0.7915179208910472
+    "range_pos": 0.8006568613451366
   },
   "dxy": {
     "ok": true,
-    "last": 107.13800048828125,
-    "pct": 0.17485025446415292,
+    "last": 107.06099700927734,
+    "pct": 0.1028514123807334,
     "state": "up",
-    "corr": -0.3341294370263023
+    "corr": -0.4008409252728789
   },
   "oil": {
     "ok": false,
@@ -71,12 +71,12 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.7491338473943651,
+    "oil": -0.73189812420175,
     "shock": true,
     "usd_headlines": [
-      "Treasury Yields Jump as Oil Prices Rise - WSJ",
       "US Treasury yields jump after Fed signals rate hikes - Breakingthenews.net",
-      "Federal Reserve meeting minutes point to more rate hikes - Indianapolis Business Journal"
+      "Federal Reserve meeting minutes point to more rate hikes - Indianapolis Business Journal",
+      "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix"
     ],
     "oil_headlines": [
       "Oil Prices Fall 3% as US Crude Inventories Rise - Business Post Nigeria",
@@ -89,14 +89,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.506781921545327,
+      "score": 0.4464815466469593,
       "trust": 1.161505815022653
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.43271001414433585,
-      "trust": 0.7726964538291711
+      "score": 0.4327100141443358,
+      "trust": 0.772696453829171
     },
     {
       "style": "Trade the oil shock",
@@ -107,14 +107,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.1080454849728143,
-      "trust": 1.080454849728143
+      "score": 0.10803421474557579,
+      "trust": 1.0803421474557577
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08300878440797063,
-      "trust": 0.8300878440797063
+      "score": 0.08303258593906887,
+      "trust": 0.8303258593906886
     }
   ],
   "record": {
