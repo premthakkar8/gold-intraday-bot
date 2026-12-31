@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31 09:48 UTC",
+  "updated": "2026-12-31 10:03 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3564.73,
+  "price": 3564.09,
   "stance": "Strategy: the SELL plan from 08:05 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
@@ -14,14 +14,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.22,
-      "style": "trend_align",
+      "score": 0.0,
+      "style": "range_fade",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T09:48:49.889305+00:00"
+      "checked_at": "2026-12-31T10:03:31.868888+00:00"
     },
     {
       "side": "SELL",
@@ -33,34 +33,34 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.6,
+      "score": 0.56,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
-      "status": "invalid",
-      "reason": "Gold is trending up on both the 5-minute and 1-hour charts.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T03:39:45.392330+00:00",
-      "checked_at": "2026-12-31T09:48:49.889305+00:00"
+      "checked_at": "2026-12-31T10:03:31.868888+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
-    "htf": "up",
+    "structure": "sideways",
+    "htf": "sideways",
     "session": "london",
-    "vwap": 3556.1744923562105,
-    "atr": 3.9864285714285677,
+    "vwap": 3556.3733738746255,
+    "atr": 3.9871428571428686,
     "day_low": 3509.26,
     "day_high": 3579.29,
-    "range_pos": 0.7920891046694274
+    "range_pos": 0.7829501642153381
   },
   "dxy": {
     "ok": true,
-    "last": 106.98600006103516,
-    "pct": 0.03272869191308121,
+    "last": 106.90699768066406,
+    "pct": -0.04113913824384031,
     "state": "flat",
-    "corr": -0.35202561874756977
+    "corr": -0.33095022322357515
   },
   "oil": {
     "ok": false,
@@ -71,12 +71,12 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.7261066803037709,
+    "oil": -0.7500902220603259,
     "shock": true,
     "usd_headlines": [
-      "Treasury Yields Jump as Oil Prices Rise - WSJ",
       "US Treasury yields jump after Fed signals rate hikes - Breakingthenews.net",
-      "Federal Reserve meeting minutes point to more rate hikes - Indianapolis Business Journal"
+      "Federal Reserve meeting minutes point to more rate hikes - Indianapolis Business Journal",
+      "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix"
     ],
     "oil_headlines": [
       "Fujairah fuel oil inventories rise 31% in December - www.engine.online",
@@ -89,32 +89,32 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.6018853607709822,
-      "trust": 1.0379002948322944
+      "score": 0.5637776629686068,
+      "trust": 0.9815507619981713
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4017344637100256,
-      "trust": 0.6086885813788266
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.21914063673736622,
-      "trust": 0.83648077433443
+      "score": 0.49996233823493436,
+      "trust": 0.757518694295355
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.13430465192739466,
-      "trust": 1.1192054327282888
+      "score": 0.10993864859115555,
+      "trust": 0.9161554049262963
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09960354480185647,
+      "trust": 0.9960354480185647
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.09118531784741674,
-      "trust": 0.9118531784741672
+      "score": 0.08671151781083665,
+      "trust": 0.8671151781083665
     }
   ],
   "record": {
