@@ -1,66 +1,66 @@
 {
-  "updated": "2026-12-31 17:24 UTC",
+  "updated": "2026-12-31 17:39 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3576.32,
+  "price": 3573.81,
   "stance": "Strategy: the SELL plan from 15:41 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.6,
-      "sl": 3506.6,
-      "tp1": 3525.75,
+      "entry_high": 3511.78,
+      "sl": 3506.78,
+      "tp1": 3525.48,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.17,
-      "style": "oil_shock",
+      "score": 0.3,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T17:24:55.957699+00:00"
+      "checked_at": "2026-12-31T17:39:41.065470+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3591.65,
+      "entry_low": 3591.47,
       "entry_high": 3593.99,
-      "sl": 3596.65,
-      "tp1": 3577.5,
+      "sl": 3596.47,
+      "tp1": 3577.77,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.74,
+      "score": 0.7,
       "style": "dollar_lead",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T17:24:55.957699+00:00"
+      "checked_at": "2026-12-31T17:39:41.065470+00:00"
     }
   ],
   "active": [],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "sideways",
     "session": "newyork",
-    "vwap": 3561.715892483791,
-    "atr": 4.835714285714208,
+    "vwap": 3561.906970589531,
+    "atr": 4.5078571428571195,
     "day_low": 3509.26,
     "day_high": 3593.99,
-    "range_pos": 0.7914552106691879
+    "range_pos": 0.7618317006963302
   },
   "dxy": {
     "ok": true,
-    "last": 107.38500213623047,
-    "pct": 0.4057986853024276,
+    "last": 107.38800048828125,
+    "pct": 0.40860216741268063,
     "state": "up",
-    "corr": -0.0022636967600537343
+    "corr": -0.08153955268638186
   },
   "oil": {
     "ok": false,
@@ -71,16 +71,17 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": 1.0,
+    "oil": 0.8178032760579375,
     "shock": false,
     "usd_headlines": [
-      "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Eagle-Tribune",
-      "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Durango Herald",
-      "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 - BNN Bloomberg"
+      "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Anchorage Daily News",
+      "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 - BNN Bloomberg",
+      "Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations - Vocal"
     ],
     "oil_headlines": [
-      "Oil jumps 6% and dollar nears PLN 4.20 as markets end a turbulent year - CEO Magazyn",
-      "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg"
+      "Crude Oil Surges Over 6%; US Natural Gas Inventories Decline - Benzinga",
+      "Sugar Prices Rebound as Crude Oil Surges - Barchart.com",
+      "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence"
     ]
   },
   "events": [],
@@ -88,32 +89,32 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.7386243003270074,
-      "trust": 1.0692422409539295
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "short",
-      "score": 0.4119060437843503,
-      "trust": 0.8752063136250772
+      "score": 0.6977842238811895,
+      "trust": 0.9711155218002204
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.1796755364494648,
-      "trust": 0.8167069838612036
+      "score": 0.33522545079278987,
+      "trust": 0.7981558352209281
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "long",
+      "score": 0.2960546432148052,
+      "trust": 1.0765623389629277
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.17069430385135126,
-      "trust": 0.8061124148824144
+      "score": 0.1719281327888838,
+      "trust": 0.9928295199105346
     },
     {
-      "style": "Trade with the intraday trend",
+      "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10766711471267032,
-      "trust": 1.0766711471267032
+      "score": 0.1,
+      "trust": 1.0
     }
   ],
   "record": {
