@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31 22:16 UTC",
+  "updated": "2026-12-31 22:30 UTC",
   "symbol": "VANTAGE:XAUUSD",
   "price": 3577.07,
-  "stance": "Strategy: SELL is the trade (Trade with the dollar, confidence 79%).",
+  "stance": "Strategy: the SELL plan from 22:16 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
@@ -14,14 +14,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.15,
+      "score": 0.19,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T22:16:02.720097+00:00"
+      "checked_at": "2026-12-31T22:30:42.621028+00:00"
     },
     {
       "side": "SELL",
@@ -33,14 +33,14 @@
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.79,
+      "score": 0.59,
       "style": "dollar_lead",
       "favored": true,
-      "ready": true,
+      "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T22:16:02.720097+00:00"
+      "checked_at": "2026-12-31T22:30:42.621028+00:00"
     }
   ],
   "active": [],
@@ -57,8 +57,8 @@
   },
   "dxy": {
     "ok": true,
-    "last": 107.46199798583984,
-    "pct": 0.4777903938435818,
+    "last": 107.46099853515625,
+    "pct": 0.47685589980683074,
     "state": "up",
     "corr": -0.2480766665085442
   },
@@ -71,48 +71,50 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.6962820495600266,
-    "shock": false,
+    "oil": 0.7532587441847377,
+    "shock": true,
     "usd_headlines": [
-      "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - Nasdaq"
+      "Copper jumps 10.84% as Treasury yields rise and dollar gains on Dec. 31 - CEO Economy",
+      "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - Nasdaq",
+      "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
     ],
     "oil_headlines": [
       "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Barchart.com",
-      "Soybean Futures Rise as Crude Oil Jumps -- Daily Grain Highlights - marketscreener.com",
-      "Sugar Prices Rebound as Crude Oil Surges - Nasdaq"
+      "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone - TipRanks",
+      "Soybean Futures Rise as Crude Oil Jumps -- Daily Grain Highlights - marketscreener.com"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.7921149604583855,
-      "trust": 1.0196802254060706
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.3842485773594844,
-      "trust": 0.9148775651416295
+      "score": 0.6953069495076385,
+      "trust": 0.9148775651416297
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.5940862203437892,
+      "trust": 1.0196802254060706
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.1464082810543641,
-      "trust": 0.9930177778652423
+      "score": 0.1889756790743551,
+      "trust": 0.9930276284637615
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08786551713810319,
-      "trust": 0.8786551713810318
+      "score": 0.08788263660474349,
+      "trust": 0.8788263660474349
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.06885054538314098,
-      "trust": 1.0014624783002324
+      "score": 0.05508032282605534,
+      "trust": 1.001460415019188
     }
   ],
   "record": {
