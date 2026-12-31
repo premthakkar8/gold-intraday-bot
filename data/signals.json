@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-31T01:27:02.499835+00:00",
-  "atr": 4.450714285714217,
-  "price": 3527.87,
+  "updated_at": "2026-12-31T01:41:45.464307+00:00",
+  "atr": 5.058571428571343,
+  "price": 3533.59,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.81,
-      "sl": 3506.81,
-      "tp1": 3519.46,
-      "tp2": 3525.43,
-      "rr": 2.4,
+      "entry_high": 3511.48,
+      "sl": 3506.48,
+      "tp1": 3521.13,
+      "tp2": 3525.93,
+      "rr": 2.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,16 +21,16 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T01:40:08.259911+00:00"
+      "checked_at": "2026-12-31T01:54:53.128266+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3525.48,
-      "entry_high": 3528.03,
-      "sl": 3530.48,
-      "tp1": 3519.46,
-      "tp2": 3511.86,
-      "rr": 2.0,
+      "entry_low": 3529.48,
+      "entry_high": 3531.7,
+      "sl": 3534.48,
+      "tp1": 3521.13,
+      "tp2": 3515.03,
+      "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.48,
@@ -39,14 +39,14 @@
       "ready": false,
       "status": "valid",
       "reason": "Score 0.48 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T01:27:02.499835+00:00",
-      "checked_at": "2026-12-31T01:40:08.259911+00:00"
+      "created_at": "2026-12-31T01:41:45.464307+00:00",
+      "checked_at": "2026-12-31T01:54:53.128266+00:00"
     }
   ],
   "research": [
-    "Gold 3526.29 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3519.46, ATR 4.45, day range 3509.26-3528.03.",
-    "DXY 106.97 (+0.02% today, flat), gold-dollar corr -0.46.",
-    "Headlines: dollar +1.00, oil -0.91, fresh shock.",
+    "Gold 3528.90 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3521.13, ATR 5.06, day range 3509.26-3531.70.",
+    "DXY 106.99 (+0.03% today, flat), gold-dollar corr -0.45.",
+    "Headlines: dollar +1.00, oil -0.90, fresh shock.",
     "Dollar: Dollar Index Hits 106.95 on Fed's Hawkish Minutes\u2026Won-Dollar Exchange Rate Fluctuates in Upper 1,330s - BigGo Finance",
     "Oil: World shares stay down after hawkish Fed minutes, oil drops - Reuters",
     "No high-impact US release in the next 24 hours."
@@ -139,7 +139,29 @@
       "entry": 3525.48,
       "entered_at": "2026-12-31T01:28:05.758514+00:00",
       "closed": "sl"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3529.48,
+      "entry_high": 3531.7,
+      "sl": 3534.48,
+      "tp1": 3521.13,
+      "tp2": 3515.03,
+      "rr": 2.4,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.48,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "valid",
+      "reason": "Score 0.48 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-31T01:41:45.464307+00:00",
+      "checked_at": "2026-12-31T01:42:49.289123+00:00",
+      "entry": 3529.48,
+      "entered_at": "2026-12-31T01:42:49.289123+00:00",
+      "closed": "sl"
     }
   ],
-  "last_check": "2026-12-31T01:40:08.259911+00:00"
+  "last_check": "2026-12-31T01:54:53.128266+00:00"
 }

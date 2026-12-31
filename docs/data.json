@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-31 01:27 UTC",
+  "updated": "2026-12-31 01:41 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3526.29,
+  "price": 3528.9,
   "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.48). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.81,
-      "sl": 3506.81,
-      "tp1": 3519.46,
-      "tp2": 3525.43,
-      "rr": 2.4,
+      "entry_high": 3511.48,
+      "sl": 3506.48,
+      "tp1": 3521.13,
+      "tp2": 3525.93,
+      "rr": 2.8,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.0,
@@ -21,16 +21,16 @@
       "status": "weak",
       "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T01:27:02.499835+00:00"
+      "checked_at": "2026-12-31T01:41:45.464307+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3525.48,
-      "entry_high": 3528.03,
-      "sl": 3530.48,
-      "tp1": 3519.46,
-      "tp2": 3511.86,
-      "rr": 2.0,
+      "entry_low": 3529.48,
+      "entry_high": 3531.7,
+      "sl": 3534.48,
+      "tp1": 3521.13,
+      "tp2": 3515.03,
+      "rr": 2.4,
       "risk_usd": 5.0,
       "units": 1.0,
       "score": 0.48,
@@ -39,8 +39,8 @@
       "ready": false,
       "status": "valid",
       "reason": "Score 0.48 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T01:27:02.499835+00:00",
-      "checked_at": "2026-12-31T01:27:02.499835+00:00"
+      "created_at": "2026-12-31T01:41:45.464307+00:00",
+      "checked_at": "2026-12-31T01:41:45.464307+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "sideways",
     "htf": "down",
     "session": "asia",
-    "vwap": 3519.456614520893,
-    "atr": 4.450714285714217,
+    "vwap": 3521.1309759856467,
+    "atr": 5.058571428571343,
     "day_low": 3509.26,
-    "day_high": 3528.03,
-    "range_pos": 0.907298881193381
+    "day_high": 3531.7,
+    "range_pos": 0.8752228163992969
   },
   "dxy": {
     "ok": true,
-    "last": 106.96800231933594,
-    "pct": 0.01590066570929774,
+    "last": 106.98500061035156,
+    "pct": 0.0317941978763302,
     "state": "flat",
-    "corr": -0.4588994141073408
+    "corr": -0.4459346408924302
   },
   "oil": {
     "ok": false,
@@ -71,7 +71,7 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.9106422242702471,
+    "oil": -0.9016360197965895,
     "shock": true,
     "usd_headlines": [
       "Dollar Index Hits 106.95 on Fed's Hawkish Minutes\u2026Won-Dollar Exchange Rate Fluctuates in Upper 1,330s - BigGo Finance",
@@ -89,14 +89,14 @@
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4788033054826266,
+      "score": 0.4761230537673671,
       "trust": 0.7875558295963948
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4622146433425603,
-      "trust": 0.7003252171856974
+      "score": 0.4622146433425604,
+      "trust": 0.7003252171856975
     },
     {
       "style": "Trade the oil shock",
@@ -107,14 +107,14 @@
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08921818475207338,
-      "trust": 0.8921818475207337
+      "score": 0.08923344878266987,
+      "trust": 0.8923344878266986
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08669917696053343,
-      "trust": 0.8669917696053343
+      "score": 0.08671800720063348,
+      "trust": 0.8671800720063347
     }
   ],
   "record": {
