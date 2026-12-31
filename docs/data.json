@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-31 02:11 UTC",
+  "updated": "2026-12-31 02:26 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3531.83,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
+  "price": 3536.47,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.2,
-      "sl": 3506.2,
-      "tp1": 3524.41,
-      "tp2": 3526.36,
-      "rr": 3.5,
+      "entry_high": 3511.54,
+      "sl": 3506.54,
+      "tp1": 3525.38,
+      "tp2": null,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.11,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.11. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T02:11:32.402147+00:00"
+      "checked_at": "2026-12-31T02:26:18.066177+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3534.53,
-      "entry_high": 3536.47,
-      "sl": 3539.53,
-      "tp1": 3524.41,
-      "tp2": 3519.37,
-      "rr": 2.8,
+      "entry_low": 3534.69,
+      "entry_high": 3536.97,
+      "sl": 3539.69,
+      "tp1": 3525.38,
+      "tp2": 3520.38,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.26,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.47 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T01:56:42.588582+00:00",
-      "checked_at": "2026-12-31T02:11:32.402147+00:00"
+      "checked_at": "2026-12-31T02:26:18.066177+00:00"
     }
   ],
   "active": [
@@ -69,21 +69,21 @@
   ],
   "blackout": null,
   "chart": {
-    "structure": "sideways",
+    "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3524.409236061799,
-    "atr": 5.571428571428506,
+    "vwap": 3525.3763590246153,
+    "atr": 4.953571428571357,
     "day_low": 3509.26,
-    "day_high": 3536.47,
-    "range_pos": 0.8294744579198845
+    "day_high": 3536.97,
+    "range_pos": 0.981955972573078
   },
   "dxy": {
     "ok": true,
-    "last": 107.02300262451172,
-    "pct": 0.06732637189966445,
-    "state": "flat",
-    "corr": -0.4310301725233094
+    "last": 107.05999755859375,
+    "pct": 0.1019169183439824,
+    "state": "up",
+    "corr": -0.37154435303964056
   },
   "oil": {
     "ok": false,
@@ -94,50 +94,50 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.8950548966208155,
+    "oil": -0.6614441651367684,
     "shock": true,
     "usd_headlines": [
       "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
-      "Dollar Index Hits 106.95 on Fed's Hawkish Minutes\u2026Won-Dollar Exchange Rate Fluctuates in Upper 1,330s - BigGo Finance",
-      "Federal Reserve meeting minutes point to more rate hikes - The Hill"
+      "The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low. - Moomoo",
+      "Dollar Index Hits 106.95 on Fed's Hawkish Minutes\u2026Won-Dollar Exchange Rate Fluctuates in Upper 1,330s - BigGo Finance"
     ],
     "oil_headlines": [
+      "Crude oil rises 3% to $87, on course for biggest gain in 5 years after fresh attacks on Riyadh. What\u2019s in - The Economic Times",
       "Crude oil falls 5 days; base metals mostly decline, LME aluminum and tin lead losses; gold and silver drop. - Shanghai Metals Market",
-      "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-      "CME : WTI Crude Oil futures drop below $77 on inventory build. - www.marketscreener.com"
+      "World shares stay down after hawkish Fed minutes, oil drops - Reuters"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.47304180226769377,
-      "trust": 0.7875558295963947
-    },
-    {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4622146433425604,
-      "trust": 0.7003252171856975
+      "score": 0.7040727395110884,
+      "trust": 0.8000826585353277
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.264077460627739,
+      "trust": 0.7026935760651523
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.1265468554771107,
-      "trust": 1.0545571289759226
+      "score": 0.12315984581924354,
+      "trust": 1.0263320484936962
     },
     {
       "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.08926427394159907,
-      "trust": 0.8926427394159906
+      "bias": "long",
+      "score": 0.11396420669644912,
+      "trust": 0.796952494380763
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.08675603419095496,
-      "trust": 0.8675603419095496
+      "score": 0.100203628584376,
+      "trust": 1.00203628584376
     }
   ],
   "record": {

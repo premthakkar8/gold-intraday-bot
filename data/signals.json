@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-31T02:11:32.402147+00:00",
-  "atr": 5.571428571428506,
-  "price": 3534.47,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.47). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-31T02:26:18.066177+00:00",
+  "atr": 4.953571428571357,
+  "price": 3536.59,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.26). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.2,
-      "sl": 3506.2,
-      "tp1": 3524.41,
-      "tp2": 3526.36,
-      "rr": 3.5,
+      "entry_high": 3511.54,
+      "sl": 3506.54,
+      "tp1": 3525.38,
+      "tp2": null,
+      "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.11,
+      "style": "trend_align",
       "favored": false,
       "ready": false,
       "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "reason": "Strategy score is only 0.11. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T02:24:40.181014+00:00"
+      "checked_at": "2026-12-31T02:39:26.262130+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3534.53,
-      "entry_high": 3536.47,
-      "sl": 3539.53,
-      "tp1": 3524.41,
-      "tp2": 3519.37,
-      "rr": 2.8,
+      "entry_low": 3534.69,
+      "entry_high": 3536.97,
+      "sl": 3539.69,
+      "tp1": 3525.38,
+      "tp2": 3520.38,
+      "rr": 2.7,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.47,
+      "score": 0.26,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.47 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T01:56:42.588582+00:00",
-      "checked_at": "2026-12-31T02:24:40.181014+00:00"
+      "checked_at": "2026-12-31T02:39:26.262130+00:00"
     }
   ],
   "research": [
-    "Gold 3531.83 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3524.41, ATR 5.57, day range 3509.26-3536.47.",
-    "DXY 107.02 (+0.07% today, flat), gold-dollar corr -0.43.",
-    "Headlines: dollar +1.00, oil -0.90, fresh shock.",
+    "Gold 3536.47 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3525.38, ATR 4.95, day range 3509.26-3536.97.",
+    "DXY 107.06 (+0.10% today, up), gold-dollar corr -0.37.",
+    "Headlines: dollar +1.00, oil -0.66, fresh shock.",
     "Dollar: US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
-    "Oil: Crude oil falls 5 days; base metals mostly decline, LME aluminum and tin lead losses; gold and silver drop. - Shanghai Metals Market",
+    "Oil: Crude oil rises 3% to $87, on course for biggest gain in 5 years after fresh attacks on Riyadh. What\u2019s in - The Economic Times",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
@@ -182,8 +182,29 @@
       "checked_at": "2026-12-31T01:57:47.122307+00:00",
       "entry": 3534.7,
       "entered_at": "2026-12-31T01:57:47.122307+00:00",
-      "closed": null
+      "closed": "sl"
+    },
+    {
+      "side": "SELL",
+      "entry_low": 3534.69,
+      "entry_high": 3536.97,
+      "sl": 3539.69,
+      "tp1": 3525.38,
+      "tp2": 3520.38,
+      "rr": 2.7,
+      "risk_usd": 5.0,
+      "units": 1.0,
+      "score": 0.26,
+      "style": "dollar_lead",
+      "favored": true,
+      "ready": false,
+      "status": "weak",
+      "reason": "Strategy score is only 0.26. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-31T01:56:42.588582+00:00",
+      "checked_at": "2026-12-31T02:28:22.056936+00:00",
+      "entered_at": "2026-12-31T02:28:22.056936+00:00",
+      "closed": "skipped"
     }
   ],
-  "last_check": "2026-12-31T02:24:40.181014+00:00"
+  "last_check": "2026-12-31T02:39:26.262130+00:00"
 }
