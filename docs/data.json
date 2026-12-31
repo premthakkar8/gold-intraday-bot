@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-31 14:13 UTC",
+  "updated": "2026-12-31 14:28 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3584.11,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
+  "price": 3587.34,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.41,
-      "sl": 3506.41,
-      "tp1": 3526.03,
+      "entry_high": 3511.01,
+      "sl": 3506.01,
+      "tp1": 3526.64,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.07,
+      "score": 0.12,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T14:13:22.997458+00:00"
+      "checked_at": "2026-12-31T14:28:07.871156+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3585.02,
-      "entry_high": 3587.17,
-      "sl": 3590.02,
-      "tp1": 3570.4,
+      "entry_low": 3589.55,
+      "entry_high": 3591.3,
+      "sl": 3594.55,
+      "tp1": 3573.92,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.32,
+      "score": 0.37,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.32 (Trade with the dollar), dollar firmer +0.13%, hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T14:13:22.997458+00:00",
-      "checked_at": "2026-12-31T14:13:22.997458+00:00"
+      "reason": "Score 0.37 (Trade with the dollar), dollar firmer +0.17%, hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-31T14:28:07.871156+00:00",
+      "checked_at": "2026-12-31T14:28:07.871156+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3556.7815540758143,
-    "atr": 5.179999999999869,
+    "vwap": 3557.4434996541727,
+    "atr": 5.917857142857039,
     "day_low": 3509.26,
-    "day_high": 3587.17,
-    "range_pos": 0.9607239122063926
+    "day_high": 3591.3,
+    "range_pos": 0.9517308629936612
   },
   "dxy": {
     "ok": true,
-    "last": 107.08499908447266,
-    "pct": 0.12529353634728824,
+    "last": 107.13800048828125,
+    "pct": 0.17485025446415292,
     "state": "up",
-    "corr": 0.15420101309061487
+    "corr": 0.10681046742029825
   },
   "oil": {
     "ok": false,
@@ -71,7 +71,7 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.3851284334698044,
+    "oil": 0.514030543001354,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls - Crowdfund Insider",
@@ -79,9 +79,9 @@
       "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix"
     ],
     "oil_headlines": [
+      "Oil jumps 6% and dollar nears PLN 4.20 as markets end a turbulent year - CEO Magazyn",
       "Oil News: Crude Oil Surges as Traders Price In Risk of New Iran Strikes - FXEmpire",
-      "Oil futures: Crude surges 5% on report US considering strikes on Iran - Quantum Commodity Intelligence",
-      "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg"
+      "Oil futures: Crude surges 5% on report US considering strikes on Iran - Quantum Commodity Intelligence"
     ]
   },
   "events": [],
@@ -89,32 +89,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.40992065612650386,
-      "trust": 0.7320011716544711
+      "score": 0.409977404641925,
+      "trust": 0.7321025082891517
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.32192556173022163,
+      "score": 0.37306533585251334,
       "trust": 1.0701644871934475
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "flat",
-      "score": 0.0944498837852981,
-      "trust": 0.9444988378529809
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.08728837014510378,
-      "trust": 0.8728837014510378
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.0706742269167599,
+      "score": 0.12102092377296784,
       "trust": 0.8666266986179549
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09445775817331702,
+      "trust": 0.9445775817331701
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08730640513787837,
+      "trust": 0.8730640513787836
     }
   ],
   "record": {
