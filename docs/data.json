@@ -1,89 +1,66 @@
 {
-  "updated": "2026-12-31 14:42 UTC",
+  "updated": "2026-12-31 14:57 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3580.66,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
+  "price": 3574.85,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.43). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3510.46,
-      "sl": 3505.46,
-      "tp1": 3527.46,
+      "entry_high": 3510.14,
+      "sl": 3505.14,
+      "tp1": 3527.94,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.13,
+      "score": 0.14,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T14:42:50.555466+00:00"
+      "checked_at": "2026-12-31T14:57:34.226578+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3590.1,
+      "entry_low": 3590.42,
       "entry_high": 3591.3,
-      "sl": 3595.1,
-      "tp1": 3573.1,
+      "sl": 3595.42,
+      "tp1": 3572.62,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.4,
+      "score": 0.43,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.40 (Trade with the dollar), dollar firmer +0.24%, hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.43 (Trade with the dollar), dollar firmer +0.23%, hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T14:42:50.555466+00:00"
+      "checked_at": "2026-12-31T14:57:34.226578+00:00"
     }
   ],
-  "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3589.55,
-      "entry_high": 3591.3,
-      "sl": 3594.55,
-      "tp1": 3573.92,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.37,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), dollar firmer +0.17%, hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T14:29:12.000172+00:00",
-      "entry": 3589.55,
-      "entered_at": "2026-12-31T14:29:12.000172+00:00",
-      "closed": null
-    }
-  ],
+  "active": [],
   "blackout": null,
   "chart": {
-    "structure": "up",
+    "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3558.06611013658,
-    "atr": 6.903571428571338,
+    "vwap": 3558.5637275921704,
+    "atr": 7.489999999999944,
     "day_low": 3509.26,
     "day_high": 3591.3,
-    "range_pos": 0.8703071672354908
+    "range_pos": 0.7994880546075052
   },
   "dxy": {
     "ok": true,
-    "last": 107.21299743652344,
-    "pct": 0.24497297493180512,
+    "last": 107.19200134277344,
+    "pct": 0.2253414666177686,
     "state": "up",
-    "corr": 0.1338540954708143
+    "corr": 0.12958436267567802
   },
   "oil": {
     "ok": false,
@@ -94,50 +71,50 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.5126878085649167,
+    "oil": 0.6202365087267452,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls - the deep dive",
-      "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
-      "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls - Crowdfund Insider"
+      "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Union-Bulletin",
+      "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Richmond Register"
     ],
     "oil_headlines": [
-      "Oil jumps 6% and dollar nears PLN 4.20 as markets end a turbulent year - CEO Magazyn",
-      "Oil News: Crude Oil Surges as Traders Price In Risk of New Iran Strikes - FXEmpire",
-      "Oil futures: Crude surges 5% on report US considering strikes on Iran - Quantum Commodity Intelligence"
+      "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
+      "Oil Jumps About 6% as Report Says Trump Is Weighing New Strikes on Iran - Energy News Beat",
+      "Oil jumps 6% and dollar nears PLN 4.20 as markets end a turbulent year - CEO Magazyn"
     ]
   },
   "events": [],
   "scorecard": [
     {
-      "style": "Stand aside",
-      "bias": "flat",
-      "score": 0.7177929232207299,
-      "trust": 0.815673776387193
-    },
-    {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.4039950993388207,
-      "trust": 0.9706195641445398
+      "score": 0.42516945579458626,
+      "trust": 1.0701644871934475
+    },
+    {
+      "style": "Stand aside",
+      "bias": "flat",
+      "score": 0.40997740464192495,
+      "trust": 0.7321025082891516
     },
     {
       "style": "Trade the oil shock",
       "bias": "long",
-      "score": 0.12592127618134763,
-      "trust": 0.903557629285694
+      "score": 0.14051058973703234,
+      "trust": 0.8666266986179549
+    },
+    {
+      "style": "Trade with the intraday trend",
+      "bias": "flat",
+      "score": 0.09447344337124662,
+      "trust": 0.9447344337124661
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
-    },
-    {
-      "style": "Trade with the intraday trend",
-      "bias": "long",
-      "score": 0.0482072676591929,
-      "trust": 0.9446560194762721
+      "score": 0.08734232950821023,
+      "trust": 0.8734232950821023
     }
   ],
   "record": {
