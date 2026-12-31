@@ -1,79 +1,57 @@
 {
-  "updated_at": "2026-12-31T14:28:07.871156+00:00",
-  "atr": 5.917857142857039,
-  "price": 3582.24,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.37). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-31T14:42:50.555466+00:00",
+  "atr": 6.903571428571338,
+  "price": 3573.42,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.40). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.01,
-      "sl": 3506.01,
-      "tp1": 3526.64,
+      "entry_high": 3510.46,
+      "sl": 3505.46,
+      "tp1": 3527.46,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.12,
+      "score": 0.13,
       "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T14:41:16.774113+00:00"
+      "checked_at": "2026-12-31T14:55:58.631996+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3589.55,
+      "entry_low": 3590.1,
       "entry_high": 3591.3,
-      "sl": 3594.55,
-      "tp1": 3573.92,
+      "sl": 3595.1,
+      "tp1": 3573.1,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.37,
+      "score": 0.4,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "valid",
-      "reason": "Score 0.37 (Trade with the dollar), dollar firmer +0.17%, hawkish dollar news +1.00, price above VWAP.",
+      "reason": "Score 0.40 (Trade with the dollar), dollar firmer +0.24%, hawkish dollar news +1.00, price above VWAP.",
       "created_at": "2026-12-31T14:28:07.871156+00:00",
-      "checked_at": "2026-12-31T14:41:16.774113+00:00"
+      "checked_at": "2026-12-31T14:55:58.631996+00:00"
     }
   ],
   "research": [
-    "Gold 3587.34 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3557.44, ATR 5.92, day range 3509.26-3591.30.",
-    "DXY 107.14 (+0.17% today, up), gold-dollar corr +0.11.",
+    "Gold 3580.66 (VANTAGE:XAUUSD). 5m up, 1h down. VWAP 3558.07, ATR 6.90, day range 3509.26-3591.30.",
+    "DXY 107.21 (+0.24% today, up), gold-dollar corr +0.13.",
     "Headlines: dollar +1.00, oil +0.51, fresh shock.",
-    "Dollar: Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls - Crowdfund Insider",
+    "Dollar: Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls - the deep dive",
     "Oil: Oil jumps 6% and dollar nears PLN 4.20 as markets end a turbulent year - CEO Magazyn",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3537.78,
-      "entry_high": 3540.35,
-      "sl": 3542.78,
-      "tp1": 3526.69,
-      "tp2": 3524.2,
-      "rr": 3.3,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.34,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.34 (Trade with the dollar), dollar firmer +0.09%, hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T02:40:57.675045+00:00",
-      "checked_at": "2026-12-31T02:42:00.735076+00:00",
-      "entry": 3537.78,
-      "entered_at": "2026-12-31T02:42:00.735076+00:00",
-      "closed": "sl"
-    },
     {
       "side": "SELL",
       "entry_low": 3563.19,
@@ -203,8 +181,8 @@
       "checked_at": "2026-12-31T14:29:12.000172+00:00",
       "entry": 3589.55,
       "entered_at": "2026-12-31T14:29:12.000172+00:00",
-      "closed": null
+      "closed": "tp"
     }
   ],
-  "last_check": "2026-12-31T14:41:16.774113+00:00"
+  "last_check": "2026-12-31T14:55:58.631996+00:00"
 }
