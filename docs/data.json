@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-31 13:58 UTC",
+  "updated": "2026-12-31 14:13 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3570.53,
-  "stance": "Strategy: the SELL plan from 13:00 UTC is still running (Trade with the intraday trend). It stays in charge until SL, TP, or 120 minutes.",
+  "price": 3584.11,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.32). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3512.08,
-      "sl": 3507.08,
-      "tp1": 3525.03,
+      "entry_high": 3511.41,
+      "sl": 3506.41,
+      "tp1": 3526.03,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
+      "score": 0.07,
+      "style": "oil_shock",
       "favored": false,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T13:58:34.789253+00:00"
+      "checked_at": "2026-12-31T14:13:22.997458+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3576.47,
-      "entry_high": 3579.29,
-      "sl": 3581.47,
-      "tp1": 3563.52,
+      "entry_low": 3585.02,
+      "entry_high": 3587.17,
+      "sl": 3590.02,
+      "tp1": 3570.4,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.32,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
-      "created_at": "2026-12-31T03:39:45.392330+00:00",
-      "checked_at": "2026-12-31T13:58:34.789253+00:00"
+      "status": "valid",
+      "reason": "Score 0.32 (Trade with the dollar), dollar firmer +0.13%, hawkish dollar news +1.00, price above VWAP.",
+      "created_at": "2026-12-31T14:13:22.997458+00:00",
+      "checked_at": "2026-12-31T14:13:22.997458+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3556.329610419708,
-    "atr": 3.958571428571304,
+    "vwap": 3556.7815540758143,
+    "atr": 5.179999999999869,
     "day_low": 3509.26,
-    "day_high": 3579.29,
-    "range_pos": 0.8749107525346309
+    "day_high": 3587.17,
+    "range_pos": 0.9607239122063926
   },
   "dxy": {
     "ok": true,
-    "last": 107.16500091552734,
-    "pct": 0.20009586054096076,
+    "last": 107.08499908447266,
+    "pct": 0.12529353634728824,
     "state": "up",
-    "corr": 0.18359140902441473
+    "corr": 0.15420101309061487
   },
   "oil": {
     "ok": false,
@@ -71,7 +71,7 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": 0.26397714613426043,
+    "oil": 0.3851284334698044,
     "shock": true,
     "usd_headlines": [
       "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls - Crowdfund Insider",
@@ -89,32 +89,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.45157035289254105,
-      "trust": 0.8063756301652518
+      "score": 0.40992065612650386,
+      "trust": 0.7320011716544711
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.36035844505636533,
-      "trust": 0.9662390429357941
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.32192556173022163,
+      "trust": 1.0701644871934475
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0845120022091766,
-      "trust": 0.845120022091766
+      "score": 0.0944498837852981,
+      "trust": 0.9444988378529809
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08728837014510378,
+      "trust": 0.8728837014510378
     },
     {
       "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.037826498168569554,
-      "trust": 0.756529963371391
+      "bias": "long",
+      "score": 0.0706742269167599,
+      "trust": 0.8666266986179549
     }
   ],
   "record": {
