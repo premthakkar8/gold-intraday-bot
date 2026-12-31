@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T12:45:13.117205+00:00",
-  "atr": 3.0928571428571883,
-  "price": 3554.23,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.38). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-31T13:00:07.149012+00:00",
+  "atr": 2.9721428571428663,
+  "price": 3552.61,
+  "stance": "Strategy: SELL is the trade (Trade with the intraday trend, confidence 78%).",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3512.56,
-      "sl": 3507.56,
-      "tp1": 3524.31,
+      "entry_high": 3512.63,
+      "sl": 3507.63,
+      "tp1": 3524.21,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -18,84 +18,38 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "expired",
-      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
+      "status": "invalid",
+      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T12:58:19.615740+00:00"
+      "checked_at": "2026-12-31T13:13:34.195112+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3575.99,
+      "entry_low": 3575.92,
       "entry_high": 3579.29,
-      "sl": 3580.99,
-      "tp1": 3564.24,
+      "sl": 3580.92,
+      "tp1": 3564.34,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.38,
-      "style": "dollar_lead",
+      "score": 0.78,
+      "style": "trend_align",
       "favored": true,
-      "ready": false,
+      "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T03:39:45.392330+00:00",
-      "checked_at": "2026-12-31T12:58:19.615740+00:00"
+      "checked_at": "2026-12-31T13:13:34.195112+00:00"
     }
   ],
   "research": [
-    "Gold 3553.16 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3556.19, ATR 3.09, day range 3509.26-3579.29.",
-    "DXY 107.08 (+0.12% today, up), gold-dollar corr -0.23.",
-    "Headlines: dollar +1.00, oil -0.54, fresh shock.",
-    "Dollar: US Treasury yields jump after Fed signals rate hikes - Breakingthenews.net",
-    "Oil: Oil futures: Crude surges 5% on report US considering strikes on Iran - Quantum Commodity Intelligence",
+    "Gold 3553.19 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3556.14, ATR 2.97, day range 3509.26-3579.29.",
+    "DXY 107.05 (+0.09% today, up), gold-dollar corr -0.23.",
+    "Headlines: dollar +0.00, oil +0.00.",
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "SELL",
-      "entry_low": 3524.12,
-      "entry_high": 3525.81,
-      "sl": 3527.38,
-      "tp1": 3521.32,
-      "tp2": 3517.36,
-      "rr": 1.5,
-      "risk_usd": 3.26,
-      "units": 1.0,
-      "score": 0.33,
-      "style": "dollar_lead",
-      "favored": true,
-      "ready": false,
-      "status": "valid",
-      "reason": "Score 0.33 (Trade with the dollar), hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T00:57:37.631156+00:00",
-      "checked_at": "2026-12-31T00:58:41.961889+00:00",
-      "entry": 3524.12,
-      "entered_at": "2026-12-31T00:58:41.961889+00:00",
-      "closed": "tp"
-    },
-    {
-      "side": "BUY",
-      "entry_low": 3509.26,
-      "entry_high": 3512.21,
-      "sl": 3507.21,
-      "tp1": 3518.87,
-      "tp2": 3524.83,
-      "rr": 2.3,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": false,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T01:13:24.710504+00:00",
-      "entry": 3512.21,
-      "entered_at": "2026-12-31T01:13:24.710504+00:00",
-      "closed": "tp"
-    },
     {
       "side": "SELL",
       "entry_low": 3522.86,
@@ -315,5 +269,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-31T12:58:19.615740+00:00"
+  "last_check": "2026-12-31T13:13:34.195112+00:00"
 }
