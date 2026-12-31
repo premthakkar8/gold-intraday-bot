@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-31 02:40 UTC",
+  "updated": "2026-12-31 02:55 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3538.9,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.34). Take an entry only if price reaches it.",
+  "price": 3563.28,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.23). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3511.83,
-      "sl": 3506.83,
-      "tp1": 3525.41,
+      "entry_high": 3511.17,
+      "sl": 3506.17,
+      "tp1": 3526.39,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.14,
+      "score": 0.23,
       "style": "trend_align",
-      "favored": false,
+      "favored": true,
       "ready": false,
       "status": "far",
-      "reason": "Price is 27.07 away from the entry (6.1 ATR). Unlikely to fill soon.",
+      "reason": "Price is 52.11 away from the entry (9.3 ATR). Unlikely to fill soon.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T02:40:57.675045+00:00"
+      "checked_at": "2026-12-31T02:55:57.229090+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3537.78,
-      "entry_high": 3540.35,
-      "sl": 3542.78,
-      "tp1": 3526.69,
-      "tp2": 3524.2,
-      "rr": 3.3,
+      "entry_low": 3563.19,
+      "entry_high": 3565.1,
+      "sl": 3568.19,
+      "tp1": 3547.97,
+      "tp2": null,
+      "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.34,
-      "style": "dollar_lead",
-      "favored": true,
+      "score": 0.0,
+      "style": "range_fade",
+      "favored": false,
       "ready": false,
-      "status": "valid",
-      "reason": "Score 0.34 (Trade with the dollar), dollar firmer +0.09%, hawkish dollar news +1.00, price above VWAP.",
-      "created_at": "2026-12-31T02:40:57.675045+00:00",
-      "checked_at": "2026-12-31T02:40:57.675045+00:00"
+      "status": "weak",
+      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
+      "created_at": "2026-12-31T02:55:57.229090+00:00",
+      "checked_at": "2026-12-31T02:55:57.229090+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "up",
     "htf": "down",
     "session": "asia",
-    "vwap": 3526.6922885444023,
-    "atr": 4.419999999999943,
+    "vwap": 3530.075522000014,
+    "atr": 5.614999999999976,
     "day_low": 3509.26,
-    "day_high": 3540.35,
-    "range_pos": 0.9533612093920929
+    "day_high": 3565.1,
+    "range_pos": 0.9674068767908359
   },
   "dxy": {
     "ok": true,
-    "last": 107.04299926757812,
-    "pct": 0.08602338617694993,
-    "state": "up",
-    "corr": -0.3728668623128183
+    "last": 107.00800323486328,
+    "pct": 0.053301827806134,
+    "state": "flat",
+    "corr": -0.3867666128035859
   },
   "oil": {
     "ok": false,
@@ -70,49 +70,43 @@
     "corr": null
   },
   "news": {
-    "usd": 1.0,
-    "oil": -1.0,
+    "usd": 0.0,
+    "oil": 0.0,
     "shock": false,
-    "usd_headlines": [
-      "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
-      "The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low. - Moomoo",
-      "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news"
-    ],
-    "oil_headlines": [
-      "World shares stay down after hawkish Fed minutes, oil drops - Reuters"
-    ]
+    "usd_headlines": [],
+    "oil_headlines": []
   },
   "events": [],
   "scorecard": [
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.43204463560907697,
-      "trust": 0.8000826585353277
-    },
-    {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.3382710507515468,
-      "trust": 0.7031128802281428
+      "score": 0.25149978855976907,
+      "trust": 0.739705260469909
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "long",
-      "score": 0.1424552583705614,
-      "trust": 0.796952494380763
-    },
-    {
-      "style": "Trade the oil shock",
-      "bias": "flat",
-      "score": 0.12315984581924357,
-      "trust": 1.0263320484936964
+      "score": 0.22579589739313427,
+      "trust": 0.8097396356217832
     },
     {
       "style": "Fade the session range",
       "bias": "flat",
-      "score": 0.10020334139813897,
-      "trust": 1.0020334139813896
+      "score": 0.1,
+      "trust": 1.0
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "flat",
+      "score": 0.08891260104949447,
+      "trust": 0.7409383420791207
+    },
+    {
+      "style": "Trade the oil shock",
+      "bias": "flat",
+      "score": 0.05864984049123217,
+      "trust": 1.1729968098246433
     }
   ],
   "record": {
