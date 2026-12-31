@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31 12:01 UTC",
+  "updated": "2026-12-31 12:15 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3555.97,
+  "price": 3555.42,
   "stance": "Strategy: the SELL plan from 10:18 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3512.64,
-      "sl": 3507.64,
-      "tp1": 3524.19,
+      "entry_high": 3512.53,
+      "sl": 3507.53,
+      "tp1": 3524.35,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T12:01:14.931519+00:00"
+      "checked_at": "2026-12-31T12:15:59.306574+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3575.91,
+      "entry_low": 3576.02,
       "entry_high": 3579.29,
-      "sl": 3580.91,
-      "tp1": 3564.36,
+      "sl": 3581.02,
+      "tp1": 3564.2,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.36,
+      "score": 0.39,
       "style": "dollar_lead",
       "favored": true,
       "ready": false,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T03:39:45.392330+00:00",
-      "checked_at": "2026-12-31T12:01:14.931519+00:00"
+      "checked_at": "2026-12-31T12:15:59.306574+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "sideways",
     "htf": "down",
     "session": "overlap",
-    "vwap": 3556.2632156116274,
-    "atr": 2.9478571428571416,
+    "vwap": 3556.2297609175025,
+    "atr": 3.1450000000000466,
     "day_low": 3509.26,
     "day_high": 3579.29,
-    "range_pos": 0.6669998572040519
+    "range_pos": 0.6591460802513212
   },
   "dxy": {
     "ok": true,
-    "last": 107.05699920654297,
-    "pct": 0.09911343623372937,
+    "last": 107.05599975585938,
+    "pct": 0.09817894219697836,
     "state": "up",
-    "corr": -0.35711095123938136
+    "corr": -0.313500839428863
   },
   "oil": {
     "ok": false,
@@ -71,12 +71,12 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.3129251249078389,
+    "oil": -0.5336318650607847,
     "shock": true,
     "usd_headlines": [
-      "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles \u2013 Kitco PM Report - Kitco",
-      "CBOT corn ends lower as crude oil sags, dollar firms - TradingView",
-      "Crude Prices Crushed as the Dollar Rallies and Supply Concerns Ease - TradingView"
+      "US Treasury yields jump after Fed signals rate hikes - Breakingthenews.net",
+      "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix",
+      "Fed officials see more rate hikes ahead\u2014and some say a larger increase could be justified if inflation does not cool - Latin Times"
     ],
     "oil_headlines": [
       "Oil futures: Crude surges 5% on report US considering strikes on Iran - Quantum Commodity Intelligence",
@@ -89,32 +89,32 @@
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.4602762510126282,
-      "trust": 0.8219218768082646
+      "score": 0.41649842569127643,
+      "trust": 0.7437471887344221
     },
     {
       "style": "Trade with the dollar",
       "bias": "short",
-      "score": 0.35670522182336706,
-      "trust": 0.9658555340394803
-    },
-    {
-      "style": "Fade the session range",
-      "bias": "flat",
-      "score": 0.1,
-      "trust": 1.0
+      "score": 0.38695858521724485,
+      "trust": 1.0840192612896686
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.0843360656998065,
-      "trust": 0.843360656998065
+      "score": 0.11663684919737866,
+      "trust": 1.1663684919737864
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.037688212804124224,
-      "trust": 0.7537642560824844
+      "score": 0.10399520383415459,
+      "trust": 0.8666266986179549
+    },
+    {
+      "style": "Fade the session range",
+      "bias": "flat",
+      "score": 0.08695068128854669,
+      "trust": 0.8695068128854668
     }
   ],
   "record": {
