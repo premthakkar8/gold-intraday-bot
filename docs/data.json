@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31 06:37 UTC",
+  "updated": "2026-12-31 06:52 UTC",
   "symbol": "VANTAGE:XAUUSD",
-  "price": 3565.55,
+  "price": 3569.91,
   "stance": "Strategy: the SELL plan from 05:52 UTC is still running (Trade with the dollar). It stays in charge until SL, TP, or 120 minutes.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3509.26,
-      "entry_high": 3512.14,
-      "sl": 3507.14,
-      "tp1": 3524.94,
+      "entry_high": 3512.27,
+      "sl": 3507.27,
+      "tp1": 3524.74,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
@@ -21,26 +21,26 @@
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T01:12:21.711741+00:00",
-      "checked_at": "2026-12-31T06:37:14.598029+00:00"
+      "checked_at": "2026-12-31T06:52:11.806706+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3576.41,
+      "entry_low": 3576.28,
       "entry_high": 3579.29,
-      "sl": 3581.41,
-      "tp1": 3563.61,
+      "sl": 3581.28,
+      "tp1": 3563.81,
       "tp2": null,
       "rr": 4.0,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.63,
-      "style": "dollar_lead",
+      "score": 0.61,
+      "style": "range_fade",
       "favored": true,
       "ready": true,
       "status": "expired",
       "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-31T03:39:45.392330+00:00",
-      "checked_at": "2026-12-31T06:37:14.598029+00:00"
+      "checked_at": "2026-12-31T06:52:11.806706+00:00"
     }
   ],
   "active": [],
@@ -49,18 +49,18 @@
     "structure": "sideways",
     "htf": "sideways",
     "session": "asia",
-    "vwap": 3552.298680854464,
-    "atr": 3.850714285714243,
+    "vwap": 3552.8912114381674,
+    "atr": 3.6092857142856962,
     "day_low": 3509.26,
     "day_high": 3579.29,
-    "range_pos": 0.8037983721262341
+    "range_pos": 0.8660574039697252
   },
   "dxy": {
     "ok": true,
-    "last": 107.01799774169922,
-    "pct": 0.06264676817364412,
-    "state": "flat",
-    "corr": 0.24946767768587588
+    "last": 107.03700256347656,
+    "pct": 0.08041642195644388,
+    "state": "up",
+    "corr": -0.354952578607729
   },
   "oil": {
     "ok": false,
@@ -71,7 +71,7 @@
   },
   "news": {
     "usd": 1.0,
-    "oil": -0.665315194801092,
+    "oil": -0.6638698592739414,
     "shock": false,
     "usd_headlines": [
       "Federal Reserve meeting minutes point to more rate hikes - Indianapolis Business Journal",
@@ -87,34 +87,34 @@
   "events": [],
   "scorecard": [
     {
-      "style": "Trade with the dollar",
-      "bias": "short",
-      "score": 0.6293917107022834,
-      "trust": 0.9682949395419744
-    },
-    {
       "style": "Fade the session range",
       "bias": "short",
-      "score": 0.5838057071291503,
-      "trust": 0.8689174221222602
+      "score": 0.6088125093339407,
+      "trust": 0.8515578746016854
+    },
+    {
+      "style": "Trade with the dollar",
+      "bias": "short",
+      "score": 0.49273055327410986,
+      "trust": 1.053685233920172
     },
     {
       "style": "Stand aside",
       "bias": "flat",
-      "score": 0.23027202463034058,
-      "trust": 0.7196000769698143
+      "score": 0.17679746376521677,
+      "trust": 0.8036248352964398
     },
     {
       "style": "Trade the oil shock",
       "bias": "flat",
-      "score": 0.12654685547711073,
-      "trust": 1.0545571289759228
+      "score": 0.11080670292229294,
+      "trust": 0.9233891910191079
     },
     {
       "style": "Trade with the intraday trend",
       "bias": "flat",
-      "score": 0.08953540459869022,
-      "trust": 0.8953540459869022
+      "score": 0.09242095417347179,
+      "trust": 0.9242095417347179
     }
   ],
   "record": {
