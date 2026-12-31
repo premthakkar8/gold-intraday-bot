@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T00:13:06.276581+00:00",
-  "atr": 2.4349999999999454,
-  "price": 3519.35,
-  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.28). Take an entry only if price reaches it.",
+  "updated_at": "2026-12-31T00:27:49.257188+00:00",
+  "atr": 2.681428571428504,
+  "price": 3523.04,
+  "stance": "Strategy: wait. No side clears the 0.50 bar (best 0.19). Take an entry only if price reaches it.",
   "setups": [
     {
       "side": "BUY",
       "entry_low": 3513.72,
-      "entry_high": 3517.38,
-      "sl": 3512.38,
-      "tp1": 3522.99,
-      "tp2": 3528.23,
+      "entry_high": 3517.25,
+      "sl": 3512.25,
+      "tp1": 3522.85,
+      "tp2": 3528.43,
       "rr": 2.3,
       "risk_usd": 5.0,
       "units": 1.0,
@@ -18,33 +18,33 @@
       "style": "range_fade",
       "favored": false,
       "ready": false,
-      "status": "invalid",
-      "reason": "Gold is trending down on both the 5-minute and 1-hour charts.",
+      "status": "expired",
+      "reason": "Signal is 120 minutes old without an entry. Waiting for a fresh one.",
       "created_at": "2026-12-30T17:55:40.237595+00:00",
-      "checked_at": "2026-12-31T00:26:14.905609+00:00"
+      "checked_at": "2026-12-31T00:40:56.871301+00:00"
     },
     {
       "side": "SELL",
-      "entry_low": 3533.52,
+      "entry_low": 3533.65,
       "entry_high": 3537.18,
-      "sl": 3538.52,
-      "tp1": 3522.99,
+      "sl": 3538.65,
+      "tp1": 3522.85,
       "tp2": null,
       "rr": 3.9,
       "risk_usd": 5.0,
       "units": 1.0,
-      "score": 0.28,
-      "style": "trend_align",
+      "score": 0.19,
+      "style": "dollar_lead",
       "favored": true,
       "ready": false,
-      "status": "valid",
-      "reason": "Price 3519.05 is back within reach of the entry.",
+      "status": "weak",
+      "reason": "Strategy score is only 0.19. Take it only with a clear reaction at the entry.",
       "created_at": "2026-12-31T00:13:06.276581+00:00",
-      "checked_at": "2026-12-31T00:26:14.905609+00:00"
+      "checked_at": "2026-12-31T00:40:56.871301+00:00"
     }
   ],
   "research": [
-    "Gold 3520.51 (VANTAGE:XAUUSD). 5m down, 1h down. VWAP 3522.99, ATR 2.43, day range 3513.72-3537.18.",
+    "Gold 3519.75 (VANTAGE:XAUUSD). 5m sideways, 1h down. VWAP 3522.85, ATR 2.68, day range 3513.72-3537.18.",
     "DXY 106.98 (+0.20% today, up), gold-dollar corr -0.34.",
     "Headlines: dollar +1.00, oil -0.91, fresh shock.",
     "Dollar: Federal Reserve meeting minutes point to more rate hikes - The Hill",
@@ -52,28 +52,6 @@
     "No high-impact US release in the next 24 hours."
   ],
   "active": [
-    {
-      "side": "BUY",
-      "entry_low": 3527.56,
-      "entry_high": 3530.85,
-      "sl": 3525.85,
-      "tp1": 3542.63,
-      "tp2": null,
-      "rr": 4.0,
-      "risk_usd": 5.0,
-      "units": 1.0,
-      "score": 0.0,
-      "style": "range_fade",
-      "favored": true,
-      "ready": false,
-      "status": "weak",
-      "reason": "Strategy score is only 0.00. Take it only with a clear reaction at the entry.",
-      "created_at": "2026-12-30T12:29:48.385092+00:00",
-      "checked_at": "2026-12-30T12:30:51.092926+00:00",
-      "entry": 3530.85,
-      "entered_at": "2026-12-30T12:30:51.092926+00:00",
-      "closed": "sl"
-    },
     {
       "side": "BUY",
       "entry_low": 3526.73,
@@ -140,5 +118,5 @@
       "closed": "tp"
     }
   ],
-  "last_check": "2026-12-31T00:26:14.905609+00:00"
+  "last_check": "2026-12-31T00:40:56.871301+00:00"
 }
